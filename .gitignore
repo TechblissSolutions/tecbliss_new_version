@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+.output
+.vinxi
+.tanstack/**
+.nitro
+*.local
+
+# Wrangler / Cloudflare
+.wrangler/
+.dev.vars
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Video originals — large source files, host via CDN; safe-named copies tracked separately
+public/videos/cloud (1).mp4
+public/videos/mainvideo.mp4
+"public/videos/product#4 (1).mp4"
+public/videos/productvideo1 (1).mp4
+public/videos/security' (2).mp4

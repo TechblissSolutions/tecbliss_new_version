@@ -1,0 +1,2 @@
+- [ ] Mobile optimization pass for all homepage sections and the hero designs
+- [x] Update hero autoplay, dots, standalone AI demo, and Hero 5 card sequencing
