@@ -15,7 +15,7 @@ import type {
   LandingPageData, LrProcessStep, LrTrustBadge,
 } from "@/types/landing";
 import { PageWrapper } from "./PageWrapper";
-import { Reveal, SplitHeading, Eyebrow, Magnetic, MeshBg, EASE } from "@/components/home/ui";
+import { Reveal, SplitHeading, Eyebrow, Magnetic, MeshBg, EASE, Tile, TILES } from "@/components/home/ui";
 import { openLead } from "@/content/home";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
 
@@ -137,22 +137,44 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
             </Reveal>
           </div>
 
-          {/* Right: stat cards */}
+          {/* Right: stat cards + floating tile decorations */}
           {hero.stats && hero.stats.length > 0 && (
-            <div className="hidden lg:grid grid-cols-2 gap-4 w-72">
-              {hero.stats.map((s, i) => (
+            <div className="hidden lg:block relative w-80 shrink-0">
+              {/* Decorative floating tiles in background */}
+              <div aria-hidden className="pointer-events-none absolute -top-6 -right-4 opacity-60">
                 <motion.div
-                  key={i}
-                  initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: 0.1 + i * 0.08, duration: 0.7, ease: EASE }}
-                  className="glass rounded-2xl p-5 text-center"
+                  animate={{ y: shouldReduceMotion ? 0 : [0, -8, 0] }}
+                  transition={{ repeat: shouldReduceMotion ? 0 : Infinity, duration: 5.5, ease: "easeInOut" }}
+                  className="glass rounded-2xl p-3 w-14 h-14 flex items-center justify-center"
                 >
-                  <div className="font-heading text-2xl font-bold text-amber">{s.value}</div>
-                  <div className="mt-1 text-xs text-white/70">{s.label}</div>
+                  <Tile k="gmail" size={36} className="!bg-transparent !p-0" />
                 </motion.div>
-              ))}
+              </div>
+              <div aria-hidden className="pointer-events-none absolute -bottom-4 -left-6 opacity-50">
+                <motion.div
+                  animate={{ y: shouldReduceMotion ? 0 : [0, -6, 0] }}
+                  transition={{ repeat: shouldReduceMotion ? 0 : Infinity, duration: 7, ease: "easeInOut", delay: 1.2 }}
+                  className="glass rounded-2xl p-3 w-12 h-12 flex items-center justify-center"
+                >
+                  <Tile k="drive" size={30} className="!bg-transparent !p-0" />
+                </motion.div>
+              </div>
+              {/* Stat grid */}
+              <div className="grid grid-cols-2 gap-4">
+                {hero.stats.map((s, i) => (
+                  <motion.div
+                    key={i}
+                    initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.1 + i * 0.08, duration: 0.7, ease: EASE }}
+                    className="glass rounded-2xl p-5 text-center border border-white/10"
+                  >
+                    <div className="font-heading text-2xl font-bold text-amber">{s.value}</div>
+                    <div className="mt-1 text-xs text-white/70">{s.label}</div>
+                  </motion.div>
+                ))}
+              </div>
             </div>
           )}
         </div>
@@ -476,7 +498,8 @@ function ProcessSection({ data }: { data: NonNullable<LandingPageData["process"]
 
   return (
     <section className={SECTION_ALT}>
-      <div className="mx-auto max-w-7xl px-5">
+      <MeshBg tone="mix" />
+      <div className="relative z-10 mx-auto max-w-7xl px-5">
         <div className="grid lg:grid-cols-[1fr_1fr] gap-14 items-start">
           <div>
             {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
@@ -577,7 +600,8 @@ function IndustriesSection({ data }: { data: NonNullable<LandingPageData["indust
 function TestimonialsSection({ data }: { data: NonNullable<LandingPageData["testimonials"]> }) {
   return (
     <section className={SECTION}>
-      <div className="mx-auto max-w-7xl px-5">
+      <MeshBg tone="mix" />
+      <div className="relative z-10 mx-auto max-w-7xl px-5">
         <div className="mb-12">
           {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
           <SplitHeading rest={data.title} className="mt-3 max-w-2xl" />
@@ -668,29 +692,24 @@ function FaqSection({ data }: { data: NonNullable<LandingPageData["faqs"]> }) {
   );
 }
 
-// ─── MID CTA (narrow strip) ───────────────────────────────────────────────────
+// ─── MID CTA ─────────────────────────────────────────────────────────────────
 function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["midCta"]>; ctaKey: string }) {
   return (
-    <section className="relative overflow-hidden bg-primary py-12">
+    <section className="relative overflow-hidden py-[clamp(56px,6vw,96px)] bg-gradient-panel">
+      <MeshBg tone="amber" />
       <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-10" />
       <div className="relative z-10 mx-auto max-w-7xl px-5">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div>
-            <h2 className="font-heading text-xl font-bold text-white">{data.title}</h2>
-            {data.text && <p className="mt-1 text-sm text-white/75">{data.text}</p>}
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-8">
+          <div className="text-center sm:text-left max-w-xl">
+            <h2 className="font-heading text-[clamp(20px,3vw,32px)] font-bold text-white leading-tight">{data.title}</h2>
+            {data.text && <p className="mt-2 text-sm text-white/70 leading-relaxed">{data.text}</p>}
           </div>
-          <div className="flex items-center gap-3 shrink-0">
-            <Magnetic>
-              <button
-                onClick={() => openLead(`${ctaKey} - Mid CTA`)}
-                className="inline-flex items-center gap-2 rounded-full bg-amber px-7 py-3 text-sm font-bold text-deep shadow-glow hover:shadow-glow/60 transition-shadow"
-              >
-                {data.cta.text}
-              </button>
+          <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+            <Magnetic variant="amber" onClick={() => openLead(`${ctaKey} - Mid CTA`)}>
+              {data.cta.text} <ArrowRight size={15} />
             </Magnetic>
-            <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition-colors">
-              <Phone size={14} />
-              Call Now
+            <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
+              <Phone size={14} /> {PHONE}
             </a>
           </div>
         </div>
@@ -702,34 +721,76 @@ function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["mi
 // ─── FINAL CTA ────────────────────────────────────────────────────────────────
 function FinalCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["finalCta"]>; ctaKey: string }) {
   return (
-    <section className="relative overflow-hidden py-20 bg-gradient-panel text-white">
-      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-20" />
-      <div className="relative z-10 mx-auto max-w-3xl px-5 text-center">
-        <Reveal>
-          <h2 className="font-heading text-[clamp(28px,4vw,52px)] font-bold text-white leading-tight">{data.title}</h2>
-        </Reveal>
-        {data.text && (
-          <Reveal delay={0.07}>
-            <p className="mt-4 text-base text-white/75 leading-relaxed">{data.text}</p>
-          </Reveal>
-        )}
-        <Reveal delay={0.13}>
-          <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
-            <Magnetic>
-              <button
-                onClick={() => openLead(`${ctaKey} - Final CTA`)}
-                className="inline-flex items-center gap-2 rounded-full bg-amber px-8 py-4 text-sm font-bold text-deep shadow-glow hover:shadow-glow/60 transition-shadow"
-              >
-                {data.primaryCta.text}
-              </button>
-            </Magnetic>
-            {data.secondaryCta && (
-              <a href={data.secondaryCta.href} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-4 text-sm font-medium text-white hover:bg-white/10 transition-colors">
-                {data.secondaryCta.text}
-              </a>
+    <section className="relative overflow-hidden py-[clamp(64px,7vw,112px)] bg-deep text-white">
+      <MeshBg tone="blue" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
+      <div className="relative z-10 mx-auto max-w-7xl px-5">
+        <div className="grid lg:grid-cols-[1fr_460px] gap-16 items-center">
+          {/* Left: headline + trust bullets */}
+          <div>
+            <Reveal>
+              <h2 className="font-heading text-[clamp(28px,4vw,52px)] font-bold text-white leading-tight">{data.title}</h2>
+            </Reveal>
+            {data.text && (
+              <Reveal delay={0.07}>
+                <p className="mt-4 text-base text-white/70 leading-relaxed">{data.text}</p>
+              </Reveal>
             )}
+            <Reveal delay={0.12}>
+              <ul className="mt-6 space-y-3">
+                {["Free setup & onboarding", "Same-day response guarantee", "Dedicated account manager", "24/7 support included"].map((item, i) => (
+                  <li key={i} className="flex items-center gap-2.5 text-sm text-white/80">
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber/20">
+                      <Check size={11} className="text-amber" />
+                    </span>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </Reveal>
           </div>
-        </Reveal>
+          {/* Right: contact form card */}
+          <Reveal delay={0.1}>
+            <div className="glass rounded-2xl border border-white/15 p-7">
+              <p className="font-heading text-lg font-bold text-white mb-5">{data.primaryCta.text}</p>
+              <div className="flex flex-col gap-3">
+                <input
+                  type="text"
+                  placeholder="Your Name"
+                  aria-label="Your Name"
+                  className="w-full rounded-xl bg-white/10 border border-white/20 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-amber/60 transition-colors"
+                />
+                <input
+                  type="tel"
+                  placeholder="Phone Number"
+                  aria-label="Phone Number"
+                  className="w-full rounded-xl bg-white/10 border border-white/20 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-amber/60 transition-colors"
+                />
+                <Magnetic
+                  variant="amber"
+                  onClick={() => openLead(`${ctaKey} - Final CTA`)}
+                  className="w-full justify-center"
+                >
+                  Get Free Quote <ArrowRight size={15} />
+                </Magnetic>
+              </div>
+              <div className="mt-4 grid grid-cols-2 gap-2">
+                <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                  <Phone size={13} /> Call Now
+                </a>
+                <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                  <MessageCircle size={13} /> WhatsApp
+                </a>
+              </div>
+              {data.secondaryCta && (
+                <a href={data.secondaryCta.href} className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 px-5 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                  {data.secondaryCta.text}
+                </a>
+              )}
+              <p className="mt-3 text-xs text-white/35 text-center">Free consultation · No commitment</p>
+            </div>
+          </Reveal>
+        </div>
       </div>
     </section>
   );
@@ -761,47 +822,107 @@ function RelatedSection({ data }: { data: NonNullable<LandingPageData["related"]
 
 // ─── SERVICE HUB SECTION ──────────────────────────────────────────────────────
 const HUB_BENEFIT_ICONS = [Shield, Zap, Users, Clock, Globe, Award, Check, Star];
+type TileKey = keyof typeof TILES;
+const HUB_FLOAT: Array<{ k: TileKey; top: string; left: string; delay: number; size: number }> = [
+  { k: "gmail",    top: "6%",  left: "14%", delay: 0,   size: 62 },
+  { k: "drive",    top: "24%", left: "70%", delay: 0.5, size: 54 },
+  { k: "meet",     top: "52%", left: "5%",  delay: 1.0, size: 58 },
+  { k: "calendar", top: "66%", left: "58%", delay: 1.5, size: 50 },
+  { k: "docs",     top: "12%", left: "44%", delay: 0.8, size: 52 },
+  { k: "sheets",   top: "76%", left: "27%", delay: 1.2, size: 48 },
+  { k: "ads",      top: "40%", left: "80%", delay: 0.3, size: 44 },
+];
 
 function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData["serviceHub"]>; ctaKey?: string }) {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const shouldReduceMotion = useReducedMotion();
 
   return (
     <>
-      {/* ── Dark hero header for hub page ── */}
-      <section className="relative overflow-hidden bg-deep py-[clamp(80px,8vw,128px)]">
+      {/* ── Hub hero — floating product tiles + inline lead form ── */}
+      <section className="relative overflow-hidden bg-deep min-h-[85vh] flex items-center py-[clamp(80px,8vw,128px)]">
         <MeshBg tone="blue" />
         <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-20" />
-        <div className="relative z-10 mx-auto max-w-7xl px-5">
-          <div className="max-w-4xl">
-            <Reveal>
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/80 backdrop-blur-sm mb-5">
-                <Zap size={13} className="text-amber" />
-                TechBliss Solutions — Authorised Partner
-              </span>
-            </Reveal>
-            <Reveal delay={0.07}>
-              <h1 className="font-heading text-[clamp(36px,5vw,64px)] font-bold text-white leading-[1.05]">{data.h1}</h1>
-            </Reveal>
-            <Reveal delay={0.13}>
-              <p className="mt-5 max-w-2xl text-base text-white/70 leading-relaxed">{data.overview}</p>
-            </Reveal>
-            {ctaKey && (
+        {/* Orbital ring decoration — desktop only */}
+        <div aria-hidden className="pointer-events-none absolute right-[6%] top-1/2 -translate-y-1/2 hidden lg:block">
+          <div className="relative w-[500px] h-[500px]">
+            <div className="absolute inset-0 rounded-full border border-white/[0.05] animate-spin-slow" />
+            <div className="absolute inset-[80px] rounded-full border border-white/[0.07]" />
+            <div className="absolute inset-[180px] rounded-full bg-primary/10 blur-2xl" />
+          </div>
+        </div>
+        <div className="relative z-10 mx-auto max-w-7xl px-5 w-full">
+          <div className="grid lg:grid-cols-[1fr_420px] xl:grid-cols-[1fr_460px] gap-16 items-center">
+            {/* LEFT: copy + inline form */}
+            <div>
+              <Reveal>
+                <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/80 backdrop-blur-sm mb-5">
+                  <Zap size={13} className="text-amber" />
+                  TechBliss Solutions — Authorised Partner
+                </span>
+              </Reveal>
+              <Reveal delay={0.07}>
+                <h1 className="font-heading text-[clamp(36px,5vw,64px)] font-bold text-white leading-[1.05]">{data.h1}</h1>
+              </Reveal>
+              <Reveal delay={0.13}>
+                <p className="mt-5 max-w-xl text-base text-white/70 leading-relaxed">{data.overview}</p>
+              </Reveal>
               <Reveal delay={0.19}>
-                <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                  <Magnetic>
-                    <button
-                      onClick={() => openLead(ctaKey)}
-                      className="inline-flex items-center gap-2 rounded-full bg-amber px-7 py-3.5 text-sm font-semibold text-deep shadow-glow hover:shadow-glow/60 transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber"
+                <div className="mt-8 glass rounded-2xl border border-white/15 p-6">
+                  <p className="text-sm font-semibold text-white mb-4">Get a Free Consultation</p>
+                  <div className="flex flex-col gap-3">
+                    <input
+                      type="text"
+                      placeholder="Your Name"
+                      aria-label="Your Name"
+                      className="w-full rounded-xl bg-white/10 border border-white/20 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-amber/60 transition-colors"
+                    />
+                    <input
+                      type="tel"
+                      placeholder="Phone Number"
+                      aria-label="Phone Number"
+                      className="w-full rounded-xl bg-white/10 border border-white/20 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-amber/60 transition-colors"
+                    />
+                    <Magnetic
+                      variant="amber"
+                      onClick={() => ctaKey && openLead(ctaKey)}
+                      className="w-full justify-center"
                     >
-                      Get a Free Quote <ArrowRight size={15} />
-                    </button>
-                  </Magnetic>
-                  <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
-                    <Phone size={15} /> {PHONE}
-                  </a>
+                      Get Free Quote <ArrowRight size={15} />
+                    </Magnetic>
+                  </div>
+                  <div className="mt-4 grid grid-cols-2 gap-2">
+                    <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                      <Phone size={13} /> {PHONE}
+                    </a>
+                    <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                      <MessageCircle size={13} /> WhatsApp
+                    </a>
+                  </div>
+                  <p className="mt-3 text-xs text-white/35 text-center">Free consultation · No commitment</p>
                 </div>
               </Reveal>
-            )}
+            </div>
+
+            {/* RIGHT: floating product tile cluster */}
+            <div className="relative hidden lg:block h-[480px] pointer-events-none select-none" aria-hidden>
+              {HUB_FLOAT.map((tile, i) => (
+                <motion.div
+                  key={tile.k}
+                  className="absolute drop-shadow-xl"
+                  style={{ top: tile.top, left: tile.left }}
+                  animate={{ y: shouldReduceMotion ? 0 : [0, -12, 0] }}
+                  transition={{
+                    repeat: shouldReduceMotion ? 0 : Infinity,
+                    duration: 5 + i * 0.7,
+                    ease: "easeInOut",
+                    delay: tile.delay,
+                  }}
+                >
+                  <Tile k={tile.k} size={tile.size} />
+                </motion.div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -817,8 +938,9 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
 
       {/* ── Key Benefits + Key Features as icon cards ── */}
       {(data.keyBenefits || data.keyFeatures) && (
-        <section className={SECTION}>
-          <div className="mx-auto max-w-7xl px-5">
+        <section className={SECTION_ALT}>
+          <MeshBg tone="mix" />
+          <div className="relative z-10 mx-auto max-w-7xl px-5">
             {data.keyBenefits && (
               <div className="mb-14">
                 <Reveal>
