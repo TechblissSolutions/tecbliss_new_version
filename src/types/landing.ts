@@ -84,7 +84,14 @@ export interface LrIndustries {
   items: { icon: string; text: string }[]
 }
 
-export interface LrTestimonial { quote: string; name: string; role: string }
+export interface LrTestimonial {
+  quote: string
+  name: string
+  role: string
+  company?: string
+  city?: string
+  stars?: number  // 1-5, default 5
+}
 export interface LrTestimonials {
   eyebrow?: string
   title: string
@@ -114,6 +121,30 @@ export interface LrRelated {
 export interface PsmBenefit { icon: string; title: string; text: string }
 export interface PsmComparisonTable { headers: string[]; rows: string[][] }
 
+// Trust bar — immediately below hero (Google Partner, certifications, client count)
+export interface LrTrustBadge { label: string; icon?: string }
+export interface LrTrustBar {
+  prefix?: string   // "Trusted by 500+ businesses across India"
+  badges: LrTrustBadge[]
+}
+
+// Local city signals — city-specific proof for city landing pages
+export interface LrLocalCity {
+  cityName: string
+  headline: string
+  subtext?: string
+  coverageAreas?: string[]  // ["Koramangala", "Whitefield", "Electronic City"]
+  stats?: { value: string; label: string }[]
+  cta?: LrCta
+}
+
+// Mid-page CTA — narrow strip between process and testimonials
+export interface LrMidCta {
+  title: string
+  text?: string
+  cta: LrCta
+}
+
 // Unified page data — either shape can be present, sections are optional
 export interface LandingPageData {
   // SEO (all required)
@@ -129,6 +160,7 @@ export interface LandingPageData {
 
   // Landing format (from landing-render.js / JSON files in assets/data/landing/)
   hero?: LrHero
+  trustBar?: LrTrustBar
   intro?: LrIntro
   services?: LrServices
   pricing?: LrPricing
@@ -136,9 +168,11 @@ export interface LandingPageData {
   tools?: LrTools
   whyChoose?: LrWhyChoose
   process?: LrProcess
+  localCity?: LrLocalCity
   industries?: LrIndustries
   testimonials?: LrTestimonials
   faqs?: LrFaqs
+  midCta?: LrMidCta
   finalCta?: LrFinalCta
   related?: LrRelated
 

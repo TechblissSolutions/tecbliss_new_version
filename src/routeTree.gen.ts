@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as GoogleWorkspaceRouteImport } from './routes/google-workspace'
+import { Route as GoogleWorkspaceIndexRouteImport } from './routes/google-workspace/index'
 import { Route as GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport } from './routes/google-workspace/google-workspace-reseller-bangalore'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const GoogleWorkspaceRoute = GoogleWorkspaceRouteImport.update({
   path: '/google-workspace',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GoogleWorkspaceIndexRoute = GoogleWorkspaceIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => GoogleWorkspaceRoute,
+} as any)
 const GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute =
   GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport.update({
     id: '/google-workspace-reseller-bangalore',
@@ -34,17 +40,19 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  '/google-workspace': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -52,16 +60,18 @@ export interface FileRouteTypes {
     | '/'
     | '/google-workspace'
     | '/google-workspace/google-workspace-reseller-bangalore'
+    | '/google-workspace/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
-    | '/google-workspace'
     | '/google-workspace/google-workspace-reseller-bangalore'
+    | '/google-workspace'
   id:
     | '__root__'
     | '/'
     | '/google-workspace'
     | '/google-workspace/google-workspace-reseller-bangalore'
+    | '/google-workspace/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -85,6 +95,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GoogleWorkspaceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/google-workspace/': {
+      id: '/google-workspace/'
+      path: '/'
+      fullPath: '/google-workspace/'
+      preLoaderRoute: typeof GoogleWorkspaceIndexRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
     '/google-workspace/google-workspace-reseller-bangalore': {
       id: '/google-workspace/google-workspace-reseller-bangalore'
       path: '/google-workspace-reseller-bangalore'
@@ -97,11 +114,13 @@ declare module '@tanstack/react-router' {
 
 interface GoogleWorkspaceRouteChildren {
   GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  GoogleWorkspaceIndexRoute: typeof GoogleWorkspaceIndexRoute
 }
 
 const GoogleWorkspaceRouteChildren: GoogleWorkspaceRouteChildren = {
   GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute:
     GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute,
+  GoogleWorkspaceIndexRoute: GoogleWorkspaceIndexRoute,
 }
 
 const GoogleWorkspaceRouteWithChildren = GoogleWorkspaceRoute._addFileChildren(

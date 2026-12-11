@@ -1,61 +1,71 @@
 /**
- * LandingPage — shared template for all service hub and city-level pages.
- * Renders only the sections present in the data, in source order.
- * React Bits effect: scroll-driven active step highlight in Process section.
+ * LandingPage — unified template for service hub, city, and ads landing pages.
+ * Section order optimised for SEO/AEO/GEO/CRO/E-E-A-T.
+ * Every section is optional — only renders when data is present.
  */
 import { useRef, useState, useEffect } from "react";
 import { Link } from "@tanstack/react-router";
-import { motion, useReducedMotion } from "framer-motion";
-import { Phone, MessageCircle, ArrowRight, Check, ChevronDown, Play } from "lucide-react";
-import type { LandingPageData, LrProcessStep } from "@/types/landing";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import {
+  Phone, MessageCircle, ArrowRight, Check, ChevronDown, Play,
+  Shield, Users, Headphones, Clock, Star, Zap, Globe, Award,
+  MapPin, Plus, Minus,
+} from "lucide-react";
+import type {
+  LandingPageData, LrProcessStep, LrTrustBadge,
+} from "@/types/landing";
 import { PageWrapper } from "./PageWrapper";
 import { Reveal, SplitHeading, Eyebrow, Magnetic, MeshBg, EASE } from "@/components/home/ui";
 import { openLead } from "@/content/home";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
 
 // ─── constants ───────────────────────────────────────────────────────────────
-const SECTION = "relative overflow-hidden py-[clamp(72px,8vw,120px)]";
+const SECTION = "relative overflow-hidden py-[clamp(64px,7vw,112px)]";
+const SECTION_ALT = "relative overflow-hidden py-[clamp(64px,7vw,112px)] bg-surface";
 
-// ─── small atoms ─────────────────────────────────────────────────────────────
-function SectionHead({
-  eyebrow,
-  amber,
-  rest,
-  intro,
-  center = false,
-}: {
-  eyebrow?: string;
-  amber?: string;
-  rest: string;
-  intro?: string;
-  center?: boolean;
-}) {
+// ─── icon mapper (FA class → Lucide) ─────────────────────────────────────────
+const ICON_MAP: Record<string, React.ElementType> = {
+  shield: Shield, check: Check, users: Users, headset: Headphones,
+  headphones: Headphones, clock: Clock, star: Star, zap: Zap,
+  globe: Globe, award: Award, map: MapPin, phone: Phone,
+};
+function resolveIcon(cls: string): React.ElementType {
+  const key = Object.keys(ICON_MAP).find((k) => cls.toLowerCase().includes(k));
+  return (key ? ICON_MAP[key] : undefined) ?? Zap;
+}
+
+function SectionIcon({ icon, variant = "primary" }: { icon: string; variant?: "primary" | "amber" | "mint" }) {
+  const Icon = resolveIcon(icon);
+  const bg = variant === "amber" ? "bg-amber/10 text-amber" : variant === "mint" ? "bg-mint/10 text-mint" : "bg-primary/10 text-primary";
   return (
-    <div className={`mb-12 ${center ? "text-center" : ""}`}>
-      {eyebrow && (
-        <div className={center ? "flex justify-center" : ""}>
-          <Eyebrow>{eyebrow}</Eyebrow>
-        </div>
-      )}
-      <SplitHeading amber={amber} rest={rest} className="mt-3 max-w-3xl" />
-      {intro && (
-        <p className={`mt-5 max-w-2xl text-base text-muted-foreground leading-relaxed ${center ? "mx-auto" : ""}`}>
-          {intro}
-        </p>
-      )}
-    </div>
+    <span aria-hidden className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl ${bg}`}>
+      <Icon size={20} strokeWidth={1.8} />
+    </span>
   );
 }
 
-function CardIcon({ icon }: { icon: string }) {
-  // fa icon classes from v1 get a fallback emoji circle
+// ─── BREADCRUMBS ─────────────────────────────────────────────────────────────
+function Breadcrumbs({ crumbs }: { crumbs: LandingPageData["breadcrumbs"] }) {
   return (
-    <span
-      aria-hidden
-      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary text-xl"
-    >
-      ✦
-    </span>
+    <nav aria-label="Breadcrumb" className="border-b bg-surface py-3">
+      <div className="mx-auto max-w-7xl px-5">
+        <ol className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+          <li>
+            <Link to="/" className="hover:text-primary transition-colors">Home</Link>
+          </li>
+          {crumbs.map((c, i) => (
+            <li key={i} className="flex items-center gap-1.5">
+              <span>/</span>
+              {c.href ? (
+                <Link to={c.href} className="hover:text-primary transition-colors">{c.label}</Link>
+              ) : (
+                <span className="text-ink font-medium">{c.label}</span>
+              )}
+            </li>
+          ))}
+        </ol>
+      </div>
+    </nav>
   );
 }
 
@@ -67,7 +77,6 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
   return (
     <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-deep text-white">
       <MeshBg tone="blue" />
-      {/* Subtle dot-grid overlay matching homepage hero */}
       <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-30" />
 
       <div className="container mx-auto max-w-7xl px-5 py-24 relative z-10">
@@ -82,7 +91,9 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
             <Reveal delay={0.07}>
               <h1
                 className="mt-5 font-heading text-[clamp(36px,5vw,64px)] font-bold leading-[1.05] text-white"
-                dangerouslySetInnerHTML={{ __html: hero.titleHtml.replace(/<span[^>]*>/g, '<span class="text-amber-grad">').replace(/<\/span>/g, "</span>") }}
+                dangerouslySetInnerHTML={{
+                  __html: hero.titleHtml.replace(/<span[^>]*>/g, '<span class="text-amber-grad">').replace(/<\/span>/g, "</span>"),
+                }}
               />
             </Reveal>
             <Reveal delay={0.12}>
@@ -93,10 +104,7 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
               <Reveal delay={0.17}>
                 <div className="mt-6 flex flex-wrap gap-3">
                   {hero.trustBadges.map((b, i) => (
-                    <span
-                      key={i}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm text-white/80"
-                    >
+                    <span key={i} className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm text-white/80">
                       <Check size={13} className="text-amber" />
                       {b.text}
                     </span>
@@ -105,7 +113,6 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
               </Reveal>
             )}
 
-            {/* Mobile: CTA before video poster */}
             <Reveal delay={0.22}>
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
                 <Magnetic>
@@ -116,18 +123,11 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
                     {hero.primaryCta.text}
                   </button>
                 </Magnetic>
-                <a
-                  href={PHONE_HREF}
-                  className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors"
-                >
+                <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
                   <Phone size={15} />
                   {PHONE}
                 </a>
-                <a
-                  href={WHATSAPP_HREF}
-                  className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors"
-                  aria-label="Chat on WhatsApp"
-                >
+                <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors" aria-label="Chat on WhatsApp">
                   <MessageCircle size={15} />
                   WhatsApp
                 </a>
@@ -135,7 +135,7 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
             </Reveal>
           </div>
 
-          {/* Right: stat cards (desktop) */}
+          {/* Right: stat cards */}
           {hero.stats && hero.stats.length > 0 && (
             <div className="hidden lg:grid grid-cols-2 gap-4 w-72">
               {hero.stats.map((s, i) => (
@@ -155,7 +155,6 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
           )}
         </div>
 
-        {/* Video reference */}
         {hero.videoRef && (
           <div className="mt-12 max-w-2xl">
             <div
@@ -172,9 +171,6 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
                   </div>
                 </div>
               )}
-              <span className="absolute bottom-3 left-4 text-xs text-white/60 font-medium">
-                Service Overview — Video Coming Soon
-              </span>
             </div>
           </div>
         )}
@@ -183,12 +179,43 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
   );
 }
 
-// ─── STAT ROW (achievements) ──────────────────────────────────────────────────
+// ─── TRUST BAR ───────────────────────────────────────────────────────────────
+function TrustBar({ data }: { data: NonNullable<LandingPageData["trustBar"]> }) {
+  return (
+    <div className="border-b border-t bg-surface py-5">
+      <div className="mx-auto max-w-7xl px-5">
+        <div className="flex flex-col sm:flex-row items-center gap-4 sm:gap-8">
+          {data.prefix && (
+            <span className="shrink-0 text-xs font-semibold uppercase tracking-widest text-muted-foreground">
+              {data.prefix}
+            </span>
+          )}
+          <div className="flex flex-wrap justify-center sm:justify-start items-center gap-3">
+            {data.badges.map((b, i) => (
+              <TrustBadge key={i} badge={b} />
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function TrustBadge({ badge }: { badge: LrTrustBadge }) {
+  const Icon = badge.icon ? resolveIcon(badge.icon) : Award;
+  return (
+    <span className="inline-flex items-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-xs font-semibold text-ink hover:border-primary/40 transition-colors">
+      <Icon size={13} className="text-primary shrink-0" />
+      {badge.label}
+    </span>
+  );
+}
+
+// ─── STAT ROW ─────────────────────────────────────────────────────────────────
 function AchievementsRow({ data }: { data: NonNullable<LandingPageData["achievements"]> }) {
   return (
-    <section className="border-y bg-surface py-14">
+    <section className="border-b bg-surface py-14">
       <div className="mx-auto max-w-7xl px-5">
-        {data.eyebrow && <p className="mb-6 text-center text-xs font-semibold uppercase tracking-widest text-primary">{data.eyebrow}</p>}
         <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
           {data.items.map((s, i) => (
             <Reveal key={i} delay={i * 0.06}>
@@ -204,19 +231,23 @@ function AchievementsRow({ data }: { data: NonNullable<LandingPageData["achievem
   );
 }
 
-// ─── INTRO + CARDS ────────────────────────────────────────────────────────────
+// ─── INTRO ───────────────────────────────────────────────────────────────────
 function IntroSection({ data }: { data: NonNullable<LandingPageData["intro"]> }) {
   return (
     <section className={SECTION}>
       <MeshBg tone="mix" />
       <div className="relative z-10 mx-auto max-w-7xl px-5">
-        <SectionHead eyebrow={data.eyebrow} rest={data.title} intro={data.text} />
+        <div className="mb-12">
+          {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
+          <SplitHeading rest={data.title} className="mt-3 max-w-3xl" />
+          <p className="mt-5 max-w-2xl text-base text-muted-foreground leading-relaxed">{data.text}</p>
+        </div>
         {data.cards && data.cards.length > 0 && (
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {data.cards.map((c, i) => (
               <Reveal key={i} delay={i * 0.07}>
                 <div className="glass rounded-2xl p-6 h-full border border-border hover:border-primary/40 transition-colors">
-                  <CardIcon icon={c.icon} />
+                  <SectionIcon icon={c.icon} />
                   <h3 className="mt-4 font-heading text-base font-semibold text-ink">{c.title}</h3>
                   <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{c.text}</p>
                 </div>
@@ -229,17 +260,19 @@ function IntroSection({ data }: { data: NonNullable<LandingPageData["intro"]> })
   );
 }
 
-// ─── SERVICES GRID ───────────────────────────────────────────────────────────
+// ─── SERVICES ────────────────────────────────────────────────────────────────
 function ServicesSection({ data }: { data: NonNullable<LandingPageData["services"]> }) {
   return (
-    <section className={`${SECTION} bg-surface`}>
+    <section className={SECTION_ALT}>
       <div className="relative z-10 mx-auto max-w-7xl px-5">
-        <SectionHead eyebrow={data.eyebrow} rest={data.title} />
+        <div className="mb-12">
+          <SplitHeading rest={data.title} className="max-w-3xl" />
+        </div>
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {data.items.map((item, i) => (
             <Reveal key={i} delay={i * 0.06}>
               <div className="rounded-2xl border bg-background p-6 hover:shadow-soft transition-shadow h-full">
-                <CardIcon icon={item.icon} />
+                <SectionIcon icon={item.icon} variant={i % 3 === 1 ? "amber" : i % 3 === 2 ? "mint" : "primary"} />
                 <h3 className="mt-4 font-heading text-base font-semibold text-ink">{item.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{item.text}</p>
               </div>
@@ -257,37 +290,33 @@ function PricingSection({ data, ctaKey }: { data: NonNullable<LandingPageData["p
     <section className={SECTION}>
       <MeshBg tone="blue" />
       <div className="relative z-10 mx-auto max-w-7xl px-5">
-        <SectionHead eyebrow={data.eyebrow} rest={data.title} intro={data.text} center />
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
+        <div className="mb-10 text-center">
+          {data.eyebrow && (
+            <div className="flex justify-center">
+              <Eyebrow>{data.eyebrow}</Eyebrow>
+            </div>
+          )}
+          <SplitHeading rest={data.title} className="mt-3 mx-auto" />
+          {data.text && <p className="mt-5 max-w-2xl mx-auto text-base text-muted-foreground leading-relaxed">{data.text}</p>}
+        </div>
+        <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {data.plans.map((plan, i) => {
             const featured = !!plan.featured;
             return (
               <Reveal key={i} delay={i * 0.07}>
-                <div
-                  className={`relative flex flex-col rounded-2xl p-6 h-full ${
-                    featured
-                      ? "border-2 border-primary bg-gradient-panel text-white shadow-glow"
-                      : "border bg-background shadow-soft"
-                  }`}
-                >
+                <div className={`relative flex flex-col rounded-2xl p-6 h-full ${featured ? "border-2 border-primary bg-gradient-panel text-white shadow-glow" : "border bg-background shadow-soft"}`}>
                   {featured && plan.featuredLabel && (
                     <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-amber px-3 py-0.5 text-xs font-bold text-deep">
                       {plan.featuredLabel}
                     </span>
                   )}
-                  <div className="font-heading text-lg font-bold text-ink" style={featured ? { color: "white" } : {}}>
-                    {plan.name}
-                  </div>
-                  <div className="mt-3 font-heading text-3xl font-bold" style={featured ? { color: "white" } : {}}>
+                  <div className={`font-heading text-lg font-bold ${featured ? "text-white" : "text-ink"}`}>{plan.name}</div>
+                  <div className={`mt-3 font-heading text-3xl font-bold ${featured ? "text-white" : "text-ink"}`}>
                     {plan.price}
-                    {plan.period && (
-                      <span className="text-sm font-normal opacity-70"> / {plan.period}</span>
-                    )}
+                    {plan.period && <span className="text-sm font-normal opacity-70"> / {plan.period}</span>}
                   </div>
                   {plan.desc && (
-                    <p className={`mt-2 text-sm leading-relaxed ${featured ? "text-white/75" : "text-muted-foreground"}`}>
-                      {plan.desc}
-                    </p>
+                    <p className={`mt-2 text-sm leading-relaxed ${featured ? "text-white/75" : "text-muted-foreground"}`}>{plan.desc}</p>
                   )}
                   <ul className="mt-5 flex-1 space-y-2.5">
                     {plan.features.map((f, j) => (
@@ -298,10 +327,8 @@ function PricingSection({ data, ctaKey }: { data: NonNullable<LandingPageData["p
                     ))}
                   </ul>
                   <button
-                    onClick={() => openLead(ctaKey + " - " + plan.name)}
-                    className={`mt-6 w-full rounded-full py-2.5 text-sm font-semibold transition-opacity hover:opacity-80 ${
-                      featured ? "bg-amber text-deep" : "bg-primary text-white"
-                    }`}
+                    onClick={() => openLead(`${ctaKey} - ${plan.name}`)}
+                    className={`mt-6 w-full rounded-full py-2.5 text-sm font-semibold transition-opacity hover:opacity-80 ${featured ? "bg-amber text-deep" : "bg-primary text-white"}`}
                   >
                     {plan.cta.text}
                   </button>
@@ -315,16 +342,18 @@ function PricingSection({ data, ctaKey }: { data: NonNullable<LandingPageData["p
   );
 }
 
-// ─── TOOLS ICONS ─────────────────────────────────────────────────────────────
+// ─── TOOLS ───────────────────────────────────────────────────────────────────
 function ToolsSection({ data }: { data: NonNullable<LandingPageData["tools"]> }) {
   return (
-    <section className={`${SECTION} bg-surface`}>
+    <section className={SECTION_ALT}>
       <div className="mx-auto max-w-7xl px-5">
-        <SectionHead eyebrow={data.eyebrow} rest={data.title} center />
+        <div className="mb-10 text-center">
+          <SplitHeading rest={data.title} className="mx-auto" />
+        </div>
         <div className="flex flex-wrap justify-center gap-4">
           {data.items.map((t, i) => (
             <Reveal key={i} delay={i * 0.04}>
-              <div className="glass flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-medium text-ink">
+              <div className="glass flex items-center gap-2 rounded-xl px-5 py-3 text-sm font-medium text-ink border border-border hover:border-primary/40 transition-colors">
                 <span className="text-primary">✦</span>
                 {t.text}
               </div>
@@ -336,7 +365,7 @@ function ToolsSection({ data }: { data: NonNullable<LandingPageData["tools"]> })
   );
 }
 
-// ─── WHY CHOOSE US ────────────────────────────────────────────────────────────
+// ─── WHY CHOOSE ───────────────────────────────────────────────────────────────
 function WhyChooseSection({ data, ctaKey }: { data: NonNullable<LandingPageData["whyChoose"]>; ctaKey: string }) {
   return (
     <section className={SECTION}>
@@ -344,13 +373,15 @@ function WhyChooseSection({ data, ctaKey }: { data: NonNullable<LandingPageData[
       <div className="relative z-10 mx-auto max-w-7xl px-5">
         <div className="grid lg:grid-cols-[1fr_1fr] gap-14 items-start">
           <div>
-            <SectionHead eyebrow={data.eyebrow} rest={data.title} intro={data.text} />
+            {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
+            <SplitHeading rest={data.title} className="mt-3 max-w-xl" />
+            {data.text && <p className="mt-5 max-w-lg text-base text-muted-foreground leading-relaxed">{data.text}</p>}
             {data.cta && (
               <Reveal>
                 <Magnetic>
                   <button
-                    onClick={() => openLead(ctaKey + " - Why Choose")}
-                    className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-glow hover:shadow-glow/60 transition-shadow"
+                    onClick={() => openLead(`${ctaKey} - Why Choose`)}
+                    className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-glow hover:shadow-glow/60 transition-shadow"
                   >
                     {data.cta.text} <ArrowRight size={15} />
                   </button>
@@ -358,13 +389,16 @@ function WhyChooseSection({ data, ctaKey }: { data: NonNullable<LandingPageData[
               </Reveal>
             )}
           </div>
-          <div className="grid gap-5 sm:grid-cols-2">
+          {/* Checklist style — avoids SaaS card kit feel */}
+          <div className="divide-y border rounded-2xl bg-background overflow-hidden">
             {data.items.map((item, i) => (
-              <Reveal key={i} delay={i * 0.06}>
-                <div className="glass rounded-2xl p-5 h-full border border-border hover:border-primary/40 transition-colors">
-                  <CardIcon icon={item.icon} />
-                  <h3 className="mt-3 font-heading text-sm font-semibold text-ink">{item.title}</h3>
-                  <p className="mt-1.5 text-xs text-muted-foreground leading-relaxed">{item.text}</p>
+              <Reveal key={i} delay={i * 0.05}>
+                <div className="flex gap-4 p-5 hover:bg-surface/50 transition-colors">
+                  <SectionIcon icon={item.icon} variant={i % 2 === 0 ? "primary" : "amber"} />
+                  <div>
+                    <h3 className="font-heading text-sm font-semibold text-ink">{item.title}</h3>
+                    <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{item.text}</p>
+                  </div>
                 </div>
               </Reveal>
             ))}
@@ -375,35 +409,28 @@ function WhyChooseSection({ data, ctaKey }: { data: NonNullable<LandingPageData[
   );
 }
 
-// ─── PROCESS (React Bits: scroll-driven active step) ─────────────────────────
+// ─── PROCESS (scroll-driven active step) ─────────────────────────────────────
 function ProcessStep({ step, index, isActive }: { step: LrProcessStep; index: number; isActive: boolean }) {
   const shouldReduceMotion = useReducedMotion();
   return (
     <motion.div
-      animate={shouldReduceMotion ? undefined : { opacity: isActive ? 1 : 0.5, x: isActive ? 0 : -6 }}
+      {...(!shouldReduceMotion && { animate: { opacity: isActive ? 1 : 0.45, x: isActive ? 0 : -6 } })}
       transition={{ duration: 0.4, ease: EASE }}
       className="flex gap-5"
     >
       <div className="relative flex flex-col items-center">
         <motion.div
-          animate={
-            shouldReduceMotion
-              ? undefined
-              : {
-                  background: isActive
-                    ? "linear-gradient(135deg, var(--primary), var(--deep))"
-                    : "var(--muted)",
-                  color: isActive ? "white" : "var(--muted-foreground)",
-                  boxShadow: isActive ? "0 0 0 4px color-mix(in oklab, var(--primary) 20%, transparent)" : "none",
-                }
-          }
+          {...(!shouldReduceMotion && { animate: {
+            background: isActive ? "linear-gradient(135deg, var(--primary), var(--deep))" : "var(--muted)",
+            color: isActive ? "white" : "var(--muted-foreground)",
+            boxShadow: isActive ? "0 0 0 4px color-mix(in oklab, var(--primary) 20%, transparent)" : "none",
+          }})}
           transition={{ duration: 0.4 }}
           className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-heading text-sm font-bold"
           style={{ background: "var(--muted)", color: "var(--muted-foreground)" }}
         >
           {String(index + 1).padStart(2, "0")}
         </motion.div>
-        {/* connector line */}
         <div className="mt-2 w-px flex-1 bg-border min-h-[2.5rem]" />
       </div>
       <div className="pb-10">
@@ -422,12 +449,7 @@ function ProcessSection({ data }: { data: NonNullable<LandingPageData["process"]
     const observers: IntersectionObserver[] = [];
     stepRefs.current.forEach((el, i) => {
       if (!el) return;
-      const obs = new IntersectionObserver(
-        ([entry]) => {
-          if (entry.isIntersecting) setActiveStep(i);
-        },
-        { threshold: 0.6 }
-      );
+      const obs = new IntersectionObserver(([entry]) => { if (entry?.isIntersecting) setActiveStep(i); }, { threshold: 0.6 });
       obs.observe(el);
       observers.push(obs);
     });
@@ -435,10 +457,13 @@ function ProcessSection({ data }: { data: NonNullable<LandingPageData["process"]
   }, []);
 
   return (
-    <section className={`${SECTION} bg-surface`}>
+    <section className={SECTION_ALT}>
       <div className="mx-auto max-w-7xl px-5">
         <div className="grid lg:grid-cols-[1fr_1fr] gap-14 items-start">
-          <SectionHead eyebrow={data.eyebrow} rest={data.title} />
+          <div>
+            {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
+            <SplitHeading rest={data.title} className="mt-3 max-w-xl" />
+          </div>
           <div>
             {data.steps.map((step, i) => (
               <div key={i} ref={(el) => { stepRefs.current[i] = el; }}>
@@ -452,16 +477,74 @@ function ProcessSection({ data }: { data: NonNullable<LandingPageData["process"]
   );
 }
 
+// ─── LOCAL CITY ───────────────────────────────────────────────────────────────
+function LocalCitySection({ data, ctaKey }: { data: NonNullable<LandingPageData["localCity"]>; ctaKey: string }) {
+  return (
+    <section className="relative overflow-hidden py-[clamp(64px,7vw,112px)]">
+      <MeshBg tone="mix" />
+      <div className="relative z-10 mx-auto max-w-7xl px-5">
+        <div className="grid lg:grid-cols-[1fr_auto] gap-10 items-center">
+          <div>
+            <div className="inline-flex items-center gap-2 text-primary text-sm font-semibold mb-4">
+              <MapPin size={15} />
+              {data.cityName}
+            </div>
+            <h2 className="font-heading text-[clamp(28px,3.5vw,44px)] font-bold text-ink leading-tight">
+              {data.headline}
+            </h2>
+            {data.subtext && <p className="mt-4 max-w-xl text-base text-muted-foreground leading-relaxed">{data.subtext}</p>}
+            {data.coverageAreas && data.coverageAreas.length > 0 && (
+              <div className="mt-6 flex flex-wrap gap-2">
+                {data.coverageAreas.map((area, i) => (
+                  <span key={i} className="rounded-full bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary">
+                    {area}
+                  </span>
+                ))}
+              </div>
+            )}
+            {data.cta && (
+              <Reveal delay={0.1}>
+                <Magnetic>
+                  <button
+                    onClick={() => openLead(`${ctaKey} - Local ${data.cityName}`)}
+                    className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-glow hover:shadow-glow/60 transition-shadow"
+                  >
+                    {data.cta.text} <ArrowRight size={15} />
+                  </button>
+                </Magnetic>
+              </Reveal>
+            )}
+          </div>
+          {data.stats && data.stats.length > 0 && (
+            <div className="grid grid-cols-2 gap-4 w-64 shrink-0">
+              {data.stats.map((s, i) => (
+                <Reveal key={i} delay={i * 0.08}>
+                  <div className="glass rounded-2xl p-5 text-center border border-border">
+                    <div className="font-heading text-2xl font-bold text-primary">{s.value}</div>
+                    <div className="mt-1 text-xs text-muted-foreground leading-snug">{s.label}</div>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 // ─── INDUSTRIES ───────────────────────────────────────────────────────────────
 function IndustriesSection({ data }: { data: NonNullable<LandingPageData["industries"]> }) {
   return (
-    <section className={SECTION}>
+    <section className={SECTION_ALT}>
       <div className="mx-auto max-w-7xl px-5">
-        <SectionHead eyebrow={data.eyebrow} rest={data.title} center />
-        <div className="flex flex-wrap justify-center gap-3 mt-2">
+        <div className="mb-10 text-center">
+          <SplitHeading rest={data.title} className="mx-auto" />
+        </div>
+        <div className="flex flex-wrap justify-center gap-3">
           {data.items.map((item, i) => (
             <Reveal key={i} delay={i * 0.04}>
-              <div className="glass rounded-full border px-5 py-2.5 text-sm font-medium text-ink hover:border-primary/50 transition-colors">
+              <div className="rounded-full border bg-background px-5 py-2.5 text-sm font-medium text-ink hover:border-primary/50 hover:text-primary transition-colors cursor-default">
                 {item.text}
               </div>
             </Reveal>
@@ -472,20 +555,37 @@ function IndustriesSection({ data }: { data: NonNullable<LandingPageData["indust
   );
 }
 
-// ─── TESTIMONIALS ────────────────────────────────────────────────────────────
+// ─── TESTIMONIALS (editorial — not card-grid) ─────────────────────────────────
 function TestimonialsSection({ data }: { data: NonNullable<LandingPageData["testimonials"]> }) {
   return (
-    <section className={`${SECTION} bg-surface`}>
+    <section className={SECTION}>
       <div className="mx-auto max-w-7xl px-5">
-        <SectionHead eyebrow={data.eyebrow} rest={data.title} center />
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mb-12">
+          {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
+          <SplitHeading rest={data.title} className="mt-3 max-w-2xl" />
+        </div>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {data.items.map((t, i) => (
             <Reveal key={i} delay={i * 0.08}>
-              <blockquote className="glass rounded-2xl border p-6 h-full flex flex-col">
+              <blockquote className="relative rounded-2xl border bg-surface p-6 h-full flex flex-col">
+                {/* Stars */}
+                <div className="flex gap-0.5 mb-4">
+                  {Array.from({ length: t.stars ?? 5 }).map((_, j) => (
+                    <Star key={j} size={13} className="text-amber fill-amber" />
+                  ))}
+                </div>
                 <p className="text-sm text-muted-foreground leading-relaxed flex-1">"{t.quote}"</p>
-                <footer className="mt-5 border-t pt-4">
-                  <div className="font-heading text-sm font-semibold text-ink">{t.name}</div>
-                  <div className="text-xs text-muted-foreground">{t.role}</div>
+                <footer className="mt-5 pt-4 border-t flex items-start gap-3">
+                  {/* Avatar initial */}
+                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 font-heading text-sm font-bold text-primary">
+                    {t.name.charAt(0)}
+                  </div>
+                  <div>
+                    <div className="font-heading text-sm font-semibold text-ink">{t.name}</div>
+                    <div className="text-xs text-muted-foreground">
+                      {t.role}{t.company ? `, ${t.company}` : ""}{t.city ? ` · ${t.city}` : ""}
+                    </div>
+                  </div>
                 </footer>
               </blockquote>
             </Reveal>
@@ -496,10 +596,13 @@ function TestimonialsSection({ data }: { data: NonNullable<LandingPageData["test
   );
 }
 
-// ─── FAQ ──────────────────────────────────────────────────────────────────────
+// ─── FAQ (AnimatePresence accordion) ─────────────────────────────────────────
 function FaqSection({ data }: { data: NonNullable<LandingPageData["faqs"]> }) {
+  const [open, setOpen] = useState<number | null>(null);
+  const toggle = (i: number) => setOpen((prev) => (prev === i ? null : i));
+
   return (
-    <section className={SECTION}>
+    <section className={SECTION_ALT}>
       <MeshBg tone="mix" />
       <div className="relative z-10 mx-auto max-w-4xl px-5">
         {data.title && (
@@ -511,14 +614,34 @@ function FaqSection({ data }: { data: NonNullable<LandingPageData["faqs"]> }) {
         )}
         <div className="space-y-3">
           {data.items.map((faq, i) => (
-            <Reveal key={i} delay={i * 0.04}>
-              <details className="group rounded-2xl border bg-background p-5 open:shadow-soft">
-                <summary className="flex cursor-pointer items-center justify-between gap-4 font-heading text-sm font-semibold text-ink list-none">
-                  {faq.question}
-                  <ChevronDown size={16} className="shrink-0 transition-transform group-open:rotate-180 text-primary" />
-                </summary>
-                <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{faq.answer}</p>
-              </details>
+            <Reveal key={i} delay={i * 0.03}>
+              <div className={`rounded-2xl border bg-background overflow-hidden transition-shadow ${open === i ? "shadow-soft" : ""}`}>
+                <button
+                  onClick={() => toggle(i)}
+                  className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-sm font-semibold text-ink hover:bg-surface/50 transition-colors"
+                  aria-expanded={open === i}
+                >
+                  <span>{faq.question}</span>
+                  <span className="shrink-0 text-primary">
+                    {open === i ? <Minus size={16} /> : <Plus size={16} />}
+                  </span>
+                </button>
+                <AnimatePresence initial={false}>
+                  {open === i && (
+                    <motion.div
+                      key="answer"
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.3, ease: EASE }}
+                    >
+                      <p className="px-6 pb-5 text-sm text-muted-foreground leading-relaxed border-t pt-4">
+                        {faq.answer}
+                      </p>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
             </Reveal>
           ))}
         </div>
@@ -527,16 +650,45 @@ function FaqSection({ data }: { data: NonNullable<LandingPageData["faqs"]> }) {
   );
 }
 
-// ─── FINAL CTA ───────────────────────────────────────────────────────────────
+// ─── MID CTA (narrow strip) ───────────────────────────────────────────────────
+function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["midCta"]>; ctaKey: string }) {
+  return (
+    <section className="relative overflow-hidden bg-primary py-12">
+      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-10" />
+      <div className="relative z-10 mx-auto max-w-7xl px-5">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
+          <div>
+            <h2 className="font-heading text-xl font-bold text-white">{data.title}</h2>
+            {data.text && <p className="mt-1 text-sm text-white/75">{data.text}</p>}
+          </div>
+          <div className="flex items-center gap-3 shrink-0">
+            <Magnetic>
+              <button
+                onClick={() => openLead(`${ctaKey} - Mid CTA`)}
+                className="inline-flex items-center gap-2 rounded-full bg-amber px-7 py-3 text-sm font-bold text-deep shadow-glow hover:shadow-glow/60 transition-shadow"
+              >
+                {data.cta.text}
+              </button>
+            </Magnetic>
+            <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition-colors">
+              <Phone size={14} />
+              Call Now
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ─── FINAL CTA ────────────────────────────────────────────────────────────────
 function FinalCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["finalCta"]>; ctaKey: string }) {
   return (
     <section className="relative overflow-hidden py-20 bg-gradient-panel text-white">
       <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-20" />
       <div className="relative z-10 mx-auto max-w-3xl px-5 text-center">
         <Reveal>
-          <h2 className="font-heading text-[clamp(28px,4vw,52px)] font-bold text-white leading-tight">
-            {data.title}
-          </h2>
+          <h2 className="font-heading text-[clamp(28px,4vw,52px)] font-bold text-white leading-tight">{data.title}</h2>
         </Reveal>
         {data.text && (
           <Reveal delay={0.07}>
@@ -547,17 +699,14 @@ function FinalCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
             <Magnetic>
               <button
-                onClick={() => openLead(ctaKey + " - Final CTA")}
+                onClick={() => openLead(`${ctaKey} - Final CTA`)}
                 className="inline-flex items-center gap-2 rounded-full bg-amber px-8 py-4 text-sm font-bold text-deep shadow-glow hover:shadow-glow/60 transition-shadow"
               >
                 {data.primaryCta.text}
               </button>
             </Magnetic>
             {data.secondaryCta && (
-              <a
-                href={data.secondaryCta.href}
-                className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-4 text-sm font-medium text-white hover:bg-white/10 transition-colors"
-              >
+              <a href={data.secondaryCta.href} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-7 py-4 text-sm font-medium text-white hover:bg-white/10 transition-colors">
                 {data.secondaryCta.text}
               </a>
             )}
@@ -592,8 +741,10 @@ function RelatedSection({ data }: { data: NonNullable<LandingPageData["related"]
   );
 }
 
-// ─── SERVICE HUB SECTION ─────────────────────────────────────────────────────
+// ─── SERVICE HUB SECTION ──────────────────────────────────────────────────────
 function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["serviceHub"]> }) {
+  const [openFaq, setOpenFaq] = useState<number | null>(null);
+
   return (
     <section className={SECTION}>
       <MeshBg tone="mix" />
@@ -606,7 +757,6 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
           )}
         </Reveal>
 
-        {/* Plan comparison table */}
         {data.comparisonTable && (
           <Reveal delay={0.1}>
             <div className="mt-10 overflow-x-auto rounded-2xl border">
@@ -614,9 +764,7 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
                 <thead>
                   <tr className="bg-surface border-b">
                     {data.comparisonTable.headers.map((h, i) => (
-                      <th key={i} className="px-5 py-3.5 text-left font-heading font-semibold text-ink whitespace-nowrap">
-                        {h}
-                      </th>
+                      <th key={i} className="px-5 py-3.5 text-left font-heading font-semibold text-ink whitespace-nowrap">{h}</th>
                     ))}
                   </tr>
                 </thead>
@@ -624,22 +772,17 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
                   {data.comparisonTable.rows.map((row, i) => (
                     <tr key={i} className="border-b last:border-b-0 hover:bg-surface/50 transition-colors">
                       {row.map((cell, j) => (
-                        <td key={j} className={`px-5 py-3.5 ${j === 0 ? "font-semibold text-ink" : "text-muted-foreground"}`}>
-                          {cell}
-                        </td>
+                        <td key={j} className={`px-5 py-3.5 ${j === 0 ? "font-semibold text-ink" : "text-muted-foreground"}`}>{cell}</td>
                       ))}
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            {data.lastUpdated && (
-              <p className="mt-3 text-xs text-muted-foreground">Last updated: {data.lastUpdated}</p>
-            )}
+            {data.lastUpdated && <p className="mt-3 text-xs text-muted-foreground">Last updated: {data.lastUpdated}</p>}
           </Reveal>
         )}
 
-        {/* Key Benefits + Key Features */}
         {(data.keyBenefits || data.keyFeatures) && (
           <div className="mt-12 grid sm:grid-cols-2 gap-8">
             {data.keyBenefits && (
@@ -648,8 +791,7 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
                 <ul className="space-y-3">
                   {data.keyBenefits.map((b, i) => (
                     <li key={i} className="flex gap-3 text-sm text-ink">
-                      <Check size={16} className="mt-0.5 shrink-0 text-primary" />
-                      {b}
+                      <Check size={16} className="mt-0.5 shrink-0 text-primary" />{b}
                     </li>
                   ))}
                 </ul>
@@ -661,8 +803,7 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
                 <ul className="space-y-3">
                   {data.keyFeatures.map((f, i) => (
                     <li key={i} className="flex gap-3 text-sm text-ink">
-                      <Check size={16} className="mt-0.5 shrink-0 text-primary" />
-                      {f}
+                      <Check size={16} className="mt-0.5 shrink-0 text-primary" />{f}
                     </li>
                   ))}
                 </ul>
@@ -671,7 +812,6 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
           </div>
         )}
 
-        {/* Benefits with product */}
         {data.benefitsWithProduct && data.benefitsWithProduct.length > 0 && (
           <div className="mt-12">
             <h3 className="font-heading text-xl font-bold text-ink mb-6">Benefits With Our Product</h3>
@@ -688,20 +828,37 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
           </div>
         )}
 
-        {/* FAQs for hub */}
         {data.faqs && data.faqs.length > 0 && (
           <div className="mt-14">
             <h3 className="font-heading text-xl font-bold text-ink mb-6">Questions About This Service</h3>
             <div className="space-y-3 max-w-3xl">
               {data.faqs.map((faq, i) => (
                 <Reveal key={i} delay={i * 0.04}>
-                  <details className="group rounded-2xl border bg-background p-5 open:shadow-soft">
-                    <summary className="flex cursor-pointer items-center justify-between gap-4 font-heading text-sm font-semibold text-ink list-none">
-                      {faq.question}
-                      <ChevronDown size={16} className="shrink-0 transition-transform group-open:rotate-180 text-primary" />
-                    </summary>
-                    <p className="mt-3 text-sm text-muted-foreground leading-relaxed">{faq.answer}</p>
-                  </details>
+                  <div className={`rounded-2xl border bg-background overflow-hidden ${openFaq === i ? "shadow-soft" : ""}`}>
+                    <button
+                      onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                      className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-sm font-semibold text-ink hover:bg-surface/50 transition-colors"
+                      aria-expanded={openFaq === i}
+                    >
+                      <span>{faq.question}</span>
+                      <span className="shrink-0 text-primary">
+                        {openFaq === i ? <Minus size={16} /> : <Plus size={16} />}
+                      </span>
+                    </button>
+                    <AnimatePresence initial={false}>
+                      {openFaq === i && (
+                        <motion.div
+                          key="answer"
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.3, ease: EASE }}
+                        >
+                          <p className="px-6 pb-5 text-sm text-muted-foreground leading-relaxed border-t pt-4">{faq.answer}</p>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
                 </Reveal>
               ))}
             </div>
@@ -712,45 +869,20 @@ function ServiceHubSection({ data }: { data: NonNullable<LandingPageData["servic
   );
 }
 
-// ─── BREADCRUMBS ─────────────────────────────────────────────────────────────
-function Breadcrumbs({ crumbs }: { crumbs: LandingPageData["breadcrumbs"] }) {
-  return (
-    <nav aria-label="Breadcrumb" className="border-b bg-surface py-3">
-      <div className="mx-auto max-w-7xl px-5">
-        <ol className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
-          <li>
-            <Link to="/" className="hover:text-primary transition-colors">
-              Home
-            </Link>
-          </li>
-          {crumbs.map((c, i) => (
-            <li key={i} className="flex items-center gap-1.5">
-              <span>/</span>
-              {c.href ? (
-                <Link to={c.href} className="hover:text-primary transition-colors">
-                  {c.label}
-                </Link>
-              ) : (
-                <span className="text-ink font-medium">{c.label}</span>
-              )}
-            </li>
-          ))}
-        </ol>
-      </div>
-    </nav>
-  );
-}
-
-// ─── MAIN EXPORT ─────────────────────────────────────────────────────────────
+// ─── MAIN EXPORT ──────────────────────────────────────────────────────────────
 export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: string }) {
-  const { hero, intro, services, pricing, achievements, tools, whyChoose, process, industries, testimonials, faqs, finalCta, related, serviceHub } = data;
+  const {
+    hero, trustBar, intro, services, pricing, achievements, tools,
+    whyChoose, process, localCity, industries, testimonials, faqs,
+    midCta, finalCta, related, serviceHub,
+  } = data;
 
   return (
     <PageWrapper>
       <Breadcrumbs crumbs={data.breadcrumbs} />
 
-      {/* Landing format */}
       {hero && <Hero hero={hero} ctaKey={ctaKey} />}
+      {trustBar && <TrustBar data={trustBar} />}
       {achievements && <AchievementsRow data={achievements} />}
       {intro && <IntroSection data={intro} />}
       {services && <ServicesSection data={services} />}
@@ -758,14 +890,14 @@ export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: s
       {tools && <ToolsSection data={tools} />}
       {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
       {process && <ProcessSection data={process} />}
+      {localCity && <LocalCitySection data={localCity} ctaKey={ctaKey} />}
       {industries && <IndustriesSection data={industries} />}
       {testimonials && <TestimonialsSection data={testimonials} />}
       {faqs && <FaqSection data={faqs} />}
+      {midCta && <MidCtaSection data={midCta} ctaKey={ctaKey} />}
       {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
-      {related && <RelatedSection data={related} />}
-
-      {/* Hub format */}
       {serviceHub && <ServiceHubSection data={serviceHub} />}
+      {related && <RelatedSection data={related} />}
     </PageWrapper>
   );
 }

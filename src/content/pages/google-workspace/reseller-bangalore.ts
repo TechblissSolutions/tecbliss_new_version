@@ -89,6 +89,17 @@ export const gwResellerBangaloreData: LandingPageData = {
     secondaryCta: { text: "See Workspace Pricing", href: "/google-workspace-pricing", icon: "fas fa-rupee-sign" },
   },
 
+  trustBar: {
+    prefix: "Trusted by 500+ businesses across India",
+    badges: [
+      { label: "Authorized Google Reseller", icon: "fas fa-award" },
+      { label: "13+ Years in Cloud", icon: "fas fa-clock" },
+      { label: "500+ Clients Migrated", icon: "fas fa-users" },
+      { label: "24/7 Support", icon: "fas fa-headset" },
+      { label: "Zero-Downtime Migration", icon: "fas fa-shield" },
+    ],
+  },
+
   achievements: {
     eyebrow: "Track Record",
     title: "What Our Google Workspace Reseller Clients Have Achieved",
@@ -402,6 +413,30 @@ export const gwResellerBangaloreData: LandingPageData = {
           "Yes, moving off free Gmail onto a properly licensed Workspace domain is one of our most common Bangalore engagements, especially ahead of fundraising due diligence or enterprise sales deals that require a verified company domain.",
       },
     ],
+  },
+
+  localCity: {
+    cityName: "Bangalore",
+    headline: "Serving Bangalore Businesses Since 2016",
+    subtext:
+      "From early-stage startups in Koramangala to enterprise IT teams in Whitefield and manufacturing units in Electronic City — we handle Google Workspace setup, migration, and support with a local team that picks up the phone.",
+    coverageAreas: [
+      "Koramangala", "Whitefield", "Electronic City", "Indiranagar",
+      "HSR Layout", "Jayanagar", "Marathahalli", "Bellandur",
+    ],
+    stats: [
+      { value: "150+", label: "Bangalore clients" },
+      { value: "4.9★", label: "Google rating" },
+      { value: "< 2 hrs", label: "Response time" },
+      { value: "Free", label: "Migration audit" },
+    ],
+    cta: { text: "Talk to Bangalore Team", href: "#contact" },
+  },
+
+  midCta: {
+    title: "Need Google Workspace for Your Bangalore Team?",
+    text: "Get licensed, migrated, and onboarded in 24–48 hours.",
+    cta: { text: "Get a Free Quote", href: "#contact" },
   },
 
   finalCta: {

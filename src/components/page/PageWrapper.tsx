@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Header } from "@/components/home/Header";
-import { Footer, LeadModal } from "@/components/home/Sections";
+import { Footer } from "@/components/home/Sections";
+import { LeadModal } from "@/components/home/LeadModal";
 
 interface PageWrapperProps {
   children: ReactNode;
