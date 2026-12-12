@@ -183,6 +183,9 @@ export interface LandingPageData {
   serviceHub?: {
     h1: string
     overview: string
+    image?: string       // right-column poster image (desktop right, mobile below CTA)
+    imageAlt?: string
+    videoUrl?: string    // playable video — play button shown over image when set
     additionalInfo?: string
     lastUpdated?: string
     comparisonTable?: PsmComparisonTable

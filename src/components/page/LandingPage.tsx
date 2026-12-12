@@ -929,53 +929,31 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                 </div>
               </Reveal>
 
-              {/* Inline lead form */}
+              {/* CTA button — opens lead popup */}
               <Reveal delay={0.21}>
-                <div className="mt-8 rounded-2xl border bg-surface shadow-soft p-6">
-                  <div className="flex items-start justify-between mb-5">
-                    <div>
-                      <p className="text-sm font-bold text-ink">Get a Free Quote</p>
-                      <p className="text-xs text-muted-foreground mt-0.5">Reply within 2 hrs · No commitment</p>
-                    </div>
-                    <span className="text-[10px] font-semibold text-primary bg-primary/[0.08] border border-primary/20 px-2.5 py-1 rounded-full">FREE</span>
-                  </div>
-                  <div className="flex flex-col gap-3">
-                    <input
-                      type="text"
-                      placeholder="Your Name"
-                      aria-label="Your Name"
-                      className="w-full rounded-xl border bg-background px-4 py-3 text-sm text-ink placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors"
-                    />
-                    <input
-                      type="tel"
-                      placeholder="Phone Number"
-                      aria-label="Phone Number"
-                      className="w-full rounded-xl border bg-background px-4 py-3 text-sm text-ink placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors"
-                    />
-                    <Magnetic
-                      variant="primary"
-                      onClick={() => ctaKey && openLead(ctaKey)}
-                      className="w-full justify-center"
-                    >
-                      Get Free Quote <ArrowRight size={15} />
-                    </Magnetic>
-                  </div>
-                  <div className="mt-3 grid grid-cols-2 gap-2">
-                    <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border bg-background px-3 py-2.5 text-xs font-medium text-ink hover:bg-primary/5 transition-colors">
-                      <Phone size={12} className="text-primary" /> {PHONE}
-                    </a>
-                    <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#25D366]/30 bg-[#25D366]/[0.06] px-3 py-2.5 text-xs font-medium text-[#1a9e4a] hover:bg-[#25D366]/[0.12] transition-colors">
-                      <MessageCircle size={12} /> WhatsApp
-                    </a>
-                  </div>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Magnetic
+                    variant="primary"
+                    onClick={() => ctaKey && openLead(ctaKey)}
+                  >
+                    Get a Free Quote <ArrowRight size={15} />
+                  </Magnetic>
+                  <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/30 bg-[#25D366]/[0.06] px-5 py-3 text-sm font-medium text-[#1a9e4a] hover:bg-[#25D366]/[0.12] transition-colors">
+                    <MessageCircle size={15} /> WhatsApp
+                  </a>
                 </div>
               </Reveal>
             </div>
 
-            {/* RIGHT — structured Google Workspace product showcase */}
+            {/* RIGHT — poster image or product showcase */}
             <Reveal delay={0.26} className="hidden lg:flex flex-col gap-4">
 
-              {/* Product card */}
+              {data.image ? (
+                <div className={`relative overflow-hidden rounded-2xl shadow-soft border ${data.videoUrl ? "aspect-video" : "aspect-[4/3]"}`}>
+                  <img src={data.image} alt={data.imageAlt ?? ""} className="h-full w-full object-cover" loading="lazy" />
+                </div>
+              ) : (
+              /* Product card */
               <div className="rounded-2xl border bg-background shadow-soft p-5">
                 <div className="flex items-center justify-between mb-5">
                   <div className="flex items-center gap-3">
@@ -1011,6 +989,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                   <span className="text-[11px] text-ink/65">All apps · Custom domain · 24/7 support · Migration</span>
                 </div>
               </div>
+              )}
 
               {/* 3-col stat cards */}
               <div className="grid grid-cols-3 gap-3">

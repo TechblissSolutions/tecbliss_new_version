@@ -51,6 +51,8 @@ export const googleWorkspaceHubData: LandingPageData = {
 
   serviceHub: {
     h1: "Google Workspace Services | Setup & Support | TechBliss",
+    image: "/gws-hub-poster.jpg",
+    imageAlt: "Google Workspace app cluster — Gmail, Drive, Meet, Docs, Sheets",
     overview:
       "Gmail, Docs, Sheets, and Meet are already how most teams work day to day — the hard part of Google Workspace isn't the tools, it's the switch. We handle the migration from your current provider, whether that's Outlook, Zoho, or an on-premise Exchange server: moving mailboxes and calendars, setting up the domain's MX, SPF, and DKIM records correctly the first time, and configuring the admin console so your IT contact isn't fielding password-reset tickets the week after go-live. Once the mail is flowing, we set up shared drives with proper storage governance so files stay with the team instead of disappearing when someone leaves.",
     additionalInfo:

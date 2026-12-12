@@ -68,6 +68,8 @@ export const gwResellerBangaloreData: LandingPageData = {
   ],
 
   hero: {
+    image: "/gws-bangalore-poster.jpg",
+    imageAlt: "Support desk — TechBliss team helping Bangalore businesses with Google Workspace",
     eyebrow: "Authorized Google Workspace Reseller in Bangalore",
     titleHtml:
       'Google Workspace <span class="landing-accent-text">Reseller</span> in Bangalore',
