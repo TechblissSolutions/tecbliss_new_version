@@ -721,24 +721,34 @@ function FaqSection({ data }: { data: NonNullable<LandingPageData["faqs"]> }) {
 // ─── MID CTA ─────────────────────────────────────────────────────────────────
 function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["midCta"]>; ctaKey: string }) {
   return (
-    <section className="relative overflow-hidden py-[clamp(56px,6vw,96px)] bg-gradient-panel">
-      <MeshBg tone="amber" />
-      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-10" />
-      <div className="relative z-10 mx-auto max-w-7xl px-5">
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-8">
-          <div className="text-center sm:text-left max-w-xl">
-            <h2 className="font-heading text-[clamp(20px,3vw,32px)] font-bold text-white leading-tight">{data.title}</h2>
-            {data.text && <p className="mt-2 text-sm text-white/70 leading-relaxed">{data.text}</p>}
-          </div>
-          <div className="flex flex-col sm:flex-row items-center gap-3 shrink-0">
+    <section className="relative overflow-hidden py-[clamp(72px,7vw,110px)] bg-primary">
+      <MeshBg tone="blue" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
+      <div aria-hidden className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-white/[0.05] blur-[80px]" />
+      <div className="relative z-10 mx-auto max-w-4xl px-5 text-center">
+        <Reveal>
+          <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold text-white/80 mb-5">
+            <Zap size={11} className="text-amber" /> Get Started Today
+          </span>
+        </Reveal>
+        <Reveal delay={0.06}>
+          <h2 className="font-heading text-[clamp(26px,3.5vw,44px)] font-extrabold text-white leading-tight">{data.title}</h2>
+        </Reveal>
+        {data.text && (
+          <Reveal delay={0.11}>
+            <p className="mt-4 text-base text-white/70 leading-relaxed max-w-2xl mx-auto">{data.text}</p>
+          </Reveal>
+        )}
+        <Reveal delay={0.16}>
+          <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Magnetic variant="amber" onClick={() => openLead(`${ctaKey} - Mid CTA`)}>
               {data.cta.text} <ArrowRight size={15} />
             </Magnetic>
-            <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
+            <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-7 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
               <Phone size={14} /> {PHONE}
             </a>
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -747,26 +757,34 @@ function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["mi
 // ─── FINAL CTA ────────────────────────────────────────────────────────────────
 function FinalCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["finalCta"]>; ctaKey: string }) {
   return (
-    <section className="relative overflow-hidden py-[clamp(64px,7vw,112px)] bg-deep text-white">
+    <section className="relative overflow-hidden py-[clamp(80px,8vw,120px)] bg-primary text-white">
       <MeshBg tone="blue" />
       <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
+      <div aria-hidden className="pointer-events-none absolute -top-20 left-1/4 h-96 w-96 rounded-full bg-white/[0.06] blur-[90px]" />
+      <div aria-hidden className="pointer-events-none absolute bottom-0 right-0 h-64 w-64 rounded-full bg-amber/[0.08] blur-[70px]" />
       <div className="relative z-10 mx-auto max-w-7xl px-5">
-        <div className="grid lg:grid-cols-[1fr_460px] gap-16 items-center">
+        <div className="grid lg:grid-cols-[1fr_460px] gap-14 items-center">
+
           {/* Left: headline + trust bullets */}
           <div>
             <Reveal>
-              <h2 className="font-heading text-[clamp(28px,4vw,52px)] font-bold text-white leading-tight">{data.title}</h2>
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-semibold text-white/80 mb-6">
+                <Zap size={11} className="text-amber" /> Start Today — Free Setup
+              </span>
+            </Reveal>
+            <Reveal delay={0.07}>
+              <h2 className="font-heading text-[clamp(28px,4vw,52px)] font-extrabold text-white leading-[1.1]">{data.title}</h2>
             </Reveal>
             {data.text && (
-              <Reveal delay={0.07}>
-                <p className="mt-4 text-base text-white/70 leading-relaxed">{data.text}</p>
+              <Reveal delay={0.12}>
+                <p className="mt-5 text-base text-white/70 leading-[1.75]">{data.text}</p>
               </Reveal>
             )}
-            <Reveal delay={0.12}>
-              <ul className="mt-6 space-y-3">
+            <Reveal delay={0.16}>
+              <ul className="mt-7 space-y-3.5">
                 {["Free setup & onboarding", "Same-day response guarantee", "Dedicated account manager", "24/7 support included"].map((item, i) => (
-                  <li key={i} className="flex items-center gap-2.5 text-sm text-white/80">
-                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber/20">
+                  <li key={i} className="flex items-center gap-3 text-sm text-white/80">
+                    <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber/25">
                       <Check size={11} className="text-amber" />
                     </span>
                     {item}
@@ -775,11 +793,13 @@ function FinalCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["
               </ul>
             </Reveal>
           </div>
+
           {/* Right: contact form card */}
           <Reveal delay={0.1}>
-            <div className="glass rounded-2xl border border-white/15 p-7">
-              <p className="font-heading text-lg font-bold text-white mb-5">{data.primaryCta.text}</p>
-              <div className="flex flex-col gap-3">
+            <div className="rounded-2xl border border-white/15 bg-white/[0.09] backdrop-blur-sm p-8">
+              <p className="font-heading text-lg font-bold text-white mb-1.5">{data.primaryCta.text}</p>
+              <p className="text-xs text-white/50 mb-6">Free consultation · No commitment</p>
+              <div className="flex flex-col gap-3.5">
                 <input
                   type="text"
                   placeholder="Your Name"
@@ -800,22 +820,22 @@ function FinalCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["
                   Get Free Quote <ArrowRight size={15} />
                 </Magnetic>
               </div>
-              <div className="mt-4 grid grid-cols-2 gap-2">
-                <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
-                  <Phone size={13} /> Call Now
+              <div className="mt-4 grid grid-cols-2 gap-2.5">
+                <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-3 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                  <Phone size={12} /> Call Now
                 </a>
-                <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
-                  <MessageCircle size={13} /> WhatsApp
+                <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#25D366]/30 bg-[#25D366]/15 px-3 py-3 text-xs font-medium text-[#25D366] hover:bg-[#25D366]/25 transition-colors">
+                  <MessageCircle size={12} /> WhatsApp
                 </a>
               </div>
               {data.secondaryCta && (
-                <a href={data.secondaryCta.href} className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 px-5 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
+                <a href={data.secondaryCta.href} className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-xl border border-white/20 px-5 py-3 text-xs font-medium text-white/80 hover:bg-white/10 transition-colors">
                   {data.secondaryCta.text}
                 </a>
               )}
-              <p className="mt-3 text-xs text-white/35 text-center">Free consultation · No commitment</p>
             </div>
           </Reveal>
+
         </div>
       </div>
     </section>
@@ -849,14 +869,13 @@ function RelatedSection({ data }: { data: NonNullable<LandingPageData["related"]
 // ─── SERVICE HUB SECTION ──────────────────────────────────────────────────────
 const HUB_BENEFIT_ICONS = [Shield, Zap, Users, Clock, Globe, Award, Check, Star];
 type TileKey = keyof typeof TILES;
-const HUB_FLOAT: Array<{ k: TileKey; top: string; left: string; delay: number; size: number }> = [
-  { k: "gmail",    top: "6%",  left: "14%", delay: 0,   size: 62 },
-  { k: "drive",    top: "24%", left: "70%", delay: 0.5, size: 54 },
-  { k: "meet",     top: "52%", left: "5%",  delay: 1.0, size: 58 },
-  { k: "calendar", top: "66%", left: "58%", delay: 1.5, size: 50 },
-  { k: "docs",     top: "12%", left: "44%", delay: 0.8, size: 52 },
-  { k: "sheets",   top: "76%", left: "27%", delay: 1.2, size: 48 },
-  { k: "ads",      top: "40%", left: "80%", delay: 0.3, size: 44 },
+const HUB_PRODUCTS: Array<{ k: TileKey; label: string }> = [
+  { k: "gmail",    label: "Gmail" },
+  { k: "drive",    label: "Drive" },
+  { k: "meet",     label: "Meet" },
+  { k: "calendar", label: "Calendar" },
+  { k: "docs",     label: "Docs" },
+  { k: "sheets",   label: "Sheets" },
 ];
 
 function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData["serviceHub"]>; ctaKey?: string }) {
@@ -865,90 +884,154 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
 
   return (
     <>
-      {/* ── Hub hero — floating product tiles + inline lead form ── */}
-      <section className="relative overflow-hidden bg-deep min-h-[85vh] flex items-center py-[clamp(80px,8vw,128px)]">
-        <MeshBg tone="blue" />
-        <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-20" />
-        {/* Orbital ring decoration — desktop only */}
-        <div aria-hidden className="pointer-events-none absolute right-[6%] top-1/2 -translate-y-1/2 hidden lg:block">
-          <div className="relative w-[500px] h-[500px]">
-            <div className="absolute inset-0 rounded-full border border-white/[0.05] animate-spin-slow" />
-            <div className="absolute inset-[80px] rounded-full border border-white/[0.07]" />
-            <div className="absolute inset-[180px] rounded-full bg-primary/10 blur-2xl" />
-          </div>
-        </div>
+      {/* ── Hub hero — light, premium, product showcase + inline lead form ── */}
+      <section className="relative overflow-hidden bg-surface min-h-[85vh] flex items-center py-[clamp(80px,8vw,128px)]">
+        <MeshBg tone="mix" />
+        <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
+
         <div className="relative z-10 mx-auto max-w-7xl px-5 w-full">
-          <div className="grid lg:grid-cols-[1fr_420px] xl:grid-cols-[1fr_460px] gap-16 items-center">
-            {/* LEFT: copy + inline form */}
+          <div className="grid lg:grid-cols-[1fr_400px] xl:grid-cols-[1fr_440px] gap-14 items-center">
+
+            {/* LEFT — headline · overview · trust chips · form */}
             <div>
               <Reveal>
-                <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/80 backdrop-blur-sm mb-5">
-                  <Zap size={13} className="text-amber" />
-                  TechBliss Solutions — Authorised Partner
+                <span className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/[0.07] px-4 py-1.5 text-sm font-semibold text-primary mb-6">
+                  <Zap size={12} className="text-amber" />
+                  TechBliss Solutions — Authorised Google Partner
                 </span>
               </Reveal>
-              <Reveal delay={0.07}>
-                <h1 className="font-heading text-[clamp(36px,5vw,64px)] font-bold text-white leading-[1.05]">{data.h1}</h1>
+
+              <Reveal delay={0.06}>
+                <h1 className="font-heading text-[clamp(32px,4.2vw,58px)] font-extrabold text-ink leading-[1.08] tracking-tight">
+                  {data.h1}
+                </h1>
               </Reveal>
-              <Reveal delay={0.13}>
-                <p className="mt-5 max-w-xl text-base text-white/70 leading-relaxed">{data.overview}</p>
+
+              <Reveal delay={0.12}>
+                <p className="mt-5 max-w-lg text-[15px] text-muted-foreground leading-[1.75]">
+                  {data.overview}
+                </p>
               </Reveal>
-              <Reveal delay={0.19}>
-                <div className="mt-8 glass rounded-2xl border border-white/15 p-6">
-                  <p className="text-sm font-semibold text-white mb-4">Get a Free Consultation</p>
+
+              {/* Trust chips */}
+              <Reveal delay={0.16}>
+                <div className="mt-6 flex flex-wrap gap-2.5">
+                  {[
+                    { icon: Shield, label: "Google Authorised" },
+                    { icon: Clock,  label: "Setup in 24 hrs" },
+                    { icon: Users,  label: "500+ Businesses" },
+                    { icon: Award,  label: "10 Yrs Experience" },
+                  ].map(({ icon: Icon, label }) => (
+                    <span key={label} className="inline-flex items-center gap-1.5 rounded-full border bg-surface px-3 py-1.5 text-xs font-medium text-muted-foreground">
+                      <Icon size={11} className="text-amber" /> {label}
+                    </span>
+                  ))}
+                </div>
+              </Reveal>
+
+              {/* Inline lead form */}
+              <Reveal delay={0.21}>
+                <div className="mt-8 rounded-2xl border bg-surface shadow-soft p-6">
+                  <div className="flex items-start justify-between mb-5">
+                    <div>
+                      <p className="text-sm font-bold text-ink">Get a Free Quote</p>
+                      <p className="text-xs text-muted-foreground mt-0.5">Reply within 2 hrs · No commitment</p>
+                    </div>
+                    <span className="text-[10px] font-semibold text-primary bg-primary/[0.08] border border-primary/20 px-2.5 py-1 rounded-full">FREE</span>
+                  </div>
                   <div className="flex flex-col gap-3">
                     <input
                       type="text"
                       placeholder="Your Name"
                       aria-label="Your Name"
-                      className="w-full rounded-xl bg-white/10 border border-white/20 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-amber/60 transition-colors"
+                      className="w-full rounded-xl border bg-background px-4 py-3 text-sm text-ink placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors"
                     />
                     <input
                       type="tel"
                       placeholder="Phone Number"
                       aria-label="Phone Number"
-                      className="w-full rounded-xl bg-white/10 border border-white/20 px-4 py-3 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-amber/60 transition-colors"
+                      className="w-full rounded-xl border bg-background px-4 py-3 text-sm text-ink placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary/50 transition-colors"
                     />
                     <Magnetic
-                      variant="amber"
+                      variant="primary"
                       onClick={() => ctaKey && openLead(ctaKey)}
                       className="w-full justify-center"
                     >
                       Get Free Quote <ArrowRight size={15} />
                     </Magnetic>
                   </div>
-                  <div className="mt-4 grid grid-cols-2 gap-2">
-                    <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
-                      <Phone size={13} /> {PHONE}
+                  <div className="mt-3 grid grid-cols-2 gap-2">
+                    <a href={PHONE_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border bg-background px-3 py-2.5 text-xs font-medium text-ink hover:bg-primary/5 transition-colors">
+                      <Phone size={12} className="text-primary" /> {PHONE}
                     </a>
-                    <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/20 px-3 py-2.5 text-xs font-medium text-white hover:bg-white/10 transition-colors">
-                      <MessageCircle size={13} /> WhatsApp
+                    <a href={WHATSAPP_HREF} className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#25D366]/30 bg-[#25D366]/[0.06] px-3 py-2.5 text-xs font-medium text-[#1a9e4a] hover:bg-[#25D366]/[0.12] transition-colors">
+                      <MessageCircle size={12} /> WhatsApp
                     </a>
                   </div>
-                  <p className="mt-3 text-xs text-white/35 text-center">Free consultation · No commitment</p>
                 </div>
               </Reveal>
             </div>
 
-            {/* RIGHT: floating product tile cluster */}
-            <div className="relative hidden lg:block h-[480px] pointer-events-none select-none" aria-hidden>
-              {HUB_FLOAT.map((tile, i) => (
-                <motion.div
-                  key={tile.k}
-                  className="absolute drop-shadow-xl"
-                  style={{ top: tile.top, left: tile.left }}
-                  animate={{ y: shouldReduceMotion ? 0 : [0, -12, 0] }}
-                  transition={{
-                    repeat: shouldReduceMotion ? 0 : Infinity,
-                    duration: 5 + i * 0.7,
-                    ease: "easeInOut",
-                    delay: tile.delay,
-                  }}
-                >
-                  <Tile k={tile.k} size={tile.size} />
-                </motion.div>
-              ))}
-            </div>
+            {/* RIGHT — structured Google Workspace product showcase */}
+            <Reveal delay={0.26} className="hidden lg:flex flex-col gap-4">
+
+              {/* Product card */}
+              <div className="rounded-2xl border bg-background shadow-soft p-5">
+                <div className="flex items-center justify-between mb-5">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                      <Zap size={16} className="text-primary" strokeWidth={2} />
+                    </div>
+                    <div>
+                      <p className="text-sm font-bold text-ink leading-none">Google Workspace</p>
+                      <p className="text-[11px] text-muted-foreground mt-0.5">Business Suite</p>
+                    </div>
+                  </div>
+                  <span className="text-[10px] font-bold bg-amber/15 text-amber-700 border border-amber/25 px-2.5 py-1 rounded-full tracking-wide">
+                    PARTNER
+                  </span>
+                </div>
+
+                {/* 3 × 2 product grid */}
+                <div className="grid grid-cols-3 gap-2">
+                  {HUB_PRODUCTS.map(({ k, label }) => (
+                    <div
+                      key={k}
+                      className="flex flex-col items-center gap-1.5 rounded-xl bg-surface hover:bg-primary/5 border border-transparent hover:border-primary/15 transition-all p-3 cursor-default"
+                    >
+                      <Tile k={k} size={40} />
+                      <span className="text-[10px] text-muted-foreground font-medium leading-none">{label}</span>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Bottom inclusion strip */}
+                <div className="mt-4 flex items-center gap-2 rounded-xl bg-primary/[0.06] border border-primary/15 px-4 py-2.5">
+                  <Check size={13} className="text-primary shrink-0" />
+                  <span className="text-[11px] text-ink/65">All apps · Custom domain · 24/7 support · Migration</span>
+                </div>
+              </div>
+
+              {/* 3-col stat cards */}
+              <div className="grid grid-cols-3 gap-3">
+                {[
+                  { v: "500+",  l: "Businesses" },
+                  { v: "10 Yr", l: "Experience" },
+                  { v: "4.9★",  l: "Rating" },
+                ].map(s => (
+                  <div key={s.l} className="rounded-2xl border bg-surface shadow-soft p-4 text-center">
+                    <p className="font-heading text-[22px] font-extrabold text-primary leading-none">{s.v}</p>
+                    <p className="mt-1.5 text-[10px] text-muted-foreground">{s.l}</p>
+                  </div>
+                ))}
+              </div>
+
+              {/* Subtle bottom caption */}
+              <p className="text-center text-xs text-muted-foreground/60">
+                Trusted by businesses across India
+              </p>
+            </Reveal>
+
           </div>
         </div>
       </section>
