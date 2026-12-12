@@ -68,10 +68,10 @@ export const googleWorkspaceHubData: LandingPageData = {
       ],
     },
     keyBenefits: [
-      "Real-Time Collaboration – Multiple people editing the same Doc, Sheet, or Slide deck without version-conflict emails",
-      "Shared Cloud Storage – Team-owned Drive folders that stay with the business, not with whoever created them",
-      "Enterprise-Grade Security – Two-factor authentication, Vault for e-discovery, and admin-level control over device access",
-      "Work From Anywhere – Full functionality on desktop, mobile, and offline mode in Docs and Sheets",
+      "Multiple people edit the same Doc, Sheet, or Slide deck simultaneously, with no version-conflict emails afterward",
+      "Drive folders are owned by the business, not the individual — files stay when someone leaves",
+      "Two-factor authentication, Vault for e-discovery, and admin-controlled device access across the domain",
+      "Full functionality on desktop and mobile, with offline mode in Docs and Sheets",
     ],
     keyFeatures: [
       "Domain Email Migration from Outlook, Zoho, or On-Premise Exchange",

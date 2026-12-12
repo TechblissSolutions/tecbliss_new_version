@@ -74,7 +74,7 @@ export const gwResellerBangaloreData: LandingPageData = {
     titleHtml:
       'Google Workspace <span class="landing-accent-text">Reseller</span> in Bangalore',
     subheading:
-      "Bangalore's tech economy spans the startup-dense streets of Koramangala, the sprawling IT campuses of Whitefield, and the electronics and manufacturing base of Electronic City — companies here range from early-stage SaaS startups in Koramangala, enterprise IT services firms in Whitefield, and electronics manufacturers around Electronic City. TechBliss Solutions works with Bangalore businesses to get licensing, domain verification, and mailbox migration handled without the back-and-forth that a generic reseller ticket queue usually involves.",
+      "Bangalore's tech economy runs from early-stage SaaS startups in Koramangala to enterprise IT teams in Whitefield and electronics manufacturers in Electronic City. TechBliss handles licensing, domain verification, and mailbox migration directly — no ticket queue, one contact throughout.",
     trustBadges: [
       { icon: "fas fa-check-circle", text: "Authorized Reseller" },
       { icon: "fas fa-headset", text: "24/7 Support" },
@@ -116,7 +116,7 @@ export const gwResellerBangaloreData: LandingPageData = {
   intro: {
     eyebrow: "Why Buy Through a Reseller",
     title: "What a Google Workspace Reseller Does for Bangalore Businesses",
-    text: "Bangalore's tech economy spans the startup-dense streets of Koramangala, the sprawling IT campuses of Whitefield, and the electronics and manufacturing base of Electronic City — companies here range from early-stage SaaS startups in Koramangala, enterprise IT services firms in Whitefield, and electronics manufacturers around Electronic City. TechBliss Solutions works with Bangalore businesses to get licensing, domain verification, and mailbox migration handled without the back-and-forth that a generic reseller ticket queue usually involves. Working with a reseller who understands the local business mix means license tiers, training, and support are matched to how your team actually operates, not a one-size-fits-all rollout.",
+    text: "Koramangala startups, Whitefield IT firms, and Electronic City manufacturers each have different headcounts, storage needs, and admin requirements. TechBliss handles licensing, domain verification, and mailbox migration for Bangalore businesses — directly, with one contact, so the tier and training are sized to your team rather than Google's default checkout recommendation.",
     cards: [
       {
         icon: "fas fa-cogs",
@@ -257,7 +257,7 @@ export const gwResellerBangaloreData: LandingPageData = {
   whyChoose: {
     eyebrow: "Why Choose Us",
     title: "Why Businesses Choose TechBliss as Their Google Workspace Reseller",
-    text: "As a Google Workspace reseller, we've supported rollouts for startups moving off free Gmail accounts and for enterprises migrating hundreds of mailboxes at once. What stays consistent across both is that we treat licensing as an ongoing relationship, not a one-time sale — the mark of a Google Workspace reseller worth keeping long-term.",
+    text: "We've run rollouts for startups moving off free Gmail and for enterprises migrating hundreds of mailboxes. After go-live, we handle tier changes, annual audits, and admin console issues — the account doesn't close when the migration does.",
     cta: { text: "Start Your Migration", href: "#contact" },
     items: [
       {

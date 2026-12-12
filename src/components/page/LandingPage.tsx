@@ -115,13 +115,8 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
 
             <Reveal delay={0.22}>
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                <Magnetic>
-                  <button
-                    onClick={() => openLead(ctaKey)}
-                    className="inline-flex items-center gap-2 rounded-full bg-amber px-7 py-3.5 text-sm font-semibold text-deep shadow-glow transition-shadow hover:shadow-glow/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber"
-                  >
-                    {hero.primaryCta.text}
-                  </button>
+                <Magnetic variant="amber" onClick={() => openLead(ctaKey)}>
+                  {hero.primaryCta.text}
                 </Magnetic>
                 <a href={PHONE_HREF} className="glass inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold text-deep hover:shadow-soft transition-shadow">
                   <Phone size={15} />
@@ -443,13 +438,8 @@ function WhyChooseSection({ data, ctaKey }: { data: NonNullable<LandingPageData[
             {data.text && <p className="mt-5 max-w-lg text-base text-muted-foreground leading-relaxed">{data.text}</p>}
             {data.cta && (
               <Reveal>
-                <Magnetic>
-                  <button
-                    onClick={() => openLead(`${ctaKey} - Why Choose`)}
-                    className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-glow hover:shadow-glow/60 transition-shadow"
-                  >
-                    {data.cta.text} <ArrowRight size={15} />
-                  </button>
+                <Magnetic onClick={() => openLead(`${ctaKey} - Why Choose`)} className="mt-8">
+                  {data.cta.text} <ArrowRight size={15} />
                 </Magnetic>
               </Reveal>
             )}
@@ -571,13 +561,8 @@ function LocalCitySection({ data, ctaKey }: { data: NonNullable<LandingPageData[
             )}
             {data.cta && (
               <Reveal delay={0.1}>
-                <Magnetic>
-                  <button
-                    onClick={() => openLead(`${ctaKey} - Local ${data.cityName}`)}
-                    className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-white shadow-glow hover:shadow-glow/60 transition-shadow"
-                  >
-                    {data.cta.text} <ArrowRight size={15} />
-                  </button>
+                <Magnetic onClick={() => openLead(`${ctaKey} - Local ${data.cityName}`)} className="mt-8">
+                  {data.cta.text} <ArrowRight size={15} />
                 </Magnetic>
               </Reveal>
             )}
