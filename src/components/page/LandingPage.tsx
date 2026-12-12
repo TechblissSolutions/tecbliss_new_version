@@ -20,8 +20,8 @@ import { openLead } from "@/content/home";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
 
 // ─── constants ───────────────────────────────────────────────────────────────
-const SECTION = "relative overflow-hidden py-[clamp(64px,7vw,112px)]";
-const SECTION_ALT = "relative overflow-hidden py-[clamp(64px,7vw,112px)] bg-surface";
+const SECTION = "relative overflow-hidden py-[clamp(88px,10vw,140px)]";
+const SECTION_ALT = "relative overflow-hidden py-[clamp(88px,10vw,140px)] bg-surface";
 
 // ─── icon mapper (FA class → Lucide) ─────────────────────────────────────────
 const ICON_MAP: Record<string, React.ElementType> = {
@@ -77,37 +77,35 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
   const [playing, setPlaying] = useState(false);
 
   return (
-    <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-deep text-white">
-      <MeshBg tone="blue" />
-      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-30" />
+    <section className="relative min-h-[80vh] flex items-center overflow-hidden bg-surface">
+      <MeshBg tone="mix" />
+      <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
 
       <div className="container mx-auto max-w-7xl px-5 py-24 relative z-10">
         <div className="grid lg:grid-cols-[1fr_auto] gap-12 items-center">
           {/* Left: copy */}
           <div>
             <Reveal>
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/90 backdrop-blur-sm">
-                {hero.eyebrow}
-              </span>
+              <Eyebrow>{hero.eyebrow}</Eyebrow>
             </Reveal>
             <Reveal delay={0.07}>
               <h1
-                className="mt-5 font-heading text-[clamp(36px,5vw,64px)] font-bold leading-[1.05] text-white"
+                className="mt-5 font-heading text-[clamp(36px,5vw,64px)] font-bold leading-[1.05] text-ink"
                 dangerouslySetInnerHTML={{
                   __html: hero.titleHtml.replace(/<span[^>]*>/g, '<span class="text-amber-grad">').replace(/<\/span>/g, "</span>"),
                 }}
               />
             </Reveal>
             <Reveal delay={0.12}>
-              <p className="mt-5 max-w-2xl text-base text-white/75 leading-relaxed">{hero.subheading}</p>
+              <p className="mt-5 max-w-2xl text-base text-muted-foreground leading-relaxed">{hero.subheading}</p>
             </Reveal>
 
             {hero.trustBadges && hero.trustBadges.length > 0 && (
               <Reveal delay={0.17}>
                 <div className="mt-6 flex flex-wrap gap-3">
                   {hero.trustBadges.map((b, i) => (
-                    <span key={i} className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-sm text-white/80">
-                      <Check size={13} className="text-amber" />
+                    <span key={i} className="inline-flex items-center gap-1.5 rounded-full border bg-background/70 px-3 py-1.5 text-sm text-ink backdrop-blur-sm">
+                      <Check size={13} className="text-primary" />
                       {b.text}
                     </span>
                   ))}
@@ -125,11 +123,11 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
                     {hero.primaryCta.text}
                   </button>
                 </Magnetic>
-                <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
+                <a href={PHONE_HREF} className="glass inline-flex items-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold text-deep hover:shadow-soft transition-shadow">
                   <Phone size={15} />
                   {PHONE}
                 </a>
-                <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/25 px-5 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors" aria-label="Chat on WhatsApp">
+                <a href={WHATSAPP_HREF} className="glass inline-flex items-center gap-2 rounded-full px-5 py-3.5 text-sm font-semibold text-deep hover:shadow-soft transition-shadow" aria-label="Chat on WhatsApp">
                   <MessageCircle size={15} />
                   WhatsApp
                 </a>
@@ -141,20 +139,20 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
           {hero.stats && hero.stats.length > 0 && (
             <div className="hidden lg:block relative w-80 shrink-0">
               {/* Decorative floating tiles in background */}
-              <div aria-hidden className="pointer-events-none absolute -top-6 -right-4 opacity-60">
+              <div aria-hidden className="pointer-events-none absolute -top-6 -right-4">
                 <motion.div
                   animate={{ y: shouldReduceMotion ? 0 : [0, -8, 0] }}
                   transition={{ repeat: shouldReduceMotion ? 0 : Infinity, duration: 5.5, ease: "easeInOut" }}
-                  className="glass rounded-2xl p-3 w-14 h-14 flex items-center justify-center"
+                  className="rounded-[22px] border bg-card shadow-soft p-3 w-14 h-14 flex items-center justify-center"
                 >
                   <Tile k="gmail" size={36} className="!bg-transparent !p-0" />
                 </motion.div>
               </div>
-              <div aria-hidden className="pointer-events-none absolute -bottom-4 -left-6 opacity-50">
+              <div aria-hidden className="pointer-events-none absolute -bottom-4 -left-6">
                 <motion.div
                   animate={{ y: shouldReduceMotion ? 0 : [0, -6, 0] }}
                   transition={{ repeat: shouldReduceMotion ? 0 : Infinity, duration: 7, ease: "easeInOut", delay: 1.2 }}
-                  className="glass rounded-2xl p-3 w-12 h-12 flex items-center justify-center"
+                  className="rounded-[22px] border bg-card shadow-soft p-3 w-12 h-12 flex items-center justify-center"
                 >
                   <Tile k="drive" size={30} className="!bg-transparent !p-0" />
                 </motion.div>
@@ -168,10 +166,10 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ delay: 0.1 + i * 0.08, duration: 0.7, ease: EASE }}
-                    className="glass rounded-2xl p-5 text-center border border-white/10"
+                    className="rounded-[22px] border bg-card shadow-soft p-5 text-center"
                   >
-                    <div className="font-heading text-2xl font-bold text-amber">{s.value}</div>
-                    <div className="mt-1 text-xs text-white/70">{s.label}</div>
+                    <div className="font-heading text-2xl font-bold text-primary">{s.value}</div>
+                    <div className="mt-1 text-xs text-muted-foreground">{s.label}</div>
                   </motion.div>
                 ))}
               </div>
@@ -182,15 +180,15 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
         {hero.videoRef && (
           <div className="mt-12 max-w-2xl">
             <div
-              className="relative overflow-hidden rounded-2xl border border-white/15 bg-white/5 aspect-video cursor-pointer"
+              className="relative overflow-hidden rounded-2xl border bg-card aspect-video cursor-pointer"
               onClick={() => setPlaying(true)}
               role="button"
               aria-label="Play video"
             >
-              <img src={hero.videoRef} alt="Service overview" className="h-full w-full object-cover opacity-70" />
+              <img src={hero.videoRef} alt="Service overview" className="h-full w-full object-cover" />
               {!playing && (
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-white/90 text-deep shadow-lg">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-full bg-deep text-white shadow-lg">
                     <Play size={22} className="ml-1" />
                   </div>
                 </div>
