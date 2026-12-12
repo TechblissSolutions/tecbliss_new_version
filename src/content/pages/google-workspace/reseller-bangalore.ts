@@ -104,7 +104,7 @@ export const gwResellerBangaloreData: LandingPageData = {
 
   achievements: {
     eyebrow: "Track Record",
-    title: "What Our Google Workspace Reseller Clients Have Achieved",
+    title: "Google Workspace Reseller Results",
     items: [
       { value: "500+", label: "Mailboxes Migrated" },
       { value: "24hr", label: "Average Migration Turnaround" },
@@ -153,7 +153,7 @@ export const gwResellerBangaloreData: LandingPageData = {
       {
         icon: "fas fa-exchange-alt",
         title: "Email & Data Migration",
-        text: "Mailboxes, shared drives, and calendars migrated from your current provider with minimal disruption to daily operations.",
+        text: "Mailboxes, shared drives, and calendars migrated from your current provider, with mail flow validated before your team's next working day.",
       },
       {
         icon: "fas fa-user-shield",
@@ -163,12 +163,12 @@ export const gwResellerBangaloreData: LandingPageData = {
       {
         icon: "fas fa-chalkboard-teacher",
         title: "Staff Training (60+ Modules)",
-        text: "Hands-on sessions covering Gmail filters, Drive governance, Sheets automation, and Meet, so licenses get used, not ignored.",
+        text: "Hands-on sessions covering Gmail filters, Drive governance, Sheets automation, and Meet — 60+ modules so staff actually use the tools they're paying for.",
       },
       {
         icon: "fas fa-headset",
         title: "24/7 Technical Support",
-        text: "Locked accounts, bounced mail, or admin console errors get a response around the clock, not just during business hours.",
+        text: "Locked accounts, bounced mail, or admin console errors get a response around the clock — the same team that set up your domain handles support.",
       },
       {
         icon: "fas fa-sync-alt",
@@ -273,7 +273,7 @@ export const gwResellerBangaloreData: LandingPageData = {
       {
         icon: "fas fa-graduation-cap",
         title: "Structured Training Program",
-        text: "Over 60 modules covering the tools your team actually uses daily, not a one-hour generic walkthrough.",
+        text: "60+ modules covering Gmail, Drive, Sheets, and Meet — structured by role so finance, ops, and admin staff each train on what they'll use.",
       },
       {
         icon: "fas fa-shield-alt",
@@ -283,12 +283,12 @@ export const gwResellerBangaloreData: LandingPageData = {
       {
         icon: "fas fa-map-marker-alt",
         title: "Based in East Delhi, Active Across Bangalore",
-        text: "Based in East Delhi with dedicated remote-first support for Bangalore clients across Koramangala, Whitefield, and Electronic City, not just an offshore ticket queue.",
+        text: "Based in East Delhi with dedicated remote-first support for Bangalore clients across Koramangala, Whitefield, and Electronic City — your account has a named contact, not a shared inbox.",
       },
       {
         icon: "fas fa-comments",
         title: "One Point of Contact",
-        text: "A dedicated account contact who already knows your domain history instead of a rotating support queue.",
+        text: "One person who knows your domain history, your admin console setup, and your prior tickets — reachable by name.",
       },
     ],
   },
@@ -402,7 +402,7 @@ export const gwResellerBangaloreData: LandingPageData = {
       {
         question: "Is technical support included after the sale?",
         answer:
-          "Yes, our Google Workspace reseller service includes 24/7 support for admin console issues, account lockouts, and mail delivery problems, not just support during the initial setup window.",
+          "Yes. Admin console issues, account lockouts, and mail delivery problems all stay in scope after go-live — the support relationship doesn't end when the migration does.",
       },
       {
         question: "Do you offer in-person Google Workspace setup visits in Bangalore?",
@@ -421,7 +421,7 @@ export const gwResellerBangaloreData: LandingPageData = {
     cityName: "Bangalore",
     headline: "Serving Bangalore Businesses Since 2016",
     subtext:
-      "From early-stage startups in Koramangala to enterprise IT teams in Whitefield and manufacturing units in Electronic City — we handle Google Workspace setup, migration, and support with a local team that picks up the phone.",
+      "We've handled Google Workspace rollouts for Bangalore businesses since 2016 — licensing, migration, admin console setup, and ongoing support. One number to call when something needs fixing.",
     coverageAreas: [
       "Koramangala", "Whitefield", "Electronic City", "Indiranagar",
       "HSR Layout", "Jayanagar", "Marathahalli", "Bellandur",
@@ -443,7 +443,7 @@ export const gwResellerBangaloreData: LandingPageData = {
 
   finalCta: {
     title: "Ready to Switch to a Google Workspace Reseller in Bangalore?",
-    text: "Get a free license and migration assessment from a Google Workspace reseller that answers the phone — no obligation, just a clear plan.",
+    text: "Get a free license and migration assessment from a Google Workspace reseller that answers the phone. We'll scope the tier, DNS changes, and migration timeline before you commit to anything.",
     primaryCta: { text: "Book a Free Assessment", href: "#contact", icon: "fas fa-calendar-check" },
     secondaryCta: { text: "Compare Workspace Pricing", href: "/google-workspace-pricing" },
   },
