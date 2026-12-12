@@ -84,7 +84,7 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
       <div className="container mx-auto max-w-7xl px-5 py-24 relative z-10">
         <div className="grid lg:grid-cols-[1fr_auto] gap-12 items-center">
           {/* Left: copy */}
-          <div>
+          <div className="min-w-0">
             <Reveal>
               <Eyebrow>{hero.eyebrow}</Eyebrow>
             </Reveal>
@@ -135,10 +135,39 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
             </Reveal>
           </div>
 
-          {/* Right: stat cards + floating tile decorations */}
-          {hero.stats && hero.stats.length > 0 && (
+          {/* Right: media card (image+video) OR stat cards fallback */}
+          {hero.image ? (
+            <div className="relative w-full lg:w-[460px] lg:shrink-0">
+              <div className={`relative overflow-hidden rounded-2xl shadow-soft border ${hero.videoUrl ? "aspect-video" : "aspect-[4/3]"}`}>
+                <img src={hero.image} alt={hero.imageAlt ?? ""} className="h-full w-full object-cover" />
+                {hero.videoUrl && !playing && (
+                  <button
+                    onClick={() => setPlaying(true)}
+                    className="absolute inset-0 flex items-center justify-center bg-black/25 hover:bg-black/35 transition-colors group"
+                    aria-label="Play video"
+                  >
+                    <div className="flex h-16 w-16 items-center justify-center rounded-full bg-deep/90 text-white shadow-lg backdrop-blur-sm group-hover:scale-105 transition-transform">
+                      <Play size={22} className="ml-1" />
+                    </div>
+                  </button>
+                )}
+                {playing && hero.videoUrl && (
+                  <video src={hero.videoUrl} autoPlay controls className="absolute inset-0 h-full w-full object-cover" />
+                )}
+              </div>
+              {hero.stats && hero.stats.length > 0 && (
+                <div className="hidden lg:grid grid-cols-2 gap-3 mt-4">
+                  {hero.stats.slice(0, 4).map((s, i) => (
+                    <div key={i} className="rounded-xl border bg-card shadow-soft px-4 py-3 text-center">
+                      <div className="font-heading text-lg font-bold text-primary">{s.value}</div>
+                      <div className="text-xs text-muted-foreground leading-snug">{s.label}</div>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          ) : hero.stats && hero.stats.length > 0 ? (
             <div className="hidden lg:block relative w-80 shrink-0">
-              {/* Decorative floating tiles in background */}
               <div aria-hidden className="pointer-events-none absolute -top-6 -right-4">
                 <motion.div
                   animate={{ y: shouldReduceMotion ? 0 : [0, -8, 0] }}
@@ -157,7 +186,6 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
                   <Tile k="drive" size={30} className="!bg-transparent !p-0" />
                 </motion.div>
               </div>
-              {/* Stat grid */}
               <div className="grid grid-cols-2 gap-4">
                 {hero.stats.map((s, i) => (
                   <motion.div
@@ -174,10 +202,10 @@ function Hero({ hero, ctaKey }: { hero: NonNullable<LandingPageData["hero"]>; ct
                 ))}
               </div>
             </div>
-          )}
+          ) : null}
         </div>
 
-        {hero.videoRef && (
+        {!hero.image && hero.videoRef && (
           <div className="mt-12 max-w-2xl">
             <div
               className="relative overflow-hidden rounded-2xl border bg-card aspect-video cursor-pointer"
@@ -1116,7 +1144,7 @@ export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: s
       {industries && <IndustriesSection data={industries} />}
       {testimonials && <TestimonialsSection data={testimonials} />}
       {faqs && <FaqSection data={faqs} />}
-      {midCta && <MidCtaSection data={midCta} ctaKey={ctaKey} />}
+      {midCta && !finalCta && <MidCtaSection data={midCta} ctaKey={ctaKey} />}
       {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
       {serviceHub && <ServiceHubSection data={serviceHub} ctaKey={ctaKey} />}
       {related && <RelatedSection data={related} />}

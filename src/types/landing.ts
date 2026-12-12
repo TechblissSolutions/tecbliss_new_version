@@ -14,7 +14,10 @@ export interface LrHero {
   stats?: { value: string; label: string }[]
   primaryCta: LrCta
   secondaryCta?: LrCta
-  videoRef?: string // poster image path — play button shown only when playable
+  videoRef?: string   // legacy: poster image shown at bottom below hero copy
+  image?: string      // right-column hero media image (desktop right, mobile below CTA)
+  imageAlt?: string   // alt text for hero.image
+  videoUrl?: string   // playable video URL — play button shown over hero.image when set
 }
 
 export interface LrIntroCard { icon: string; title: string; text: string }
