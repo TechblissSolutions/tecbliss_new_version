@@ -2,7 +2,7 @@
 import { Header } from "@/components/home/Header";
 import { Hero } from "@/components/home/HeroSwitcher";
 import { HeroV3 } from "@/components/home/HeroVariants";
-import { TrustMarquee, WhatWeDo, ChooseSuite, Proof, Faq, FinalCta, Footer } from "@/components/home/Sections";
+import { TrustMarquee, WhatWeDo, HowItWorks, ChooseSuite, Proof, Faq, FinalCta, Footer } from "@/components/home/Sections";
 import { BrandVideo } from "@/components/home/BrandVideo";
 import { LeadModal } from "@/components/home/LeadModal";
 
@@ -32,6 +32,7 @@ function Index() {
       <ChooseSuite />
       <HeroV3 />
       <WhatWeDo />
+      <HowItWorks />
       <BrandVideo />
       <Proof />
       <Faq />
