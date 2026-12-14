@@ -412,6 +412,8 @@ function M365PricingPage() {
   const [billing, setBilling] = useState<Billing>("annual");
   const [userCount, setUserCount] = useState<number>(5);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [mobilePlan, setMobilePlan] = useState<number>(1); // 1 = Standard (popular)
+  const [openGroup, setOpenGroup] = useState<number | null>(null);
 
   return (
     <PageWrapper>
@@ -636,8 +638,121 @@ function M365PricingPage() {
             </h2>
           </Reveal>
 
+          {/* ── Mobile: plan-tab view ── */}
           <Reveal>
-            <div className="overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
+            <div className="block md:hidden">
+              {/* Plan selector pills */}
+              <div className="flex overflow-x-auto gap-2 pb-2 mb-5 no-scrollbar">
+                {PLANS.map((p, i) => {
+                  const accent = PLAN_COLORS[i] ?? "#2563eb";
+                  return (
+                    <button
+                      key={p.name}
+                      onClick={() => setMobilePlan(i)}
+                      className={`shrink-0 flex flex-col items-center rounded-xl px-4 py-2.5 text-xs font-semibold transition-all border ${
+                        mobilePlan === i
+                          ? "text-white shadow-md border-transparent"
+                          : "bg-background border-primary/15 text-muted-foreground hover:border-primary/30"
+                      }`}
+                      style={mobilePlan === i ? { background: accent, borderColor: accent } : {}}
+                    >
+                      <span>{p.shortName}</span>
+                      <span
+                        className="mt-0.5 font-bold"
+                        style={mobilePlan === i ? { color: "rgba(255,255,255,0.85)" } : { color: accent }}
+                      >
+                        {billing === "annual" ? p.priceAnnual : p.priceMonthly}
+                        {p.period ? "/mo" : ""}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Selected plan feature list */}
+              <div className="rounded-2xl border border-primary/15 overflow-hidden">
+                {/* Plan header */}
+                <div
+                  className="px-5 py-4 flex items-center justify-between"
+                  style={{ background: PLAN_COLORS[mobilePlan] ?? "#2563eb" }}
+                >
+                  <div>
+                    <div className="flex items-center gap-2">
+                      <M365Icon size={20} muted />
+                      <span className="font-heading font-bold text-white text-base">
+                        {PLANS[mobilePlan]?.shortName}
+                      </span>
+                      {PLANS[mobilePlan]?.popular && (
+                        <span className="rounded-full bg-amber px-2 py-0.5 text-[9px] font-bold text-white tracking-wide">
+                          Popular
+                        </span>
+                      )}
+                    </div>
+                    <div className="text-white/70 text-xs mt-0.5">
+                      {PLANS[mobilePlan]?.desc}
+                    </div>
+                  </div>
+                  <button
+                    onClick={() => openLead("M365 Pricing Compare")}
+                    className="shrink-0 rounded-lg bg-white/20 hover:bg-white/30 px-3 py-1.5 text-[11px] font-semibold text-white transition-colors"
+                  >
+                    {PLANS[mobilePlan]?.cta}
+                  </button>
+                </div>
+
+                {/* Feature groups */}
+                {FEATURE_GROUPS.map((group, gi) => (
+                  <div key={gi}>
+                    <button
+                      onClick={() => setOpenGroup(openGroup === gi ? null : gi)}
+                      className="flex w-full items-center justify-between bg-primary/[0.06] px-5 py-3"
+                    >
+                      <span className="font-heading text-[11px] font-bold uppercase tracking-widest text-primary">
+                        {group.title}
+                      </span>
+                      <ChevronDown
+                        size={14}
+                        className={`text-primary transition-transform duration-200 ${
+                          openGroup === gi ? "rotate-180" : ""
+                        }`}
+                      />
+                    </button>
+                    <AnimatePresence initial={false}>
+                      {openGroup === gi && (
+                        <motion.div
+                          key={`mg-${gi}`}
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.25, ease: EASE }}
+                        >
+                          {group.rows.map((row, ri) => (
+                            <div
+                              key={ri}
+                              className={`flex items-center justify-between px-5 py-3 border-b border-primary/5 ${
+                                ri % 2 === 0 ? "bg-background" : "bg-surface/50"
+                              }`}
+                            >
+                              <span className="text-sm text-ink/80 leading-snug pr-3">
+                                {row.name}
+                              </span>
+                              <div className="shrink-0">
+                                <FeatureCell v={row.values[mobilePlan] ?? false} />
+                              </div>
+                            </div>
+                          ))}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </Reveal>
+
+          {/* ── Desktop: full table ── */}
+          <Reveal>
+            <div className="hidden md:block overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
               <table className="w-full min-w-[640px] border-collapse text-sm">
                 <thead className="sticky top-14 z-20">
                   <tr className="bg-primary text-white">

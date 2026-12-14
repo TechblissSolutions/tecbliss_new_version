@@ -173,6 +173,7 @@
 @utility animate-floaty { animation: floaty 6s ease-in-out infinite; }
 @utility animate-spin-slow { animation: spin-slow 60s linear infinite; }
 @utility animate-kenburns { animation: kenburns 18s ease-in-out infinite alternate; }
+@utility no-scrollbar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; }
