@@ -18,6 +18,7 @@ import { PageWrapper } from "./PageWrapper";
 import { Reveal, SplitHeading, Eyebrow, Magnetic, MeshBg, EASE, Tile, TILES } from "@/components/home/ui";
 import { openLead } from "@/content/home";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
+import { BrandVideo } from "@/components/home/BrandVideo";
 
 // ─── constants ───────────────────────────────────────────────────────────────
 const SECTION = "relative overflow-hidden py-[clamp(88px,10vw,140px)]";
@@ -1000,6 +1001,9 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         </div>
       </section>
 
+      {/* ── Brand video ── */}
+      <BrandVideo />
+
       {/* ── Additional info strip ── */}
       {data.additionalInfo && (
         <section className="bg-surface border-b py-10">
@@ -1108,6 +1112,21 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
             </Reveal>
           </div>
         </section>
+      )}
+
+      {/* ── Pricing page CTA ── */}
+      {data.comparisonTable && (
+        <div className="bg-primary/[0.04] border-b border-primary/10 py-6">
+          <div className="mx-auto max-w-7xl px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+              <p className="font-heading font-semibold text-ink text-sm">Want the full plan comparison?</p>
+              <p className="text-xs text-muted-foreground mt-0.5">Every feature, storage limit, and admin control across all plans.</p>
+            </div>
+            <Link to="/google-workspace/pricing" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-white hover:bg-primary/90 transition-colors whitespace-nowrap shrink-0">
+              View Full Pricing <ArrowRight size={14} />
+            </Link>
+          </div>
+        </div>
       )}
 
       {/* ── Benefits with product — icon card grid ── */}
