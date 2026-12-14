@@ -59,12 +59,12 @@ export const googleWorkspaceHubData: LandingPageData = {
       "Licenses are the easy part — getting a sales team to actually use a shared Drive folder instead of emailing attachments back and forth is the harder one. Every rollout we run includes hands-on training across more than 60 modules, from Gmail filters to approval workflows in Sheets, and support doesn't stop at go-live: if an admin console setting looks wrong late on a Friday, someone on our side is reachable to fix it. We're based in East Delhi and set up and support Google Workspace for businesses across Delhi NCR, Ghaziabad, and Noida.",
     lastUpdated: "16 July 2026",
     comparisonTable: {
-      headers: ["Plan", "Storage per user", "Google Meet", "Best for"],
+      headers: ["Plan", "Price (annual billing)", "Storage per user", "Google Meet", "Best for"],
       rows: [
-        ["Business Starter", "30 GB", "Up to 100 participants", "Solo founders and small teams just starting out"],
-        ["Business Standard", "2 TB", "Up to 150 participants, recording included", "Growing teams that have outgrown basic storage"],
-        ["Business Plus", "5 TB", "Up to 500 participants, recording and attendance tracking", "Teams that need enhanced security and eDiscovery"],
-        ["Enterprise", "As much as needed", "Up to 1,000 participants, noise cancellation", "Larger organizations needing advanced security, DLP, and admin controls"],
+        ["Business Starter", "₹136/user/mo", "30 GB pooled", "100 participants", "Small teams starting out"],
+        ["Business Standard", "₹736/user/mo", "2 TB pooled", "150 participants + recording", "Growing teams — most popular"],
+        ["Business Plus", "₹1,380/user/mo", "5 TB pooled", "500 participants + attendance tracking", "Teams needing compliance & eDiscovery"],
+        ["Enterprise", "Contact us", "Unlimited pooled", "1,000 participants + live stream", "Large orgs with advanced security needs"],
       ],
     },
     keyBenefits: [

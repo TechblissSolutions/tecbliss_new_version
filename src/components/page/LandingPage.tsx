@@ -1063,30 +1063,48 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         <section className={SECTION_ALT}>
           <div className="mx-auto max-w-7xl px-5">
             <Reveal>
-              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">Compare Plans</h2>
+              <Eyebrow>Pricing</Eyebrow>
+              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mt-3 mb-2">Google Workspace Plans &amp; Pricing</h2>
+              <p className="text-muted-foreground mb-8 max-w-2xl">Flexible plans for every business size — from solo founders to enterprise teams. All prices in INR, billed annually.</p>
             </Reveal>
             <Reveal delay={0.08}>
-              <div className="overflow-x-auto rounded-2xl border shadow-soft">
+              <div className="overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
                 <table className="w-full text-sm">
                   <thead>
                     <tr className="bg-primary text-white">
                       {data.comparisonTable.headers.map((h, i) => (
-                        <th key={i} className="px-5 py-4 text-left font-heading font-semibold whitespace-nowrap">{h}</th>
+                        <th key={i} className={`px-5 py-4 text-left font-heading font-semibold whitespace-nowrap ${i === 1 ? "text-amber" : ""}`}>{h}</th>
                       ))}
                     </tr>
                   </thead>
                   <tbody>
-                    {data.comparisonTable.rows.map((row, i) => (
-                      <tr key={i} className={`border-b last:border-b-0 ${i % 2 === 0 ? "bg-background" : "bg-surface/40"} hover:bg-primary/5 transition-colors`}>
-                        {row.map((cell, j) => (
-                          <td key={j} className={`px-5 py-3.5 ${j === 0 ? "font-semibold text-ink" : "text-muted-foreground"}`}>{cell}</td>
-                        ))}
-                      </tr>
-                    ))}
+                    {data.comparisonTable.rows.map((row, ri) => {
+                      const isPopular = ri === 1;
+                      return (
+                        <tr key={ri} className={`border-b last:border-b-0 transition-colors ${isPopular ? "bg-primary/5 hover:bg-primary/10" : ri % 2 === 0 ? "bg-background hover:bg-primary/5" : "bg-surface/40 hover:bg-primary/5"}`}>
+                          {row.map((cell, ci) => (
+                            <td key={ci} className={`px-5 py-4 ${
+                              ci === 0
+                                ? "font-semibold text-ink"
+                                : ci === 1
+                                ? "font-bold text-primary text-base"
+                                : "text-muted-foreground"
+                            }`}>
+                              {ci === 0 && isPopular ? (
+                                <span className="flex items-center gap-2">
+                                  {cell}
+                                  <span className="inline-flex items-center rounded-full bg-amber/15 px-2 py-0.5 text-[10px] font-bold text-amber uppercase tracking-wide">Popular</span>
+                                </span>
+                              ) : cell}
+                            </td>
+                          ))}
+                        </tr>
+                      );
+                    })}
                   </tbody>
                 </table>
               </div>
-              {data.lastUpdated && <p className="mt-3 text-xs text-muted-foreground">Last updated: {data.lastUpdated}</p>}
+              <p className="mt-3 text-xs text-muted-foreground">* Prices shown are indicative annual billing rates (ex-GST). Contact us for exact reseller pricing and volume discounts.{data.lastUpdated ? ` Last updated: ${data.lastUpdated}.` : ""}</p>
             </Reveal>
           </div>
         </section>
