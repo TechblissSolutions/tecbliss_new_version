@@ -41,9 +41,6 @@ export function Hero() {
 
   useEffect(() => {
     if (!ready) return;
-    const url = new URL(window.location.href);
-    url.searchParams.set("hero", String(state.active));
-    window.history.replaceState(window.history.state, "", url);
     try { window.localStorage.setItem(STORE, String(state.active)); } catch { /* ignore */ }
     const w = window as unknown as { gtag?: (...a: unknown[]) => void };
     w.gtag?.("event", "hero_variant_view", { variant: state.active });
