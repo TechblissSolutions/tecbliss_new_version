@@ -15,6 +15,7 @@ import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
 import { Route as GoogleWorkspaceIndexRouteImport } from './routes/google-workspace/index'
 import { Route as GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport } from './routes/google-workspace/google-workspace-reseller-bangalore'
 import { Route as GoogleWorkspacePricingRouteImport } from './routes/google-workspace/pricing'
+import { Route as Microsoft365ComparisonRouteImport } from './routes/microsoft-365/comparison'
 import { Route as Microsoft365PricingRouteImport } from './routes/microsoft-365/pricing'
 
 const IndexRoute = IndexRouteImport.update({
@@ -48,6 +49,11 @@ const GoogleWorkspacePricingRoute = GoogleWorkspacePricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => GoogleWorkspaceRoute,
 } as any)
+const Microsoft365ComparisonRoute = Microsoft365ComparisonRouteImport.update({
+  id: '/comparison',
+  path: '/comparison',
+  getParentRoute: () => Microsoft365Route,
+} as any)
 const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
   id: '/pricing',
   path: '/pricing',
@@ -60,6 +66,7 @@ export interface FileRoutesByFullPath {
   '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
+  '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
@@ -68,6 +75,7 @@ export interface FileRoutesByTo {
   '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
+  '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/google-workspace': typeof GoogleWorkspaceIndexRoute
 }
@@ -78,6 +86,7 @@ export interface FileRoutesById {
   '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
+  '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
@@ -89,6 +98,7 @@ export interface FileRouteTypes {
     | '/microsoft-365'
     | '/google-workspace/google-workspace-reseller-bangalore'
     | '/google-workspace/pricing'
+    | '/microsoft-365/comparison'
     | '/microsoft-365/pricing'
     | '/google-workspace/'
   fileRoutesByTo: FileRoutesByTo
@@ -97,6 +107,7 @@ export interface FileRouteTypes {
     | '/microsoft-365'
     | '/google-workspace/google-workspace-reseller-bangalore'
     | '/google-workspace/pricing'
+    | '/microsoft-365/comparison'
     | '/microsoft-365/pricing'
     | '/google-workspace'
   id:
@@ -106,6 +117,7 @@ export interface FileRouteTypes {
     | '/microsoft-365'
     | '/google-workspace/google-workspace-reseller-bangalore'
     | '/google-workspace/pricing'
+    | '/microsoft-365/comparison'
     | '/microsoft-365/pricing'
     | '/google-workspace/'
   fileRoutesById: FileRoutesById
@@ -160,6 +172,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GoogleWorkspacePricingRouteImport
       parentRoute: typeof GoogleWorkspaceRoute
     }
+    '/microsoft-365/comparison': {
+      id: '/microsoft-365/comparison'
+      path: '/comparison'
+      fullPath: '/microsoft-365/comparison'
+      preLoaderRoute: typeof Microsoft365ComparisonRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
     '/microsoft-365/pricing': {
       id: '/microsoft-365/pricing'
       path: '/pricing'
@@ -188,10 +207,12 @@ const GoogleWorkspaceRouteWithChildren = GoogleWorkspaceRoute._addFileChildren(
 )
 
 interface Microsoft365RouteChildren {
+  Microsoft365ComparisonRoute: typeof Microsoft365ComparisonRoute
   Microsoft365PricingRoute: typeof Microsoft365PricingRoute
 }
 
 const Microsoft365RouteChildren: Microsoft365RouteChildren = {
+  Microsoft365ComparisonRoute: Microsoft365ComparisonRoute,
   Microsoft365PricingRoute: Microsoft365PricingRoute,
 }
 
