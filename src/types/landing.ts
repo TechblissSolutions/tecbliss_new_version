@@ -38,6 +38,7 @@ export interface LrServices {
 export interface LrPlan {
   name: string
   price: string
+  priceMonthly?: string
   period?: string
   desc?: string
   features: string[]

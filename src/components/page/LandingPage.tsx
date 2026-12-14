@@ -347,10 +347,14 @@ function ServicesSection({ data }: { data: NonNullable<LandingPageData["services
 
 // ─── PRICING ─────────────────────────────────────────────────────────────────
 function PricingSection({ data, ctaKey }: { data: NonNullable<LandingPageData["pricing"]>; ctaKey: string }) {
+  const [billing, setBilling] = useState<"monthly" | "annual">("annual");
+  const shouldReduceMotion = useReducedMotion();
+
   return (
     <section className={SECTION}>
       <MeshBg tone="blue" />
       <div className="relative z-10 mx-auto max-w-7xl px-5">
+        {/* header */}
         <div className="mb-10 text-center">
           {data.eyebrow && (
             <div className="flex justify-center">
@@ -358,42 +362,109 @@ function PricingSection({ data, ctaKey }: { data: NonNullable<LandingPageData["p
             </div>
           )}
           <SplitHeading rest={data.title} className="mt-3 mx-auto" />
-          {data.text && <p className="mt-5 max-w-2xl mx-auto text-base text-muted-foreground leading-relaxed">{data.text}</p>}
+          {data.text && (
+            <Reveal>
+              <p className="mt-5 max-w-2xl mx-auto text-base text-muted-foreground leading-relaxed">{data.text}</p>
+            </Reveal>
+          )}
+          {/* billing toggle */}
+          <Reveal>
+            <div className="mt-8 flex justify-center">
+              <div className="inline-flex rounded-full border border-border bg-background p-1 shadow-soft">
+                {(["monthly", "annual"] as const).map((b) => (
+                  <button
+                    key={b}
+                    onClick={() => setBilling(b)}
+                    aria-pressed={billing === b}
+                    className="relative overflow-hidden rounded-full px-6 py-2 text-sm font-semibold"
+                  >
+                    {billing === b && (
+                      <motion.div
+                        layoutId="billing-pill"
+                        className="absolute inset-0 rounded-full bg-primary"
+                        transition={{ type: "spring", stiffness: 300, damping: 30 }}
+                      />
+                    )}
+                    <span className={`relative flex items-center gap-1.5 transition-colors ${billing === b ? "text-white" : "text-muted-foreground"}`}>
+                      {b === "monthly" ? "Monthly" : "Annual"}
+                      {b === "annual" && (
+                        <span className="rounded-full bg-amber/20 px-1.5 py-px text-[10px] font-bold text-amber leading-none">
+                          Save 15%
+                        </span>
+                      )}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          </Reveal>
         </div>
+
+        {/* cards */}
         <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {data.plans.map((plan, i) => {
             const featured = !!plan.featured;
+            const displayPrice = billing === "monthly" && plan.priceMonthly ? plan.priceMonthly : plan.price;
+            const displayPeriod = billing === "monthly" && plan.priceMonthly ? "user/mo" : plan.period;
             return (
               <Reveal key={i} delay={i * 0.07}>
-                <div className={`relative flex flex-col rounded-2xl p-6 h-full ${featured ? "border-2 border-primary bg-gradient-panel text-white shadow-glow" : "border bg-background shadow-soft"}`}>
+                <motion.div
+                  {...(!shouldReduceMotion && { whileHover: { y: -6 } })}
+                  transition={{ type: "spring", stiffness: 120, damping: 18 }}
+                  className={`relative flex flex-col rounded-2xl p-6 h-full ${
+                    featured
+                      ? "border-2 border-primary bg-primary/[0.04] shadow-glow"
+                      : "border bg-background shadow-soft"
+                  }`}
+                >
                   {featured && plan.featuredLabel && (
-                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-amber px-3 py-0.5 text-xs font-bold text-deep">
+                    <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-xs font-bold text-white whitespace-nowrap shadow-glow">
                       {plan.featuredLabel}
                     </span>
                   )}
-                  <div className={`font-heading text-lg font-bold ${featured ? "text-white" : "text-ink"}`}>{plan.name}</div>
-                  <div className={`mt-3 font-heading text-3xl font-bold ${featured ? "text-white" : "text-ink"}`}>
-                    {plan.price}
-                    {plan.period && <span className="text-sm font-normal opacity-70"> / {plan.period}</span>}
+                  <div className={`font-heading text-lg font-bold ${featured ? "text-primary" : "text-ink"}`}>
+                    {plan.name}
                   </div>
+                  <AnimatePresence mode="wait">
+                    <motion.div
+                      key={`${plan.name}-${billing}`}
+                      initial={shouldReduceMotion ? false : { opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      {...(!shouldReduceMotion && { exit: { opacity: 0, y: -10 } })}
+                      transition={{ duration: 0.2, ease: EASE }}
+                      className={`mt-3 font-heading text-3xl font-bold ${featured ? "text-primary" : "text-ink"}`}
+                    >
+                      {displayPrice}
+                      {displayPeriod && (
+                        <span className="text-sm font-normal text-muted-foreground"> / {displayPeriod}</span>
+                      )}
+                    </motion.div>
+                  </AnimatePresence>
+                  {billing === "annual" && plan.priceMonthly && (
+                    <p className="mt-1 text-xs font-semibold text-mint">Save 15% vs monthly</p>
+                  )}
                   {plan.desc && (
-                    <p className={`mt-2 text-sm leading-relaxed ${featured ? "text-white/75" : "text-muted-foreground"}`}>{plan.desc}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{plan.desc}</p>
                   )}
                   <ul className="mt-5 flex-1 space-y-2.5">
                     {plan.features.map((f, j) => (
-                      <li key={j} className={`flex gap-2 text-sm ${featured ? "text-white/85" : "text-ink"}`}>
-                        <Check size={15} className={`mt-0.5 shrink-0 ${featured ? "text-amber" : "text-primary"}`} />
+                      <li key={j} className="flex gap-2 text-sm text-ink">
+                        <Check size={15} className="mt-0.5 shrink-0 text-primary" />
                         {f}
                       </li>
                     ))}
                   </ul>
                   <button
                     onClick={() => openLead(`${ctaKey} - ${plan.name}`)}
-                    className={`mt-6 w-full rounded-full py-2.5 text-sm font-semibold transition-opacity hover:opacity-80 ${featured ? "bg-amber text-deep" : "bg-primary text-white"}`}
+                    className={`mt-6 w-full rounded-full py-2.5 text-sm font-semibold transition-all ${
+                      featured
+                        ? "bg-primary text-white shadow-glow hover:opacity-90"
+                        : "bg-primary/[0.08] text-primary hover:bg-primary/[0.14]"
+                    }`}
                   >
                     {plan.cta.text}
                   </button>
-                </div>
+                </motion.div>
               </Reveal>
             );
           })}
@@ -1131,24 +1202,25 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
 
       {/* ── Benefits with product — icon card grid ── */}
       {data.benefitsWithProduct && data.benefitsWithProduct.length > 0 && (
-        <section className="relative overflow-hidden bg-deep py-[clamp(64px,7vw,112px)]">
-          <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
+        <section className="relative overflow-hidden bg-surface py-[clamp(64px,7vw,112px)]">
+          <MeshBg tone="mix" />
           <div className="relative z-10 mx-auto max-w-7xl px-5">
             <Reveal>
-              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-white mb-8">Benefits With TechBliss</h2>
+              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">Benefits With TechBliss</h2>
             </Reveal>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {data.benefitsWithProduct.map((b, i) => {
                 const BIcon = HUB_BENEFIT_ICONS[i % HUB_BENEFIT_ICONS.length] ?? Zap;
                 const accentBorder = i % 3 === 0 ? "border-t-primary" : i % 3 === 1 ? "border-t-amber" : "border-t-mint";
+                const iconCls = i % 3 === 0 ? "bg-primary/10 text-primary" : i % 3 === 1 ? "bg-amber/10 text-amber" : "bg-mint/10 text-mint";
                 return (
                   <Reveal key={i} delay={i * 0.06}>
-                    <div className={`rounded-2xl border border-t-2 ${accentBorder} bg-white/5 p-6 hover:bg-white/10 transition-colors`}>
-                      <span aria-hidden className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 mb-4">
-                        <BIcon size={18} className="text-white/80" strokeWidth={1.8} />
+                    <div className={`rounded-2xl border border-t-2 ${accentBorder} bg-background p-6 hover:shadow-soft transition-shadow`}>
+                      <span aria-hidden className={`flex h-10 w-10 items-center justify-center rounded-xl ${iconCls} mb-4`}>
+                        <BIcon size={18} strokeWidth={1.8} />
                       </span>
-                      <h3 className="font-heading text-base font-semibold text-white">{b.title}</h3>
-                      <p className="mt-2 text-sm text-white/60 leading-relaxed">{b.text}</p>
+                      <h3 className="font-heading text-base font-semibold text-ink">{b.title}</h3>
+                      <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{b.text}</p>
                     </div>
                   </Reveal>
                 );
