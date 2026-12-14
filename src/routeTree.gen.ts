@@ -11,10 +11,10 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as GoogleWorkspaceRouteImport } from './routes/google-workspace'
+import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
 import { Route as GoogleWorkspaceIndexRouteImport } from './routes/google-workspace/index'
 import { Route as GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport } from './routes/google-workspace/google-workspace-reseller-bangalore'
 import { Route as GoogleWorkspacePricingRouteImport } from './routes/google-workspace/pricing'
-import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
 import { Route as Microsoft365PricingRouteImport } from './routes/microsoft-365/pricing'
 
 const IndexRoute = IndexRouteImport.update({
@@ -25,6 +25,11 @@ const IndexRoute = IndexRouteImport.update({
 const GoogleWorkspaceRoute = GoogleWorkspaceRouteImport.update({
   id: '/google-workspace',
   path: '/google-workspace',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Microsoft365Route = Microsoft365RouteImport.update({
+  id: '/microsoft-365',
+  path: '/microsoft-365',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GoogleWorkspaceIndexRoute = GoogleWorkspaceIndexRouteImport.update({
@@ -43,11 +48,6 @@ const GoogleWorkspacePricingRoute = GoogleWorkspacePricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => GoogleWorkspaceRoute,
 } as any)
-const Microsoft365Route = Microsoft365RouteImport.update({
-  id: '/microsoft-365',
-  path: '/microsoft-365',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
   id: '/pricing',
   path: '/pricing',
@@ -57,57 +57,57 @@ const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
+  '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
-  '/google-workspace/': typeof GoogleWorkspaceIndexRoute
-  '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
+  '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
-  '/google-workspace': typeof GoogleWorkspaceIndexRoute
-  '/microsoft-365': typeof Microsoft365Route
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
+  '/google-workspace': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
+  '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
-  '/google-workspace/': typeof GoogleWorkspaceIndexRoute
-  '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
+  '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/google-workspace'
+    | '/microsoft-365'
     | '/google-workspace/google-workspace-reseller-bangalore'
     | '/google-workspace/pricing'
-    | '/google-workspace/'
-    | '/microsoft-365'
     | '/microsoft-365/pricing'
+    | '/google-workspace/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/microsoft-365'
     | '/google-workspace/google-workspace-reseller-bangalore'
     | '/google-workspace/pricing'
-    | '/google-workspace'
-    | '/microsoft-365'
     | '/microsoft-365/pricing'
+    | '/google-workspace'
   id:
     | '__root__'
     | '/'
     | '/google-workspace'
+    | '/microsoft-365'
     | '/google-workspace/google-workspace-reseller-bangalore'
     | '/google-workspace/pricing'
-    | '/google-workspace/'
-    | '/microsoft-365'
     | '/microsoft-365/pricing'
+    | '/google-workspace/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -132,6 +132,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GoogleWorkspaceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/microsoft-365': {
+      id: '/microsoft-365'
+      path: '/microsoft-365'
+      fullPath: '/microsoft-365'
+      preLoaderRoute: typeof Microsoft365RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/google-workspace/': {
       id: '/google-workspace/'
       path: '/'
@@ -152,13 +159,6 @@ declare module '@tanstack/react-router' {
       fullPath: '/google-workspace/pricing'
       preLoaderRoute: typeof GoogleWorkspacePricingRouteImport
       parentRoute: typeof GoogleWorkspaceRoute
-    }
-    '/microsoft-365': {
-      id: '/microsoft-365'
-      path: '/microsoft-365'
-      fullPath: '/microsoft-365'
-      preLoaderRoute: typeof Microsoft365RouteImport
-      parentRoute: typeof rootRouteImport
     }
     '/microsoft-365/pricing': {
       id: '/microsoft-365/pricing'
