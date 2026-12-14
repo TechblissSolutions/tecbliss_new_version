@@ -2,7 +2,7 @@
 import { Header } from "@/components/home/Header";
 import { Hero } from "@/components/home/HeroSwitcher";
 import { HeroV3 } from "@/components/home/HeroVariants";
-import { TrustMarquee, WhatWeDo, HowItWorks, ChooseSuite, Growth, Proof, Faq, FinalCta, Footer } from "@/components/home/Sections";
+import { TrustMarquee, WhatWeDo, ChooseSuite, Proof, Faq, FinalCta, Footer } from "@/components/home/Sections";
 import { BrandVideo } from "@/components/home/BrandVideo";
 import { LeadModal } from "@/components/home/LeadModal";
 
@@ -28,13 +28,11 @@ function Index() {
     <main className="overflow-x-clip">
       <Header />
       <Hero />
-      <HeroV3 />
       <TrustMarquee />
-      <BrandVideo />
-      <WhatWeDo />
-      <HowItWorks />
       <ChooseSuite />
-      <Growth />
+      <HeroV3 />
+      <WhatWeDo />
+      <BrandVideo />
       <Proof />
       <Faq />
       <FinalCta />
