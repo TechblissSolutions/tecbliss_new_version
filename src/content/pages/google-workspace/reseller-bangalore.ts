@@ -372,7 +372,7 @@ export const gwResellerBangaloreData: LandingPageData = {
       {
         question: "Can you migrate our existing email to Google Workspace without downtime?",
         answer:
-          "Yes. We migrate historical mail, calendars, and contacts from providers like Outlook, Zoho, or on-premise Exchange, and validate mail flow before your team's next working day, keeping downtime to a minimum.",
+          "Yes. We migrate historical mail, calendars, and contacts from providers like Outlook, Zoho, or on-premise Exchange, and validate mail flow before your team's next working day.",
       },
       {
         question: "How is Google Workspace pricing structured for resellers?",

@@ -8,7 +8,7 @@ export const GROWTH_URL = "https://growth.6oam.com/?utm_source=techbliss&utm_med
 export const nav = ["Company", "Product", "Services", "More", "Resources"];
 
 export const hero = {
-  eyebrow: "Google Workspace & Microsoft 365 Partner | Delhi NCR",
+  eyebrow: "Google Workspace & Microsoft 365 Partner",
   h1Amber: "Google Workspace & Microsoft 365",
   h1Rest: "Reseller, Support & Growth Partner in Delhi NCR",
   sub: "Buy in INR, migrate with zero downtime, get 24/7 human support, then grow with ads, CRM and AI calling from one team.",
@@ -27,7 +27,7 @@ export const whatWeDo = {
 
 export const steps = [
   { n: "01", title: "Get the right workspace", line: "Plan-fit advice for your team size, budget and the tools you already love.", cta: "Get a quote" },
-  { n: "02", title: "Move without downtime", line: "Mail, drive and calendars travel overnight. Monday morning just works.", cta: "Book assessment" },
+  { n: "02", title: "Move without downtime", line: "Mail, drive and calendars travel overnight. Your team logs in Monday to their usual inbox.", cta: "Book assessment" },
   { n: "03", title: "Keep it running", line: "24/7 human support, security hardening and 60+ training modules.", cta: "Talk to support" },
   { n: "04", title: "Grow with it", line: "Ads, CRM and AI calling turn your new workspace into a lead engine.", cta: "Start my growth plan" },
 ];
@@ -48,7 +48,7 @@ export const suites = [
 ];
 
 export const growthNodes = [
-  { name: "Google Ads", d: "High-intent search campaigns that bring buyers, not browsers." },
+  { name: "Google Ads", d: "High-intent search campaigns that reach people ready to buy." },
   { name: "Meta Ads", d: "Facebook and Instagram creatives tuned for leads." },
   { name: "SEO", d: "Rank for the searches your customers actually make." },
   { name: "Social Media", d: "Consistent, on-brand content that builds trust." },
@@ -70,7 +70,7 @@ export const faqs = [
   { q: "Google Workspace or Microsoft 365: which should I choose?", a: "Browser-first teams that live in Gmail and Meet usually prefer Google. Teams that rely on Outlook, Excel and Teams desktop apps usually prefer Microsoft. We support both and give honest advice." },
   { q: "Do you provide GST invoices and handle renewals?", a: "Yes, we bill in INR and manage renewals so nothing lapses. [VERIFY]" },
   { q: "Is migration really zero-downtime?", a: "Yes. We migrate mail, contacts, calendars and files in the background, then switch over outside working hours." },
-  { q: "What is 6OAM and AI calling?", a: "6OAM is our growth platform: CRM, AI calling and automations that follow up every lead instantly, included plan-wise in our growth packages." },
+  { q: "What is 6OAM and AI calling?", a: "6OAM is our growth platform: CRM, AI calling and automations that follow up every lead instantly. It is included in our growth packages." },
   { q: "Do you serve businesses outside Delhi NCR?", a: "Yes. We're based in East Delhi and work with businesses across India, remotely and on-site where needed." },
   { q: "How fast is support?", a: "A real person picks up 24/7. Most issues are resolved within the first call. [VERIFY]" },
 ];
@@ -108,7 +108,7 @@ export const hero3 = {
   eyebrow: "AI Automation for Business",
   h1Before: "Never Miss a Lead Again.",
   h1Amber: "AI Calling, WhatsApp & CRM",
-  h1After: "That Work While You Sleep.",
+  h1After: "Running Overnight.",
   sub: "Instant follow-up, smart qualification and automated nurture, powered by our growth platform 6OAM.",
 };
 
@@ -125,10 +125,10 @@ export const hero4 = {
 };
 
 export const hero5 = {
-  eyebrow: "From Inbox to Impact",
-  h1Before: "From Inbox to Impact:",
-  h1Amber: "Workspace, Support & Growth",
-  h1After: "in One Partner.",
+  eyebrow: "Workspace, Support & Growth",
+  h1Before: "Your Workspace, Support &",
+  h1Amber: "Growth",
+  h1After: "With One Team.",
   sub: "One accountable team in Delhi NCR for your workspace, your support and your growth.",
   scenes: ["Your inbox, set up right", "Moved without downtime", "Supported 24/7", "Grown with ads, CRM and AI"],
 };

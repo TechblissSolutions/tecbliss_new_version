@@ -96,7 +96,7 @@ export const googleWorkspaceHubData: LandingPageData = {
       {
         question: "How can Google Workspace benefit my business?",
         answer:
-          "Google Workspace replaces the need for a separate email server, file-storage subscription, and video-conferencing tool with one platform — most businesses moving from a patchwork of separate services consolidate down to a single monthly subscription per user.",
+          "Google Workspace replaces the need for a separate email server, file-storage subscription, and video-conferencing tool with one platform — most businesses moving from a patchwork of separate services consolidate to a single monthly subscription per user.",
       },
       {
         question: "Can you migrate our existing emails to Google Workspace?",

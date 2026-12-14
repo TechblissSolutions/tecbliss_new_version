@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "border border-t-2",
+        "createdAt": "2026-12-12T08:16:15.676Z",
+        "reason": "Intentional design: top-only accent border (border-t-2) on rounded cards — not a full ring, used as tri-color hierarchy marker throughout LandingPage. No visual clash with corners."
+      }
+    ]
+  }
+}
