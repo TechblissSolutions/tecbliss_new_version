@@ -48,6 +48,7 @@ export const googleWorkspaceHubData: LandingPageData = {
   },
 
   breadcrumbs: [{ label: "Google Workspace" }],
+  variant: 'hub',
 
   serviceHub: {
     h1: "Google Workspace Services | Setup & Support | TechBliss",
