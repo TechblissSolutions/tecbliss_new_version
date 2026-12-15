@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { Check, Minus, ArrowRight, MessageCircle, ChevronDown } from "lucide-react";
+import { Check, ArrowRight, MessageCircle, ChevronDown } from "lucide-react";
+import { M365ComparisonTable } from "@/components/m365/ComparisonTable";
 import { PageWrapper } from "@/components/page/PageWrapper";
 import { Reveal, Eyebrow, Magnetic, MeshBg, EASE } from "@/components/home/ui";
 import { openLead } from "@/content/home";
@@ -109,62 +110,6 @@ const PLANS = [
   },
 ] as const;
 
-type FeatureValue = string | boolean;
-interface FeatureRow {
-  name: string;
-  values: [FeatureValue, FeatureValue, FeatureValue, FeatureValue];
-}
-interface FeatureGroup {
-  title: string;
-  rows: FeatureRow[];
-}
-
-const FEATURE_GROUPS: FeatureGroup[] = [
-  {
-    title: "Apps & Core Services",
-    rows: [
-      { name: "Business email (Outlook)", values: [true, true, true, true] },
-      { name: "Microsoft Teams (chat + calls)", values: [true, true, true, true] },
-      { name: "SharePoint & Intranet", values: [true, true, true, true] },
-      { name: "OneDrive storage", values: ["1 TB", "1 TB", "1 TB", "Unlimited"] },
-      { name: "Desktop Office apps (Word, Excel, PowerPoint…)", values: [false, true, true, true] },
-      { name: "Microsoft Publisher & Access (PC)", values: [false, true, true, true] },
-      { name: "Microsoft Forms & Lists", values: [true, true, true, true] },
-    ],
-  },
-  {
-    title: "Meetings & Collaboration",
-    rows: [
-      { name: "Teams meeting recording", values: [true, true, true, true] },
-      { name: "Teams Webinar hosting", values: [false, true, true, true] },
-      { name: "Attendee capacity", values: ["300", "300", "300", "10,000"] },
-      { name: "Microsoft Viva Engage (Yammer)", values: [true, true, true, true] },
-      { name: "Microsoft Bookings", values: [false, true, true, true] },
-    ],
-  },
-  {
-    title: "Security & Device Management",
-    rows: [
-      { name: "Multi-factor authentication", values: [true, true, true, true] },
-      { name: "Microsoft Intune (MDM)", values: [false, false, true, true] },
-      { name: "Azure AD Premium P1", values: [false, false, true, true] },
-      { name: "Microsoft Defender for Business", values: [false, false, true, true] },
-      { name: "Microsoft Purview compliance", values: [false, false, false, true] },
-      { name: "Unlimited email archiving", values: [false, false, false, true] },
-      { name: "Advanced eDiscovery", values: [false, false, false, true] },
-    ],
-  },
-  {
-    title: "TechBliss Reseller Benefits",
-    rows: [
-      { name: "Domain & DNS setup", values: [true, true, true, true] },
-      { name: "Email migration included", values: [true, true, true, true] },
-      { name: "Teams onboarding & training", values: [true, true, true, true] },
-      { name: "24/7 technical support", values: [true, true, true, true] },
-      { name: "Dedicated account manager", values: [false, false, false, true] },
-    ],
-  },
-];
 
 const FAQS = [
   {
@@ -218,26 +163,6 @@ const FAQS = [
 ];
 
 // ── sub-components ────────────────────────────────────────────────────────────
-
-function FeatureCell({ v }: { v: FeatureValue }) {
-  if (v === true)
-    return (
-      <span className="flex justify-center">
-        <span className="inline-flex h-5 w-5 items-center justify-center rounded-full bg-primary/10">
-          <Check size={12} className="text-primary" />
-        </span>
-      </span>
-    );
-  if (v === false)
-    return (
-      <span className="flex justify-center text-muted-foreground/35">
-        <Minus size={14} />
-      </span>
-    );
-  return (
-    <span className="block text-center text-xs text-muted-foreground leading-snug">{v}</span>
-  );
-}
 
 function M365Icon({ size = 24, muted = false }: { size?: number; muted?: boolean }) {
   const a = muted ? "0.55" : "1";
@@ -412,8 +337,6 @@ function M365PricingPage() {
   const [billing, setBilling] = useState<Billing>("annual");
   const [userCount, setUserCount] = useState<number>(5);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
-  const [mobilePlan, setMobilePlan] = useState<number>(1); // 1 = Standard (popular)
-  const [openGroup, setOpenGroup] = useState<number | null>(null);
 
   return (
     <PageWrapper>
@@ -637,199 +560,7 @@ function M365PricingPage() {
               Compare every feature, side by side
             </h2>
           </Reveal>
-
-          {/* ── Mobile: plan-tab view ── */}
-          <Reveal>
-            <div className="block md:hidden">
-              {/* Plan selector pills */}
-              <div className="flex overflow-x-auto gap-2 pb-2 mb-5 no-scrollbar">
-                {PLANS.map((p, i) => {
-                  const accent = PLAN_COLORS[i] ?? "#2563eb";
-                  return (
-                    <button
-                      key={p.name}
-                      onClick={() => setMobilePlan(i)}
-                      className={`shrink-0 flex flex-col items-center rounded-xl px-4 py-2.5 text-xs font-semibold transition-all border ${
-                        mobilePlan === i
-                          ? "text-white shadow-md border-transparent"
-                          : "bg-background border-primary/15 text-muted-foreground hover:border-primary/30"
-                      }`}
-                      style={mobilePlan === i ? { background: accent, borderColor: accent } : {}}
-                    >
-                      <span>{p.shortName}</span>
-                      <span
-                        className="mt-0.5 font-bold"
-                        style={mobilePlan === i ? { color: "rgba(255,255,255,0.85)" } : { color: accent }}
-                      >
-                        {billing === "annual" ? p.priceAnnual : p.priceMonthly}
-                        {p.period ? "/mo" : ""}
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-
-              {/* Selected plan feature list */}
-              <div className="rounded-2xl border border-primary/15 overflow-hidden">
-                {/* Plan header */}
-                <div
-                  className="px-5 py-4 flex items-center justify-between"
-                  style={{ background: PLAN_COLORS[mobilePlan] ?? "#2563eb" }}
-                >
-                  <div>
-                    <div className="flex items-center gap-2">
-                      <M365Icon size={20} muted />
-                      <span className="font-heading font-bold text-white text-base">
-                        {PLANS[mobilePlan]?.shortName}
-                      </span>
-                      {PLANS[mobilePlan]?.popular && (
-                        <span className="rounded-full bg-amber px-2 py-0.5 text-[9px] font-bold text-white tracking-wide">
-                          Popular
-                        </span>
-                      )}
-                    </div>
-                    <div className="text-white/70 text-xs mt-0.5">
-                      {PLANS[mobilePlan]?.desc}
-                    </div>
-                  </div>
-                  <button
-                    onClick={() => openLead("M365 Pricing Compare")}
-                    className="shrink-0 rounded-lg bg-white/20 hover:bg-white/30 px-3 py-1.5 text-[11px] font-semibold text-white transition-colors"
-                  >
-                    {PLANS[mobilePlan]?.cta}
-                  </button>
-                </div>
-
-                {/* Feature groups */}
-                {FEATURE_GROUPS.map((group, gi) => (
-                  <div key={gi}>
-                    <button
-                      onClick={() => setOpenGroup(openGroup === gi ? null : gi)}
-                      className="flex w-full items-center justify-between bg-primary/[0.06] px-5 py-3"
-                    >
-                      <span className="font-heading text-[11px] font-bold uppercase tracking-widest text-primary">
-                        {group.title}
-                      </span>
-                      <ChevronDown
-                        size={14}
-                        className={`text-primary transition-transform duration-200 ${
-                          openGroup === gi ? "rotate-180" : ""
-                        }`}
-                      />
-                    </button>
-                    <AnimatePresence initial={false}>
-                      {openGroup === gi && (
-                        <motion.div
-                          key={`mg-${gi}`}
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.25, ease: EASE }}
-                        >
-                          {group.rows.map((row, ri) => (
-                            <div
-                              key={ri}
-                              className={`flex items-center justify-between px-5 py-3 border-b border-primary/5 ${
-                                ri % 2 === 0 ? "bg-background" : "bg-surface/50"
-                              }`}
-                            >
-                              <span className="text-sm text-ink/80 leading-snug pr-3">
-                                {row.name}
-                              </span>
-                              <div className="shrink-0">
-                                <FeatureCell v={row.values[mobilePlan] ?? false} />
-                              </div>
-                            </div>
-                          ))}
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </Reveal>
-
-          {/* ── Desktop: full table ── */}
-          <Reveal>
-            <div className="hidden md:block overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
-              <table className="w-full min-w-[640px] border-collapse text-sm">
-                <thead className="sticky top-14 z-20">
-                  <tr className="bg-primary text-white">
-                    <th className="w-[36%] px-5 py-4 text-left font-heading font-semibold rounded-tl-2xl">
-                      Feature
-                    </th>
-                    {PLANS.map((p, pi) => (
-                      <th
-                        key={p.name}
-                        className={`w-[16%] px-3 py-3 text-center font-heading font-semibold ${
-                          p.popular ? "bg-primary/80" : ""
-                        } ${pi === PLANS.length - 1 ? "rounded-tr-2xl" : ""}`}
-                      >
-                        <div className="text-[10px] font-bold tracking-wide opacity-75 leading-tight">
-                          {p.shortName}
-                        </div>
-                        <div
-                          className={`text-sm font-extrabold mt-0.5 ${
-                            p.popular ? "text-amber" : "text-white"
-                          }`}
-                        >
-                          <AnimatePresence mode="wait">
-                            <motion.span
-                              key={`header-${p.name}-${billing}`}
-                              initial={{ opacity: 0, y: -6 }}
-                              animate={{ opacity: 1, y: 0 }}
-                              exit={{ opacity: 0, y: 6 }}
-                              transition={{ duration: 0.15 }}
-                              className="inline-block text-xs"
-                            >
-                              {billing === "annual" ? p.priceAnnual : p.priceMonthly}
-                              {p.period ? "/mo" : ""}
-                            </motion.span>
-                          </AnimatePresence>
-                        </div>
-                        <button
-                          onClick={() => openLead("M365 Pricing Compare")}
-                          className="mt-1.5 inline-block rounded-lg bg-white/15 hover:bg-white/25 px-3 py-1 text-[10px] font-semibold text-white transition-colors"
-                        >
-                          {p.cta}
-                        </button>
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-
-                {FEATURE_GROUPS.map((group, gi) => (
-                  <tbody key={gi}>
-                    <tr className="bg-primary/[0.06]">
-                      <td
-                        colSpan={5}
-                        className="px-5 py-3 font-heading text-[11px] font-bold uppercase tracking-widest text-primary"
-                      >
-                        {group.title}
-                      </td>
-                    </tr>
-                    {group.rows.map((row, ri) => (
-                      <tr
-                        key={ri}
-                        className={`border-b border-primary/5 transition-colors hover:bg-primary/5 ${
-                          ri % 2 === 0 ? "bg-background" : "bg-surface/50"
-                        }`}
-                      >
-                        <td className="px-5 py-3.5 text-sm font-medium text-ink">{row.name}</td>
-                        {row.values.map((v, vi) => (
-                          <td key={vi} className="px-4 py-3.5 text-center">
-                            <FeatureCell v={v} />
-                          </td>
-                        ))}
-                      </tr>
-                    ))}
-                  </tbody>
-                ))}
-              </table>
-            </div>
-          </Reveal>
-
+          <M365ComparisonTable defaultSegment="Business" showSegmentFilter={false} />
           <Reveal>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Magnetic variant="primary" onClick={() => openLead("M365 Pricing Compare")}>
