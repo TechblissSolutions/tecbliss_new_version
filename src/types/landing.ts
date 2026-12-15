@@ -161,6 +161,7 @@ export interface LandingPageData {
     jsonLd?: Record<string, unknown>[]
   }
   breadcrumbs: { label: string; href?: string }[]
+  variant?: 'hub' | 'city'
 
   // Landing format (from landing-render.js / JSON files in assets/data/landing/)
   hero?: LrHero
