@@ -1,0 +1,586 @@
+/**
+ * Landing page content for /digital-marketing-agency
+ * Source: techbliss_v1/assets/data/landing/digital-marketing-agency.json
+ * Legacy canonical: https://techbliss.in/digital-marketing-agency.html
+ * New canonical:    https://techbliss.in/digital-marketing-agency
+ */
+import type { LandingPageData } from "@/types/landing";
+
+export const digitalMarketingAgencyData: LandingPageData = {
+  meta: {
+    title: "Digital Marketing Agency in India | TechBliss Solutions",
+    description: "TechBliss is a full-service digital marketing agency offering SEO, AEO, performance ads, social media, and outcome-based reporting.",
+    canonical: "https://techbliss.in/digital-marketing-agency",
+    keywords: "digital marketing agency, digital marketing agency India, digital marketing company, SEO and ads agency, performance marketing agency, digital marketing agency Delhi NCR",
+    ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
+    ogTitle: "Digital Marketing Agency in India | TechBliss Solutions",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        serviceType: "Digital Marketing Agency in India | TechBliss Solutions",
+        provider: {
+          "@type": "Organization",
+          name: "TechBliss Solutions",
+          url: "https://techbliss.in/",
+          logo: "https://techbliss.in/assets/images/2.png",
+        },
+        areaServed: "India",
+        description: "TechBliss is a full-service digital marketing agency offering SEO, AEO, performance ads, social media, and outcome-based reporting.",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: "Digital Marketing Agency in India | TechBliss Solutions",
+        url: "https://techbliss.in/digital-marketing-agency",
+        description: "TechBliss is a full-service digital marketing agency offering SEO, AEO, performance ads, social media, and outcome-based reporting.",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What does a digital marketing agency actually do?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "A digital marketing agency manages a business's online growth channels — SEO, paid advertising, social media, content, and analytics — typically under one team instead of separate freelancers for each channel.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How much does a digital marketing agency cost?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Packages typically range from around ₹25,000 per month for a single-channel starter engagement to custom enterprise pricing for full-funnel, multi-channel management.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How long before a digital marketing agency shows results?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Paid campaigns can show initial results within weeks, while SEO and content-driven growth typically build over 3-6 months as rankings and authority develop.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Does a digital marketing agency handle SEO and paid ads together?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, at TechBliss we run SEO and paid media together so budget and content strategy inform each other instead of operating in separate silos.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can a digital marketing agency help with AI search visibility?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, we structure content and answer formats for Google AI Overviews and generative engines like ChatGPT and Perplexity, not just traditional search rankings.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Do I need to sign a long-term contract with a digital marketing agency?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "We offer both ongoing monthly retainers and project-based engagements, so a long-term contract isn't required to get started.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What industries does your digital marketing agency work with?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "We work across startups, manufacturing, e-commerce, healthcare, education, real estate, logistics, and professional services.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How do I measure ROI from a digital marketing agency?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "We report on leads generated, cost per lead, and revenue impact rather than just traffic or impressions, so ROI is measurable against business outcomes.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  breadcrumbs: [
+    {
+      label: "Digital Marketing Agency",
+      href: "/digital-marketing-agency",
+    },
+  ],
+  variant: "landing",
+
+  hero: {
+    bgImage: "/assets/img/gallery/service_bg_18.jpg",
+    badgeIcon: "fas fa-bullhorn",
+    eyebrow: "Full-Service Digital Marketing Agency",
+    titleHtml: "The Digital Marketing <span class=\"landing-accent-text\">Agency</span> Built for Measurable Growth",
+    subheading: "TechBliss Solutions is a digital marketing agency helping Indian businesses turn ad spend and content into a real, trackable pipeline — SEO, paid campaigns, social media, and video, run by one accountable team instead of five disconnected vendors.",
+    trustBadges: [
+      {
+        icon: "fas fa-chart-line",
+        text: "ROI-Focused",
+      },
+      {
+        icon: "fas fa-search",
+        text: "SEO & AEO",
+      },
+      {
+        icon: "fas fa-ad",
+        text: "Performance Ads",
+      },
+      {
+        icon: "fas fa-headset",
+        text: "24/7 Support",
+      },
+    ],
+    primaryCta: {
+      text: "Get a Free Audit",
+      href: "#contact",
+      icon: "fas fa-magnifying-glass-chart",
+    },
+    secondaryCta: {
+      text: "See Our Process",
+      href: "#contact",
+      icon: "fas fa-route",
+    },
+    stats: [
+      {
+        value: "13+",
+        label: "Years in Digital Marketing",
+      },
+      {
+        value: "40%",
+        label: "Average Lead Growth",
+      },
+      {
+        value: "24/7",
+        label: "Campaign Monitoring",
+      },
+      {
+        value: "NCR",
+        label: "Delhi, Noida & Ghaziabad",
+      },
+    ],
+  },
+
+  intro: {
+    eyebrow: "Why One Agency",
+    title: "What a Digital Marketing Agency Should Actually Do For You",
+    text: "Most businesses end up stitching together an SEO freelancer, a social media intern, and a separate ad-buying agency — and then spend more time managing the handoffs than reviewing results. A digital marketing agency like TechBliss Solutions runs SEO, paid media, social, and content under one roof, with one team accountable for how those channels perform together, not just individually.",
+    cards: [
+      {
+        icon: "fas fa-people-arrows",
+        title: "One Team, Not Five Vendors",
+        text: "SEO, ads, social, and content strategy come from a single accountable digital marketing agency team, not disconnected freelancers.",
+      },
+      {
+        icon: "fas fa-chart-pie",
+        title: "Reporting You Can Actually Read",
+        text: "Monthly reporting tied to leads and revenue, not just impressions and likes.",
+      },
+      {
+        icon: "fas fa-robot",
+        title: "Built for AI Search Too",
+        text: "Content and structure optimized for Google AI Overviews and answer engines, not just classic blue-link SEO.",
+      },
+      {
+        icon: "fas fa-hand-holding-usd",
+        title: "Budget Spent Where It Works",
+        text: "Ad spend shifts toward the channels actually converting, reviewed monthly, not locked into a fixed plan.",
+      },
+    ],
+  },
+
+  services: {
+    eyebrow: "What We Offer",
+    title: "Our Digital Marketing Agency Services",
+    items: [
+      {
+        icon: "fas fa-search",
+        title: "SEO & AEO",
+        text: "Technical SEO, content, and answer-engine optimization to rank in Google and AI search results.",
+      },
+      {
+        icon: "fas fa-ad",
+        title: "Performance Marketing",
+        text: "Google and Meta ad campaigns managed for cost-per-lead, not just clicks.",
+      },
+      {
+        icon: "fab fa-instagram",
+        title: "Social Media Management",
+        text: "Content calendars, posting, and community management across your key platforms.",
+      },
+      {
+        icon: "fas fa-funnel-dollar",
+        title: "Lead Generation Campaigns",
+        text: "Landing pages and funnels built specifically to convert traffic into qualified leads.",
+      },
+      {
+        icon: "fas fa-video",
+        title: "Video & Content Production",
+        text: "Corporate, UGC, and product video content for campaigns and organic channels.",
+      },
+      {
+        icon: "fas fa-chart-bar",
+        title: "Analytics & Reporting",
+        text: "Monthly performance reviews tied to actual leads and revenue impact.",
+      },
+    ],
+  },
+
+  pricing: {
+    eyebrow: "How We Price",
+    title: "Digital Marketing Agency Packages That Scale With You",
+    text: "Every engagement is scoped to your goals — here's a general shape of how our digital marketing agency packages are structured.",
+    plans: [
+      {
+        name: "Starter",
+        price: "₹25,000",
+        period: "month",
+        desc: "For businesses starting their first structured campaign",
+        features: [
+          "SEO foundation & audit",
+          "1 ad platform managed",
+          "Monthly reporting",
+          "Email support",
+        ],
+        cta: {
+          text: "Start Here",
+          href: "#contact",
+        },
+      },
+      {
+        name: "Growth",
+        price: "₹55,000",
+        period: "month",
+        desc: "For businesses ready to scale across channels",
+        features: [
+          "SEO + AEO content",
+          "2-3 ad platforms managed",
+          "Social media management",
+          "Bi-weekly reporting calls",
+        ],
+        featured: {},
+        featuredLabel: "Most Popular",
+        cta: {
+          text: "Choose Growth",
+          href: "#contact",
+        },
+      },
+      {
+        name: "Enterprise",
+        price: "Custom",
+        desc: "For larger teams needing a dedicated pod",
+        features: [
+          "Full-funnel strategy",
+          "Dedicated account team",
+          "Video & content production",
+          "Weekly reporting",
+        ],
+        cta: {
+          text: "Talk to Sales",
+          href: "#contact",
+        },
+      },
+      {
+        name: "Project-Based",
+        price: "Custom",
+        desc: "For a single campaign or launch",
+        features: [
+          "Scoped deliverables",
+          "Fixed timeline",
+          "One-time reporting",
+          "No long-term contract",
+        ],
+        cta: {
+          text: "Get a Quote",
+          href: "#contact",
+        },
+      },
+    ],
+  },
+
+  achievements: {
+    eyebrow: "Track Record",
+    title: "What Our Digital Marketing Agency Clients Have Achieved",
+    items: [
+      {
+        value: "40%",
+        label: "Average Lead Growth",
+      },
+      {
+        value: "3x",
+        label: "Average ROAS Improvement",
+      },
+      {
+        value: "100+",
+        label: "Campaigns Managed",
+      },
+      {
+        value: "24/7",
+        label: "Campaign Monitoring",
+      },
+    ],
+  },
+
+  tools: {
+    eyebrow: "Our Stack",
+    title: "Platforms Our Digital Marketing Agency Works With",
+    items: [
+      {
+        icon: "fab fa-google",
+        text: "Google Ads",
+      },
+      {
+        icon: "fab fa-meta",
+        text: "Meta Ads",
+      },
+      {
+        icon: "fas fa-chart-line",
+        text: "Google Analytics",
+      },
+      {
+        icon: "fab fa-linkedin",
+        text: "LinkedIn Ads",
+      },
+      {
+        icon: "fas fa-envelope-open-text",
+        text: "Email Marketing",
+      },
+      {
+        icon: "fas fa-search",
+        text: "SEO Tools",
+      },
+      {
+        icon: "fab fa-instagram",
+        text: "Social Scheduling",
+      },
+      {
+        icon: "fas fa-video",
+        text: "Video Production",
+      },
+    ],
+  },
+
+  whyChoose: {
+    eyebrow: "Why Choose Us",
+    title: "Why Businesses Choose TechBliss as Their Digital Marketing Agency",
+    text: "We've run campaigns for startups spending their first marketing rupee and for established businesses managing six-figure monthly ad budgets. What stays consistent is that we report on outcomes, not vanity metrics.",
+    cta: {
+      text: "Get a Free Audit",
+      href: "#contact",
+    },
+    items: [
+      {
+        icon: "fas fa-people-arrows",
+        title: "One Accountable Team",
+        text: "SEO, ads, and content run by one digital marketing agency team, not scattered vendors.",
+      },
+      {
+        icon: "fas fa-chart-pie",
+        title: "Outcome-Based Reporting",
+        text: "Reports tied to leads and revenue, not just traffic and impressions.",
+      },
+      {
+        icon: "fas fa-robot",
+        title: "AI-Search Ready",
+        text: "Content built for Google AI Overviews and answer engines, not just classic search.",
+      },
+      {
+        icon: "fas fa-hand-holding-usd",
+        title: "Budget That Follows Results",
+        text: "Spend shifts toward what's converting, reviewed monthly.",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        title: "Based in East Delhi",
+        text: "Available for in-person strategy sessions across Delhi NCR, Noida, and Ghaziabad.",
+      },
+      {
+        icon: "fas fa-comments",
+        title: "One Point of Contact",
+        text: "A dedicated account manager who knows your campaign history.",
+      },
+    ],
+  },
+
+  process: {
+    eyebrow: "How We Work",
+    title: "Our Digital Marketing Agency Process",
+    steps: [
+      {
+        title: "Audit & Strategy",
+        text: "We review your current channels, competitors, and goals before recommending a plan.",
+      },
+      {
+        title: "Campaign Build",
+        text: "SEO, ad campaigns, and content calendars are built and launched across chosen channels.",
+      },
+      {
+        title: "Optimize & Scale",
+        text: "Budget and content shift toward what's converting, tested and refined monthly.",
+      },
+      {
+        title: "Report & Review",
+        text: "Regular reporting tied to leads and revenue, not just vanity metrics.",
+      },
+    ],
+  },
+
+  industries: {
+    eyebrow: "Who We Serve",
+    title: "Industries Our Digital Marketing Agency Supports",
+    items: [
+      {
+        icon: "fas fa-building",
+        text: "Startups & SMBs",
+      },
+      {
+        icon: "fas fa-industry",
+        text: "Manufacturing",
+      },
+      {
+        icon: "fas fa-shopping-bag",
+        text: "E-commerce & Retail",
+      },
+      {
+        icon: "fas fa-hospital",
+        text: "Healthcare Clinics",
+      },
+      {
+        icon: "fas fa-graduation-cap",
+        text: "Education Institutes",
+      },
+      {
+        icon: "fas fa-home",
+        text: "Real Estate",
+      },
+      {
+        icon: "fas fa-truck",
+        text: "Logistics",
+      },
+      {
+        icon: "fas fa-briefcase",
+        text: "Professional Services",
+      },
+    ],
+  },
+
+  testimonials: {
+    eyebrow: "Client Feedback",
+    title: "What Clients Say About Our Digital Marketing Agency",
+    items: [
+      {
+        quote: "We'd worked with three agencies before TechBliss and always got a report full of numbers that didn't mean anything. This is the first team that ties everything back to actual leads.",
+        name: "Rohan Mehta",
+        role: "Operations Director, Noida",
+      },
+      {
+        quote: "Having SEO, ads, and social under one roof cut our monthly coordination time in half.",
+        name: "Priya Nair",
+        role: "Marketing Manager, Ghaziabad",
+      },
+      {
+        quote: "Our ad spend actually went down while lead volume went up once TechBliss took over targeting.",
+        name: "Amit Verma",
+        role: "CEO, AV Logistics, Delhi NCR",
+      },
+    ],
+  },
+
+  faqs: {
+    title: "Frequently Asked Questions — Digital Marketing Agency",
+    items: [
+      {
+        question: "What does a digital marketing agency actually do?",
+        answer: "A digital marketing agency manages a business's online growth channels — SEO, paid advertising, social media, content, and analytics — typically under one team instead of separate freelancers for each channel.",
+      },
+      {
+        question: "How much does a digital marketing agency cost?",
+        answer: "Packages typically range from around ₹25,000 per month for a single-channel starter engagement to custom enterprise pricing for full-funnel, multi-channel management.",
+      },
+      {
+        question: "How long before a digital marketing agency shows results?",
+        answer: "Paid campaigns can show initial results within weeks, while SEO and content-driven growth typically build over 3-6 months as rankings and authority develop.",
+      },
+      {
+        question: "Does a digital marketing agency handle SEO and paid ads together?",
+        answer: "Yes, at TechBliss we run SEO and paid media together so budget and content strategy inform each other instead of operating in separate silos.",
+      },
+      {
+        question: "Can a digital marketing agency help with AI search visibility?",
+        answer: "Yes, we structure content and answer formats for Google AI Overviews and generative engines like ChatGPT and Perplexity, not just traditional search rankings.",
+      },
+      {
+        question: "Do I need to sign a long-term contract with a digital marketing agency?",
+        answer: "We offer both ongoing monthly retainers and project-based engagements, so a long-term contract isn't required to get started.",
+      },
+      {
+        question: "What industries does your digital marketing agency work with?",
+        answer: "We work across startups, manufacturing, e-commerce, healthcare, education, real estate, logistics, and professional services.",
+      },
+      {
+        question: "How do I measure ROI from a digital marketing agency?",
+        answer: "We report on leads generated, cost per lead, and revenue impact rather than just traffic or impressions, so ROI is measurable against business outcomes.",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready for a Digital Marketing Agency That Reports on Results?",
+    text: "Get a free audit of your current SEO, ads, and social performance — no obligation, just a clear picture.",
+    primaryCta: {
+      text: "Get My Free Audit",
+      href: "#contact",
+      icon: "fas fa-magnifying-glass-chart",
+    },
+    secondaryCta: {
+      text: "Talk to Our Team",
+      href: "#contact",
+      icon: "fas fa-comments",
+    },
+  },
+
+  related: {
+    title: "Explore Our Other TechBliss Services",
+    items: [
+      {
+        icon: "fas fa-store",
+        text: "Google Workspace Reseller",
+        href: "/google-workspace-reseller",
+      },
+      {
+        icon: "fas fa-cogs",
+        text: "AI Automation Agency",
+        href: "/ai-automation-agency",
+      },
+      {
+        icon: "fab fa-linkedin",
+        text: "LinkedIn Automation Agency",
+        href: "/linkedin-automation-agency",
+      },
+      {
+        icon: "fas fa-funnel-dollar",
+        text: "Lead Generation",
+        href: "/lead-generation",
+      },
+      {
+        icon: "fas fa-chart-line",
+        text: "Performance Marketing",
+        href: "/performance-marketing",
+      },
+      {
+        icon: "fas fa-search",
+        text: "SEO Services",
+        href: "/seo",
+      },
+    ],
+  },
+};

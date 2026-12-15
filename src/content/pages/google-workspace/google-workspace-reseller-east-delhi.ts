@@ -1,0 +1,570 @@
+/**
+ * Content for /google-workspace/google-workspace-reseller-east-delhi
+ * Source: techbliss_v1/google-workspace/google-workspace-reseller-east-delhi.html
+ * Legacy canonical: https://techbliss.in/google-workspace/google-workspace-reseller-east-delhi.html
+ * New canonical:    https://techbliss.in/google-workspace/google-workspace-reseller-east-delhi
+ * Copy preserved verbatim — do NOT edit without comparing to v1.
+ */
+import type { LandingPageData } from "@/types/landing";
+import { GWS_PRICING_PLANS } from "@/content/pages/google-workspace";
+
+export const googleWorkspaceResellerEastDelhiData: LandingPageData = {
+  meta: {
+    title: "Google Workspace Reseller in East Delhi | TechBliss",
+    description: "TechBliss is an authorized Google Workspace reseller serving East Delhi with license procurement, zero-downtime migration, and 24/7 support.",
+    canonical: "https://techbliss.in/google-workspace/google-workspace-reseller-east-delhi",
+    keywords: "Google Workspace reseller East Delhi, Google Workspace East Delhi, buy Google Workspace license East Delhi, Google Workspace migration East Delhi, Google Workspace setup East Delhi, authorized Google Workspace reseller East Delhi",
+    ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        serviceType: "Google Workspace Reseller in East Delhi | Setup, Migration & Support | TechBliss",
+        provider: {
+          "@type": "Organization",
+          name: "TechBliss Solutions",
+          url: "https://techbliss.in/",
+          logo: "https://techbliss.in/assets/images/2.png",
+        },
+        areaServed: "India",
+        description: "TechBliss is an authorized Google Workspace reseller serving East Delhi with license procurement, zero-downtime migration, and 24/7 support.",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: "Google Workspace Reseller in East Delhi | Setup, Migration & Support | TechBliss",
+        url: "https://techbliss.in/google-workspace/google-workspace-reseller-east-delhi",
+        description: "TechBliss is an authorized Google Workspace reseller serving East Delhi with license procurement, zero-downtime migration, and 24/7 support.",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What does a Google Workspace reseller do differently than buying directly from Google?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "A Google Workspace reseller handles license provisioning, DNS and domain setup, mailbox migration, and ongoing admin console support, so your team isn't left configuring SPF and DKIM records alone or waiting in Google's general support queue.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is TechBliss an authorized Google Workspace reseller?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. TechBliss Solutions is a trusted Google partner authorized to provision, license, and support Google Workspace accounts for businesses across India.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can you migrate our existing email to Google Workspace without downtime?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes. We migrate historical mail, calendars, and contacts from providers like Outlook, Zoho, or on-premise Exchange, and validate mail flow before your team's next working day, keeping downtime to a minimum.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How is Google Workspace pricing structured for resellers?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Pricing scales by tier — Business Starter, Standard, Business Plus, and Enterprise — based on storage, security features, and Meet participant limits. As your reseller, we help size the right tier instead of over-provisioning.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Do you provide training after the Google Workspace setup is complete?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, every rollout includes structured training across more than 60 modules covering Gmail, Drive, Sheets, and Meet, so licenses get used productively rather than sitting idle.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What happens if we need to change our Google Workspace license tier later?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "As your reseller, we handle tier upgrades or downgrades directly, adjusting billing and storage without requiring you to re-onboard your entire domain.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Do you support businesses outside Delhi NCR?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Google Workspace support is remote-first and available to businesses anywhere in India.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How long does a typical Google Workspace migration take?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Most small to mid-sized migrations complete within a few days to a week, depending on mailbox count and data volume, with a rollback plan kept in place until mail flow is fully validated.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is technical support included after the sale?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, our Google Workspace reseller service includes 24/7 support for admin console issues, account lockouts, and mail delivery problems, not just support during the initial setup window.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Since TechBliss is based in East Delhi, can you visit our office in person?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, being based in East Delhi means in-person visits across Preet Vihar, Mayur Vihar, Laxmi Nagar, and nearby markets are our default for local clients, not a special request.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Do you work with small retail and trading businesses, not just larger companies?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, a large share of our East Delhi client base is local retail traders, coaching institutes, and clinics, and we size licensing and support for that scale rather than assuming an enterprise-sized team.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  breadcrumbs: [
+    {
+      label: "Google Workspace Reseller",
+      href: "/google-workspace-reseller",
+    },
+    {
+      label: "East Delhi",
+    },
+  ],
+  variant: 'city',
+
+  pricing: {
+    eyebrow: "Plans & Pricing",
+    title: "Google Workspace Plans Available Through Your Reseller",
+    plans: GWS_PRICING_PLANS,
+  },
+
+  hero: {
+    bgImage: "/assets/img/gallery/gws-banner.png",
+    badgeIcon: "fab fa-google",
+    eyebrow: "Authorized Google Workspace Reseller in East Delhi",
+    titleHtml: "Google Workspace <span class=\"landing-accent-text\">Reseller</span> in East Delhi",
+    subheading: "East Delhi is where TechBliss Solutions is actually based, which means clients here get something the other locations get remotely by default: same-day, in-person setup visits across Preet Vihar, Mayur Vihar, Laxmi Nagar, and the surrounding markets. Local retail traders, coaching institutes, and healthcare clinics in East Delhi tend to want someone who can sit at their front desk and walk through the admin console in person rather than over a screen-share, and that's the default here, not an upsell.",
+    trustBadges: [
+      {
+        icon: "fas fa-check-circle",
+        text: "Authorized Reseller",
+      },
+      {
+        icon: "fas fa-headset",
+        text: "24/7 Support",
+      },
+      {
+        icon: "fas fa-exchange-alt",
+        text: "Zero-Downtime Migration",
+      },
+      {
+        icon: "fas fa-graduation-cap",
+        text: "60+ Training Modules",
+      },
+    ],
+    primaryCta: {
+      text: "Talk to a Reseller Expert",
+      href: "#contact",
+      icon: "fas fa-comments",
+    },
+    secondaryCta: {
+      text: "See Workspace Pricing",
+      href: "/google-workspace-pricing",
+      icon: "fas fa-rupee-sign",
+    },
+    stats: [
+      {
+        value: "13+",
+        label: "Years Supporting Cloud Migrations",
+      },
+      {
+        value: "24/7",
+        label: "Admin Console Support",
+      },
+      {
+        value: "60+",
+        label: "Training Modules Delivered",
+      },
+      {
+        value: "East",
+        label: "East Delhi & Wider NCR Coverage",
+      },
+    ],
+  },
+
+  intro: {
+    eyebrow: "Why Buy Through a Reseller",
+    title: "What a Google Workspace Reseller Does for East Delhi Businesses",
+    text: "East Delhi is where TechBliss Solutions is actually based, which means clients here get something the other locations get remotely by default: same-day, in-person setup visits across Preet Vihar, Mayur Vihar, Laxmi Nagar, and the surrounding markets. Local retail traders, coaching institutes, and healthcare clinics in East Delhi tend to want someone who can sit at their front desk and walk through the admin console in person rather than over a screen-share, and that's the default here, not an upsell. Working with a reseller who understands the local business mix means license tiers, training, and support are matched to how your team actually operates, not a one-size-fits-all rollout.",
+    cards: [
+      {
+        icon: "fas fa-cogs",
+        title: "Correct Setup the First Time",
+        text: "MX records, SPF, DKIM, and DMARC configured correctly before go-live, so mail actually lands in inboxes instead of spam folders from day one.",
+      },
+      {
+        icon: "fas fa-layer-group",
+        title: "The Right License Tier",
+        text: "We size Business Starter, Standard, Business Plus, or Enterprise against your actual storage and security needs, not the tier Google's checkout page nudges you toward.",
+      },
+      {
+        icon: "fas fa-life-ring",
+        title: "A Human to Call",
+        text: "When Google's own support queue feels endless, our team already knows your domain, your admin console history, and your prior tickets.",
+      },
+      {
+        icon: "fas fa-route",
+        title: "Migration Without the Chaos",
+        text: "Historical mail, calendars, and contacts moved from Outlook, Zoho, or on-premise Exchange with a rollback plan in place before anything switches over.",
+      },
+    ],
+  },
+
+  services: {
+    eyebrow: "What We Handle",
+    title: "Google Workspace Reseller Services We Provide",
+    items: [
+      {
+        icon: "fas fa-shopping-cart",
+        title: "License Procurement & Billing",
+        text: "Business Starter through Enterprise licenses provisioned under one consolidated invoice, with tier changes handled without re-onboarding your whole domain.",
+      },
+      {
+        icon: "fas fa-exchange-alt",
+        title: "Email & Data Migration",
+        text: "Mailboxes, shared drives, and calendars migrated from your current provider with minimal disruption to daily operations.",
+      },
+      {
+        icon: "fas fa-user-shield",
+        title: "Admin Console Configuration",
+        text: "Two-factor enforcement, device management, and organizational units set up so IT has real control from day one.",
+      },
+      {
+        icon: "fas fa-chalkboard-teacher",
+        title: "Staff Training (60+ Modules)",
+        text: "Hands-on sessions covering Gmail filters, Drive governance, Sheets automation, and Meet, so licenses get used, not ignored.",
+      },
+      {
+        icon: "fas fa-headset",
+        title: "24/7 Technical Support",
+        text: "Locked accounts, bounced mail, or admin console errors get a response around the clock, not just during business hours.",
+      },
+      {
+        icon: "fas fa-sync-alt",
+        title: "Renewal & License Audits",
+        text: "Annual reviews to right-size your license count and tier as headcount and storage needs change, avoiding overpaying for unused seats.",
+      },
+    ],
+  },
+
+  achievements: {
+    eyebrow: "Track Record",
+    title: "What Our Google Workspace Reseller Clients Have Achieved",
+    items: [
+      {
+        value: "500+",
+        label: "Mailboxes Migrated",
+      },
+      {
+        value: "24hr",
+        label: "Average Migration Turnaround",
+      },
+      {
+        value: "40%",
+        label: "Fewer Support Tickets Post-Onboarding",
+      },
+      {
+        value: "100%",
+        label: "Domains Kept Live During Cutover",
+      },
+    ],
+  },
+
+  tools: {
+    eyebrow: "What's Included",
+    title: "Google Workspace Apps You Get Through Your Reseller",
+    items: [
+      {
+        icon: "fas fa-envelope",
+        text: "Gmail",
+      },
+      {
+        icon: "fas fa-hdd",
+        text: "Drive",
+      },
+      {
+        icon: "fas fa-file-alt",
+        text: "Docs",
+      },
+      {
+        icon: "fas fa-table",
+        text: "Sheets",
+      },
+      {
+        icon: "fas fa-video",
+        text: "Meet",
+      },
+      {
+        icon: "fas fa-calendar-alt",
+        text: "Calendar",
+      },
+      {
+        icon: "fas fa-shield-alt",
+        text: "Vault",
+      },
+      {
+        icon: "fas fa-users-cog",
+        text: "Admin Console",
+      },
+    ],
+  },
+
+  whyChoose: {
+    eyebrow: "Why Choose Us",
+    title: "Why Businesses Choose TechBliss as Their Google Workspace Reseller",
+    text: "As a Google Workspace reseller, we've supported rollouts for startups moving off free Gmail accounts and for enterprises migrating hundreds of mailboxes at once. What stays consistent across both is that we treat licensing as an ongoing relationship, not a one-time sale — the mark of a Google Workspace reseller worth keeping long-term.",
+    cta: {
+      text: "Start Your Migration",
+      href: "#contact",
+    },
+    items: [
+      {
+        icon: "fas fa-certificate",
+        title: "Authorized Reseller Status",
+        text: "Licenses provisioned directly through Google's partner program, not through a third-party markup layer.",
+      },
+      {
+        icon: "fas fa-clock",
+        title: "24/7 Unlimited Support",
+        text: "A Sunday-night admin console issue gets a Sunday-night response from our team.",
+      },
+      {
+        icon: "fas fa-graduation-cap",
+        title: "Structured Training Program",
+        text: "Over 60 modules covering the tools your team actually uses daily, not a one-hour generic walkthrough.",
+      },
+      {
+        icon: "fas fa-shield-alt",
+        title: "Security-First Configuration",
+        text: "Two-factor authentication, Vault e-discovery, and device policy enforced from the first day of rollout.",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        title: "Based in East Delhi",
+        text: "TechBliss is headquartered right here in East Delhi, so local clients get in-person walkthroughs as standard, not just remote tickets.",
+      },
+      {
+        icon: "fas fa-comments",
+        title: "One Point of Contact",
+        text: "A dedicated account contact who already knows your domain history instead of a rotating support queue.",
+      },
+    ],
+  },
+
+  process: {
+    eyebrow: "How We Work",
+    title: "Our Google Workspace Reseller Onboarding Process",
+    steps: [
+      {
+        title: "License & Tier Assessment",
+        text: "We review your team size, storage needs, and security requirements to recommend the right Workspace tier.",
+      },
+      {
+        title: "Domain & DNS Setup",
+        text: "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live.",
+      },
+      {
+        title: "Migration & Go-Live",
+        text: "Historical mail, calendars, and files migrated with a rollback plan in place in case anything needs to pause.",
+      },
+      {
+        title: "Training & Ongoing Support",
+        text: "Staff training sessions delivered, followed by 24/7 support for admin console and account issues.",
+      },
+    ],
+  },
+
+  industries: {
+    eyebrow: "Who We Serve",
+    title: "Industries We Support as Your East Delhi Google Workspace Reseller",
+    items: [
+      {
+        icon: "fas fa-store",
+        text: "Local Retail & Trading SMEs",
+      },
+      {
+        icon: "fas fa-chalkboard-teacher",
+        text: "Coaching & Education Institutes",
+      },
+      {
+        icon: "fas fa-hospital",
+        text: "Healthcare Clinics & Diagnostics",
+      },
+      {
+        icon: "fas fa-boxes",
+        text: "Wholesale Traders",
+      },
+      {
+        icon: "fas fa-home",
+        text: "Real Estate Agencies",
+      },
+      {
+        icon: "fas fa-concierge-bell",
+        text: "Event Management Firms",
+      },
+      {
+        icon: "fas fa-briefcase",
+        text: "Professional Services (CA/Legal)",
+      },
+      {
+        icon: "fas fa-hands-helping",
+        text: "Community Organizations & NGOs",
+      },
+    ],
+  },
+
+  testimonials: {
+    eyebrow: "Client Feedback",
+    title: "What East Delhi Clients Say About Our Google Workspace Reseller Support",
+    items: [
+      {
+        quote: "Being just down the road from our shop, TechBliss actually came in and set up our admin console at the counter. That in-person help made all the difference for someone like me who isn't technical.",
+        name: "Neha Gupta",
+        role: "Owner, Retail Store, Preet Vihar",
+      },
+      {
+        quote: "Our coaching institute needed shared drives organized by batch and subject. TechBliss set it up during an in-person visit and trained our staff the same afternoon.",
+        name: "Sanjay Bhalla",
+        role: "Principal, Coaching Institute, Laxmi Nagar",
+      },
+      {
+        quote: "Patient records and appointment calendars needed to be handled carefully. TechBliss set up our clinic's Workspace with the right access controls, explained in person, not over email.",
+        name: "Rekha Malhotra",
+        role: "Clinic Manager, Healthcare Clinic, Mayur Vihar",
+      },
+    ],
+  },
+
+  faqs: {
+    title: "Frequently Asked Questions — Google Workspace Reseller — East Delhi",
+    items: [
+      {
+        question: "What does a Google Workspace reseller do differently than buying directly from Google?",
+        answer: "A Google Workspace reseller handles license provisioning, DNS and domain setup, mailbox migration, and ongoing admin console support, so your team isn't left configuring SPF and DKIM records alone or waiting in Google's general support queue.",
+      },
+      {
+        question: "Is TechBliss an authorized Google Workspace reseller?",
+        answer: "Yes. TechBliss Solutions is a trusted Google partner authorized to provision, license, and support Google Workspace accounts for businesses across India.",
+      },
+      {
+        question: "Can you migrate our existing email to Google Workspace without downtime?",
+        answer: "Yes. We migrate historical mail, calendars, and contacts from providers like Outlook, Zoho, or on-premise Exchange, and validate mail flow before your team's next working day, keeping downtime to a minimum.",
+      },
+      {
+        question: "How is Google Workspace pricing structured for resellers?",
+        answer: "Pricing scales by tier — Business Starter, Standard, Business Plus, and Enterprise — based on storage, security features, and Meet participant limits. As your reseller, we help size the right tier instead of over-provisioning.",
+      },
+      {
+        question: "Do you provide training after the Google Workspace setup is complete?",
+        answer: "Yes, every rollout includes structured training across more than 60 modules covering Gmail, Drive, Sheets, and Meet, so licenses get used productively rather than sitting idle.",
+      },
+      {
+        question: "What happens if we need to change our Google Workspace license tier later?",
+        answer: "As your reseller, we handle tier upgrades or downgrades directly, adjusting billing and storage without requiring you to re-onboard your entire domain.",
+      },
+      {
+        question: "Do you support businesses outside Delhi NCR?",
+        answer: "Yes, while we're based in East Delhi and work closely with clients across Delhi NCR, Noida, and Ghaziabad, our Google Workspace support is remote-first and available to businesses anywhere in India.",
+      },
+      {
+        question: "How long does a typical Google Workspace migration take?",
+        answer: "Most small to mid-sized migrations complete within a few days to a week, depending on mailbox count and data volume, with a rollback plan kept in place until mail flow is fully validated.",
+      },
+      {
+        question: "Is technical support included after the sale?",
+        answer: "Yes, our Google Workspace reseller service includes 24/7 support for admin console issues, account lockouts, and mail delivery problems, not just support during the initial setup window.",
+      },
+      {
+        question: "Since TechBliss is based in East Delhi, can you visit our office in person?",
+        answer: "Yes, being based in East Delhi means in-person visits across Preet Vihar, Mayur Vihar, Laxmi Nagar, and nearby markets are our default for local clients, not a special request.",
+      },
+      {
+        question: "Do you work with small retail and trading businesses, not just larger companies?",
+        answer: "Yes, a large share of our East Delhi client base is local retail traders, coaching institutes, and clinics, and we size licensing and support for that scale rather than assuming an enterprise-sized team.",
+      },
+    ],
+  },
+
+  related: {
+    title: "Explore Google Workspace Reseller in Other Cities",
+    items: [
+      {
+        icon: "fas fa-store",
+        text: "Google Workspace Reseller (All India)",
+        href: "/google-workspace-reseller",
+      },
+      {
+        icon: "fas fa-balance-scale",
+        text: "Google Workspace Plan Comparison",
+        href: "/google-workspace-comparison",
+      },
+      {
+        icon: "fas fa-rupee-sign",
+        text: "Google Workspace Pricing",
+        href: "/google-workspace-pricing",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        text: "Google Workspace Reseller in Noida",
+        href: "/google-workspace-reseller-noida",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        text: "Google Workspace Reseller in Gurgaon",
+        href: "/google-workspace-reseller-gurgaon",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        text: "Google Workspace Reseller in Ghaziabad",
+        href: "/google-workspace-reseller-ghaziabad",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        text: "Google Workspace Reseller in Delhi",
+        href: "/google-workspace-reseller-delhi",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        text: "Google Workspace Reseller in Mumbai",
+        href: "/google-workspace-reseller-mumbai",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        text: "Google Workspace Reseller in Bangalore",
+        href: "/google-workspace-reseller-bangalore",
+      },
+    ],
+  },
+
+  finalCta: {
+    title: "Ready to Switch to a Google Workspace Reseller in East Delhi?",
+    text: "Get a free license and migration assessment from a Google Workspace reseller that answers the phone — no obligation, just a clear plan.",
+    primaryCta: {
+      text: "Book a Free Assessment",
+      href: "#contact",
+      icon: "fas fa-calendar-check",
+    },
+  },
+};

@@ -10,12 +10,396 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AiAgentsSolutionRouteImport } from './routes/ai-agents-solution'
+import { Route as AiAutomationAgencyRouteImport } from './routes/ai-automation-agency'
+import { Route as AiGeneratedContentRouteImport } from './routes/ai-generated-content'
+import { Route as AiInfluencersSolutionRouteImport } from './routes/ai-influencers-solution'
+import { Route as AiSolutionRouteImport } from './routes/ai-solution'
+import { Route as AmazonWebServicesRouteImport } from './routes/amazon-web-services'
+import { Route as AwsRouteImport } from './routes/aws'
+import { Route as BackupArchivingRouteImport } from './routes/backup-archiving'
+import { Route as BrandingORMRouteImport } from './routes/branding-o-r-m'
+import { Route as CelebrityInfluencerCollaborationsRouteImport } from './routes/celebrity-influencer-collaborations'
+import { Route as ChatbotSolutionRouteImport } from './routes/chatbot-solution'
+import { Route as CloudBusinessAutomationRouteImport } from './routes/cloud-business-automation'
+import { Route as CloudTelephonySolutionRouteImport } from './routes/cloud-telephony-solution'
+import { Route as CommercialCorporateVideosRouteImport } from './routes/commercial-corporate-videos'
+import { Route as ConversionRateOptimizationRouteImport } from './routes/conversion-rate-optimization'
+import { Route as CrmRouteImport } from './routes/crm'
+import { Route as CyberSecurityRouteImport } from './routes/cyber-security'
+import { Route as DataMigrationSolutionRouteImport } from './routes/data-migration-solution'
+import { Route as DataSecurityRouteImport } from './routes/data-security'
+import { Route as DigitalMarketingAgencyRouteImport } from './routes/digital-marketing-agency'
+import { Route as EcommerceMarketingSolutionRouteImport } from './routes/ecommerce-marketing-solution'
+import { Route as EcommerceProductVideosRouteImport } from './routes/ecommerce-product-videos'
+import { Route as EcommerceSolutionRouteImport } from './routes/ecommerce-solution'
+import { Route as EmployeeTrainingSolutionRouteImport } from './routes/employee-training-solution'
+import { Route as EndToEndSupportRouteImport } from './routes/end-to-end-support'
+import { Route as ErpSolutionRouteImport } from './routes/erp-solution'
+import { Route as EventMarketingRouteImport } from './routes/event-marketing'
+import { Route as ExhibitionMarketingRouteImport } from './routes/exhibition-marketing'
+import { Route as GSuiteTrainingSolutionRouteImport } from './routes/g-suite-training-solution'
+import { Route as GoogleCloudPlatformRouteImport } from './routes/google-cloud-platform'
 import { Route as GoogleWorkspaceRouteImport } from './routes/google-workspace'
+import { Route as GraphicsSolutionRouteImport } from './routes/graphics-solution'
+import { Route as HighProductionCinematicRouteImport } from './routes/high-production-cinematic'
+import { Route as HybridCloudRouteImport } from './routes/hybrid-cloud'
+import { Route as HybridMailRouteImport } from './routes/hybrid-mail'
+import { Route as InboundContentMarketingRouteImport } from './routes/inbound-content-marketing'
+import { Route as InternetLeasedLineSolutionRouteImport } from './routes/internet-leased-line-solution'
+import { Route as LeadGenerationCompanyRouteImport } from './routes/lead-generation-company'
+import { Route as LeadGenerationSolutionRouteImport } from './routes/lead-generation-solution'
+import { Route as LinkedinAutomationAgencyRouteImport } from './routes/linkedin-automation-agency'
+import { Route as ManagedSupportRouteImport } from './routes/managed-support'
 import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
+import { Route as MicrosoftAzureRouteImport } from './routes/microsoft-azure'
+import { Route as Microsoft365ServicesRouteImport } from './routes/microsoft365-services'
+import { Route as MobileAppSolutionRouteImport } from './routes/mobile-app-solution'
+import { Route as MplsSolutionRouteImport } from './routes/mpls-solution'
+import { Route as NetworkSecurityRouteImport } from './routes/network-security'
+import { Route as OutreachCampaignRouteImport } from './routes/outreach-campaign'
+import { Route as PerformanceMarketingAgencyRouteImport } from './routes/performance-marketing-agency'
+import { Route as PerformanceMarketingSolutionRouteImport } from './routes/performance-marketing-solution'
+import { Route as PrintMediaMarketingRouteImport } from './routes/print-media-marketing'
+import { Route as SaasSolutionRouteImport } from './routes/saas-solution'
+import { Route as SeoAeoAgencyRouteImport } from './routes/seo-aeo-agency'
+import { Route as SeoSolutionRouteImport } from './routes/seo-solution'
+import { Route as SetupImplementationSolutionRouteImport } from './routes/setup-implementation-solution'
+import { Route as SipTrunkSolutionRouteImport } from './routes/sip-trunk-solution'
+import { Route as SocialMediaManagementRouteImport } from './routes/social-media-management'
+import { Route as SocialMediaMarketingSolutionRouteImport } from './routes/social-media-marketing-solution'
+import { Route as UgcSocialMediaVideosRouteImport } from './routes/ugc-social-media-videos'
+import { Route as WebsiteSolutionRouteImport } from './routes/website-solution'
+import { Route as ZohoMailRouteImport } from './routes/zoho-mail'
+import { Route as AwsIndexRouteImport } from './routes/aws/index'
+import { Route as AwsAwsCloudMigrationServicesRouteImport } from './routes/aws/aws-cloud-migration-services'
+import { Route as AwsAwsCloudServicesRouteImport } from './routes/aws/aws-cloud-services'
+import { Route as AwsAwsDatabaseServicesRouteImport } from './routes/aws/aws-database-services'
+import { Route as AwsAwsEc2ServicesRouteImport } from './routes/aws/aws-ec2-services'
+import { Route as AwsAwsHostingServicesRouteImport } from './routes/aws/aws-hosting-services'
+import { Route as AwsAwsResellerAhmedabadRouteImport } from './routes/aws/aws-reseller-ahmedabad'
+import { Route as AwsAwsResellerBangaloreRouteImport } from './routes/aws/aws-reseller-bangalore'
+import { Route as AwsAwsResellerChennaiRouteImport } from './routes/aws/aws-reseller-chennai'
+import { Route as AwsAwsResellerDelhiRouteImport } from './routes/aws/aws-reseller-delhi'
+import { Route as AwsAwsResellerHyderabadRouteImport } from './routes/aws/aws-reseller-hyderabad'
+import { Route as AwsAwsResellerKolkataRouteImport } from './routes/aws/aws-reseller-kolkata'
+import { Route as AwsAwsResellerMumbaiRouteImport } from './routes/aws/aws-reseller-mumbai'
+import { Route as AwsAwsResellerPuneRouteImport } from './routes/aws/aws-reseller-pune'
+import { Route as AwsAwsS3ServicesRouteImport } from './routes/aws/aws-s3-services'
 import { Route as GoogleWorkspaceIndexRouteImport } from './routes/google-workspace/index'
+import { Route as GoogleWorkspaceGoogleWorkspaceBestPriceRouteImport } from './routes/google-workspace/google-workspace-best-price'
+import { Route as GoogleWorkspaceGoogleWorkspaceBusinessPlusRouteImport } from './routes/google-workspace/google-workspace-business-plus'
+import { Route as GoogleWorkspaceGoogleWorkspaceBusinessStandardRouteImport } from './routes/google-workspace/google-workspace-business-standard'
+import { Route as GoogleWorkspaceGoogleWorkspaceBusinessStarterRouteImport } from './routes/google-workspace/google-workspace-business-starter'
+import { Route as GoogleWorkspaceGoogleWorkspaceCostSavingsRouteImport } from './routes/google-workspace/google-workspace-cost-savings'
+import { Route as GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRouteImport } from './routes/google-workspace/google-workspace-enterprise-partner'
+import { Route as GoogleWorkspaceGoogleWorkspaceEnterprisePlusRouteImport } from './routes/google-workspace/google-workspace-enterprise-plus'
+import { Route as GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRouteImport } from './routes/google-workspace/google-workspace-enterprise-standard'
+import { Route as GoogleWorkspaceGoogleWorkspaceEssentialsRouteImport } from './routes/google-workspace/google-workspace-essentials'
+import { Route as GoogleWorkspaceGoogleWorkspaceFrontlineStandardRouteImport } from './routes/google-workspace/google-workspace-frontline-standard'
+import { Route as GoogleWorkspaceGoogleWorkspaceFrontlineStarterRouteImport } from './routes/google-workspace/google-workspace-frontline-starter'
+import { Route as GoogleWorkspaceGoogleWorkspacePricingRouteImport } from './routes/google-workspace/google-workspace-pricing'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRouteImport } from './routes/google-workspace/google-workspace-renewal-bangalore'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalDelhiRouteImport } from './routes/google-workspace/google-workspace-renewal-delhi'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRouteImport } from './routes/google-workspace/google-workspace-renewal-east-delhi'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRouteImport } from './routes/google-workspace/google-workspace-renewal-ghaziabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRouteImport } from './routes/google-workspace/google-workspace-renewal-gurgaon'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRouteImport } from './routes/google-workspace/google-workspace-renewal-mumbai'
+import { Route as GoogleWorkspaceGoogleWorkspaceRenewalNoidaRouteImport } from './routes/google-workspace/google-workspace-renewal-noida'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAdilabadRouteImport } from './routes/google-workspace/google-workspace-reseller-adilabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAgartalaRouteImport } from './routes/google-workspace/google-workspace-reseller-agartala'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAgraRouteImport } from './routes/google-workspace/google-workspace-reseller-agra'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRouteImport } from './routes/google-workspace/google-workspace-reseller-ahmedabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRouteImport } from './routes/google-workspace/google-workspace-reseller-ahmednagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAizawlRouteImport } from './routes/google-workspace/google-workspace-reseller-aizawl'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAkolaRouteImport } from './routes/google-workspace/google-workspace-reseller-akola'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRouteImport } from './routes/google-workspace/google-workspace-reseller-alappuzha'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAligarhRouteImport } from './routes/google-workspace/google-workspace-reseller-aligarh'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAllahabadRouteImport } from './routes/google-workspace/google-workspace-reseller-allahabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAlwarRouteImport } from './routes/google-workspace/google-workspace-reseller-alwar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRouteImport } from './routes/google-workspace/google-workspace-reseller-amaravati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmbalaRouteImport } from './routes/google-workspace/google-workspace-reseller-ambala'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmbatturRouteImport } from './routes/google-workspace/google-workspace-reseller-ambattur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmbernathRouteImport } from './routes/google-workspace/google-workspace-reseller-ambernath'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmravatiRouteImport } from './routes/google-workspace/google-workspace-reseller-amravati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmritsarRouteImport } from './routes/google-workspace/google-workspace-reseller-amritsar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAmrohaRouteImport } from './routes/google-workspace/google-workspace-reseller-amroha'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAnandRouteImport } from './routes/google-workspace/google-workspace-reseller-anand'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAnantapurRouteImport } from './routes/google-workspace/google-workspace-reseller-anantapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerArrahRouteImport } from './routes/google-workspace/google-workspace-reseller-arrah'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAsansolRouteImport } from './routes/google-workspace/google-workspace-reseller-asansol'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAurangabadRouteImport } from './routes/google-workspace/google-workspace-reseller-aurangabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerAvadiRouteImport } from './routes/google-workspace/google-workspace-reseller-avadi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBaddiRouteImport } from './routes/google-workspace/google-workspace-reseller-baddi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBaharampurRouteImport } from './routes/google-workspace/google-workspace-reseller-baharampur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBahraichRouteImport } from './routes/google-workspace/google-workspace-reseller-bahraich'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBallyRouteImport } from './routes/google-workspace/google-workspace-reseller-bally'
 import { Route as GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport } from './routes/google-workspace/google-workspace-reseller-bangalore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBaranagarRouteImport } from './routes/google-workspace/google-workspace-reseller-baranagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBarasatRouteImport } from './routes/google-workspace/google-workspace-reseller-barasat'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBardhamanRouteImport } from './routes/google-workspace/google-workspace-reseller-bardhaman'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBareillyRouteImport } from './routes/google-workspace/google-workspace-reseller-bareilly'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBathindaRouteImport } from './routes/google-workspace/google-workspace-reseller-bathinda'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRouteImport } from './routes/google-workspace/google-workspace-reseller-begusarai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBelgaumRouteImport } from './routes/google-workspace/google-workspace-reseller-belgaum'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBellaryRouteImport } from './routes/google-workspace/google-workspace-reseller-bellary'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBerhampurRouteImport } from './routes/google-workspace/google-workspace-reseller-berhampur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRouteImport } from './routes/google-workspace/google-workspace-reseller-bhagalpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBharatpurRouteImport } from './routes/google-workspace/google-workspace-reseller-bharatpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhatparaRouteImport } from './routes/google-workspace/google-workspace-reseller-bhatpara'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRouteImport } from './routes/google-workspace/google-workspace-reseller-bhavnagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhilaiRouteImport } from './routes/google-workspace/google-workspace-reseller-bhilai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRouteImport } from './routes/google-workspace/google-workspace-reseller-bhilwara'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhindRouteImport } from './routes/google-workspace/google-workspace-reseller-bhind'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRouteImport } from './routes/google-workspace/google-workspace-reseller-bhiwandi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRouteImport } from './routes/google-workspace/google-workspace-reseller-bhiwani'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhopalRouteImport } from './routes/google-workspace/google-workspace-reseller-bhopal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRouteImport } from './routes/google-workspace/google-workspace-reseller-bhubaneswar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBhusawalRouteImport } from './routes/google-workspace/google-workspace-reseller-bhusawal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBidarRouteImport } from './routes/google-workspace/google-workspace-reseller-bidar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRouteImport } from './routes/google-workspace/google-workspace-reseller-bidhan-nagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRouteImport } from './routes/google-workspace/google-workspace-reseller-bihar-sharif'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBijapurRouteImport } from './routes/google-workspace/google-workspace-reseller-bijapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBikanerRouteImport } from './routes/google-workspace/google-workspace-reseller-bikaner'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBilaspurRouteImport } from './routes/google-workspace/google-workspace-reseller-bilaspur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBokaroRouteImport } from './routes/google-workspace/google-workspace-reseller-bokaro'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRouteImport } from './routes/google-workspace/google-workspace-reseller-bulandshahr'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRouteImport } from './routes/google-workspace/google-workspace-reseller-burhanpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerChandigarhRouteImport } from './routes/google-workspace/google-workspace-reseller-chandigarh'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerChandrapurRouteImport } from './routes/google-workspace/google-workspace-reseller-chandrapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerChapraRouteImport } from './routes/google-workspace/google-workspace-reseller-chapra'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerChennaiRouteImport } from './routes/google-workspace/google-workspace-reseller-chennai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerChinsurahRouteImport } from './routes/google-workspace/google-workspace-reseller-chinsurah'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerChittoorRouteImport } from './routes/google-workspace/google-workspace-reseller-chittoor'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRouteImport } from './routes/google-workspace/google-workspace-reseller-coimbatore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerCuttackRouteImport } from './routes/google-workspace/google-workspace-reseller-cuttack'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDanapurRouteImport } from './routes/google-workspace/google-workspace-reseller-danapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRouteImport } from './routes/google-workspace/google-workspace-reseller-darbhanga'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDavanagereRouteImport } from './routes/google-workspace/google-workspace-reseller-davanagere'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDehradunRouteImport } from './routes/google-workspace/google-workspace-reseller-dehradun'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDelhiRouteImport } from './routes/google-workspace/google-workspace-reseller-delhi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDeogharRouteImport } from './routes/google-workspace/google-workspace-reseller-deoghar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDewasRouteImport } from './routes/google-workspace/google-workspace-reseller-dewas'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDhanbadRouteImport } from './routes/google-workspace/google-workspace-reseller-dhanbad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDhuleRouteImport } from './routes/google-workspace/google-workspace-reseller-dhule'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDindigulRouteImport } from './routes/google-workspace/google-workspace-reseller-dindigul'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerDurgRouteImport } from './routes/google-workspace/google-workspace-reseller-durg'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRouteImport } from './routes/google-workspace/google-workspace-reseller-east-delhi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerEluruRouteImport } from './routes/google-workspace/google-workspace-reseller-eluru'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRouteImport } from './routes/google-workspace/google-workspace-reseller-english-bazar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerErodeRouteImport } from './routes/google-workspace/google-workspace-reseller-erode'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerEtawahRouteImport } from './routes/google-workspace/google-workspace-reseller-etawah'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerFaridabadRouteImport } from './routes/google-workspace/google-workspace-reseller-faridabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRouteImport } from './routes/google-workspace/google-workspace-reseller-farrukhabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerFatehpurRouteImport } from './routes/google-workspace/google-workspace-reseller-fatehpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerFirozabadRouteImport } from './routes/google-workspace/google-workspace-reseller-firozabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGadwalRouteImport } from './routes/google-workspace/google-workspace-reseller-gadwal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRouteImport } from './routes/google-workspace/google-workspace-reseller-gandhidham'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRouteImport } from './routes/google-workspace/google-workspace-reseller-gandhinagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGayaRouteImport } from './routes/google-workspace/google-workspace-reseller-gaya'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRouteImport } from './routes/google-workspace/google-workspace-reseller-ghaziabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGopalpurRouteImport } from './routes/google-workspace/google-workspace-reseller-gopalpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRouteImport } from './routes/google-workspace/google-workspace-reseller-gorakhpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRouteImport } from './routes/google-workspace/google-workspace-reseller-greater-noida'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGunaRouteImport } from './routes/google-workspace/google-workspace-reseller-guna'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGunturRouteImport } from './routes/google-workspace/google-workspace-reseller-guntur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGurgaonRouteImport } from './routes/google-workspace/google-workspace-reseller-gurgaon'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRouteImport } from './routes/google-workspace/google-workspace-reseller-guwahati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerGwaliorRouteImport } from './routes/google-workspace/google-workspace-reseller-gwalior'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHajipurRouteImport } from './routes/google-workspace/google-workspace-reseller-hajipur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHaldiaRouteImport } from './routes/google-workspace/google-workspace-reseller-haldia'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHapurRouteImport } from './routes/google-workspace/google-workspace-reseller-hapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHaridwarRouteImport } from './routes/google-workspace/google-workspace-reseller-haridwar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHospetRouteImport } from './routes/google-workspace/google-workspace-reseller-hospet'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHowrahRouteImport } from './routes/google-workspace/google-workspace-reseller-howrah'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRouteImport } from './routes/google-workspace/google-workspace-reseller-hubli-dharwad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHugliRouteImport } from './routes/google-workspace/google-workspace-reseller-hugli'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerHyderabadRouteImport } from './routes/google-workspace/google-workspace-reseller-hyderabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRouteImport } from './routes/google-workspace/google-workspace-reseller-ichalkaranji'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerImphalRouteImport } from './routes/google-workspace/google-workspace-reseller-imphal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerIndiaRouteImport } from './routes/google-workspace/google-workspace-reseller-india'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerIndoreRouteImport } from './routes/google-workspace/google-workspace-reseller-indore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJabalpurRouteImport } from './routes/google-workspace/google-workspace-reseller-jabalpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJaipurRouteImport } from './routes/google-workspace/google-workspace-reseller-jaipur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJalgaonRouteImport } from './routes/google-workspace/google-workspace-reseller-jalgaon'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJalnaRouteImport } from './routes/google-workspace/google-workspace-reseller-jalna'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRouteImport } from './routes/google-workspace/google-workspace-reseller-jalpaiguri'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJammuRouteImport } from './routes/google-workspace/google-workspace-reseller-jammu'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJamnagarRouteImport } from './routes/google-workspace/google-workspace-reseller-jamnagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRouteImport } from './routes/google-workspace/google-workspace-reseller-jamshedpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJaunpurRouteImport } from './routes/google-workspace/google-workspace-reseller-jaunpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJhansiRouteImport } from './routes/google-workspace/google-workspace-reseller-jhansi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJodhpurRouteImport } from './routes/google-workspace/google-workspace-reseller-jodhpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerJunagadhRouteImport } from './routes/google-workspace/google-workspace-reseller-junagadh'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKadapaRouteImport } from './routes/google-workspace/google-workspace-reseller-kadapa'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKakinadaRouteImport } from './routes/google-workspace/google-workspace-reseller-kakinada'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRouteImport } from './routes/google-workspace/google-workspace-reseller-kalyan-dombivali'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRouteImport } from './routes/google-workspace/google-workspace-reseller-kamarhati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRouteImport } from './routes/google-workspace/google-workspace-reseller-kanchipuram'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKannurRouteImport } from './routes/google-workspace/google-workspace-reseller-kannur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKanpurRouteImport } from './routes/google-workspace/google-workspace-reseller-kanpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRouteImport } from './routes/google-workspace/google-workspace-reseller-karaikudi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRouteImport } from './routes/google-workspace/google-workspace-reseller-karimnagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKarnalRouteImport } from './routes/google-workspace/google-workspace-reseller-karnal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKatiharRouteImport } from './routes/google-workspace/google-workspace-reseller-katihar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKhammamRouteImport } from './routes/google-workspace/google-workspace-reseller-khammam'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKhandwaRouteImport } from './routes/google-workspace/google-workspace-reseller-khandwa'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKharagpurRouteImport } from './routes/google-workspace/google-workspace-reseller-kharagpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKhoraRouteImport } from './routes/google-workspace/google-workspace-reseller-khora'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKochiRouteImport } from './routes/google-workspace/google-workspace-reseller-kochi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKolhapurRouteImport } from './routes/google-workspace/google-workspace-reseller-kolhapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKolkataRouteImport } from './routes/google-workspace/google-workspace-reseller-kolkata'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKollamRouteImport } from './routes/google-workspace/google-workspace-reseller-kollam'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKorbaRouteImport } from './routes/google-workspace/google-workspace-reseller-korba'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKotaRouteImport } from './routes/google-workspace/google-workspace-reseller-kota'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKottayamRouteImport } from './routes/google-workspace/google-workspace-reseller-kottayam'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRouteImport } from './routes/google-workspace/google-workspace-reseller-kozhikode'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKultiRouteImport } from './routes/google-workspace/google-workspace-reseller-kulti'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerKurnoolRouteImport } from './routes/google-workspace/google-workspace-reseller-kurnool'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerLaturRouteImport } from './routes/google-workspace/google-workspace-reseller-latur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerLoniRouteImport } from './routes/google-workspace/google-workspace-reseller-loni'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerLucknowRouteImport } from './routes/google-workspace/google-workspace-reseller-lucknow'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerLudhianaRouteImport } from './routes/google-workspace/google-workspace-reseller-ludhiana'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRouteImport } from './routes/google-workspace/google-workspace-reseller-madhyamgram'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMaduraiRouteImport } from './routes/google-workspace/google-workspace-reseller-madurai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMahesanaRouteImport } from './routes/google-workspace/google-workspace-reseller-mahesana'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRouteImport } from './routes/google-workspace/google-workspace-reseller-maheshtala'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMalegaonRouteImport } from './routes/google-workspace/google-workspace-reseller-malegaon'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerManesarRouteImport } from './routes/google-workspace/google-workspace-reseller-manesar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMangaloreRouteImport } from './routes/google-workspace/google-workspace-reseller-mangalore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMangoRouteImport } from './routes/google-workspace/google-workspace-reseller-mango'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMauRouteImport } from './routes/google-workspace/google-workspace-reseller-mau'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMeerutRouteImport } from './routes/google-workspace/google-workspace-reseller-meerut'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRouteImport } from './routes/google-workspace/google-workspace-reseller-miryalaguda'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMirzapurRouteImport } from './routes/google-workspace/google-workspace-reseller-mirzapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMorenaRouteImport } from './routes/google-workspace/google-workspace-reseller-morena'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMorviRouteImport } from './routes/google-workspace/google-workspace-reseller-morvi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMumbaiRouteImport } from './routes/google-workspace/google-workspace-reseller-mumbai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMungerRouteImport } from './routes/google-workspace/google-workspace-reseller-munger'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMurwaraRouteImport } from './routes/google-workspace/google-workspace-reseller-murwara'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRouteImport } from './routes/google-workspace/google-workspace-reseller-muzaffarnagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRouteImport } from './routes/google-workspace/google-workspace-reseller-muzaffarpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerMysoreRouteImport } from './routes/google-workspace/google-workspace-reseller-mysore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNadiadRouteImport } from './routes/google-workspace/google-workspace-reseller-nadiad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRouteImport } from './routes/google-workspace/google-workspace-reseller-nagarcoil'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNagpurRouteImport } from './routes/google-workspace/google-workspace-reseller-nagpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNaihatiRouteImport } from './routes/google-workspace/google-workspace-reseller-naihati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNandedRouteImport } from './routes/google-workspace/google-workspace-reseller-nanded'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNandyalRouteImport } from './routes/google-workspace/google-workspace-reseller-nandyal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNashikRouteImport } from './routes/google-workspace/google-workspace-reseller-nashik'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRouteImport } from './routes/google-workspace/google-workspace-reseller-navi-mumbai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNelloreRouteImport } from './routes/google-workspace/google-workspace-reseller-nellore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNepanagarRouteImport } from './routes/google-workspace/google-workspace-reseller-nepanagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNizamabadRouteImport } from './routes/google-workspace/google-workspace-reseller-nizamabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNoidaRouteImport } from './routes/google-workspace/google-workspace-reseller-noida'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRouteImport } from './routes/google-workspace/google-workspace-reseller-north-dumdum'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerOngoleRouteImport } from './routes/google-workspace/google-workspace-reseller-ongole'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerOraiRouteImport } from './routes/google-workspace/google-workspace-reseller-orai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRouteImport } from './routes/google-workspace/google-workspace-reseller-ozhukarai'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPaliRouteImport } from './routes/google-workspace/google-workspace-reseller-pali'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPallavaramRouteImport } from './routes/google-workspace/google-workspace-reseller-pallavaram'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRouteImport } from './routes/google-workspace/google-workspace-reseller-panchkula'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPanihatiRouteImport } from './routes/google-workspace/google-workspace-reseller-panihati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPanipatRouteImport } from './routes/google-workspace/google-workspace-reseller-panipat'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPanvelRouteImport } from './routes/google-workspace/google-workspace-reseller-panvel'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerParbhaniRouteImport } from './routes/google-workspace/google-workspace-reseller-parbhani'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPatialaRouteImport } from './routes/google-workspace/google-workspace-reseller-patiala'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPatnaRouteImport } from './routes/google-workspace/google-workspace-reseller-patna'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRouteImport } from './routes/google-workspace/google-workspace-reseller-pimpri-chinchwad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPuducherryRouteImport } from './routes/google-workspace/google-workspace-reseller-puducherry'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPuneRouteImport } from './routes/google-workspace/google-workspace-reseller-pune'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerPurniaRouteImport } from './routes/google-workspace/google-workspace-reseller-purnia'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRouteImport } from './routes/google-workspace/google-workspace-reseller-rae-bareli'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRaichurRouteImport } from './routes/google-workspace/google-workspace-reseller-raichur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRaiganjRouteImport } from './routes/google-workspace/google-workspace-reseller-raiganj'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRaipurRouteImport } from './routes/google-workspace/google-workspace-reseller-raipur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRouteImport } from './routes/google-workspace/google-workspace-reseller-rajahmundry'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRajkotRouteImport } from './routes/google-workspace/google-workspace-reseller-rajkot'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRouteImport } from './routes/google-workspace/google-workspace-reseller-rajpur-sonarpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRamagundamRouteImport } from './routes/google-workspace/google-workspace-reseller-ramagundam'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRampurRouteImport } from './routes/google-workspace/google-workspace-reseller-rampur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRanchiRouteImport } from './routes/google-workspace/google-workspace-reseller-ranchi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRatlamRouteImport } from './routes/google-workspace/google-workspace-reseller-ratlam'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRewaRouteImport } from './routes/google-workspace/google-workspace-reseller-rewa'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRohtakRouteImport } from './routes/google-workspace/google-workspace-reseller-rohtak'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRouteImport } from './routes/google-workspace/google-workspace-reseller-roorkee'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerRourkelaRouteImport } from './routes/google-workspace/google-workspace-reseller-rourkela'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSagarRouteImport } from './routes/google-workspace/google-workspace-reseller-sagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRouteImport } from './routes/google-workspace/google-workspace-reseller-saharanpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSalemRouteImport } from './routes/google-workspace/google-workspace-reseller-salem'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSambalpurRouteImport } from './routes/google-workspace/google-workspace-reseller-sambalpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSambhalRouteImport } from './routes/google-workspace/google-workspace-reseller-sambhal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSangliRouteImport } from './routes/google-workspace/google-workspace-reseller-sangli'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRouteImport } from './routes/google-workspace/google-workspace-reseller-sangli-miraj-kupwad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSataraRouteImport } from './routes/google-workspace/google-workspace-reseller-satara'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSatnaRouteImport } from './routes/google-workspace/google-workspace-reseller-satna'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRouteImport } from './routes/google-workspace/google-workspace-reseller-secunderabad'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSeramporeRouteImport } from './routes/google-workspace/google-workspace-reseller-serampore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRouteImport } from './routes/google-workspace/google-workspace-reseller-shahjahanpur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerShimlaRouteImport } from './routes/google-workspace/google-workspace-reseller-shimla'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRouteImport } from './routes/google-workspace/google-workspace-reseller-shivamogga'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerShivpuriRouteImport } from './routes/google-workspace/google-workspace-reseller-shivpuri'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSikarRouteImport } from './routes/google-workspace/google-workspace-reseller-sikar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSiliguriRouteImport } from './routes/google-workspace/google-workspace-reseller-siliguri'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSingrauliRouteImport } from './routes/google-workspace/google-workspace-reseller-singrauli'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSirsaRouteImport } from './routes/google-workspace/google-workspace-reseller-sirsa'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSivakasiRouteImport } from './routes/google-workspace/google-workspace-reseller-sivakasi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSolapurRouteImport } from './routes/google-workspace/google-workspace-reseller-solapur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSonipatRouteImport } from './routes/google-workspace/google-workspace-reseller-sonipat'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRouteImport } from './routes/google-workspace/google-workspace-reseller-sri-ganganagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSrinagarRouteImport } from './routes/google-workspace/google-workspace-reseller-srinagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRouteImport } from './routes/google-workspace/google-workspace-reseller-sriperumbudur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSuratRouteImport } from './routes/google-workspace/google-workspace-reseller-surat'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRouteImport } from './routes/google-workspace/google-workspace-reseller-surendranagar-dudhrej'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerSuryapetRouteImport } from './routes/google-workspace/google-workspace-reseller-suryapet'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerThanjavurRouteImport } from './routes/google-workspace/google-workspace-reseller-thanjavur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRouteImport } from './routes/google-workspace/google-workspace-reseller-thiruvananthapuram'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerThrissurRouteImport } from './routes/google-workspace/google-workspace-reseller-thrissur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRouteImport } from './routes/google-workspace/google-workspace-reseller-tiruchirappalli'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRouteImport } from './routes/google-workspace/google-workspace-reseller-tirunelveli'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerTirupatiRouteImport } from './routes/google-workspace/google-workspace-reseller-tirupati'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerTiruppurRouteImport } from './routes/google-workspace/google-workspace-reseller-tiruppur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRouteImport } from './routes/google-workspace/google-workspace-reseller-tiruvottiyur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerTumkurRouteImport } from './routes/google-workspace/google-workspace-reseller-tumkur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerUdaipurRouteImport } from './routes/google-workspace/google-workspace-reseller-udaipur'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerUjjainRouteImport } from './routes/google-workspace/google-workspace-reseller-ujjain'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRouteImport } from './routes/google-workspace/google-workspace-reseller-ulhasnagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerUluberiaRouteImport } from './routes/google-workspace/google-workspace-reseller-uluberia'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerUnnaoRouteImport } from './routes/google-workspace/google-workspace-reseller-unnao'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVadodaraRouteImport } from './routes/google-workspace/google-workspace-reseller-vadodara'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVaranasiRouteImport } from './routes/google-workspace/google-workspace-reseller-varanasi'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRouteImport } from './routes/google-workspace/google-workspace-reseller-vasai-virar'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVelloreRouteImport } from './routes/google-workspace/google-workspace-reseller-vellore'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRouteImport } from './routes/google-workspace/google-workspace-reseller-vijayanagaram'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRouteImport } from './routes/google-workspace/google-workspace-reseller-vijayawada'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRouteImport } from './routes/google-workspace/google-workspace-reseller-visakhapatnam'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerWarangalRouteImport } from './routes/google-workspace/google-workspace-reseller-warangal'
+import { Route as GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRouteImport } from './routes/google-workspace/google-workspace-reseller-yamunanagar'
+import { Route as GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRouteImport } from './routes/google-workspace/google-workspace-zero-downtime-migration'
 import { Route as GoogleWorkspacePricingRouteImport } from './routes/google-workspace/pricing'
 import { Route as Microsoft365ComparisonRouteImport } from './routes/microsoft-365/comparison'
+import { Route as Microsoft365Microsoft365BusinessBasicRouteImport } from './routes/microsoft-365/microsoft-365-business-basic'
+import { Route as Microsoft365Microsoft365BusinessPremiumRouteImport } from './routes/microsoft-365/microsoft-365-business-premium'
+import { Route as Microsoft365Microsoft365BusinessStandardRouteImport } from './routes/microsoft-365/microsoft-365-business-standard'
+import { Route as Microsoft365Microsoft365EnterpriseE1RouteImport } from './routes/microsoft-365/microsoft-365-enterprise-e1'
+import { Route as Microsoft365Microsoft365EnterpriseE3RouteImport } from './routes/microsoft-365/microsoft-365-enterprise-e3'
+import { Route as Microsoft365Microsoft365EnterpriseE5RouteImport } from './routes/microsoft-365/microsoft-365-enterprise-e5'
+import { Route as Microsoft365Microsoft365FrontlineF1RouteImport } from './routes/microsoft-365/microsoft-365-frontline-f1'
+import { Route as Microsoft365Microsoft365FrontlineF3RouteImport } from './routes/microsoft-365/microsoft-365-frontline-f3'
+import { Route as Microsoft365Microsoft365RenewalBangaloreRouteImport } from './routes/microsoft-365/microsoft-365-renewal-bangalore'
+import { Route as Microsoft365Microsoft365RenewalDelhiRouteImport } from './routes/microsoft-365/microsoft-365-renewal-delhi'
+import { Route as Microsoft365Microsoft365RenewalEastDelhiRouteImport } from './routes/microsoft-365/microsoft-365-renewal-east-delhi'
+import { Route as Microsoft365Microsoft365RenewalGhaziabadRouteImport } from './routes/microsoft-365/microsoft-365-renewal-ghaziabad'
+import { Route as Microsoft365Microsoft365RenewalGurgaonRouteImport } from './routes/microsoft-365/microsoft-365-renewal-gurgaon'
+import { Route as Microsoft365Microsoft365RenewalMumbaiRouteImport } from './routes/microsoft-365/microsoft-365-renewal-mumbai'
+import { Route as Microsoft365Microsoft365RenewalNoidaRouteImport } from './routes/microsoft-365/microsoft-365-renewal-noida'
+import { Route as Microsoft365Microsoft365ResellerBangaloreRouteImport } from './routes/microsoft-365/microsoft-365-reseller-bangalore'
+import { Route as Microsoft365Microsoft365ResellerDelhiRouteImport } from './routes/microsoft-365/microsoft-365-reseller-delhi'
+import { Route as Microsoft365Microsoft365ResellerEastDelhiRouteImport } from './routes/microsoft-365/microsoft-365-reseller-east-delhi'
+import { Route as Microsoft365Microsoft365ResellerGhaziabadRouteImport } from './routes/microsoft-365/microsoft-365-reseller-ghaziabad'
+import { Route as Microsoft365Microsoft365ResellerGurgaonRouteImport } from './routes/microsoft-365/microsoft-365-reseller-gurgaon'
+import { Route as Microsoft365Microsoft365ResellerMumbaiRouteImport } from './routes/microsoft-365/microsoft-365-reseller-mumbai'
+import { Route as Microsoft365Microsoft365ResellerNoidaRouteImport } from './routes/microsoft-365/microsoft-365-reseller-noida'
 import { Route as Microsoft365PricingRouteImport } from './routes/microsoft-365/pricing'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,9 +407,216 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AiAgentsSolutionRoute = AiAgentsSolutionRouteImport.update({
+  id: '/ai-agents-solution',
+  path: '/ai-agents-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiAutomationAgencyRoute = AiAutomationAgencyRouteImport.update({
+  id: '/ai-automation-agency',
+  path: '/ai-automation-agency',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiGeneratedContentRoute = AiGeneratedContentRouteImport.update({
+  id: '/ai-generated-content',
+  path: '/ai-generated-content',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiInfluencersSolutionRoute = AiInfluencersSolutionRouteImport.update({
+  id: '/ai-influencers-solution',
+  path: '/ai-influencers-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiSolutionRoute = AiSolutionRouteImport.update({
+  id: '/ai-solution',
+  path: '/ai-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AmazonWebServicesRoute = AmazonWebServicesRouteImport.update({
+  id: '/amazon-web-services',
+  path: '/amazon-web-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AwsRoute = AwsRouteImport.update({
+  id: '/aws',
+  path: '/aws',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BackupArchivingRoute = BackupArchivingRouteImport.update({
+  id: '/backup-archiving',
+  path: '/backup-archiving',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BrandingORMRoute = BrandingORMRouteImport.update({
+  id: '/branding-o-r-m',
+  path: '/branding-o-r-m',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CelebrityInfluencerCollaborationsRoute =
+  CelebrityInfluencerCollaborationsRouteImport.update({
+    id: '/celebrity-influencer-collaborations',
+    path: '/celebrity-influencer-collaborations',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ChatbotSolutionRoute = ChatbotSolutionRouteImport.update({
+  id: '/chatbot-solution',
+  path: '/chatbot-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CloudBusinessAutomationRoute = CloudBusinessAutomationRouteImport.update({
+  id: '/cloud-business-automation',
+  path: '/cloud-business-automation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CloudTelephonySolutionRoute = CloudTelephonySolutionRouteImport.update({
+  id: '/cloud-telephony-solution',
+  path: '/cloud-telephony-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CommercialCorporateVideosRoute =
+  CommercialCorporateVideosRouteImport.update({
+    id: '/commercial-corporate-videos',
+    path: '/commercial-corporate-videos',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ConversionRateOptimizationRoute =
+  ConversionRateOptimizationRouteImport.update({
+    id: '/conversion-rate-optimization',
+    path: '/conversion-rate-optimization',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const CrmRoute = CrmRouteImport.update({
+  id: '/crm',
+  path: '/crm',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CyberSecurityRoute = CyberSecurityRouteImport.update({
+  id: '/cyber-security',
+  path: '/cyber-security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DataMigrationSolutionRoute = DataMigrationSolutionRouteImport.update({
+  id: '/data-migration-solution',
+  path: '/data-migration-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DataSecurityRoute = DataSecurityRouteImport.update({
+  id: '/data-security',
+  path: '/data-security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DigitalMarketingAgencyRoute = DigitalMarketingAgencyRouteImport.update({
+  id: '/digital-marketing-agency',
+  path: '/digital-marketing-agency',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcommerceMarketingSolutionRoute =
+  EcommerceMarketingSolutionRouteImport.update({
+    id: '/ecommerce-marketing-solution',
+    path: '/ecommerce-marketing-solution',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EcommerceProductVideosRoute = EcommerceProductVideosRouteImport.update({
+  id: '/ecommerce-product-videos',
+  path: '/ecommerce-product-videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EcommerceSolutionRoute = EcommerceSolutionRouteImport.update({
+  id: '/ecommerce-solution',
+  path: '/ecommerce-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EmployeeTrainingSolutionRoute =
+  EmployeeTrainingSolutionRouteImport.update({
+    id: '/employee-training-solution',
+    path: '/employee-training-solution',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EndToEndSupportRoute = EndToEndSupportRouteImport.update({
+  id: '/end-to-end-support',
+  path: '/end-to-end-support',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ErpSolutionRoute = ErpSolutionRouteImport.update({
+  id: '/erp-solution',
+  path: '/erp-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EventMarketingRoute = EventMarketingRouteImport.update({
+  id: '/event-marketing',
+  path: '/event-marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExhibitionMarketingRoute = ExhibitionMarketingRouteImport.update({
+  id: '/exhibition-marketing',
+  path: '/exhibition-marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GSuiteTrainingSolutionRoute = GSuiteTrainingSolutionRouteImport.update({
+  id: '/g-suite-training-solution',
+  path: '/g-suite-training-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GoogleCloudPlatformRoute = GoogleCloudPlatformRouteImport.update({
+  id: '/google-cloud-platform',
+  path: '/google-cloud-platform',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GoogleWorkspaceRoute = GoogleWorkspaceRouteImport.update({
   id: '/google-workspace',
   path: '/google-workspace',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GraphicsSolutionRoute = GraphicsSolutionRouteImport.update({
+  id: '/graphics-solution',
+  path: '/graphics-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HighProductionCinematicRoute = HighProductionCinematicRouteImport.update({
+  id: '/high-production-cinematic',
+  path: '/high-production-cinematic',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HybridCloudRoute = HybridCloudRouteImport.update({
+  id: '/hybrid-cloud',
+  path: '/hybrid-cloud',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HybridMailRoute = HybridMailRouteImport.update({
+  id: '/hybrid-mail',
+  path: '/hybrid-mail',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InboundContentMarketingRoute = InboundContentMarketingRouteImport.update({
+  id: '/inbound-content-marketing',
+  path: '/inbound-content-marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InternetLeasedLineSolutionRoute =
+  InternetLeasedLineSolutionRouteImport.update({
+    id: '/internet-leased-line-solution',
+    path: '/internet-leased-line-solution',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LeadGenerationCompanyRoute = LeadGenerationCompanyRouteImport.update({
+  id: '/lead-generation-company',
+  path: '/lead-generation-company',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LeadGenerationSolutionRoute = LeadGenerationSolutionRouteImport.update({
+  id: '/lead-generation-solution',
+  path: '/lead-generation-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LinkedinAutomationAgencyRoute =
+  LinkedinAutomationAgencyRouteImport.update({
+    id: '/linkedin-automation-agency',
+    path: '/linkedin-automation-agency',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ManagedSupportRoute = ManagedSupportRouteImport.update({
+  id: '/managed-support',
+  path: '/managed-support',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Microsoft365Route = Microsoft365RouteImport.update({
@@ -33,15 +624,1918 @@ const Microsoft365Route = Microsoft365RouteImport.update({
   path: '/microsoft-365',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MicrosoftAzureRoute = MicrosoftAzureRouteImport.update({
+  id: '/microsoft-azure',
+  path: '/microsoft-azure',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Microsoft365ServicesRoute = Microsoft365ServicesRouteImport.update({
+  id: '/microsoft365-services',
+  path: '/microsoft365-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MobileAppSolutionRoute = MobileAppSolutionRouteImport.update({
+  id: '/mobile-app-solution',
+  path: '/mobile-app-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MplsSolutionRoute = MplsSolutionRouteImport.update({
+  id: '/mpls-solution',
+  path: '/mpls-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NetworkSecurityRoute = NetworkSecurityRouteImport.update({
+  id: '/network-security',
+  path: '/network-security',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OutreachCampaignRoute = OutreachCampaignRouteImport.update({
+  id: '/outreach-campaign',
+  path: '/outreach-campaign',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PerformanceMarketingAgencyRoute =
+  PerformanceMarketingAgencyRouteImport.update({
+    id: '/performance-marketing-agency',
+    path: '/performance-marketing-agency',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PerformanceMarketingSolutionRoute =
+  PerformanceMarketingSolutionRouteImport.update({
+    id: '/performance-marketing-solution',
+    path: '/performance-marketing-solution',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const PrintMediaMarketingRoute = PrintMediaMarketingRouteImport.update({
+  id: '/print-media-marketing',
+  path: '/print-media-marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SaasSolutionRoute = SaasSolutionRouteImport.update({
+  id: '/saas-solution',
+  path: '/saas-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SeoAeoAgencyRoute = SeoAeoAgencyRouteImport.update({
+  id: '/seo-aeo-agency',
+  path: '/seo-aeo-agency',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SeoSolutionRoute = SeoSolutionRouteImport.update({
+  id: '/seo-solution',
+  path: '/seo-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SetupImplementationSolutionRoute =
+  SetupImplementationSolutionRouteImport.update({
+    id: '/setup-implementation-solution',
+    path: '/setup-implementation-solution',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const SipTrunkSolutionRoute = SipTrunkSolutionRouteImport.update({
+  id: '/sip-trunk-solution',
+  path: '/sip-trunk-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SocialMediaManagementRoute = SocialMediaManagementRouteImport.update({
+  id: '/social-media-management',
+  path: '/social-media-management',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SocialMediaMarketingSolutionRoute =
+  SocialMediaMarketingSolutionRouteImport.update({
+    id: '/social-media-marketing-solution',
+    path: '/social-media-marketing-solution',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const UgcSocialMediaVideosRoute = UgcSocialMediaVideosRouteImport.update({
+  id: '/ugc-social-media-videos',
+  path: '/ugc-social-media-videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebsiteSolutionRoute = WebsiteSolutionRouteImport.update({
+  id: '/website-solution',
+  path: '/website-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ZohoMailRoute = ZohoMailRouteImport.update({
+  id: '/zoho-mail',
+  path: '/zoho-mail',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AwsIndexRoute = AwsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsCloudMigrationServicesRoute =
+  AwsAwsCloudMigrationServicesRouteImport.update({
+    id: '/aws-cloud-migration-services',
+    path: '/aws-cloud-migration-services',
+    getParentRoute: () => AwsRoute,
+  } as any)
+const AwsAwsCloudServicesRoute = AwsAwsCloudServicesRouteImport.update({
+  id: '/aws-cloud-services',
+  path: '/aws-cloud-services',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsDatabaseServicesRoute = AwsAwsDatabaseServicesRouteImport.update({
+  id: '/aws-database-services',
+  path: '/aws-database-services',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsEc2ServicesRoute = AwsAwsEc2ServicesRouteImport.update({
+  id: '/aws-ec2-services',
+  path: '/aws-ec2-services',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsHostingServicesRoute = AwsAwsHostingServicesRouteImport.update({
+  id: '/aws-hosting-services',
+  path: '/aws-hosting-services',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerAhmedabadRoute = AwsAwsResellerAhmedabadRouteImport.update({
+  id: '/aws-reseller-ahmedabad',
+  path: '/aws-reseller-ahmedabad',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerBangaloreRoute = AwsAwsResellerBangaloreRouteImport.update({
+  id: '/aws-reseller-bangalore',
+  path: '/aws-reseller-bangalore',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerChennaiRoute = AwsAwsResellerChennaiRouteImport.update({
+  id: '/aws-reseller-chennai',
+  path: '/aws-reseller-chennai',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerDelhiRoute = AwsAwsResellerDelhiRouteImport.update({
+  id: '/aws-reseller-delhi',
+  path: '/aws-reseller-delhi',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerHyderabadRoute = AwsAwsResellerHyderabadRouteImport.update({
+  id: '/aws-reseller-hyderabad',
+  path: '/aws-reseller-hyderabad',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerKolkataRoute = AwsAwsResellerKolkataRouteImport.update({
+  id: '/aws-reseller-kolkata',
+  path: '/aws-reseller-kolkata',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerMumbaiRoute = AwsAwsResellerMumbaiRouteImport.update({
+  id: '/aws-reseller-mumbai',
+  path: '/aws-reseller-mumbai',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsResellerPuneRoute = AwsAwsResellerPuneRouteImport.update({
+  id: '/aws-reseller-pune',
+  path: '/aws-reseller-pune',
+  getParentRoute: () => AwsRoute,
+} as any)
+const AwsAwsS3ServicesRoute = AwsAwsS3ServicesRouteImport.update({
+  id: '/aws-s3-services',
+  path: '/aws-s3-services',
+  getParentRoute: () => AwsRoute,
+} as any)
 const GoogleWorkspaceIndexRoute = GoogleWorkspaceIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => GoogleWorkspaceRoute,
 } as any)
+const GoogleWorkspaceGoogleWorkspaceBestPriceRoute =
+  GoogleWorkspaceGoogleWorkspaceBestPriceRouteImport.update({
+    id: '/google-workspace-best-price',
+    path: '/google-workspace-best-price',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute =
+  GoogleWorkspaceGoogleWorkspaceBusinessPlusRouteImport.update({
+    id: '/google-workspace-business-plus',
+    path: '/google-workspace-business-plus',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute =
+  GoogleWorkspaceGoogleWorkspaceBusinessStandardRouteImport.update({
+    id: '/google-workspace-business-standard',
+    path: '/google-workspace-business-standard',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute =
+  GoogleWorkspaceGoogleWorkspaceBusinessStarterRouteImport.update({
+    id: '/google-workspace-business-starter',
+    path: '/google-workspace-business-starter',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceCostSavingsRoute =
+  GoogleWorkspaceGoogleWorkspaceCostSavingsRouteImport.update({
+    id: '/google-workspace-cost-savings',
+    path: '/google-workspace-cost-savings',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute =
+  GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRouteImport.update({
+    id: '/google-workspace-enterprise-partner',
+    path: '/google-workspace-enterprise-partner',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute =
+  GoogleWorkspaceGoogleWorkspaceEnterprisePlusRouteImport.update({
+    id: '/google-workspace-enterprise-plus',
+    path: '/google-workspace-enterprise-plus',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute =
+  GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRouteImport.update({
+    id: '/google-workspace-enterprise-standard',
+    path: '/google-workspace-enterprise-standard',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceEssentialsRoute =
+  GoogleWorkspaceGoogleWorkspaceEssentialsRouteImport.update({
+    id: '/google-workspace-essentials',
+    path: '/google-workspace-essentials',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute =
+  GoogleWorkspaceGoogleWorkspaceFrontlineStandardRouteImport.update({
+    id: '/google-workspace-frontline-standard',
+    path: '/google-workspace-frontline-standard',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute =
+  GoogleWorkspaceGoogleWorkspaceFrontlineStarterRouteImport.update({
+    id: '/google-workspace-frontline-starter',
+    path: '/google-workspace-frontline-starter',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspacePricingRoute =
+  GoogleWorkspaceGoogleWorkspacePricingRouteImport.update({
+    id: '/google-workspace-pricing',
+    path: '/google-workspace-pricing',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRouteImport.update({
+    id: '/google-workspace-renewal-bangalore',
+    path: '/google-workspace-renewal-bangalore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalDelhiRouteImport.update({
+    id: '/google-workspace-renewal-delhi',
+    path: '/google-workspace-renewal-delhi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRouteImport.update({
+    id: '/google-workspace-renewal-east-delhi',
+    path: '/google-workspace-renewal-east-delhi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRouteImport.update({
+    id: '/google-workspace-renewal-ghaziabad',
+    path: '/google-workspace-renewal-ghaziabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRouteImport.update({
+    id: '/google-workspace-renewal-gurgaon',
+    path: '/google-workspace-renewal-gurgaon',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRouteImport.update({
+    id: '/google-workspace-renewal-mumbai',
+    path: '/google-workspace-renewal-mumbai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute =
+  GoogleWorkspaceGoogleWorkspaceRenewalNoidaRouteImport.update({
+    id: '/google-workspace-renewal-noida',
+    path: '/google-workspace-renewal-noida',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAdilabadRouteImport.update({
+    id: '/google-workspace-reseller-adilabad',
+    path: '/google-workspace-reseller-adilabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAgartalaRouteImport.update({
+    id: '/google-workspace-reseller-agartala',
+    path: '/google-workspace-reseller-agartala',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAgraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAgraRouteImport.update({
+    id: '/google-workspace-reseller-agra',
+    path: '/google-workspace-reseller-agra',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRouteImport.update({
+    id: '/google-workspace-reseller-ahmedabad',
+    path: '/google-workspace-reseller-ahmedabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRouteImport.update({
+    id: '/google-workspace-reseller-ahmednagar',
+    path: '/google-workspace-reseller-ahmednagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAizawlRouteImport.update({
+    id: '/google-workspace-reseller-aizawl',
+    path: '/google-workspace-reseller-aizawl',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAkolaRouteImport.update({
+    id: '/google-workspace-reseller-akola',
+    path: '/google-workspace-reseller-akola',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRouteImport.update({
+    id: '/google-workspace-reseller-alappuzha',
+    path: '/google-workspace-reseller-alappuzha',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAligarhRouteImport.update({
+    id: '/google-workspace-reseller-aligarh',
+    path: '/google-workspace-reseller-aligarh',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAllahabadRouteImport.update({
+    id: '/google-workspace-reseller-allahabad',
+    path: '/google-workspace-reseller-allahabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAlwarRouteImport.update({
+    id: '/google-workspace-reseller-alwar',
+    path: '/google-workspace-reseller-alwar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRouteImport.update({
+    id: '/google-workspace-reseller-amaravati',
+    path: '/google-workspace-reseller-amaravati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmbalaRouteImport.update({
+    id: '/google-workspace-reseller-ambala',
+    path: '/google-workspace-reseller-ambala',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmbatturRouteImport.update({
+    id: '/google-workspace-reseller-ambattur',
+    path: '/google-workspace-reseller-ambattur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmbernathRouteImport.update({
+    id: '/google-workspace-reseller-ambernath',
+    path: '/google-workspace-reseller-ambernath',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmravatiRouteImport.update({
+    id: '/google-workspace-reseller-amravati',
+    path: '/google-workspace-reseller-amravati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmritsarRouteImport.update({
+    id: '/google-workspace-reseller-amritsar',
+    path: '/google-workspace-reseller-amritsar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAmrohaRouteImport.update({
+    id: '/google-workspace-reseller-amroha',
+    path: '/google-workspace-reseller-amroha',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAnandRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAnandRouteImport.update({
+    id: '/google-workspace-reseller-anand',
+    path: '/google-workspace-reseller-anand',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAnantapurRouteImport.update({
+    id: '/google-workspace-reseller-anantapur',
+    path: '/google-workspace-reseller-anantapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerArrahRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerArrahRouteImport.update({
+    id: '/google-workspace-reseller-arrah',
+    path: '/google-workspace-reseller-arrah',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAsansolRouteImport.update({
+    id: '/google-workspace-reseller-asansol',
+    path: '/google-workspace-reseller-asansol',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAurangabadRouteImport.update({
+    id: '/google-workspace-reseller-aurangabad',
+    path: '/google-workspace-reseller-aurangabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerAvadiRouteImport.update({
+    id: '/google-workspace-reseller-avadi',
+    path: '/google-workspace-reseller-avadi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBaddiRouteImport.update({
+    id: '/google-workspace-reseller-baddi',
+    path: '/google-workspace-reseller-baddi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBaharampurRouteImport.update({
+    id: '/google-workspace-reseller-baharampur',
+    path: '/google-workspace-reseller-baharampur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBahraichRouteImport.update({
+    id: '/google-workspace-reseller-bahraich',
+    path: '/google-workspace-reseller-bahraich',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBallyRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBallyRouteImport.update({
+    id: '/google-workspace-reseller-bally',
+    path: '/google-workspace-reseller-bally',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
 const GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute =
   GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport.update({
     id: '/google-workspace-reseller-bangalore',
     path: '/google-workspace-reseller-bangalore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBaranagarRouteImport.update({
+    id: '/google-workspace-reseller-baranagar',
+    path: '/google-workspace-reseller-baranagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBarasatRouteImport.update({
+    id: '/google-workspace-reseller-barasat',
+    path: '/google-workspace-reseller-barasat',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBardhamanRouteImport.update({
+    id: '/google-workspace-reseller-bardhaman',
+    path: '/google-workspace-reseller-bardhaman',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBareillyRouteImport.update({
+    id: '/google-workspace-reseller-bareilly',
+    path: '/google-workspace-reseller-bareilly',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBathindaRouteImport.update({
+    id: '/google-workspace-reseller-bathinda',
+    path: '/google-workspace-reseller-bathinda',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRouteImport.update({
+    id: '/google-workspace-reseller-begusarai',
+    path: '/google-workspace-reseller-begusarai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBelgaumRouteImport.update({
+    id: '/google-workspace-reseller-belgaum',
+    path: '/google-workspace-reseller-belgaum',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBellaryRouteImport.update({
+    id: '/google-workspace-reseller-bellary',
+    path: '/google-workspace-reseller-bellary',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBerhampurRouteImport.update({
+    id: '/google-workspace-reseller-berhampur',
+    path: '/google-workspace-reseller-berhampur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRouteImport.update({
+    id: '/google-workspace-reseller-bhagalpur',
+    path: '/google-workspace-reseller-bhagalpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBharatpurRouteImport.update({
+    id: '/google-workspace-reseller-bharatpur',
+    path: '/google-workspace-reseller-bharatpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhatparaRouteImport.update({
+    id: '/google-workspace-reseller-bhatpara',
+    path: '/google-workspace-reseller-bhatpara',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRouteImport.update({
+    id: '/google-workspace-reseller-bhavnagar',
+    path: '/google-workspace-reseller-bhavnagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhilaiRouteImport.update({
+    id: '/google-workspace-reseller-bhilai',
+    path: '/google-workspace-reseller-bhilai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRouteImport.update({
+    id: '/google-workspace-reseller-bhilwara',
+    path: '/google-workspace-reseller-bhilwara',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhindRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhindRouteImport.update({
+    id: '/google-workspace-reseller-bhind',
+    path: '/google-workspace-reseller-bhind',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRouteImport.update({
+    id: '/google-workspace-reseller-bhiwandi',
+    path: '/google-workspace-reseller-bhiwandi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRouteImport.update({
+    id: '/google-workspace-reseller-bhiwani',
+    path: '/google-workspace-reseller-bhiwani',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhopalRouteImport.update({
+    id: '/google-workspace-reseller-bhopal',
+    path: '/google-workspace-reseller-bhopal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRouteImport.update({
+    id: '/google-workspace-reseller-bhubaneswar',
+    path: '/google-workspace-reseller-bhubaneswar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBhusawalRouteImport.update({
+    id: '/google-workspace-reseller-bhusawal',
+    path: '/google-workspace-reseller-bhusawal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBidarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBidarRouteImport.update({
+    id: '/google-workspace-reseller-bidar',
+    path: '/google-workspace-reseller-bidar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRouteImport.update({
+    id: '/google-workspace-reseller-bidhan-nagar',
+    path: '/google-workspace-reseller-bidhan-nagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRouteImport.update({
+    id: '/google-workspace-reseller-bihar-sharif',
+    path: '/google-workspace-reseller-bihar-sharif',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBijapurRouteImport.update({
+    id: '/google-workspace-reseller-bijapur',
+    path: '/google-workspace-reseller-bijapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBikanerRouteImport.update({
+    id: '/google-workspace-reseller-bikaner',
+    path: '/google-workspace-reseller-bikaner',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBilaspurRouteImport.update({
+    id: '/google-workspace-reseller-bilaspur',
+    path: '/google-workspace-reseller-bilaspur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBokaroRouteImport.update({
+    id: '/google-workspace-reseller-bokaro',
+    path: '/google-workspace-reseller-bokaro',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRouteImport.update({
+    id: '/google-workspace-reseller-bulandshahr',
+    path: '/google-workspace-reseller-bulandshahr',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRouteImport.update({
+    id: '/google-workspace-reseller-burhanpur',
+    path: '/google-workspace-reseller-burhanpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerChandigarhRouteImport.update({
+    id: '/google-workspace-reseller-chandigarh',
+    path: '/google-workspace-reseller-chandigarh',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerChandrapurRouteImport.update({
+    id: '/google-workspace-reseller-chandrapur',
+    path: '/google-workspace-reseller-chandrapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerChapraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerChapraRouteImport.update({
+    id: '/google-workspace-reseller-chapra',
+    path: '/google-workspace-reseller-chapra',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerChennaiRouteImport.update({
+    id: '/google-workspace-reseller-chennai',
+    path: '/google-workspace-reseller-chennai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerChinsurahRouteImport.update({
+    id: '/google-workspace-reseller-chinsurah',
+    path: '/google-workspace-reseller-chinsurah',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerChittoorRouteImport.update({
+    id: '/google-workspace-reseller-chittoor',
+    path: '/google-workspace-reseller-chittoor',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRouteImport.update({
+    id: '/google-workspace-reseller-coimbatore',
+    path: '/google-workspace-reseller-coimbatore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerCuttackRouteImport.update({
+    id: '/google-workspace-reseller-cuttack',
+    path: '/google-workspace-reseller-cuttack',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDanapurRouteImport.update({
+    id: '/google-workspace-reseller-danapur',
+    path: '/google-workspace-reseller-danapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRouteImport.update({
+    id: '/google-workspace-reseller-darbhanga',
+    path: '/google-workspace-reseller-darbhanga',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDavanagereRouteImport.update({
+    id: '/google-workspace-reseller-davanagere',
+    path: '/google-workspace-reseller-davanagere',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDehradunRouteImport.update({
+    id: '/google-workspace-reseller-dehradun',
+    path: '/google-workspace-reseller-dehradun',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDelhiRouteImport.update({
+    id: '/google-workspace-reseller-delhi',
+    path: '/google-workspace-reseller-delhi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDeogharRouteImport.update({
+    id: '/google-workspace-reseller-deoghar',
+    path: '/google-workspace-reseller-deoghar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDewasRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDewasRouteImport.update({
+    id: '/google-workspace-reseller-dewas',
+    path: '/google-workspace-reseller-dewas',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDhanbadRouteImport.update({
+    id: '/google-workspace-reseller-dhanbad',
+    path: '/google-workspace-reseller-dhanbad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDhuleRouteImport.update({
+    id: '/google-workspace-reseller-dhule',
+    path: '/google-workspace-reseller-dhule',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDindigulRouteImport.update({
+    id: '/google-workspace-reseller-dindigul',
+    path: '/google-workspace-reseller-dindigul',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerDurgRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerDurgRouteImport.update({
+    id: '/google-workspace-reseller-durg',
+    path: '/google-workspace-reseller-durg',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRouteImport.update({
+    id: '/google-workspace-reseller-east-delhi',
+    path: '/google-workspace-reseller-east-delhi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerEluruRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerEluruRouteImport.update({
+    id: '/google-workspace-reseller-eluru',
+    path: '/google-workspace-reseller-eluru',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRouteImport.update({
+    id: '/google-workspace-reseller-english-bazar',
+    path: '/google-workspace-reseller-english-bazar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerErodeRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerErodeRouteImport.update({
+    id: '/google-workspace-reseller-erode',
+    path: '/google-workspace-reseller-erode',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerEtawahRouteImport.update({
+    id: '/google-workspace-reseller-etawah',
+    path: '/google-workspace-reseller-etawah',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerFaridabadRouteImport.update({
+    id: '/google-workspace-reseller-faridabad',
+    path: '/google-workspace-reseller-faridabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRouteImport.update({
+    id: '/google-workspace-reseller-farrukhabad',
+    path: '/google-workspace-reseller-farrukhabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerFatehpurRouteImport.update({
+    id: '/google-workspace-reseller-fatehpur',
+    path: '/google-workspace-reseller-fatehpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerFirozabadRouteImport.update({
+    id: '/google-workspace-reseller-firozabad',
+    path: '/google-workspace-reseller-firozabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGadwalRouteImport.update({
+    id: '/google-workspace-reseller-gadwal',
+    path: '/google-workspace-reseller-gadwal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRouteImport.update({
+    id: '/google-workspace-reseller-gandhidham',
+    path: '/google-workspace-reseller-gandhidham',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRouteImport.update({
+    id: '/google-workspace-reseller-gandhinagar',
+    path: '/google-workspace-reseller-gandhinagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGayaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGayaRouteImport.update({
+    id: '/google-workspace-reseller-gaya',
+    path: '/google-workspace-reseller-gaya',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRouteImport.update({
+    id: '/google-workspace-reseller-ghaziabad',
+    path: '/google-workspace-reseller-ghaziabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGopalpurRouteImport.update({
+    id: '/google-workspace-reseller-gopalpur',
+    path: '/google-workspace-reseller-gopalpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRouteImport.update({
+    id: '/google-workspace-reseller-gorakhpur',
+    path: '/google-workspace-reseller-gorakhpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRouteImport.update({
+    id: '/google-workspace-reseller-greater-noida',
+    path: '/google-workspace-reseller-greater-noida',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGunaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGunaRouteImport.update({
+    id: '/google-workspace-reseller-guna',
+    path: '/google-workspace-reseller-guna',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGunturRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGunturRouteImport.update({
+    id: '/google-workspace-reseller-guntur',
+    path: '/google-workspace-reseller-guntur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGurgaonRouteImport.update({
+    id: '/google-workspace-reseller-gurgaon',
+    path: '/google-workspace-reseller-gurgaon',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRouteImport.update({
+    id: '/google-workspace-reseller-guwahati',
+    path: '/google-workspace-reseller-guwahati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerGwaliorRouteImport.update({
+    id: '/google-workspace-reseller-gwalior',
+    path: '/google-workspace-reseller-gwalior',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHajipurRouteImport.update({
+    id: '/google-workspace-reseller-hajipur',
+    path: '/google-workspace-reseller-hajipur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHaldiaRouteImport.update({
+    id: '/google-workspace-reseller-haldia',
+    path: '/google-workspace-reseller-haldia',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHapurRouteImport.update({
+    id: '/google-workspace-reseller-hapur',
+    path: '/google-workspace-reseller-hapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHaridwarRouteImport.update({
+    id: '/google-workspace-reseller-haridwar',
+    path: '/google-workspace-reseller-haridwar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHospetRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHospetRouteImport.update({
+    id: '/google-workspace-reseller-hospet',
+    path: '/google-workspace-reseller-hospet',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHowrahRouteImport.update({
+    id: '/google-workspace-reseller-howrah',
+    path: '/google-workspace-reseller-howrah',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRouteImport.update({
+    id: '/google-workspace-reseller-hubli-dharwad',
+    path: '/google-workspace-reseller-hubli-dharwad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHugliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHugliRouteImport.update({
+    id: '/google-workspace-reseller-hugli',
+    path: '/google-workspace-reseller-hugli',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerHyderabadRouteImport.update({
+    id: '/google-workspace-reseller-hyderabad',
+    path: '/google-workspace-reseller-hyderabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRouteImport.update({
+    id: '/google-workspace-reseller-ichalkaranji',
+    path: '/google-workspace-reseller-ichalkaranji',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerImphalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerImphalRouteImport.update({
+    id: '/google-workspace-reseller-imphal',
+    path: '/google-workspace-reseller-imphal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerIndiaRouteImport.update({
+    id: '/google-workspace-reseller-india',
+    path: '/google-workspace-reseller-india',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerIndoreRouteImport.update({
+    id: '/google-workspace-reseller-indore',
+    path: '/google-workspace-reseller-indore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJabalpurRouteImport.update({
+    id: '/google-workspace-reseller-jabalpur',
+    path: '/google-workspace-reseller-jabalpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJaipurRouteImport.update({
+    id: '/google-workspace-reseller-jaipur',
+    path: '/google-workspace-reseller-jaipur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJalgaonRouteImport.update({
+    id: '/google-workspace-reseller-jalgaon',
+    path: '/google-workspace-reseller-jalgaon',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJalnaRouteImport.update({
+    id: '/google-workspace-reseller-jalna',
+    path: '/google-workspace-reseller-jalna',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRouteImport.update({
+    id: '/google-workspace-reseller-jalpaiguri',
+    path: '/google-workspace-reseller-jalpaiguri',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJammuRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJammuRouteImport.update({
+    id: '/google-workspace-reseller-jammu',
+    path: '/google-workspace-reseller-jammu',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJamnagarRouteImport.update({
+    id: '/google-workspace-reseller-jamnagar',
+    path: '/google-workspace-reseller-jamnagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRouteImport.update({
+    id: '/google-workspace-reseller-jamshedpur',
+    path: '/google-workspace-reseller-jamshedpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJaunpurRouteImport.update({
+    id: '/google-workspace-reseller-jaunpur',
+    path: '/google-workspace-reseller-jaunpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJhansiRouteImport.update({
+    id: '/google-workspace-reseller-jhansi',
+    path: '/google-workspace-reseller-jhansi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJodhpurRouteImport.update({
+    id: '/google-workspace-reseller-jodhpur',
+    path: '/google-workspace-reseller-jodhpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerJunagadhRouteImport.update({
+    id: '/google-workspace-reseller-junagadh',
+    path: '/google-workspace-reseller-junagadh',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKadapaRouteImport.update({
+    id: '/google-workspace-reseller-kadapa',
+    path: '/google-workspace-reseller-kadapa',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKakinadaRouteImport.update({
+    id: '/google-workspace-reseller-kakinada',
+    path: '/google-workspace-reseller-kakinada',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRouteImport.update({
+    id: '/google-workspace-reseller-kalyan-dombivali',
+    path: '/google-workspace-reseller-kalyan-dombivali',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRouteImport.update({
+    id: '/google-workspace-reseller-kamarhati',
+    path: '/google-workspace-reseller-kamarhati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRouteImport.update({
+    id: '/google-workspace-reseller-kanchipuram',
+    path: '/google-workspace-reseller-kanchipuram',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKannurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKannurRouteImport.update({
+    id: '/google-workspace-reseller-kannur',
+    path: '/google-workspace-reseller-kannur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKanpurRouteImport.update({
+    id: '/google-workspace-reseller-kanpur',
+    path: '/google-workspace-reseller-kanpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRouteImport.update({
+    id: '/google-workspace-reseller-karaikudi',
+    path: '/google-workspace-reseller-karaikudi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRouteImport.update({
+    id: '/google-workspace-reseller-karimnagar',
+    path: '/google-workspace-reseller-karimnagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKarnalRouteImport.update({
+    id: '/google-workspace-reseller-karnal',
+    path: '/google-workspace-reseller-karnal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKatiharRouteImport.update({
+    id: '/google-workspace-reseller-katihar',
+    path: '/google-workspace-reseller-katihar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKhammamRouteImport.update({
+    id: '/google-workspace-reseller-khammam',
+    path: '/google-workspace-reseller-khammam',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKhandwaRouteImport.update({
+    id: '/google-workspace-reseller-khandwa',
+    path: '/google-workspace-reseller-khandwa',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKharagpurRouteImport.update({
+    id: '/google-workspace-reseller-kharagpur',
+    path: '/google-workspace-reseller-kharagpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKhoraRouteImport.update({
+    id: '/google-workspace-reseller-khora',
+    path: '/google-workspace-reseller-khora',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKochiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKochiRouteImport.update({
+    id: '/google-workspace-reseller-kochi',
+    path: '/google-workspace-reseller-kochi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKolhapurRouteImport.update({
+    id: '/google-workspace-reseller-kolhapur',
+    path: '/google-workspace-reseller-kolhapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKolkataRouteImport.update({
+    id: '/google-workspace-reseller-kolkata',
+    path: '/google-workspace-reseller-kolkata',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKollamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKollamRouteImport.update({
+    id: '/google-workspace-reseller-kollam',
+    path: '/google-workspace-reseller-kollam',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKorbaRouteImport.update({
+    id: '/google-workspace-reseller-korba',
+    path: '/google-workspace-reseller-korba',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKotaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKotaRouteImport.update({
+    id: '/google-workspace-reseller-kota',
+    path: '/google-workspace-reseller-kota',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKottayamRouteImport.update({
+    id: '/google-workspace-reseller-kottayam',
+    path: '/google-workspace-reseller-kottayam',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRouteImport.update({
+    id: '/google-workspace-reseller-kozhikode',
+    path: '/google-workspace-reseller-kozhikode',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKultiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKultiRouteImport.update({
+    id: '/google-workspace-reseller-kulti',
+    path: '/google-workspace-reseller-kulti',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerKurnoolRouteImport.update({
+    id: '/google-workspace-reseller-kurnool',
+    path: '/google-workspace-reseller-kurnool',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerLaturRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerLaturRouteImport.update({
+    id: '/google-workspace-reseller-latur',
+    path: '/google-workspace-reseller-latur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerLoniRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerLoniRouteImport.update({
+    id: '/google-workspace-reseller-loni',
+    path: '/google-workspace-reseller-loni',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerLucknowRouteImport.update({
+    id: '/google-workspace-reseller-lucknow',
+    path: '/google-workspace-reseller-lucknow',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerLudhianaRouteImport.update({
+    id: '/google-workspace-reseller-ludhiana',
+    path: '/google-workspace-reseller-ludhiana',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRouteImport.update({
+    id: '/google-workspace-reseller-madhyamgram',
+    path: '/google-workspace-reseller-madhyamgram',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMaduraiRouteImport.update({
+    id: '/google-workspace-reseller-madurai',
+    path: '/google-workspace-reseller-madurai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMahesanaRouteImport.update({
+    id: '/google-workspace-reseller-mahesana',
+    path: '/google-workspace-reseller-mahesana',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRouteImport.update({
+    id: '/google-workspace-reseller-maheshtala',
+    path: '/google-workspace-reseller-maheshtala',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMalegaonRouteImport.update({
+    id: '/google-workspace-reseller-malegaon',
+    path: '/google-workspace-reseller-malegaon',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerManesarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerManesarRouteImport.update({
+    id: '/google-workspace-reseller-manesar',
+    path: '/google-workspace-reseller-manesar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMangaloreRouteImport.update({
+    id: '/google-workspace-reseller-mangalore',
+    path: '/google-workspace-reseller-mangalore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMangoRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMangoRouteImport.update({
+    id: '/google-workspace-reseller-mango',
+    path: '/google-workspace-reseller-mango',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMauRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMauRouteImport.update({
+    id: '/google-workspace-reseller-mau',
+    path: '/google-workspace-reseller-mau',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMeerutRouteImport.update({
+    id: '/google-workspace-reseller-meerut',
+    path: '/google-workspace-reseller-meerut',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRouteImport.update({
+    id: '/google-workspace-reseller-miryalaguda',
+    path: '/google-workspace-reseller-miryalaguda',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMirzapurRouteImport.update({
+    id: '/google-workspace-reseller-mirzapur',
+    path: '/google-workspace-reseller-mirzapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMorenaRouteImport.update({
+    id: '/google-workspace-reseller-morena',
+    path: '/google-workspace-reseller-morena',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMorviRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMorviRouteImport.update({
+    id: '/google-workspace-reseller-morvi',
+    path: '/google-workspace-reseller-morvi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMumbaiRouteImport.update({
+    id: '/google-workspace-reseller-mumbai',
+    path: '/google-workspace-reseller-mumbai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMungerRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMungerRouteImport.update({
+    id: '/google-workspace-reseller-munger',
+    path: '/google-workspace-reseller-munger',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMurwaraRouteImport.update({
+    id: '/google-workspace-reseller-murwara',
+    path: '/google-workspace-reseller-murwara',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRouteImport.update({
+    id: '/google-workspace-reseller-muzaffarnagar',
+    path: '/google-workspace-reseller-muzaffarnagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRouteImport.update({
+    id: '/google-workspace-reseller-muzaffarpur',
+    path: '/google-workspace-reseller-muzaffarpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerMysoreRouteImport.update({
+    id: '/google-workspace-reseller-mysore',
+    path: '/google-workspace-reseller-mysore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNadiadRouteImport.update({
+    id: '/google-workspace-reseller-nadiad',
+    path: '/google-workspace-reseller-nadiad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRouteImport.update({
+    id: '/google-workspace-reseller-nagarcoil',
+    path: '/google-workspace-reseller-nagarcoil',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNagpurRouteImport.update({
+    id: '/google-workspace-reseller-nagpur',
+    path: '/google-workspace-reseller-nagpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNaihatiRouteImport.update({
+    id: '/google-workspace-reseller-naihati',
+    path: '/google-workspace-reseller-naihati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNandedRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNandedRouteImport.update({
+    id: '/google-workspace-reseller-nanded',
+    path: '/google-workspace-reseller-nanded',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNandyalRouteImport.update({
+    id: '/google-workspace-reseller-nandyal',
+    path: '/google-workspace-reseller-nandyal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNashikRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNashikRouteImport.update({
+    id: '/google-workspace-reseller-nashik',
+    path: '/google-workspace-reseller-nashik',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRouteImport.update({
+    id: '/google-workspace-reseller-navi-mumbai',
+    path: '/google-workspace-reseller-navi-mumbai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNelloreRouteImport.update({
+    id: '/google-workspace-reseller-nellore',
+    path: '/google-workspace-reseller-nellore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNepanagarRouteImport.update({
+    id: '/google-workspace-reseller-nepanagar',
+    path: '/google-workspace-reseller-nepanagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNizamabadRouteImport.update({
+    id: '/google-workspace-reseller-nizamabad',
+    path: '/google-workspace-reseller-nizamabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNoidaRouteImport.update({
+    id: '/google-workspace-reseller-noida',
+    path: '/google-workspace-reseller-noida',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRouteImport.update({
+    id: '/google-workspace-reseller-north-dumdum',
+    path: '/google-workspace-reseller-north-dumdum',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerOngoleRouteImport.update({
+    id: '/google-workspace-reseller-ongole',
+    path: '/google-workspace-reseller-ongole',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerOraiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerOraiRouteImport.update({
+    id: '/google-workspace-reseller-orai',
+    path: '/google-workspace-reseller-orai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRouteImport.update({
+    id: '/google-workspace-reseller-ozhukarai',
+    path: '/google-workspace-reseller-ozhukarai',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPaliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPaliRouteImport.update({
+    id: '/google-workspace-reseller-pali',
+    path: '/google-workspace-reseller-pali',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPallavaramRouteImport.update({
+    id: '/google-workspace-reseller-pallavaram',
+    path: '/google-workspace-reseller-pallavaram',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRouteImport.update({
+    id: '/google-workspace-reseller-panchkula',
+    path: '/google-workspace-reseller-panchkula',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPanihatiRouteImport.update({
+    id: '/google-workspace-reseller-panihati',
+    path: '/google-workspace-reseller-panihati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPanipatRouteImport.update({
+    id: '/google-workspace-reseller-panipat',
+    path: '/google-workspace-reseller-panipat',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPanvelRouteImport.update({
+    id: '/google-workspace-reseller-panvel',
+    path: '/google-workspace-reseller-panvel',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerParbhaniRouteImport.update({
+    id: '/google-workspace-reseller-parbhani',
+    path: '/google-workspace-reseller-parbhani',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPatialaRouteImport.update({
+    id: '/google-workspace-reseller-patiala',
+    path: '/google-workspace-reseller-patiala',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPatnaRouteImport.update({
+    id: '/google-workspace-reseller-patna',
+    path: '/google-workspace-reseller-patna',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRouteImport.update({
+    id: '/google-workspace-reseller-pimpri-chinchwad',
+    path: '/google-workspace-reseller-pimpri-chinchwad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPuducherryRouteImport.update({
+    id: '/google-workspace-reseller-puducherry',
+    path: '/google-workspace-reseller-puducherry',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPuneRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPuneRouteImport.update({
+    id: '/google-workspace-reseller-pune',
+    path: '/google-workspace-reseller-pune',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerPurniaRouteImport.update({
+    id: '/google-workspace-reseller-purnia',
+    path: '/google-workspace-reseller-purnia',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRouteImport.update({
+    id: '/google-workspace-reseller-rae-bareli',
+    path: '/google-workspace-reseller-rae-bareli',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRaichurRouteImport.update({
+    id: '/google-workspace-reseller-raichur',
+    path: '/google-workspace-reseller-raichur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRaiganjRouteImport.update({
+    id: '/google-workspace-reseller-raiganj',
+    path: '/google-workspace-reseller-raiganj',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRaipurRouteImport.update({
+    id: '/google-workspace-reseller-raipur',
+    path: '/google-workspace-reseller-raipur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRouteImport.update({
+    id: '/google-workspace-reseller-rajahmundry',
+    path: '/google-workspace-reseller-rajahmundry',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRajkotRouteImport.update({
+    id: '/google-workspace-reseller-rajkot',
+    path: '/google-workspace-reseller-rajkot',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRouteImport.update({
+    id: '/google-workspace-reseller-rajpur-sonarpur',
+    path: '/google-workspace-reseller-rajpur-sonarpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRamagundamRouteImport.update({
+    id: '/google-workspace-reseller-ramagundam',
+    path: '/google-workspace-reseller-ramagundam',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRampurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRampurRouteImport.update({
+    id: '/google-workspace-reseller-rampur',
+    path: '/google-workspace-reseller-rampur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRanchiRouteImport.update({
+    id: '/google-workspace-reseller-ranchi',
+    path: '/google-workspace-reseller-ranchi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRatlamRouteImport.update({
+    id: '/google-workspace-reseller-ratlam',
+    path: '/google-workspace-reseller-ratlam',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRewaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRewaRouteImport.update({
+    id: '/google-workspace-reseller-rewa',
+    path: '/google-workspace-reseller-rewa',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRohtakRouteImport.update({
+    id: '/google-workspace-reseller-rohtak',
+    path: '/google-workspace-reseller-rohtak',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRouteImport.update({
+    id: '/google-workspace-reseller-roorkee',
+    path: '/google-workspace-reseller-roorkee',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerRourkelaRouteImport.update({
+    id: '/google-workspace-reseller-rourkela',
+    path: '/google-workspace-reseller-rourkela',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSagarRouteImport.update({
+    id: '/google-workspace-reseller-sagar',
+    path: '/google-workspace-reseller-sagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRouteImport.update({
+    id: '/google-workspace-reseller-saharanpur',
+    path: '/google-workspace-reseller-saharanpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSalemRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSalemRouteImport.update({
+    id: '/google-workspace-reseller-salem',
+    path: '/google-workspace-reseller-salem',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSambalpurRouteImport.update({
+    id: '/google-workspace-reseller-sambalpur',
+    path: '/google-workspace-reseller-sambalpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSambhalRouteImport.update({
+    id: '/google-workspace-reseller-sambhal',
+    path: '/google-workspace-reseller-sambhal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSangliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSangliRouteImport.update({
+    id: '/google-workspace-reseller-sangli',
+    path: '/google-workspace-reseller-sangli',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRouteImport.update({
+    id: '/google-workspace-reseller-sangli-miraj-kupwad',
+    path: '/google-workspace-reseller-sangli-miraj-kupwad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSataraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSataraRouteImport.update({
+    id: '/google-workspace-reseller-satara',
+    path: '/google-workspace-reseller-satara',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSatnaRouteImport.update({
+    id: '/google-workspace-reseller-satna',
+    path: '/google-workspace-reseller-satna',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRouteImport.update({
+    id: '/google-workspace-reseller-secunderabad',
+    path: '/google-workspace-reseller-secunderabad',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSeramporeRouteImport.update({
+    id: '/google-workspace-reseller-serampore',
+    path: '/google-workspace-reseller-serampore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRouteImport.update({
+    id: '/google-workspace-reseller-shahjahanpur',
+    path: '/google-workspace-reseller-shahjahanpur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerShimlaRouteImport.update({
+    id: '/google-workspace-reseller-shimla',
+    path: '/google-workspace-reseller-shimla',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRouteImport.update({
+    id: '/google-workspace-reseller-shivamogga',
+    path: '/google-workspace-reseller-shivamogga',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerShivpuriRouteImport.update({
+    id: '/google-workspace-reseller-shivpuri',
+    path: '/google-workspace-reseller-shivpuri',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSikarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSikarRouteImport.update({
+    id: '/google-workspace-reseller-sikar',
+    path: '/google-workspace-reseller-sikar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSiliguriRouteImport.update({
+    id: '/google-workspace-reseller-siliguri',
+    path: '/google-workspace-reseller-siliguri',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSingrauliRouteImport.update({
+    id: '/google-workspace-reseller-singrauli',
+    path: '/google-workspace-reseller-singrauli',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSirsaRouteImport.update({
+    id: '/google-workspace-reseller-sirsa',
+    path: '/google-workspace-reseller-sirsa',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSivakasiRouteImport.update({
+    id: '/google-workspace-reseller-sivakasi',
+    path: '/google-workspace-reseller-sivakasi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSolapurRouteImport.update({
+    id: '/google-workspace-reseller-solapur',
+    path: '/google-workspace-reseller-solapur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSonipatRouteImport.update({
+    id: '/google-workspace-reseller-sonipat',
+    path: '/google-workspace-reseller-sonipat',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRouteImport.update({
+    id: '/google-workspace-reseller-sri-ganganagar',
+    path: '/google-workspace-reseller-sri-ganganagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSrinagarRouteImport.update({
+    id: '/google-workspace-reseller-srinagar',
+    path: '/google-workspace-reseller-srinagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRouteImport.update({
+    id: '/google-workspace-reseller-sriperumbudur',
+    path: '/google-workspace-reseller-sriperumbudur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSuratRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSuratRouteImport.update({
+    id: '/google-workspace-reseller-surat',
+    path: '/google-workspace-reseller-surat',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRouteImport.update({
+    id: '/google-workspace-reseller-surendranagar-dudhrej',
+    path: '/google-workspace-reseller-surendranagar-dudhrej',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerSuryapetRouteImport.update({
+    id: '/google-workspace-reseller-suryapet',
+    path: '/google-workspace-reseller-suryapet',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerThanjavurRouteImport.update({
+    id: '/google-workspace-reseller-thanjavur',
+    path: '/google-workspace-reseller-thanjavur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRouteImport.update({
+    id: '/google-workspace-reseller-thiruvananthapuram',
+    path: '/google-workspace-reseller-thiruvananthapuram',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerThrissurRouteImport.update({
+    id: '/google-workspace-reseller-thrissur',
+    path: '/google-workspace-reseller-thrissur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRouteImport.update({
+    id: '/google-workspace-reseller-tiruchirappalli',
+    path: '/google-workspace-reseller-tiruchirappalli',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRouteImport.update({
+    id: '/google-workspace-reseller-tirunelveli',
+    path: '/google-workspace-reseller-tirunelveli',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerTirupatiRouteImport.update({
+    id: '/google-workspace-reseller-tirupati',
+    path: '/google-workspace-reseller-tirupati',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerTiruppurRouteImport.update({
+    id: '/google-workspace-reseller-tiruppur',
+    path: '/google-workspace-reseller-tiruppur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRouteImport.update({
+    id: '/google-workspace-reseller-tiruvottiyur',
+    path: '/google-workspace-reseller-tiruvottiyur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerTumkurRouteImport.update({
+    id: '/google-workspace-reseller-tumkur',
+    path: '/google-workspace-reseller-tumkur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerUdaipurRouteImport.update({
+    id: '/google-workspace-reseller-udaipur',
+    path: '/google-workspace-reseller-udaipur',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerUjjainRouteImport.update({
+    id: '/google-workspace-reseller-ujjain',
+    path: '/google-workspace-reseller-ujjain',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRouteImport.update({
+    id: '/google-workspace-reseller-ulhasnagar',
+    path: '/google-workspace-reseller-ulhasnagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerUluberiaRouteImport.update({
+    id: '/google-workspace-reseller-uluberia',
+    path: '/google-workspace-reseller-uluberia',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerUnnaoRouteImport.update({
+    id: '/google-workspace-reseller-unnao',
+    path: '/google-workspace-reseller-unnao',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVadodaraRouteImport.update({
+    id: '/google-workspace-reseller-vadodara',
+    path: '/google-workspace-reseller-vadodara',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVaranasiRouteImport.update({
+    id: '/google-workspace-reseller-varanasi',
+    path: '/google-workspace-reseller-varanasi',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRouteImport.update({
+    id: '/google-workspace-reseller-vasai-virar',
+    path: '/google-workspace-reseller-vasai-virar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVelloreRouteImport.update({
+    id: '/google-workspace-reseller-vellore',
+    path: '/google-workspace-reseller-vellore',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRouteImport.update({
+    id: '/google-workspace-reseller-vijayanagaram',
+    path: '/google-workspace-reseller-vijayanagaram',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRouteImport.update({
+    id: '/google-workspace-reseller-vijayawada',
+    path: '/google-workspace-reseller-vijayawada',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRouteImport.update({
+    id: '/google-workspace-reseller-visakhapatnam',
+    path: '/google-workspace-reseller-visakhapatnam',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerWarangalRouteImport.update({
+    id: '/google-workspace-reseller-warangal',
+    path: '/google-workspace-reseller-warangal',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute =
+  GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRouteImport.update({
+    id: '/google-workspace-reseller-yamunanagar',
+    path: '/google-workspace-reseller-yamunanagar',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute =
+  GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRouteImport.update({
+    id: '/google-workspace-zero-downtime-migration',
+    path: '/google-workspace-zero-downtime-migration',
     getParentRoute: () => GoogleWorkspaceRoute,
   } as any)
 const GoogleWorkspacePricingRoute = GoogleWorkspacePricingRouteImport.update({
@@ -54,6 +2548,138 @@ const Microsoft365ComparisonRoute = Microsoft365ComparisonRouteImport.update({
   path: '/comparison',
   getParentRoute: () => Microsoft365Route,
 } as any)
+const Microsoft365Microsoft365BusinessBasicRoute =
+  Microsoft365Microsoft365BusinessBasicRouteImport.update({
+    id: '/microsoft-365-business-basic',
+    path: '/microsoft-365-business-basic',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365BusinessPremiumRoute =
+  Microsoft365Microsoft365BusinessPremiumRouteImport.update({
+    id: '/microsoft-365-business-premium',
+    path: '/microsoft-365-business-premium',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365BusinessStandardRoute =
+  Microsoft365Microsoft365BusinessStandardRouteImport.update({
+    id: '/microsoft-365-business-standard',
+    path: '/microsoft-365-business-standard',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365EnterpriseE1Route =
+  Microsoft365Microsoft365EnterpriseE1RouteImport.update({
+    id: '/microsoft-365-enterprise-e1',
+    path: '/microsoft-365-enterprise-e1',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365EnterpriseE3Route =
+  Microsoft365Microsoft365EnterpriseE3RouteImport.update({
+    id: '/microsoft-365-enterprise-e3',
+    path: '/microsoft-365-enterprise-e3',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365EnterpriseE5Route =
+  Microsoft365Microsoft365EnterpriseE5RouteImport.update({
+    id: '/microsoft-365-enterprise-e5',
+    path: '/microsoft-365-enterprise-e5',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365FrontlineF1Route =
+  Microsoft365Microsoft365FrontlineF1RouteImport.update({
+    id: '/microsoft-365-frontline-f1',
+    path: '/microsoft-365-frontline-f1',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365FrontlineF3Route =
+  Microsoft365Microsoft365FrontlineF3RouteImport.update({
+    id: '/microsoft-365-frontline-f3',
+    path: '/microsoft-365-frontline-f3',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalBangaloreRoute =
+  Microsoft365Microsoft365RenewalBangaloreRouteImport.update({
+    id: '/microsoft-365-renewal-bangalore',
+    path: '/microsoft-365-renewal-bangalore',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalDelhiRoute =
+  Microsoft365Microsoft365RenewalDelhiRouteImport.update({
+    id: '/microsoft-365-renewal-delhi',
+    path: '/microsoft-365-renewal-delhi',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalEastDelhiRoute =
+  Microsoft365Microsoft365RenewalEastDelhiRouteImport.update({
+    id: '/microsoft-365-renewal-east-delhi',
+    path: '/microsoft-365-renewal-east-delhi',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalGhaziabadRoute =
+  Microsoft365Microsoft365RenewalGhaziabadRouteImport.update({
+    id: '/microsoft-365-renewal-ghaziabad',
+    path: '/microsoft-365-renewal-ghaziabad',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalGurgaonRoute =
+  Microsoft365Microsoft365RenewalGurgaonRouteImport.update({
+    id: '/microsoft-365-renewal-gurgaon',
+    path: '/microsoft-365-renewal-gurgaon',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalMumbaiRoute =
+  Microsoft365Microsoft365RenewalMumbaiRouteImport.update({
+    id: '/microsoft-365-renewal-mumbai',
+    path: '/microsoft-365-renewal-mumbai',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365RenewalNoidaRoute =
+  Microsoft365Microsoft365RenewalNoidaRouteImport.update({
+    id: '/microsoft-365-renewal-noida',
+    path: '/microsoft-365-renewal-noida',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerBangaloreRoute =
+  Microsoft365Microsoft365ResellerBangaloreRouteImport.update({
+    id: '/microsoft-365-reseller-bangalore',
+    path: '/microsoft-365-reseller-bangalore',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerDelhiRoute =
+  Microsoft365Microsoft365ResellerDelhiRouteImport.update({
+    id: '/microsoft-365-reseller-delhi',
+    path: '/microsoft-365-reseller-delhi',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerEastDelhiRoute =
+  Microsoft365Microsoft365ResellerEastDelhiRouteImport.update({
+    id: '/microsoft-365-reseller-east-delhi',
+    path: '/microsoft-365-reseller-east-delhi',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerGhaziabadRoute =
+  Microsoft365Microsoft365ResellerGhaziabadRouteImport.update({
+    id: '/microsoft-365-reseller-ghaziabad',
+    path: '/microsoft-365-reseller-ghaziabad',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerGurgaonRoute =
+  Microsoft365Microsoft365ResellerGurgaonRouteImport.update({
+    id: '/microsoft-365-reseller-gurgaon',
+    path: '/microsoft-365-reseller-gurgaon',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerMumbaiRoute =
+  Microsoft365Microsoft365ResellerMumbaiRouteImport.update({
+    id: '/microsoft-365-reseller-mumbai',
+    path: '/microsoft-365-reseller-mumbai',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
+const Microsoft365Microsoft365ResellerNoidaRoute =
+  Microsoft365Microsoft365ResellerNoidaRouteImport.update({
+    id: '/microsoft-365-reseller-noida',
+    path: '/microsoft-365-reseller-noida',
+    getParentRoute: () => Microsoft365Route,
+  } as any)
 const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
   id: '/pricing',
   path: '/pricing',
@@ -62,70 +2688,2431 @@ const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-agents-solution': typeof AiAgentsSolutionRoute
+  '/ai-automation-agency': typeof AiAutomationAgencyRoute
+  '/ai-generated-content': typeof AiGeneratedContentRoute
+  '/ai-influencers-solution': typeof AiInfluencersSolutionRoute
+  '/ai-solution': typeof AiSolutionRoute
+  '/amazon-web-services': typeof AmazonWebServicesRoute
+  '/aws': typeof AwsRouteWithChildren
+  '/backup-archiving': typeof BackupArchivingRoute
+  '/branding-o-r-m': typeof BrandingORMRoute
+  '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
+  '/chatbot-solution': typeof ChatbotSolutionRoute
+  '/cloud-business-automation': typeof CloudBusinessAutomationRoute
+  '/cloud-telephony-solution': typeof CloudTelephonySolutionRoute
+  '/commercial-corporate-videos': typeof CommercialCorporateVideosRoute
+  '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
+  '/crm': typeof CrmRoute
+  '/cyber-security': typeof CyberSecurityRoute
+  '/data-migration-solution': typeof DataMigrationSolutionRoute
+  '/data-security': typeof DataSecurityRoute
+  '/digital-marketing-agency': typeof DigitalMarketingAgencyRoute
+  '/ecommerce-marketing-solution': typeof EcommerceMarketingSolutionRoute
+  '/ecommerce-product-videos': typeof EcommerceProductVideosRoute
+  '/ecommerce-solution': typeof EcommerceSolutionRoute
+  '/employee-training-solution': typeof EmployeeTrainingSolutionRoute
+  '/end-to-end-support': typeof EndToEndSupportRoute
+  '/erp-solution': typeof ErpSolutionRoute
+  '/event-marketing': typeof EventMarketingRoute
+  '/exhibition-marketing': typeof ExhibitionMarketingRoute
+  '/g-suite-training-solution': typeof GSuiteTrainingSolutionRoute
+  '/google-cloud-platform': typeof GoogleCloudPlatformRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
+  '/graphics-solution': typeof GraphicsSolutionRoute
+  '/high-production-cinematic': typeof HighProductionCinematicRoute
+  '/hybrid-cloud': typeof HybridCloudRoute
+  '/hybrid-mail': typeof HybridMailRoute
+  '/inbound-content-marketing': typeof InboundContentMarketingRoute
+  '/internet-leased-line-solution': typeof InternetLeasedLineSolutionRoute
+  '/lead-generation-company': typeof LeadGenerationCompanyRoute
+  '/lead-generation-solution': typeof LeadGenerationSolutionRoute
+  '/linkedin-automation-agency': typeof LinkedinAutomationAgencyRoute
+  '/managed-support': typeof ManagedSupportRoute
   '/microsoft-365': typeof Microsoft365RouteWithChildren
+  '/microsoft-azure': typeof MicrosoftAzureRoute
+  '/microsoft365-services': typeof Microsoft365ServicesRoute
+  '/mobile-app-solution': typeof MobileAppSolutionRoute
+  '/mpls-solution': typeof MplsSolutionRoute
+  '/network-security': typeof NetworkSecurityRoute
+  '/outreach-campaign': typeof OutreachCampaignRoute
+  '/performance-marketing-agency': typeof PerformanceMarketingAgencyRoute
+  '/performance-marketing-solution': typeof PerformanceMarketingSolutionRoute
+  '/print-media-marketing': typeof PrintMediaMarketingRoute
+  '/saas-solution': typeof SaasSolutionRoute
+  '/seo-aeo-agency': typeof SeoAeoAgencyRoute
+  '/seo-solution': typeof SeoSolutionRoute
+  '/setup-implementation-solution': typeof SetupImplementationSolutionRoute
+  '/sip-trunk-solution': typeof SipTrunkSolutionRoute
+  '/social-media-management': typeof SocialMediaManagementRoute
+  '/social-media-marketing-solution': typeof SocialMediaMarketingSolutionRoute
+  '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
+  '/website-solution': typeof WebsiteSolutionRoute
+  '/zoho-mail': typeof ZohoMailRoute
+  '/aws/aws-cloud-migration-services': typeof AwsAwsCloudMigrationServicesRoute
+  '/aws/aws-cloud-services': typeof AwsAwsCloudServicesRoute
+  '/aws/aws-database-services': typeof AwsAwsDatabaseServicesRoute
+  '/aws/aws-ec2-services': typeof AwsAwsEc2ServicesRoute
+  '/aws/aws-hosting-services': typeof AwsAwsHostingServicesRoute
+  '/aws/aws-reseller-ahmedabad': typeof AwsAwsResellerAhmedabadRoute
+  '/aws/aws-reseller-bangalore': typeof AwsAwsResellerBangaloreRoute
+  '/aws/aws-reseller-chennai': typeof AwsAwsResellerChennaiRoute
+  '/aws/aws-reseller-delhi': typeof AwsAwsResellerDelhiRoute
+  '/aws/aws-reseller-hyderabad': typeof AwsAwsResellerHyderabadRoute
+  '/aws/aws-reseller-kolkata': typeof AwsAwsResellerKolkataRoute
+  '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
+  '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
+  '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
+  '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
+  '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
+  '/google-workspace/google-workspace-business-starter': typeof GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute
+  '/google-workspace/google-workspace-cost-savings': typeof GoogleWorkspaceGoogleWorkspaceCostSavingsRoute
+  '/google-workspace/google-workspace-enterprise-partner': typeof GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute
+  '/google-workspace/google-workspace-enterprise-plus': typeof GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute
+  '/google-workspace/google-workspace-enterprise-standard': typeof GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute
+  '/google-workspace/google-workspace-essentials': typeof GoogleWorkspaceGoogleWorkspaceEssentialsRoute
+  '/google-workspace/google-workspace-frontline-standard': typeof GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute
+  '/google-workspace/google-workspace-frontline-starter': typeof GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute
+  '/google-workspace/google-workspace-pricing': typeof GoogleWorkspaceGoogleWorkspacePricingRoute
+  '/google-workspace/google-workspace-renewal-bangalore': typeof GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute
+  '/google-workspace/google-workspace-renewal-delhi': typeof GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute
+  '/google-workspace/google-workspace-renewal-east-delhi': typeof GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute
+  '/google-workspace/google-workspace-renewal-ghaziabad': typeof GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute
+  '/google-workspace/google-workspace-renewal-gurgaon': typeof GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute
+  '/google-workspace/google-workspace-renewal-mumbai': typeof GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute
+  '/google-workspace/google-workspace-renewal-noida': typeof GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute
+  '/google-workspace/google-workspace-reseller-adilabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute
+  '/google-workspace/google-workspace-reseller-agartala': typeof GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute
+  '/google-workspace/google-workspace-reseller-agra': typeof GoogleWorkspaceGoogleWorkspaceResellerAgraRoute
+  '/google-workspace/google-workspace-reseller-ahmedabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute
+  '/google-workspace/google-workspace-reseller-ahmednagar': typeof GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute
+  '/google-workspace/google-workspace-reseller-aizawl': typeof GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute
+  '/google-workspace/google-workspace-reseller-akola': typeof GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute
+  '/google-workspace/google-workspace-reseller-alappuzha': typeof GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute
+  '/google-workspace/google-workspace-reseller-aligarh': typeof GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute
+  '/google-workspace/google-workspace-reseller-allahabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute
+  '/google-workspace/google-workspace-reseller-alwar': typeof GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute
+  '/google-workspace/google-workspace-reseller-amaravati': typeof GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute
+  '/google-workspace/google-workspace-reseller-ambala': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute
+  '/google-workspace/google-workspace-reseller-ambattur': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute
+  '/google-workspace/google-workspace-reseller-ambernath': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute
+  '/google-workspace/google-workspace-reseller-amravati': typeof GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute
+  '/google-workspace/google-workspace-reseller-amritsar': typeof GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute
+  '/google-workspace/google-workspace-reseller-amroha': typeof GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute
+  '/google-workspace/google-workspace-reseller-anand': typeof GoogleWorkspaceGoogleWorkspaceResellerAnandRoute
+  '/google-workspace/google-workspace-reseller-anantapur': typeof GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute
+  '/google-workspace/google-workspace-reseller-arrah': typeof GoogleWorkspaceGoogleWorkspaceResellerArrahRoute
+  '/google-workspace/google-workspace-reseller-asansol': typeof GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute
+  '/google-workspace/google-workspace-reseller-aurangabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute
+  '/google-workspace/google-workspace-reseller-avadi': typeof GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute
+  '/google-workspace/google-workspace-reseller-baddi': typeof GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute
+  '/google-workspace/google-workspace-reseller-baharampur': typeof GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute
+  '/google-workspace/google-workspace-reseller-bahraich': typeof GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute
+  '/google-workspace/google-workspace-reseller-bally': typeof GoogleWorkspaceGoogleWorkspaceResellerBallyRoute
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  '/google-workspace/google-workspace-reseller-baranagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute
+  '/google-workspace/google-workspace-reseller-barasat': typeof GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute
+  '/google-workspace/google-workspace-reseller-bardhaman': typeof GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute
+  '/google-workspace/google-workspace-reseller-bareilly': typeof GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute
+  '/google-workspace/google-workspace-reseller-bathinda': typeof GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute
+  '/google-workspace/google-workspace-reseller-begusarai': typeof GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute
+  '/google-workspace/google-workspace-reseller-belgaum': typeof GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute
+  '/google-workspace/google-workspace-reseller-bellary': typeof GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute
+  '/google-workspace/google-workspace-reseller-berhampur': typeof GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute
+  '/google-workspace/google-workspace-reseller-bhagalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute
+  '/google-workspace/google-workspace-reseller-bharatpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute
+  '/google-workspace/google-workspace-reseller-bhatpara': typeof GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute
+  '/google-workspace/google-workspace-reseller-bhavnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute
+  '/google-workspace/google-workspace-reseller-bhilai': typeof GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute
+  '/google-workspace/google-workspace-reseller-bhilwara': typeof GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute
+  '/google-workspace/google-workspace-reseller-bhind': typeof GoogleWorkspaceGoogleWorkspaceResellerBhindRoute
+  '/google-workspace/google-workspace-reseller-bhiwandi': typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute
+  '/google-workspace/google-workspace-reseller-bhiwani': typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute
+  '/google-workspace/google-workspace-reseller-bhopal': typeof GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute
+  '/google-workspace/google-workspace-reseller-bhubaneswar': typeof GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute
+  '/google-workspace/google-workspace-reseller-bhusawal': typeof GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute
+  '/google-workspace/google-workspace-reseller-bidar': typeof GoogleWorkspaceGoogleWorkspaceResellerBidarRoute
+  '/google-workspace/google-workspace-reseller-bidhan-nagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute
+  '/google-workspace/google-workspace-reseller-bihar-sharif': typeof GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute
+  '/google-workspace/google-workspace-reseller-bijapur': typeof GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute
+  '/google-workspace/google-workspace-reseller-bikaner': typeof GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute
+  '/google-workspace/google-workspace-reseller-bilaspur': typeof GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute
+  '/google-workspace/google-workspace-reseller-bokaro': typeof GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute
+  '/google-workspace/google-workspace-reseller-bulandshahr': typeof GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute
+  '/google-workspace/google-workspace-reseller-burhanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute
+  '/google-workspace/google-workspace-reseller-chandigarh': typeof GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute
+  '/google-workspace/google-workspace-reseller-chandrapur': typeof GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute
+  '/google-workspace/google-workspace-reseller-chapra': typeof GoogleWorkspaceGoogleWorkspaceResellerChapraRoute
+  '/google-workspace/google-workspace-reseller-chennai': typeof GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute
+  '/google-workspace/google-workspace-reseller-chinsurah': typeof GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute
+  '/google-workspace/google-workspace-reseller-chittoor': typeof GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute
+  '/google-workspace/google-workspace-reseller-coimbatore': typeof GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute
+  '/google-workspace/google-workspace-reseller-cuttack': typeof GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute
+  '/google-workspace/google-workspace-reseller-danapur': typeof GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute
+  '/google-workspace/google-workspace-reseller-darbhanga': typeof GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute
+  '/google-workspace/google-workspace-reseller-davanagere': typeof GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute
+  '/google-workspace/google-workspace-reseller-dehradun': typeof GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute
+  '/google-workspace/google-workspace-reseller-delhi': typeof GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute
+  '/google-workspace/google-workspace-reseller-deoghar': typeof GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute
+  '/google-workspace/google-workspace-reseller-dewas': typeof GoogleWorkspaceGoogleWorkspaceResellerDewasRoute
+  '/google-workspace/google-workspace-reseller-dhanbad': typeof GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute
+  '/google-workspace/google-workspace-reseller-dhule': typeof GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute
+  '/google-workspace/google-workspace-reseller-dindigul': typeof GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute
+  '/google-workspace/google-workspace-reseller-durg': typeof GoogleWorkspaceGoogleWorkspaceResellerDurgRoute
+  '/google-workspace/google-workspace-reseller-east-delhi': typeof GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute
+  '/google-workspace/google-workspace-reseller-eluru': typeof GoogleWorkspaceGoogleWorkspaceResellerEluruRoute
+  '/google-workspace/google-workspace-reseller-english-bazar': typeof GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute
+  '/google-workspace/google-workspace-reseller-erode': typeof GoogleWorkspaceGoogleWorkspaceResellerErodeRoute
+  '/google-workspace/google-workspace-reseller-etawah': typeof GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute
+  '/google-workspace/google-workspace-reseller-faridabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute
+  '/google-workspace/google-workspace-reseller-farrukhabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute
+  '/google-workspace/google-workspace-reseller-fatehpur': typeof GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute
+  '/google-workspace/google-workspace-reseller-firozabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute
+  '/google-workspace/google-workspace-reseller-gadwal': typeof GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute
+  '/google-workspace/google-workspace-reseller-gandhidham': typeof GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute
+  '/google-workspace/google-workspace-reseller-gandhinagar': typeof GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute
+  '/google-workspace/google-workspace-reseller-gaya': typeof GoogleWorkspaceGoogleWorkspaceResellerGayaRoute
+  '/google-workspace/google-workspace-reseller-ghaziabad': typeof GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute
+  '/google-workspace/google-workspace-reseller-gopalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute
+  '/google-workspace/google-workspace-reseller-gorakhpur': typeof GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute
+  '/google-workspace/google-workspace-reseller-greater-noida': typeof GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute
+  '/google-workspace/google-workspace-reseller-guna': typeof GoogleWorkspaceGoogleWorkspaceResellerGunaRoute
+  '/google-workspace/google-workspace-reseller-guntur': typeof GoogleWorkspaceGoogleWorkspaceResellerGunturRoute
+  '/google-workspace/google-workspace-reseller-gurgaon': typeof GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute
+  '/google-workspace/google-workspace-reseller-guwahati': typeof GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute
+  '/google-workspace/google-workspace-reseller-gwalior': typeof GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute
+  '/google-workspace/google-workspace-reseller-hajipur': typeof GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute
+  '/google-workspace/google-workspace-reseller-haldia': typeof GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute
+  '/google-workspace/google-workspace-reseller-hapur': typeof GoogleWorkspaceGoogleWorkspaceResellerHapurRoute
+  '/google-workspace/google-workspace-reseller-haridwar': typeof GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute
+  '/google-workspace/google-workspace-reseller-hospet': typeof GoogleWorkspaceGoogleWorkspaceResellerHospetRoute
+  '/google-workspace/google-workspace-reseller-howrah': typeof GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute
+  '/google-workspace/google-workspace-reseller-hubli-dharwad': typeof GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute
+  '/google-workspace/google-workspace-reseller-hugli': typeof GoogleWorkspaceGoogleWorkspaceResellerHugliRoute
+  '/google-workspace/google-workspace-reseller-hyderabad': typeof GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute
+  '/google-workspace/google-workspace-reseller-ichalkaranji': typeof GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute
+  '/google-workspace/google-workspace-reseller-imphal': typeof GoogleWorkspaceGoogleWorkspaceResellerImphalRoute
+  '/google-workspace/google-workspace-reseller-india': typeof GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute
+  '/google-workspace/google-workspace-reseller-indore': typeof GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute
+  '/google-workspace/google-workspace-reseller-jabalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute
+  '/google-workspace/google-workspace-reseller-jaipur': typeof GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute
+  '/google-workspace/google-workspace-reseller-jalgaon': typeof GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute
+  '/google-workspace/google-workspace-reseller-jalna': typeof GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute
+  '/google-workspace/google-workspace-reseller-jalpaiguri': typeof GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute
+  '/google-workspace/google-workspace-reseller-jammu': typeof GoogleWorkspaceGoogleWorkspaceResellerJammuRoute
+  '/google-workspace/google-workspace-reseller-jamnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute
+  '/google-workspace/google-workspace-reseller-jamshedpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute
+  '/google-workspace/google-workspace-reseller-jaunpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute
+  '/google-workspace/google-workspace-reseller-jhansi': typeof GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute
+  '/google-workspace/google-workspace-reseller-jodhpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute
+  '/google-workspace/google-workspace-reseller-junagadh': typeof GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute
+  '/google-workspace/google-workspace-reseller-kadapa': typeof GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute
+  '/google-workspace/google-workspace-reseller-kakinada': typeof GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute
+  '/google-workspace/google-workspace-reseller-kalyan-dombivali': typeof GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute
+  '/google-workspace/google-workspace-reseller-kamarhati': typeof GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute
+  '/google-workspace/google-workspace-reseller-kanchipuram': typeof GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute
+  '/google-workspace/google-workspace-reseller-kannur': typeof GoogleWorkspaceGoogleWorkspaceResellerKannurRoute
+  '/google-workspace/google-workspace-reseller-kanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute
+  '/google-workspace/google-workspace-reseller-karaikudi': typeof GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute
+  '/google-workspace/google-workspace-reseller-karimnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute
+  '/google-workspace/google-workspace-reseller-karnal': typeof GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute
+  '/google-workspace/google-workspace-reseller-katihar': typeof GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute
+  '/google-workspace/google-workspace-reseller-khammam': typeof GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute
+  '/google-workspace/google-workspace-reseller-khandwa': typeof GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute
+  '/google-workspace/google-workspace-reseller-kharagpur': typeof GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute
+  '/google-workspace/google-workspace-reseller-khora': typeof GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute
+  '/google-workspace/google-workspace-reseller-kochi': typeof GoogleWorkspaceGoogleWorkspaceResellerKochiRoute
+  '/google-workspace/google-workspace-reseller-kolhapur': typeof GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute
+  '/google-workspace/google-workspace-reseller-kolkata': typeof GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute
+  '/google-workspace/google-workspace-reseller-kollam': typeof GoogleWorkspaceGoogleWorkspaceResellerKollamRoute
+  '/google-workspace/google-workspace-reseller-korba': typeof GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute
+  '/google-workspace/google-workspace-reseller-kota': typeof GoogleWorkspaceGoogleWorkspaceResellerKotaRoute
+  '/google-workspace/google-workspace-reseller-kottayam': typeof GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute
+  '/google-workspace/google-workspace-reseller-kozhikode': typeof GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute
+  '/google-workspace/google-workspace-reseller-kulti': typeof GoogleWorkspaceGoogleWorkspaceResellerKultiRoute
+  '/google-workspace/google-workspace-reseller-kurnool': typeof GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute
+  '/google-workspace/google-workspace-reseller-latur': typeof GoogleWorkspaceGoogleWorkspaceResellerLaturRoute
+  '/google-workspace/google-workspace-reseller-loni': typeof GoogleWorkspaceGoogleWorkspaceResellerLoniRoute
+  '/google-workspace/google-workspace-reseller-lucknow': typeof GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute
+  '/google-workspace/google-workspace-reseller-ludhiana': typeof GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute
+  '/google-workspace/google-workspace-reseller-madhyamgram': typeof GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute
+  '/google-workspace/google-workspace-reseller-madurai': typeof GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute
+  '/google-workspace/google-workspace-reseller-mahesana': typeof GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute
+  '/google-workspace/google-workspace-reseller-maheshtala': typeof GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute
+  '/google-workspace/google-workspace-reseller-malegaon': typeof GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute
+  '/google-workspace/google-workspace-reseller-manesar': typeof GoogleWorkspaceGoogleWorkspaceResellerManesarRoute
+  '/google-workspace/google-workspace-reseller-mangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute
+  '/google-workspace/google-workspace-reseller-mango': typeof GoogleWorkspaceGoogleWorkspaceResellerMangoRoute
+  '/google-workspace/google-workspace-reseller-mau': typeof GoogleWorkspaceGoogleWorkspaceResellerMauRoute
+  '/google-workspace/google-workspace-reseller-meerut': typeof GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute
+  '/google-workspace/google-workspace-reseller-miryalaguda': typeof GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute
+  '/google-workspace/google-workspace-reseller-mirzapur': typeof GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute
+  '/google-workspace/google-workspace-reseller-morena': typeof GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute
+  '/google-workspace/google-workspace-reseller-morvi': typeof GoogleWorkspaceGoogleWorkspaceResellerMorviRoute
+  '/google-workspace/google-workspace-reseller-mumbai': typeof GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute
+  '/google-workspace/google-workspace-reseller-munger': typeof GoogleWorkspaceGoogleWorkspaceResellerMungerRoute
+  '/google-workspace/google-workspace-reseller-murwara': typeof GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute
+  '/google-workspace/google-workspace-reseller-muzaffarnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute
+  '/google-workspace/google-workspace-reseller-muzaffarpur': typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute
+  '/google-workspace/google-workspace-reseller-mysore': typeof GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute
+  '/google-workspace/google-workspace-reseller-nadiad': typeof GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute
+  '/google-workspace/google-workspace-reseller-nagarcoil': typeof GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute
+  '/google-workspace/google-workspace-reseller-nagpur': typeof GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute
+  '/google-workspace/google-workspace-reseller-naihati': typeof GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute
+  '/google-workspace/google-workspace-reseller-nanded': typeof GoogleWorkspaceGoogleWorkspaceResellerNandedRoute
+  '/google-workspace/google-workspace-reseller-nandyal': typeof GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute
+  '/google-workspace/google-workspace-reseller-nashik': typeof GoogleWorkspaceGoogleWorkspaceResellerNashikRoute
+  '/google-workspace/google-workspace-reseller-navi-mumbai': typeof GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute
+  '/google-workspace/google-workspace-reseller-nellore': typeof GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute
+  '/google-workspace/google-workspace-reseller-nepanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute
+  '/google-workspace/google-workspace-reseller-nizamabad': typeof GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute
+  '/google-workspace/google-workspace-reseller-noida': typeof GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute
+  '/google-workspace/google-workspace-reseller-north-dumdum': typeof GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute
+  '/google-workspace/google-workspace-reseller-ongole': typeof GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute
+  '/google-workspace/google-workspace-reseller-orai': typeof GoogleWorkspaceGoogleWorkspaceResellerOraiRoute
+  '/google-workspace/google-workspace-reseller-ozhukarai': typeof GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute
+  '/google-workspace/google-workspace-reseller-pali': typeof GoogleWorkspaceGoogleWorkspaceResellerPaliRoute
+  '/google-workspace/google-workspace-reseller-pallavaram': typeof GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute
+  '/google-workspace/google-workspace-reseller-panchkula': typeof GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute
+  '/google-workspace/google-workspace-reseller-panihati': typeof GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute
+  '/google-workspace/google-workspace-reseller-panipat': typeof GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute
+  '/google-workspace/google-workspace-reseller-panvel': typeof GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute
+  '/google-workspace/google-workspace-reseller-parbhani': typeof GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute
+  '/google-workspace/google-workspace-reseller-patiala': typeof GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute
+  '/google-workspace/google-workspace-reseller-patna': typeof GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute
+  '/google-workspace/google-workspace-reseller-pimpri-chinchwad': typeof GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute
+  '/google-workspace/google-workspace-reseller-puducherry': typeof GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute
+  '/google-workspace/google-workspace-reseller-pune': typeof GoogleWorkspaceGoogleWorkspaceResellerPuneRoute
+  '/google-workspace/google-workspace-reseller-purnia': typeof GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute
+  '/google-workspace/google-workspace-reseller-rae-bareli': typeof GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute
+  '/google-workspace/google-workspace-reseller-raichur': typeof GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute
+  '/google-workspace/google-workspace-reseller-raiganj': typeof GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute
+  '/google-workspace/google-workspace-reseller-raipur': typeof GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute
+  '/google-workspace/google-workspace-reseller-rajahmundry': typeof GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute
+  '/google-workspace/google-workspace-reseller-rajkot': typeof GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute
+  '/google-workspace/google-workspace-reseller-rajpur-sonarpur': typeof GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute
+  '/google-workspace/google-workspace-reseller-ramagundam': typeof GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute
+  '/google-workspace/google-workspace-reseller-rampur': typeof GoogleWorkspaceGoogleWorkspaceResellerRampurRoute
+  '/google-workspace/google-workspace-reseller-ranchi': typeof GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute
+  '/google-workspace/google-workspace-reseller-ratlam': typeof GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute
+  '/google-workspace/google-workspace-reseller-rewa': typeof GoogleWorkspaceGoogleWorkspaceResellerRewaRoute
+  '/google-workspace/google-workspace-reseller-rohtak': typeof GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute
+  '/google-workspace/google-workspace-reseller-roorkee': typeof GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute
+  '/google-workspace/google-workspace-reseller-rourkela': typeof GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute
+  '/google-workspace/google-workspace-reseller-sagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSagarRoute
+  '/google-workspace/google-workspace-reseller-saharanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute
+  '/google-workspace/google-workspace-reseller-salem': typeof GoogleWorkspaceGoogleWorkspaceResellerSalemRoute
+  '/google-workspace/google-workspace-reseller-sambalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute
+  '/google-workspace/google-workspace-reseller-sambhal': typeof GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute
+  '/google-workspace/google-workspace-reseller-sangli': typeof GoogleWorkspaceGoogleWorkspaceResellerSangliRoute
+  '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad': typeof GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute
+  '/google-workspace/google-workspace-reseller-satara': typeof GoogleWorkspaceGoogleWorkspaceResellerSataraRoute
+  '/google-workspace/google-workspace-reseller-satna': typeof GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute
+  '/google-workspace/google-workspace-reseller-secunderabad': typeof GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute
+  '/google-workspace/google-workspace-reseller-serampore': typeof GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute
+  '/google-workspace/google-workspace-reseller-shahjahanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute
+  '/google-workspace/google-workspace-reseller-shimla': typeof GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute
+  '/google-workspace/google-workspace-reseller-shivamogga': typeof GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute
+  '/google-workspace/google-workspace-reseller-shivpuri': typeof GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute
+  '/google-workspace/google-workspace-reseller-sikar': typeof GoogleWorkspaceGoogleWorkspaceResellerSikarRoute
+  '/google-workspace/google-workspace-reseller-siliguri': typeof GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute
+  '/google-workspace/google-workspace-reseller-singrauli': typeof GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute
+  '/google-workspace/google-workspace-reseller-sirsa': typeof GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute
+  '/google-workspace/google-workspace-reseller-sivakasi': typeof GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute
+  '/google-workspace/google-workspace-reseller-solapur': typeof GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute
+  '/google-workspace/google-workspace-reseller-sonipat': typeof GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute
+  '/google-workspace/google-workspace-reseller-sri-ganganagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute
+  '/google-workspace/google-workspace-reseller-srinagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute
+  '/google-workspace/google-workspace-reseller-sriperumbudur': typeof GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute
+  '/google-workspace/google-workspace-reseller-surat': typeof GoogleWorkspaceGoogleWorkspaceResellerSuratRoute
+  '/google-workspace/google-workspace-reseller-surendranagar-dudhrej': typeof GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute
+  '/google-workspace/google-workspace-reseller-suryapet': typeof GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute
+  '/google-workspace/google-workspace-reseller-thanjavur': typeof GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute
+  '/google-workspace/google-workspace-reseller-thiruvananthapuram': typeof GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute
+  '/google-workspace/google-workspace-reseller-thrissur': typeof GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute
+  '/google-workspace/google-workspace-reseller-tiruchirappalli': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute
+  '/google-workspace/google-workspace-reseller-tirunelveli': typeof GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute
+  '/google-workspace/google-workspace-reseller-tirupati': typeof GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute
+  '/google-workspace/google-workspace-reseller-tiruppur': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute
+  '/google-workspace/google-workspace-reseller-tiruvottiyur': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute
+  '/google-workspace/google-workspace-reseller-tumkur': typeof GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute
+  '/google-workspace/google-workspace-reseller-udaipur': typeof GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute
+  '/google-workspace/google-workspace-reseller-ujjain': typeof GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute
+  '/google-workspace/google-workspace-reseller-ulhasnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute
+  '/google-workspace/google-workspace-reseller-uluberia': typeof GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute
+  '/google-workspace/google-workspace-reseller-unnao': typeof GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute
+  '/google-workspace/google-workspace-reseller-vadodara': typeof GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute
+  '/google-workspace/google-workspace-reseller-varanasi': typeof GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute
+  '/google-workspace/google-workspace-reseller-vasai-virar': typeof GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute
+  '/google-workspace/google-workspace-reseller-vellore': typeof GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute
+  '/google-workspace/google-workspace-reseller-vijayanagaram': typeof GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute
+  '/google-workspace/google-workspace-reseller-vijayawada': typeof GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute
+  '/google-workspace/google-workspace-reseller-visakhapatnam': typeof GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute
+  '/google-workspace/google-workspace-reseller-warangal': typeof GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute
+  '/google-workspace/google-workspace-reseller-yamunanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
+  '/google-workspace/google-workspace-zero-downtime-migration': typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
   '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
+  '/microsoft-365/microsoft-365-business-basic': typeof Microsoft365Microsoft365BusinessBasicRoute
+  '/microsoft-365/microsoft-365-business-premium': typeof Microsoft365Microsoft365BusinessPremiumRoute
+  '/microsoft-365/microsoft-365-business-standard': typeof Microsoft365Microsoft365BusinessStandardRoute
+  '/microsoft-365/microsoft-365-enterprise-e1': typeof Microsoft365Microsoft365EnterpriseE1Route
+  '/microsoft-365/microsoft-365-enterprise-e3': typeof Microsoft365Microsoft365EnterpriseE3Route
+  '/microsoft-365/microsoft-365-enterprise-e5': typeof Microsoft365Microsoft365EnterpriseE5Route
+  '/microsoft-365/microsoft-365-frontline-f1': typeof Microsoft365Microsoft365FrontlineF1Route
+  '/microsoft-365/microsoft-365-frontline-f3': typeof Microsoft365Microsoft365FrontlineF3Route
+  '/microsoft-365/microsoft-365-renewal-bangalore': typeof Microsoft365Microsoft365RenewalBangaloreRoute
+  '/microsoft-365/microsoft-365-renewal-delhi': typeof Microsoft365Microsoft365RenewalDelhiRoute
+  '/microsoft-365/microsoft-365-renewal-east-delhi': typeof Microsoft365Microsoft365RenewalEastDelhiRoute
+  '/microsoft-365/microsoft-365-renewal-ghaziabad': typeof Microsoft365Microsoft365RenewalGhaziabadRoute
+  '/microsoft-365/microsoft-365-renewal-gurgaon': typeof Microsoft365Microsoft365RenewalGurgaonRoute
+  '/microsoft-365/microsoft-365-renewal-mumbai': typeof Microsoft365Microsoft365RenewalMumbaiRoute
+  '/microsoft-365/microsoft-365-renewal-noida': typeof Microsoft365Microsoft365RenewalNoidaRoute
+  '/microsoft-365/microsoft-365-reseller-bangalore': typeof Microsoft365Microsoft365ResellerBangaloreRoute
+  '/microsoft-365/microsoft-365-reseller-delhi': typeof Microsoft365Microsoft365ResellerDelhiRoute
+  '/microsoft-365/microsoft-365-reseller-east-delhi': typeof Microsoft365Microsoft365ResellerEastDelhiRoute
+  '/microsoft-365/microsoft-365-reseller-ghaziabad': typeof Microsoft365Microsoft365ResellerGhaziabadRoute
+  '/microsoft-365/microsoft-365-reseller-gurgaon': typeof Microsoft365Microsoft365ResellerGurgaonRoute
+  '/microsoft-365/microsoft-365-reseller-mumbai': typeof Microsoft365Microsoft365ResellerMumbaiRoute
+  '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
+  '/aws/': typeof AwsIndexRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-agents-solution': typeof AiAgentsSolutionRoute
+  '/ai-automation-agency': typeof AiAutomationAgencyRoute
+  '/ai-generated-content': typeof AiGeneratedContentRoute
+  '/ai-influencers-solution': typeof AiInfluencersSolutionRoute
+  '/ai-solution': typeof AiSolutionRoute
+  '/amazon-web-services': typeof AmazonWebServicesRoute
+  '/backup-archiving': typeof BackupArchivingRoute
+  '/branding-o-r-m': typeof BrandingORMRoute
+  '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
+  '/chatbot-solution': typeof ChatbotSolutionRoute
+  '/cloud-business-automation': typeof CloudBusinessAutomationRoute
+  '/cloud-telephony-solution': typeof CloudTelephonySolutionRoute
+  '/commercial-corporate-videos': typeof CommercialCorporateVideosRoute
+  '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
+  '/crm': typeof CrmRoute
+  '/cyber-security': typeof CyberSecurityRoute
+  '/data-migration-solution': typeof DataMigrationSolutionRoute
+  '/data-security': typeof DataSecurityRoute
+  '/digital-marketing-agency': typeof DigitalMarketingAgencyRoute
+  '/ecommerce-marketing-solution': typeof EcommerceMarketingSolutionRoute
+  '/ecommerce-product-videos': typeof EcommerceProductVideosRoute
+  '/ecommerce-solution': typeof EcommerceSolutionRoute
+  '/employee-training-solution': typeof EmployeeTrainingSolutionRoute
+  '/end-to-end-support': typeof EndToEndSupportRoute
+  '/erp-solution': typeof ErpSolutionRoute
+  '/event-marketing': typeof EventMarketingRoute
+  '/exhibition-marketing': typeof ExhibitionMarketingRoute
+  '/g-suite-training-solution': typeof GSuiteTrainingSolutionRoute
+  '/google-cloud-platform': typeof GoogleCloudPlatformRoute
+  '/graphics-solution': typeof GraphicsSolutionRoute
+  '/high-production-cinematic': typeof HighProductionCinematicRoute
+  '/hybrid-cloud': typeof HybridCloudRoute
+  '/hybrid-mail': typeof HybridMailRoute
+  '/inbound-content-marketing': typeof InboundContentMarketingRoute
+  '/internet-leased-line-solution': typeof InternetLeasedLineSolutionRoute
+  '/lead-generation-company': typeof LeadGenerationCompanyRoute
+  '/lead-generation-solution': typeof LeadGenerationSolutionRoute
+  '/linkedin-automation-agency': typeof LinkedinAutomationAgencyRoute
+  '/managed-support': typeof ManagedSupportRoute
   '/microsoft-365': typeof Microsoft365RouteWithChildren
+  '/microsoft-azure': typeof MicrosoftAzureRoute
+  '/microsoft365-services': typeof Microsoft365ServicesRoute
+  '/mobile-app-solution': typeof MobileAppSolutionRoute
+  '/mpls-solution': typeof MplsSolutionRoute
+  '/network-security': typeof NetworkSecurityRoute
+  '/outreach-campaign': typeof OutreachCampaignRoute
+  '/performance-marketing-agency': typeof PerformanceMarketingAgencyRoute
+  '/performance-marketing-solution': typeof PerformanceMarketingSolutionRoute
+  '/print-media-marketing': typeof PrintMediaMarketingRoute
+  '/saas-solution': typeof SaasSolutionRoute
+  '/seo-aeo-agency': typeof SeoAeoAgencyRoute
+  '/seo-solution': typeof SeoSolutionRoute
+  '/setup-implementation-solution': typeof SetupImplementationSolutionRoute
+  '/sip-trunk-solution': typeof SipTrunkSolutionRoute
+  '/social-media-management': typeof SocialMediaManagementRoute
+  '/social-media-marketing-solution': typeof SocialMediaMarketingSolutionRoute
+  '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
+  '/website-solution': typeof WebsiteSolutionRoute
+  '/zoho-mail': typeof ZohoMailRoute
+  '/aws/aws-cloud-migration-services': typeof AwsAwsCloudMigrationServicesRoute
+  '/aws/aws-cloud-services': typeof AwsAwsCloudServicesRoute
+  '/aws/aws-database-services': typeof AwsAwsDatabaseServicesRoute
+  '/aws/aws-ec2-services': typeof AwsAwsEc2ServicesRoute
+  '/aws/aws-hosting-services': typeof AwsAwsHostingServicesRoute
+  '/aws/aws-reseller-ahmedabad': typeof AwsAwsResellerAhmedabadRoute
+  '/aws/aws-reseller-bangalore': typeof AwsAwsResellerBangaloreRoute
+  '/aws/aws-reseller-chennai': typeof AwsAwsResellerChennaiRoute
+  '/aws/aws-reseller-delhi': typeof AwsAwsResellerDelhiRoute
+  '/aws/aws-reseller-hyderabad': typeof AwsAwsResellerHyderabadRoute
+  '/aws/aws-reseller-kolkata': typeof AwsAwsResellerKolkataRoute
+  '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
+  '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
+  '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
+  '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
+  '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
+  '/google-workspace/google-workspace-business-starter': typeof GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute
+  '/google-workspace/google-workspace-cost-savings': typeof GoogleWorkspaceGoogleWorkspaceCostSavingsRoute
+  '/google-workspace/google-workspace-enterprise-partner': typeof GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute
+  '/google-workspace/google-workspace-enterprise-plus': typeof GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute
+  '/google-workspace/google-workspace-enterprise-standard': typeof GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute
+  '/google-workspace/google-workspace-essentials': typeof GoogleWorkspaceGoogleWorkspaceEssentialsRoute
+  '/google-workspace/google-workspace-frontline-standard': typeof GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute
+  '/google-workspace/google-workspace-frontline-starter': typeof GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute
+  '/google-workspace/google-workspace-pricing': typeof GoogleWorkspaceGoogleWorkspacePricingRoute
+  '/google-workspace/google-workspace-renewal-bangalore': typeof GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute
+  '/google-workspace/google-workspace-renewal-delhi': typeof GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute
+  '/google-workspace/google-workspace-renewal-east-delhi': typeof GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute
+  '/google-workspace/google-workspace-renewal-ghaziabad': typeof GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute
+  '/google-workspace/google-workspace-renewal-gurgaon': typeof GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute
+  '/google-workspace/google-workspace-renewal-mumbai': typeof GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute
+  '/google-workspace/google-workspace-renewal-noida': typeof GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute
+  '/google-workspace/google-workspace-reseller-adilabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute
+  '/google-workspace/google-workspace-reseller-agartala': typeof GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute
+  '/google-workspace/google-workspace-reseller-agra': typeof GoogleWorkspaceGoogleWorkspaceResellerAgraRoute
+  '/google-workspace/google-workspace-reseller-ahmedabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute
+  '/google-workspace/google-workspace-reseller-ahmednagar': typeof GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute
+  '/google-workspace/google-workspace-reseller-aizawl': typeof GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute
+  '/google-workspace/google-workspace-reseller-akola': typeof GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute
+  '/google-workspace/google-workspace-reseller-alappuzha': typeof GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute
+  '/google-workspace/google-workspace-reseller-aligarh': typeof GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute
+  '/google-workspace/google-workspace-reseller-allahabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute
+  '/google-workspace/google-workspace-reseller-alwar': typeof GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute
+  '/google-workspace/google-workspace-reseller-amaravati': typeof GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute
+  '/google-workspace/google-workspace-reseller-ambala': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute
+  '/google-workspace/google-workspace-reseller-ambattur': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute
+  '/google-workspace/google-workspace-reseller-ambernath': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute
+  '/google-workspace/google-workspace-reseller-amravati': typeof GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute
+  '/google-workspace/google-workspace-reseller-amritsar': typeof GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute
+  '/google-workspace/google-workspace-reseller-amroha': typeof GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute
+  '/google-workspace/google-workspace-reseller-anand': typeof GoogleWorkspaceGoogleWorkspaceResellerAnandRoute
+  '/google-workspace/google-workspace-reseller-anantapur': typeof GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute
+  '/google-workspace/google-workspace-reseller-arrah': typeof GoogleWorkspaceGoogleWorkspaceResellerArrahRoute
+  '/google-workspace/google-workspace-reseller-asansol': typeof GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute
+  '/google-workspace/google-workspace-reseller-aurangabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute
+  '/google-workspace/google-workspace-reseller-avadi': typeof GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute
+  '/google-workspace/google-workspace-reseller-baddi': typeof GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute
+  '/google-workspace/google-workspace-reseller-baharampur': typeof GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute
+  '/google-workspace/google-workspace-reseller-bahraich': typeof GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute
+  '/google-workspace/google-workspace-reseller-bally': typeof GoogleWorkspaceGoogleWorkspaceResellerBallyRoute
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  '/google-workspace/google-workspace-reseller-baranagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute
+  '/google-workspace/google-workspace-reseller-barasat': typeof GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute
+  '/google-workspace/google-workspace-reseller-bardhaman': typeof GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute
+  '/google-workspace/google-workspace-reseller-bareilly': typeof GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute
+  '/google-workspace/google-workspace-reseller-bathinda': typeof GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute
+  '/google-workspace/google-workspace-reseller-begusarai': typeof GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute
+  '/google-workspace/google-workspace-reseller-belgaum': typeof GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute
+  '/google-workspace/google-workspace-reseller-bellary': typeof GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute
+  '/google-workspace/google-workspace-reseller-berhampur': typeof GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute
+  '/google-workspace/google-workspace-reseller-bhagalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute
+  '/google-workspace/google-workspace-reseller-bharatpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute
+  '/google-workspace/google-workspace-reseller-bhatpara': typeof GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute
+  '/google-workspace/google-workspace-reseller-bhavnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute
+  '/google-workspace/google-workspace-reseller-bhilai': typeof GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute
+  '/google-workspace/google-workspace-reseller-bhilwara': typeof GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute
+  '/google-workspace/google-workspace-reseller-bhind': typeof GoogleWorkspaceGoogleWorkspaceResellerBhindRoute
+  '/google-workspace/google-workspace-reseller-bhiwandi': typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute
+  '/google-workspace/google-workspace-reseller-bhiwani': typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute
+  '/google-workspace/google-workspace-reseller-bhopal': typeof GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute
+  '/google-workspace/google-workspace-reseller-bhubaneswar': typeof GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute
+  '/google-workspace/google-workspace-reseller-bhusawal': typeof GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute
+  '/google-workspace/google-workspace-reseller-bidar': typeof GoogleWorkspaceGoogleWorkspaceResellerBidarRoute
+  '/google-workspace/google-workspace-reseller-bidhan-nagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute
+  '/google-workspace/google-workspace-reseller-bihar-sharif': typeof GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute
+  '/google-workspace/google-workspace-reseller-bijapur': typeof GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute
+  '/google-workspace/google-workspace-reseller-bikaner': typeof GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute
+  '/google-workspace/google-workspace-reseller-bilaspur': typeof GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute
+  '/google-workspace/google-workspace-reseller-bokaro': typeof GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute
+  '/google-workspace/google-workspace-reseller-bulandshahr': typeof GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute
+  '/google-workspace/google-workspace-reseller-burhanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute
+  '/google-workspace/google-workspace-reseller-chandigarh': typeof GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute
+  '/google-workspace/google-workspace-reseller-chandrapur': typeof GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute
+  '/google-workspace/google-workspace-reseller-chapra': typeof GoogleWorkspaceGoogleWorkspaceResellerChapraRoute
+  '/google-workspace/google-workspace-reseller-chennai': typeof GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute
+  '/google-workspace/google-workspace-reseller-chinsurah': typeof GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute
+  '/google-workspace/google-workspace-reseller-chittoor': typeof GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute
+  '/google-workspace/google-workspace-reseller-coimbatore': typeof GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute
+  '/google-workspace/google-workspace-reseller-cuttack': typeof GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute
+  '/google-workspace/google-workspace-reseller-danapur': typeof GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute
+  '/google-workspace/google-workspace-reseller-darbhanga': typeof GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute
+  '/google-workspace/google-workspace-reseller-davanagere': typeof GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute
+  '/google-workspace/google-workspace-reseller-dehradun': typeof GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute
+  '/google-workspace/google-workspace-reseller-delhi': typeof GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute
+  '/google-workspace/google-workspace-reseller-deoghar': typeof GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute
+  '/google-workspace/google-workspace-reseller-dewas': typeof GoogleWorkspaceGoogleWorkspaceResellerDewasRoute
+  '/google-workspace/google-workspace-reseller-dhanbad': typeof GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute
+  '/google-workspace/google-workspace-reseller-dhule': typeof GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute
+  '/google-workspace/google-workspace-reseller-dindigul': typeof GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute
+  '/google-workspace/google-workspace-reseller-durg': typeof GoogleWorkspaceGoogleWorkspaceResellerDurgRoute
+  '/google-workspace/google-workspace-reseller-east-delhi': typeof GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute
+  '/google-workspace/google-workspace-reseller-eluru': typeof GoogleWorkspaceGoogleWorkspaceResellerEluruRoute
+  '/google-workspace/google-workspace-reseller-english-bazar': typeof GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute
+  '/google-workspace/google-workspace-reseller-erode': typeof GoogleWorkspaceGoogleWorkspaceResellerErodeRoute
+  '/google-workspace/google-workspace-reseller-etawah': typeof GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute
+  '/google-workspace/google-workspace-reseller-faridabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute
+  '/google-workspace/google-workspace-reseller-farrukhabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute
+  '/google-workspace/google-workspace-reseller-fatehpur': typeof GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute
+  '/google-workspace/google-workspace-reseller-firozabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute
+  '/google-workspace/google-workspace-reseller-gadwal': typeof GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute
+  '/google-workspace/google-workspace-reseller-gandhidham': typeof GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute
+  '/google-workspace/google-workspace-reseller-gandhinagar': typeof GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute
+  '/google-workspace/google-workspace-reseller-gaya': typeof GoogleWorkspaceGoogleWorkspaceResellerGayaRoute
+  '/google-workspace/google-workspace-reseller-ghaziabad': typeof GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute
+  '/google-workspace/google-workspace-reseller-gopalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute
+  '/google-workspace/google-workspace-reseller-gorakhpur': typeof GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute
+  '/google-workspace/google-workspace-reseller-greater-noida': typeof GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute
+  '/google-workspace/google-workspace-reseller-guna': typeof GoogleWorkspaceGoogleWorkspaceResellerGunaRoute
+  '/google-workspace/google-workspace-reseller-guntur': typeof GoogleWorkspaceGoogleWorkspaceResellerGunturRoute
+  '/google-workspace/google-workspace-reseller-gurgaon': typeof GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute
+  '/google-workspace/google-workspace-reseller-guwahati': typeof GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute
+  '/google-workspace/google-workspace-reseller-gwalior': typeof GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute
+  '/google-workspace/google-workspace-reseller-hajipur': typeof GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute
+  '/google-workspace/google-workspace-reseller-haldia': typeof GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute
+  '/google-workspace/google-workspace-reseller-hapur': typeof GoogleWorkspaceGoogleWorkspaceResellerHapurRoute
+  '/google-workspace/google-workspace-reseller-haridwar': typeof GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute
+  '/google-workspace/google-workspace-reseller-hospet': typeof GoogleWorkspaceGoogleWorkspaceResellerHospetRoute
+  '/google-workspace/google-workspace-reseller-howrah': typeof GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute
+  '/google-workspace/google-workspace-reseller-hubli-dharwad': typeof GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute
+  '/google-workspace/google-workspace-reseller-hugli': typeof GoogleWorkspaceGoogleWorkspaceResellerHugliRoute
+  '/google-workspace/google-workspace-reseller-hyderabad': typeof GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute
+  '/google-workspace/google-workspace-reseller-ichalkaranji': typeof GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute
+  '/google-workspace/google-workspace-reseller-imphal': typeof GoogleWorkspaceGoogleWorkspaceResellerImphalRoute
+  '/google-workspace/google-workspace-reseller-india': typeof GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute
+  '/google-workspace/google-workspace-reseller-indore': typeof GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute
+  '/google-workspace/google-workspace-reseller-jabalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute
+  '/google-workspace/google-workspace-reseller-jaipur': typeof GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute
+  '/google-workspace/google-workspace-reseller-jalgaon': typeof GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute
+  '/google-workspace/google-workspace-reseller-jalna': typeof GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute
+  '/google-workspace/google-workspace-reseller-jalpaiguri': typeof GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute
+  '/google-workspace/google-workspace-reseller-jammu': typeof GoogleWorkspaceGoogleWorkspaceResellerJammuRoute
+  '/google-workspace/google-workspace-reseller-jamnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute
+  '/google-workspace/google-workspace-reseller-jamshedpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute
+  '/google-workspace/google-workspace-reseller-jaunpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute
+  '/google-workspace/google-workspace-reseller-jhansi': typeof GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute
+  '/google-workspace/google-workspace-reseller-jodhpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute
+  '/google-workspace/google-workspace-reseller-junagadh': typeof GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute
+  '/google-workspace/google-workspace-reseller-kadapa': typeof GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute
+  '/google-workspace/google-workspace-reseller-kakinada': typeof GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute
+  '/google-workspace/google-workspace-reseller-kalyan-dombivali': typeof GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute
+  '/google-workspace/google-workspace-reseller-kamarhati': typeof GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute
+  '/google-workspace/google-workspace-reseller-kanchipuram': typeof GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute
+  '/google-workspace/google-workspace-reseller-kannur': typeof GoogleWorkspaceGoogleWorkspaceResellerKannurRoute
+  '/google-workspace/google-workspace-reseller-kanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute
+  '/google-workspace/google-workspace-reseller-karaikudi': typeof GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute
+  '/google-workspace/google-workspace-reseller-karimnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute
+  '/google-workspace/google-workspace-reseller-karnal': typeof GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute
+  '/google-workspace/google-workspace-reseller-katihar': typeof GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute
+  '/google-workspace/google-workspace-reseller-khammam': typeof GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute
+  '/google-workspace/google-workspace-reseller-khandwa': typeof GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute
+  '/google-workspace/google-workspace-reseller-kharagpur': typeof GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute
+  '/google-workspace/google-workspace-reseller-khora': typeof GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute
+  '/google-workspace/google-workspace-reseller-kochi': typeof GoogleWorkspaceGoogleWorkspaceResellerKochiRoute
+  '/google-workspace/google-workspace-reseller-kolhapur': typeof GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute
+  '/google-workspace/google-workspace-reseller-kolkata': typeof GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute
+  '/google-workspace/google-workspace-reseller-kollam': typeof GoogleWorkspaceGoogleWorkspaceResellerKollamRoute
+  '/google-workspace/google-workspace-reseller-korba': typeof GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute
+  '/google-workspace/google-workspace-reseller-kota': typeof GoogleWorkspaceGoogleWorkspaceResellerKotaRoute
+  '/google-workspace/google-workspace-reseller-kottayam': typeof GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute
+  '/google-workspace/google-workspace-reseller-kozhikode': typeof GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute
+  '/google-workspace/google-workspace-reseller-kulti': typeof GoogleWorkspaceGoogleWorkspaceResellerKultiRoute
+  '/google-workspace/google-workspace-reseller-kurnool': typeof GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute
+  '/google-workspace/google-workspace-reseller-latur': typeof GoogleWorkspaceGoogleWorkspaceResellerLaturRoute
+  '/google-workspace/google-workspace-reseller-loni': typeof GoogleWorkspaceGoogleWorkspaceResellerLoniRoute
+  '/google-workspace/google-workspace-reseller-lucknow': typeof GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute
+  '/google-workspace/google-workspace-reseller-ludhiana': typeof GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute
+  '/google-workspace/google-workspace-reseller-madhyamgram': typeof GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute
+  '/google-workspace/google-workspace-reseller-madurai': typeof GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute
+  '/google-workspace/google-workspace-reseller-mahesana': typeof GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute
+  '/google-workspace/google-workspace-reseller-maheshtala': typeof GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute
+  '/google-workspace/google-workspace-reseller-malegaon': typeof GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute
+  '/google-workspace/google-workspace-reseller-manesar': typeof GoogleWorkspaceGoogleWorkspaceResellerManesarRoute
+  '/google-workspace/google-workspace-reseller-mangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute
+  '/google-workspace/google-workspace-reseller-mango': typeof GoogleWorkspaceGoogleWorkspaceResellerMangoRoute
+  '/google-workspace/google-workspace-reseller-mau': typeof GoogleWorkspaceGoogleWorkspaceResellerMauRoute
+  '/google-workspace/google-workspace-reseller-meerut': typeof GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute
+  '/google-workspace/google-workspace-reseller-miryalaguda': typeof GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute
+  '/google-workspace/google-workspace-reseller-mirzapur': typeof GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute
+  '/google-workspace/google-workspace-reseller-morena': typeof GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute
+  '/google-workspace/google-workspace-reseller-morvi': typeof GoogleWorkspaceGoogleWorkspaceResellerMorviRoute
+  '/google-workspace/google-workspace-reseller-mumbai': typeof GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute
+  '/google-workspace/google-workspace-reseller-munger': typeof GoogleWorkspaceGoogleWorkspaceResellerMungerRoute
+  '/google-workspace/google-workspace-reseller-murwara': typeof GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute
+  '/google-workspace/google-workspace-reseller-muzaffarnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute
+  '/google-workspace/google-workspace-reseller-muzaffarpur': typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute
+  '/google-workspace/google-workspace-reseller-mysore': typeof GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute
+  '/google-workspace/google-workspace-reseller-nadiad': typeof GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute
+  '/google-workspace/google-workspace-reseller-nagarcoil': typeof GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute
+  '/google-workspace/google-workspace-reseller-nagpur': typeof GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute
+  '/google-workspace/google-workspace-reseller-naihati': typeof GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute
+  '/google-workspace/google-workspace-reseller-nanded': typeof GoogleWorkspaceGoogleWorkspaceResellerNandedRoute
+  '/google-workspace/google-workspace-reseller-nandyal': typeof GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute
+  '/google-workspace/google-workspace-reseller-nashik': typeof GoogleWorkspaceGoogleWorkspaceResellerNashikRoute
+  '/google-workspace/google-workspace-reseller-navi-mumbai': typeof GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute
+  '/google-workspace/google-workspace-reseller-nellore': typeof GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute
+  '/google-workspace/google-workspace-reseller-nepanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute
+  '/google-workspace/google-workspace-reseller-nizamabad': typeof GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute
+  '/google-workspace/google-workspace-reseller-noida': typeof GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute
+  '/google-workspace/google-workspace-reseller-north-dumdum': typeof GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute
+  '/google-workspace/google-workspace-reseller-ongole': typeof GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute
+  '/google-workspace/google-workspace-reseller-orai': typeof GoogleWorkspaceGoogleWorkspaceResellerOraiRoute
+  '/google-workspace/google-workspace-reseller-ozhukarai': typeof GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute
+  '/google-workspace/google-workspace-reseller-pali': typeof GoogleWorkspaceGoogleWorkspaceResellerPaliRoute
+  '/google-workspace/google-workspace-reseller-pallavaram': typeof GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute
+  '/google-workspace/google-workspace-reseller-panchkula': typeof GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute
+  '/google-workspace/google-workspace-reseller-panihati': typeof GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute
+  '/google-workspace/google-workspace-reseller-panipat': typeof GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute
+  '/google-workspace/google-workspace-reseller-panvel': typeof GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute
+  '/google-workspace/google-workspace-reseller-parbhani': typeof GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute
+  '/google-workspace/google-workspace-reseller-patiala': typeof GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute
+  '/google-workspace/google-workspace-reseller-patna': typeof GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute
+  '/google-workspace/google-workspace-reseller-pimpri-chinchwad': typeof GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute
+  '/google-workspace/google-workspace-reseller-puducherry': typeof GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute
+  '/google-workspace/google-workspace-reseller-pune': typeof GoogleWorkspaceGoogleWorkspaceResellerPuneRoute
+  '/google-workspace/google-workspace-reseller-purnia': typeof GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute
+  '/google-workspace/google-workspace-reseller-rae-bareli': typeof GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute
+  '/google-workspace/google-workspace-reseller-raichur': typeof GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute
+  '/google-workspace/google-workspace-reseller-raiganj': typeof GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute
+  '/google-workspace/google-workspace-reseller-raipur': typeof GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute
+  '/google-workspace/google-workspace-reseller-rajahmundry': typeof GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute
+  '/google-workspace/google-workspace-reseller-rajkot': typeof GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute
+  '/google-workspace/google-workspace-reseller-rajpur-sonarpur': typeof GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute
+  '/google-workspace/google-workspace-reseller-ramagundam': typeof GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute
+  '/google-workspace/google-workspace-reseller-rampur': typeof GoogleWorkspaceGoogleWorkspaceResellerRampurRoute
+  '/google-workspace/google-workspace-reseller-ranchi': typeof GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute
+  '/google-workspace/google-workspace-reseller-ratlam': typeof GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute
+  '/google-workspace/google-workspace-reseller-rewa': typeof GoogleWorkspaceGoogleWorkspaceResellerRewaRoute
+  '/google-workspace/google-workspace-reseller-rohtak': typeof GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute
+  '/google-workspace/google-workspace-reseller-roorkee': typeof GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute
+  '/google-workspace/google-workspace-reseller-rourkela': typeof GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute
+  '/google-workspace/google-workspace-reseller-sagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSagarRoute
+  '/google-workspace/google-workspace-reseller-saharanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute
+  '/google-workspace/google-workspace-reseller-salem': typeof GoogleWorkspaceGoogleWorkspaceResellerSalemRoute
+  '/google-workspace/google-workspace-reseller-sambalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute
+  '/google-workspace/google-workspace-reseller-sambhal': typeof GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute
+  '/google-workspace/google-workspace-reseller-sangli': typeof GoogleWorkspaceGoogleWorkspaceResellerSangliRoute
+  '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad': typeof GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute
+  '/google-workspace/google-workspace-reseller-satara': typeof GoogleWorkspaceGoogleWorkspaceResellerSataraRoute
+  '/google-workspace/google-workspace-reseller-satna': typeof GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute
+  '/google-workspace/google-workspace-reseller-secunderabad': typeof GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute
+  '/google-workspace/google-workspace-reseller-serampore': typeof GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute
+  '/google-workspace/google-workspace-reseller-shahjahanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute
+  '/google-workspace/google-workspace-reseller-shimla': typeof GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute
+  '/google-workspace/google-workspace-reseller-shivamogga': typeof GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute
+  '/google-workspace/google-workspace-reseller-shivpuri': typeof GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute
+  '/google-workspace/google-workspace-reseller-sikar': typeof GoogleWorkspaceGoogleWorkspaceResellerSikarRoute
+  '/google-workspace/google-workspace-reseller-siliguri': typeof GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute
+  '/google-workspace/google-workspace-reseller-singrauli': typeof GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute
+  '/google-workspace/google-workspace-reseller-sirsa': typeof GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute
+  '/google-workspace/google-workspace-reseller-sivakasi': typeof GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute
+  '/google-workspace/google-workspace-reseller-solapur': typeof GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute
+  '/google-workspace/google-workspace-reseller-sonipat': typeof GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute
+  '/google-workspace/google-workspace-reseller-sri-ganganagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute
+  '/google-workspace/google-workspace-reseller-srinagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute
+  '/google-workspace/google-workspace-reseller-sriperumbudur': typeof GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute
+  '/google-workspace/google-workspace-reseller-surat': typeof GoogleWorkspaceGoogleWorkspaceResellerSuratRoute
+  '/google-workspace/google-workspace-reseller-surendranagar-dudhrej': typeof GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute
+  '/google-workspace/google-workspace-reseller-suryapet': typeof GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute
+  '/google-workspace/google-workspace-reseller-thanjavur': typeof GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute
+  '/google-workspace/google-workspace-reseller-thiruvananthapuram': typeof GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute
+  '/google-workspace/google-workspace-reseller-thrissur': typeof GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute
+  '/google-workspace/google-workspace-reseller-tiruchirappalli': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute
+  '/google-workspace/google-workspace-reseller-tirunelveli': typeof GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute
+  '/google-workspace/google-workspace-reseller-tirupati': typeof GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute
+  '/google-workspace/google-workspace-reseller-tiruppur': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute
+  '/google-workspace/google-workspace-reseller-tiruvottiyur': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute
+  '/google-workspace/google-workspace-reseller-tumkur': typeof GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute
+  '/google-workspace/google-workspace-reseller-udaipur': typeof GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute
+  '/google-workspace/google-workspace-reseller-ujjain': typeof GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute
+  '/google-workspace/google-workspace-reseller-ulhasnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute
+  '/google-workspace/google-workspace-reseller-uluberia': typeof GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute
+  '/google-workspace/google-workspace-reseller-unnao': typeof GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute
+  '/google-workspace/google-workspace-reseller-vadodara': typeof GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute
+  '/google-workspace/google-workspace-reseller-varanasi': typeof GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute
+  '/google-workspace/google-workspace-reseller-vasai-virar': typeof GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute
+  '/google-workspace/google-workspace-reseller-vellore': typeof GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute
+  '/google-workspace/google-workspace-reseller-vijayanagaram': typeof GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute
+  '/google-workspace/google-workspace-reseller-vijayawada': typeof GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute
+  '/google-workspace/google-workspace-reseller-visakhapatnam': typeof GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute
+  '/google-workspace/google-workspace-reseller-warangal': typeof GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute
+  '/google-workspace/google-workspace-reseller-yamunanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
+  '/google-workspace/google-workspace-zero-downtime-migration': typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
   '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
+  '/microsoft-365/microsoft-365-business-basic': typeof Microsoft365Microsoft365BusinessBasicRoute
+  '/microsoft-365/microsoft-365-business-premium': typeof Microsoft365Microsoft365BusinessPremiumRoute
+  '/microsoft-365/microsoft-365-business-standard': typeof Microsoft365Microsoft365BusinessStandardRoute
+  '/microsoft-365/microsoft-365-enterprise-e1': typeof Microsoft365Microsoft365EnterpriseE1Route
+  '/microsoft-365/microsoft-365-enterprise-e3': typeof Microsoft365Microsoft365EnterpriseE3Route
+  '/microsoft-365/microsoft-365-enterprise-e5': typeof Microsoft365Microsoft365EnterpriseE5Route
+  '/microsoft-365/microsoft-365-frontline-f1': typeof Microsoft365Microsoft365FrontlineF1Route
+  '/microsoft-365/microsoft-365-frontline-f3': typeof Microsoft365Microsoft365FrontlineF3Route
+  '/microsoft-365/microsoft-365-renewal-bangalore': typeof Microsoft365Microsoft365RenewalBangaloreRoute
+  '/microsoft-365/microsoft-365-renewal-delhi': typeof Microsoft365Microsoft365RenewalDelhiRoute
+  '/microsoft-365/microsoft-365-renewal-east-delhi': typeof Microsoft365Microsoft365RenewalEastDelhiRoute
+  '/microsoft-365/microsoft-365-renewal-ghaziabad': typeof Microsoft365Microsoft365RenewalGhaziabadRoute
+  '/microsoft-365/microsoft-365-renewal-gurgaon': typeof Microsoft365Microsoft365RenewalGurgaonRoute
+  '/microsoft-365/microsoft-365-renewal-mumbai': typeof Microsoft365Microsoft365RenewalMumbaiRoute
+  '/microsoft-365/microsoft-365-renewal-noida': typeof Microsoft365Microsoft365RenewalNoidaRoute
+  '/microsoft-365/microsoft-365-reseller-bangalore': typeof Microsoft365Microsoft365ResellerBangaloreRoute
+  '/microsoft-365/microsoft-365-reseller-delhi': typeof Microsoft365Microsoft365ResellerDelhiRoute
+  '/microsoft-365/microsoft-365-reseller-east-delhi': typeof Microsoft365Microsoft365ResellerEastDelhiRoute
+  '/microsoft-365/microsoft-365-reseller-ghaziabad': typeof Microsoft365Microsoft365ResellerGhaziabadRoute
+  '/microsoft-365/microsoft-365-reseller-gurgaon': typeof Microsoft365Microsoft365ResellerGurgaonRoute
+  '/microsoft-365/microsoft-365-reseller-mumbai': typeof Microsoft365Microsoft365ResellerMumbaiRoute
+  '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
+  '/aws': typeof AwsIndexRoute
   '/google-workspace': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-agents-solution': typeof AiAgentsSolutionRoute
+  '/ai-automation-agency': typeof AiAutomationAgencyRoute
+  '/ai-generated-content': typeof AiGeneratedContentRoute
+  '/ai-influencers-solution': typeof AiInfluencersSolutionRoute
+  '/ai-solution': typeof AiSolutionRoute
+  '/amazon-web-services': typeof AmazonWebServicesRoute
+  '/aws': typeof AwsRouteWithChildren
+  '/backup-archiving': typeof BackupArchivingRoute
+  '/branding-o-r-m': typeof BrandingORMRoute
+  '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
+  '/chatbot-solution': typeof ChatbotSolutionRoute
+  '/cloud-business-automation': typeof CloudBusinessAutomationRoute
+  '/cloud-telephony-solution': typeof CloudTelephonySolutionRoute
+  '/commercial-corporate-videos': typeof CommercialCorporateVideosRoute
+  '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
+  '/crm': typeof CrmRoute
+  '/cyber-security': typeof CyberSecurityRoute
+  '/data-migration-solution': typeof DataMigrationSolutionRoute
+  '/data-security': typeof DataSecurityRoute
+  '/digital-marketing-agency': typeof DigitalMarketingAgencyRoute
+  '/ecommerce-marketing-solution': typeof EcommerceMarketingSolutionRoute
+  '/ecommerce-product-videos': typeof EcommerceProductVideosRoute
+  '/ecommerce-solution': typeof EcommerceSolutionRoute
+  '/employee-training-solution': typeof EmployeeTrainingSolutionRoute
+  '/end-to-end-support': typeof EndToEndSupportRoute
+  '/erp-solution': typeof ErpSolutionRoute
+  '/event-marketing': typeof EventMarketingRoute
+  '/exhibition-marketing': typeof ExhibitionMarketingRoute
+  '/g-suite-training-solution': typeof GSuiteTrainingSolutionRoute
+  '/google-cloud-platform': typeof GoogleCloudPlatformRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
+  '/graphics-solution': typeof GraphicsSolutionRoute
+  '/high-production-cinematic': typeof HighProductionCinematicRoute
+  '/hybrid-cloud': typeof HybridCloudRoute
+  '/hybrid-mail': typeof HybridMailRoute
+  '/inbound-content-marketing': typeof InboundContentMarketingRoute
+  '/internet-leased-line-solution': typeof InternetLeasedLineSolutionRoute
+  '/lead-generation-company': typeof LeadGenerationCompanyRoute
+  '/lead-generation-solution': typeof LeadGenerationSolutionRoute
+  '/linkedin-automation-agency': typeof LinkedinAutomationAgencyRoute
+  '/managed-support': typeof ManagedSupportRoute
   '/microsoft-365': typeof Microsoft365RouteWithChildren
+  '/microsoft-azure': typeof MicrosoftAzureRoute
+  '/microsoft365-services': typeof Microsoft365ServicesRoute
+  '/mobile-app-solution': typeof MobileAppSolutionRoute
+  '/mpls-solution': typeof MplsSolutionRoute
+  '/network-security': typeof NetworkSecurityRoute
+  '/outreach-campaign': typeof OutreachCampaignRoute
+  '/performance-marketing-agency': typeof PerformanceMarketingAgencyRoute
+  '/performance-marketing-solution': typeof PerformanceMarketingSolutionRoute
+  '/print-media-marketing': typeof PrintMediaMarketingRoute
+  '/saas-solution': typeof SaasSolutionRoute
+  '/seo-aeo-agency': typeof SeoAeoAgencyRoute
+  '/seo-solution': typeof SeoSolutionRoute
+  '/setup-implementation-solution': typeof SetupImplementationSolutionRoute
+  '/sip-trunk-solution': typeof SipTrunkSolutionRoute
+  '/social-media-management': typeof SocialMediaManagementRoute
+  '/social-media-marketing-solution': typeof SocialMediaMarketingSolutionRoute
+  '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
+  '/website-solution': typeof WebsiteSolutionRoute
+  '/zoho-mail': typeof ZohoMailRoute
+  '/aws/aws-cloud-migration-services': typeof AwsAwsCloudMigrationServicesRoute
+  '/aws/aws-cloud-services': typeof AwsAwsCloudServicesRoute
+  '/aws/aws-database-services': typeof AwsAwsDatabaseServicesRoute
+  '/aws/aws-ec2-services': typeof AwsAwsEc2ServicesRoute
+  '/aws/aws-hosting-services': typeof AwsAwsHostingServicesRoute
+  '/aws/aws-reseller-ahmedabad': typeof AwsAwsResellerAhmedabadRoute
+  '/aws/aws-reseller-bangalore': typeof AwsAwsResellerBangaloreRoute
+  '/aws/aws-reseller-chennai': typeof AwsAwsResellerChennaiRoute
+  '/aws/aws-reseller-delhi': typeof AwsAwsResellerDelhiRoute
+  '/aws/aws-reseller-hyderabad': typeof AwsAwsResellerHyderabadRoute
+  '/aws/aws-reseller-kolkata': typeof AwsAwsResellerKolkataRoute
+  '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
+  '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
+  '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
+  '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
+  '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
+  '/google-workspace/google-workspace-business-starter': typeof GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute
+  '/google-workspace/google-workspace-cost-savings': typeof GoogleWorkspaceGoogleWorkspaceCostSavingsRoute
+  '/google-workspace/google-workspace-enterprise-partner': typeof GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute
+  '/google-workspace/google-workspace-enterprise-plus': typeof GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute
+  '/google-workspace/google-workspace-enterprise-standard': typeof GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute
+  '/google-workspace/google-workspace-essentials': typeof GoogleWorkspaceGoogleWorkspaceEssentialsRoute
+  '/google-workspace/google-workspace-frontline-standard': typeof GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute
+  '/google-workspace/google-workspace-frontline-starter': typeof GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute
+  '/google-workspace/google-workspace-pricing': typeof GoogleWorkspaceGoogleWorkspacePricingRoute
+  '/google-workspace/google-workspace-renewal-bangalore': typeof GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute
+  '/google-workspace/google-workspace-renewal-delhi': typeof GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute
+  '/google-workspace/google-workspace-renewal-east-delhi': typeof GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute
+  '/google-workspace/google-workspace-renewal-ghaziabad': typeof GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute
+  '/google-workspace/google-workspace-renewal-gurgaon': typeof GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute
+  '/google-workspace/google-workspace-renewal-mumbai': typeof GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute
+  '/google-workspace/google-workspace-renewal-noida': typeof GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute
+  '/google-workspace/google-workspace-reseller-adilabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute
+  '/google-workspace/google-workspace-reseller-agartala': typeof GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute
+  '/google-workspace/google-workspace-reseller-agra': typeof GoogleWorkspaceGoogleWorkspaceResellerAgraRoute
+  '/google-workspace/google-workspace-reseller-ahmedabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute
+  '/google-workspace/google-workspace-reseller-ahmednagar': typeof GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute
+  '/google-workspace/google-workspace-reseller-aizawl': typeof GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute
+  '/google-workspace/google-workspace-reseller-akola': typeof GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute
+  '/google-workspace/google-workspace-reseller-alappuzha': typeof GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute
+  '/google-workspace/google-workspace-reseller-aligarh': typeof GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute
+  '/google-workspace/google-workspace-reseller-allahabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute
+  '/google-workspace/google-workspace-reseller-alwar': typeof GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute
+  '/google-workspace/google-workspace-reseller-amaravati': typeof GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute
+  '/google-workspace/google-workspace-reseller-ambala': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute
+  '/google-workspace/google-workspace-reseller-ambattur': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute
+  '/google-workspace/google-workspace-reseller-ambernath': typeof GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute
+  '/google-workspace/google-workspace-reseller-amravati': typeof GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute
+  '/google-workspace/google-workspace-reseller-amritsar': typeof GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute
+  '/google-workspace/google-workspace-reseller-amroha': typeof GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute
+  '/google-workspace/google-workspace-reseller-anand': typeof GoogleWorkspaceGoogleWorkspaceResellerAnandRoute
+  '/google-workspace/google-workspace-reseller-anantapur': typeof GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute
+  '/google-workspace/google-workspace-reseller-arrah': typeof GoogleWorkspaceGoogleWorkspaceResellerArrahRoute
+  '/google-workspace/google-workspace-reseller-asansol': typeof GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute
+  '/google-workspace/google-workspace-reseller-aurangabad': typeof GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute
+  '/google-workspace/google-workspace-reseller-avadi': typeof GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute
+  '/google-workspace/google-workspace-reseller-baddi': typeof GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute
+  '/google-workspace/google-workspace-reseller-baharampur': typeof GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute
+  '/google-workspace/google-workspace-reseller-bahraich': typeof GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute
+  '/google-workspace/google-workspace-reseller-bally': typeof GoogleWorkspaceGoogleWorkspaceResellerBallyRoute
   '/google-workspace/google-workspace-reseller-bangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  '/google-workspace/google-workspace-reseller-baranagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute
+  '/google-workspace/google-workspace-reseller-barasat': typeof GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute
+  '/google-workspace/google-workspace-reseller-bardhaman': typeof GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute
+  '/google-workspace/google-workspace-reseller-bareilly': typeof GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute
+  '/google-workspace/google-workspace-reseller-bathinda': typeof GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute
+  '/google-workspace/google-workspace-reseller-begusarai': typeof GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute
+  '/google-workspace/google-workspace-reseller-belgaum': typeof GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute
+  '/google-workspace/google-workspace-reseller-bellary': typeof GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute
+  '/google-workspace/google-workspace-reseller-berhampur': typeof GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute
+  '/google-workspace/google-workspace-reseller-bhagalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute
+  '/google-workspace/google-workspace-reseller-bharatpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute
+  '/google-workspace/google-workspace-reseller-bhatpara': typeof GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute
+  '/google-workspace/google-workspace-reseller-bhavnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute
+  '/google-workspace/google-workspace-reseller-bhilai': typeof GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute
+  '/google-workspace/google-workspace-reseller-bhilwara': typeof GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute
+  '/google-workspace/google-workspace-reseller-bhind': typeof GoogleWorkspaceGoogleWorkspaceResellerBhindRoute
+  '/google-workspace/google-workspace-reseller-bhiwandi': typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute
+  '/google-workspace/google-workspace-reseller-bhiwani': typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute
+  '/google-workspace/google-workspace-reseller-bhopal': typeof GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute
+  '/google-workspace/google-workspace-reseller-bhubaneswar': typeof GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute
+  '/google-workspace/google-workspace-reseller-bhusawal': typeof GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute
+  '/google-workspace/google-workspace-reseller-bidar': typeof GoogleWorkspaceGoogleWorkspaceResellerBidarRoute
+  '/google-workspace/google-workspace-reseller-bidhan-nagar': typeof GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute
+  '/google-workspace/google-workspace-reseller-bihar-sharif': typeof GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute
+  '/google-workspace/google-workspace-reseller-bijapur': typeof GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute
+  '/google-workspace/google-workspace-reseller-bikaner': typeof GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute
+  '/google-workspace/google-workspace-reseller-bilaspur': typeof GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute
+  '/google-workspace/google-workspace-reseller-bokaro': typeof GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute
+  '/google-workspace/google-workspace-reseller-bulandshahr': typeof GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute
+  '/google-workspace/google-workspace-reseller-burhanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute
+  '/google-workspace/google-workspace-reseller-chandigarh': typeof GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute
+  '/google-workspace/google-workspace-reseller-chandrapur': typeof GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute
+  '/google-workspace/google-workspace-reseller-chapra': typeof GoogleWorkspaceGoogleWorkspaceResellerChapraRoute
+  '/google-workspace/google-workspace-reseller-chennai': typeof GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute
+  '/google-workspace/google-workspace-reseller-chinsurah': typeof GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute
+  '/google-workspace/google-workspace-reseller-chittoor': typeof GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute
+  '/google-workspace/google-workspace-reseller-coimbatore': typeof GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute
+  '/google-workspace/google-workspace-reseller-cuttack': typeof GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute
+  '/google-workspace/google-workspace-reseller-danapur': typeof GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute
+  '/google-workspace/google-workspace-reseller-darbhanga': typeof GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute
+  '/google-workspace/google-workspace-reseller-davanagere': typeof GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute
+  '/google-workspace/google-workspace-reseller-dehradun': typeof GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute
+  '/google-workspace/google-workspace-reseller-delhi': typeof GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute
+  '/google-workspace/google-workspace-reseller-deoghar': typeof GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute
+  '/google-workspace/google-workspace-reseller-dewas': typeof GoogleWorkspaceGoogleWorkspaceResellerDewasRoute
+  '/google-workspace/google-workspace-reseller-dhanbad': typeof GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute
+  '/google-workspace/google-workspace-reseller-dhule': typeof GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute
+  '/google-workspace/google-workspace-reseller-dindigul': typeof GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute
+  '/google-workspace/google-workspace-reseller-durg': typeof GoogleWorkspaceGoogleWorkspaceResellerDurgRoute
+  '/google-workspace/google-workspace-reseller-east-delhi': typeof GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute
+  '/google-workspace/google-workspace-reseller-eluru': typeof GoogleWorkspaceGoogleWorkspaceResellerEluruRoute
+  '/google-workspace/google-workspace-reseller-english-bazar': typeof GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute
+  '/google-workspace/google-workspace-reseller-erode': typeof GoogleWorkspaceGoogleWorkspaceResellerErodeRoute
+  '/google-workspace/google-workspace-reseller-etawah': typeof GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute
+  '/google-workspace/google-workspace-reseller-faridabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute
+  '/google-workspace/google-workspace-reseller-farrukhabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute
+  '/google-workspace/google-workspace-reseller-fatehpur': typeof GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute
+  '/google-workspace/google-workspace-reseller-firozabad': typeof GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute
+  '/google-workspace/google-workspace-reseller-gadwal': typeof GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute
+  '/google-workspace/google-workspace-reseller-gandhidham': typeof GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute
+  '/google-workspace/google-workspace-reseller-gandhinagar': typeof GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute
+  '/google-workspace/google-workspace-reseller-gaya': typeof GoogleWorkspaceGoogleWorkspaceResellerGayaRoute
+  '/google-workspace/google-workspace-reseller-ghaziabad': typeof GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute
+  '/google-workspace/google-workspace-reseller-gopalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute
+  '/google-workspace/google-workspace-reseller-gorakhpur': typeof GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute
+  '/google-workspace/google-workspace-reseller-greater-noida': typeof GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute
+  '/google-workspace/google-workspace-reseller-guna': typeof GoogleWorkspaceGoogleWorkspaceResellerGunaRoute
+  '/google-workspace/google-workspace-reseller-guntur': typeof GoogleWorkspaceGoogleWorkspaceResellerGunturRoute
+  '/google-workspace/google-workspace-reseller-gurgaon': typeof GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute
+  '/google-workspace/google-workspace-reseller-guwahati': typeof GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute
+  '/google-workspace/google-workspace-reseller-gwalior': typeof GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute
+  '/google-workspace/google-workspace-reseller-hajipur': typeof GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute
+  '/google-workspace/google-workspace-reseller-haldia': typeof GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute
+  '/google-workspace/google-workspace-reseller-hapur': typeof GoogleWorkspaceGoogleWorkspaceResellerHapurRoute
+  '/google-workspace/google-workspace-reseller-haridwar': typeof GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute
+  '/google-workspace/google-workspace-reseller-hospet': typeof GoogleWorkspaceGoogleWorkspaceResellerHospetRoute
+  '/google-workspace/google-workspace-reseller-howrah': typeof GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute
+  '/google-workspace/google-workspace-reseller-hubli-dharwad': typeof GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute
+  '/google-workspace/google-workspace-reseller-hugli': typeof GoogleWorkspaceGoogleWorkspaceResellerHugliRoute
+  '/google-workspace/google-workspace-reseller-hyderabad': typeof GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute
+  '/google-workspace/google-workspace-reseller-ichalkaranji': typeof GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute
+  '/google-workspace/google-workspace-reseller-imphal': typeof GoogleWorkspaceGoogleWorkspaceResellerImphalRoute
+  '/google-workspace/google-workspace-reseller-india': typeof GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute
+  '/google-workspace/google-workspace-reseller-indore': typeof GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute
+  '/google-workspace/google-workspace-reseller-jabalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute
+  '/google-workspace/google-workspace-reseller-jaipur': typeof GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute
+  '/google-workspace/google-workspace-reseller-jalgaon': typeof GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute
+  '/google-workspace/google-workspace-reseller-jalna': typeof GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute
+  '/google-workspace/google-workspace-reseller-jalpaiguri': typeof GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute
+  '/google-workspace/google-workspace-reseller-jammu': typeof GoogleWorkspaceGoogleWorkspaceResellerJammuRoute
+  '/google-workspace/google-workspace-reseller-jamnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute
+  '/google-workspace/google-workspace-reseller-jamshedpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute
+  '/google-workspace/google-workspace-reseller-jaunpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute
+  '/google-workspace/google-workspace-reseller-jhansi': typeof GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute
+  '/google-workspace/google-workspace-reseller-jodhpur': typeof GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute
+  '/google-workspace/google-workspace-reseller-junagadh': typeof GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute
+  '/google-workspace/google-workspace-reseller-kadapa': typeof GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute
+  '/google-workspace/google-workspace-reseller-kakinada': typeof GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute
+  '/google-workspace/google-workspace-reseller-kalyan-dombivali': typeof GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute
+  '/google-workspace/google-workspace-reseller-kamarhati': typeof GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute
+  '/google-workspace/google-workspace-reseller-kanchipuram': typeof GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute
+  '/google-workspace/google-workspace-reseller-kannur': typeof GoogleWorkspaceGoogleWorkspaceResellerKannurRoute
+  '/google-workspace/google-workspace-reseller-kanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute
+  '/google-workspace/google-workspace-reseller-karaikudi': typeof GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute
+  '/google-workspace/google-workspace-reseller-karimnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute
+  '/google-workspace/google-workspace-reseller-karnal': typeof GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute
+  '/google-workspace/google-workspace-reseller-katihar': typeof GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute
+  '/google-workspace/google-workspace-reseller-khammam': typeof GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute
+  '/google-workspace/google-workspace-reseller-khandwa': typeof GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute
+  '/google-workspace/google-workspace-reseller-kharagpur': typeof GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute
+  '/google-workspace/google-workspace-reseller-khora': typeof GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute
+  '/google-workspace/google-workspace-reseller-kochi': typeof GoogleWorkspaceGoogleWorkspaceResellerKochiRoute
+  '/google-workspace/google-workspace-reseller-kolhapur': typeof GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute
+  '/google-workspace/google-workspace-reseller-kolkata': typeof GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute
+  '/google-workspace/google-workspace-reseller-kollam': typeof GoogleWorkspaceGoogleWorkspaceResellerKollamRoute
+  '/google-workspace/google-workspace-reseller-korba': typeof GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute
+  '/google-workspace/google-workspace-reseller-kota': typeof GoogleWorkspaceGoogleWorkspaceResellerKotaRoute
+  '/google-workspace/google-workspace-reseller-kottayam': typeof GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute
+  '/google-workspace/google-workspace-reseller-kozhikode': typeof GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute
+  '/google-workspace/google-workspace-reseller-kulti': typeof GoogleWorkspaceGoogleWorkspaceResellerKultiRoute
+  '/google-workspace/google-workspace-reseller-kurnool': typeof GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute
+  '/google-workspace/google-workspace-reseller-latur': typeof GoogleWorkspaceGoogleWorkspaceResellerLaturRoute
+  '/google-workspace/google-workspace-reseller-loni': typeof GoogleWorkspaceGoogleWorkspaceResellerLoniRoute
+  '/google-workspace/google-workspace-reseller-lucknow': typeof GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute
+  '/google-workspace/google-workspace-reseller-ludhiana': typeof GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute
+  '/google-workspace/google-workspace-reseller-madhyamgram': typeof GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute
+  '/google-workspace/google-workspace-reseller-madurai': typeof GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute
+  '/google-workspace/google-workspace-reseller-mahesana': typeof GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute
+  '/google-workspace/google-workspace-reseller-maheshtala': typeof GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute
+  '/google-workspace/google-workspace-reseller-malegaon': typeof GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute
+  '/google-workspace/google-workspace-reseller-manesar': typeof GoogleWorkspaceGoogleWorkspaceResellerManesarRoute
+  '/google-workspace/google-workspace-reseller-mangalore': typeof GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute
+  '/google-workspace/google-workspace-reseller-mango': typeof GoogleWorkspaceGoogleWorkspaceResellerMangoRoute
+  '/google-workspace/google-workspace-reseller-mau': typeof GoogleWorkspaceGoogleWorkspaceResellerMauRoute
+  '/google-workspace/google-workspace-reseller-meerut': typeof GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute
+  '/google-workspace/google-workspace-reseller-miryalaguda': typeof GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute
+  '/google-workspace/google-workspace-reseller-mirzapur': typeof GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute
+  '/google-workspace/google-workspace-reseller-morena': typeof GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute
+  '/google-workspace/google-workspace-reseller-morvi': typeof GoogleWorkspaceGoogleWorkspaceResellerMorviRoute
+  '/google-workspace/google-workspace-reseller-mumbai': typeof GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute
+  '/google-workspace/google-workspace-reseller-munger': typeof GoogleWorkspaceGoogleWorkspaceResellerMungerRoute
+  '/google-workspace/google-workspace-reseller-murwara': typeof GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute
+  '/google-workspace/google-workspace-reseller-muzaffarnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute
+  '/google-workspace/google-workspace-reseller-muzaffarpur': typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute
+  '/google-workspace/google-workspace-reseller-mysore': typeof GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute
+  '/google-workspace/google-workspace-reseller-nadiad': typeof GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute
+  '/google-workspace/google-workspace-reseller-nagarcoil': typeof GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute
+  '/google-workspace/google-workspace-reseller-nagpur': typeof GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute
+  '/google-workspace/google-workspace-reseller-naihati': typeof GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute
+  '/google-workspace/google-workspace-reseller-nanded': typeof GoogleWorkspaceGoogleWorkspaceResellerNandedRoute
+  '/google-workspace/google-workspace-reseller-nandyal': typeof GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute
+  '/google-workspace/google-workspace-reseller-nashik': typeof GoogleWorkspaceGoogleWorkspaceResellerNashikRoute
+  '/google-workspace/google-workspace-reseller-navi-mumbai': typeof GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute
+  '/google-workspace/google-workspace-reseller-nellore': typeof GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute
+  '/google-workspace/google-workspace-reseller-nepanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute
+  '/google-workspace/google-workspace-reseller-nizamabad': typeof GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute
+  '/google-workspace/google-workspace-reseller-noida': typeof GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute
+  '/google-workspace/google-workspace-reseller-north-dumdum': typeof GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute
+  '/google-workspace/google-workspace-reseller-ongole': typeof GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute
+  '/google-workspace/google-workspace-reseller-orai': typeof GoogleWorkspaceGoogleWorkspaceResellerOraiRoute
+  '/google-workspace/google-workspace-reseller-ozhukarai': typeof GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute
+  '/google-workspace/google-workspace-reseller-pali': typeof GoogleWorkspaceGoogleWorkspaceResellerPaliRoute
+  '/google-workspace/google-workspace-reseller-pallavaram': typeof GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute
+  '/google-workspace/google-workspace-reseller-panchkula': typeof GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute
+  '/google-workspace/google-workspace-reseller-panihati': typeof GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute
+  '/google-workspace/google-workspace-reseller-panipat': typeof GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute
+  '/google-workspace/google-workspace-reseller-panvel': typeof GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute
+  '/google-workspace/google-workspace-reseller-parbhani': typeof GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute
+  '/google-workspace/google-workspace-reseller-patiala': typeof GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute
+  '/google-workspace/google-workspace-reseller-patna': typeof GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute
+  '/google-workspace/google-workspace-reseller-pimpri-chinchwad': typeof GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute
+  '/google-workspace/google-workspace-reseller-puducherry': typeof GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute
+  '/google-workspace/google-workspace-reseller-pune': typeof GoogleWorkspaceGoogleWorkspaceResellerPuneRoute
+  '/google-workspace/google-workspace-reseller-purnia': typeof GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute
+  '/google-workspace/google-workspace-reseller-rae-bareli': typeof GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute
+  '/google-workspace/google-workspace-reseller-raichur': typeof GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute
+  '/google-workspace/google-workspace-reseller-raiganj': typeof GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute
+  '/google-workspace/google-workspace-reseller-raipur': typeof GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute
+  '/google-workspace/google-workspace-reseller-rajahmundry': typeof GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute
+  '/google-workspace/google-workspace-reseller-rajkot': typeof GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute
+  '/google-workspace/google-workspace-reseller-rajpur-sonarpur': typeof GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute
+  '/google-workspace/google-workspace-reseller-ramagundam': typeof GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute
+  '/google-workspace/google-workspace-reseller-rampur': typeof GoogleWorkspaceGoogleWorkspaceResellerRampurRoute
+  '/google-workspace/google-workspace-reseller-ranchi': typeof GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute
+  '/google-workspace/google-workspace-reseller-ratlam': typeof GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute
+  '/google-workspace/google-workspace-reseller-rewa': typeof GoogleWorkspaceGoogleWorkspaceResellerRewaRoute
+  '/google-workspace/google-workspace-reseller-rohtak': typeof GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute
+  '/google-workspace/google-workspace-reseller-roorkee': typeof GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute
+  '/google-workspace/google-workspace-reseller-rourkela': typeof GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute
+  '/google-workspace/google-workspace-reseller-sagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSagarRoute
+  '/google-workspace/google-workspace-reseller-saharanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute
+  '/google-workspace/google-workspace-reseller-salem': typeof GoogleWorkspaceGoogleWorkspaceResellerSalemRoute
+  '/google-workspace/google-workspace-reseller-sambalpur': typeof GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute
+  '/google-workspace/google-workspace-reseller-sambhal': typeof GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute
+  '/google-workspace/google-workspace-reseller-sangli': typeof GoogleWorkspaceGoogleWorkspaceResellerSangliRoute
+  '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad': typeof GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute
+  '/google-workspace/google-workspace-reseller-satara': typeof GoogleWorkspaceGoogleWorkspaceResellerSataraRoute
+  '/google-workspace/google-workspace-reseller-satna': typeof GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute
+  '/google-workspace/google-workspace-reseller-secunderabad': typeof GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute
+  '/google-workspace/google-workspace-reseller-serampore': typeof GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute
+  '/google-workspace/google-workspace-reseller-shahjahanpur': typeof GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute
+  '/google-workspace/google-workspace-reseller-shimla': typeof GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute
+  '/google-workspace/google-workspace-reseller-shivamogga': typeof GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute
+  '/google-workspace/google-workspace-reseller-shivpuri': typeof GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute
+  '/google-workspace/google-workspace-reseller-sikar': typeof GoogleWorkspaceGoogleWorkspaceResellerSikarRoute
+  '/google-workspace/google-workspace-reseller-siliguri': typeof GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute
+  '/google-workspace/google-workspace-reseller-singrauli': typeof GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute
+  '/google-workspace/google-workspace-reseller-sirsa': typeof GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute
+  '/google-workspace/google-workspace-reseller-sivakasi': typeof GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute
+  '/google-workspace/google-workspace-reseller-solapur': typeof GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute
+  '/google-workspace/google-workspace-reseller-sonipat': typeof GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute
+  '/google-workspace/google-workspace-reseller-sri-ganganagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute
+  '/google-workspace/google-workspace-reseller-srinagar': typeof GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute
+  '/google-workspace/google-workspace-reseller-sriperumbudur': typeof GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute
+  '/google-workspace/google-workspace-reseller-surat': typeof GoogleWorkspaceGoogleWorkspaceResellerSuratRoute
+  '/google-workspace/google-workspace-reseller-surendranagar-dudhrej': typeof GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute
+  '/google-workspace/google-workspace-reseller-suryapet': typeof GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute
+  '/google-workspace/google-workspace-reseller-thanjavur': typeof GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute
+  '/google-workspace/google-workspace-reseller-thiruvananthapuram': typeof GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute
+  '/google-workspace/google-workspace-reseller-thrissur': typeof GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute
+  '/google-workspace/google-workspace-reseller-tiruchirappalli': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute
+  '/google-workspace/google-workspace-reseller-tirunelveli': typeof GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute
+  '/google-workspace/google-workspace-reseller-tirupati': typeof GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute
+  '/google-workspace/google-workspace-reseller-tiruppur': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute
+  '/google-workspace/google-workspace-reseller-tiruvottiyur': typeof GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute
+  '/google-workspace/google-workspace-reseller-tumkur': typeof GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute
+  '/google-workspace/google-workspace-reseller-udaipur': typeof GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute
+  '/google-workspace/google-workspace-reseller-ujjain': typeof GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute
+  '/google-workspace/google-workspace-reseller-ulhasnagar': typeof GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute
+  '/google-workspace/google-workspace-reseller-uluberia': typeof GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute
+  '/google-workspace/google-workspace-reseller-unnao': typeof GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute
+  '/google-workspace/google-workspace-reseller-vadodara': typeof GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute
+  '/google-workspace/google-workspace-reseller-varanasi': typeof GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute
+  '/google-workspace/google-workspace-reseller-vasai-virar': typeof GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute
+  '/google-workspace/google-workspace-reseller-vellore': typeof GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute
+  '/google-workspace/google-workspace-reseller-vijayanagaram': typeof GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute
+  '/google-workspace/google-workspace-reseller-vijayawada': typeof GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute
+  '/google-workspace/google-workspace-reseller-visakhapatnam': typeof GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute
+  '/google-workspace/google-workspace-reseller-warangal': typeof GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute
+  '/google-workspace/google-workspace-reseller-yamunanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
+  '/google-workspace/google-workspace-zero-downtime-migration': typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
   '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
+  '/microsoft-365/microsoft-365-business-basic': typeof Microsoft365Microsoft365BusinessBasicRoute
+  '/microsoft-365/microsoft-365-business-premium': typeof Microsoft365Microsoft365BusinessPremiumRoute
+  '/microsoft-365/microsoft-365-business-standard': typeof Microsoft365Microsoft365BusinessStandardRoute
+  '/microsoft-365/microsoft-365-enterprise-e1': typeof Microsoft365Microsoft365EnterpriseE1Route
+  '/microsoft-365/microsoft-365-enterprise-e3': typeof Microsoft365Microsoft365EnterpriseE3Route
+  '/microsoft-365/microsoft-365-enterprise-e5': typeof Microsoft365Microsoft365EnterpriseE5Route
+  '/microsoft-365/microsoft-365-frontline-f1': typeof Microsoft365Microsoft365FrontlineF1Route
+  '/microsoft-365/microsoft-365-frontline-f3': typeof Microsoft365Microsoft365FrontlineF3Route
+  '/microsoft-365/microsoft-365-renewal-bangalore': typeof Microsoft365Microsoft365RenewalBangaloreRoute
+  '/microsoft-365/microsoft-365-renewal-delhi': typeof Microsoft365Microsoft365RenewalDelhiRoute
+  '/microsoft-365/microsoft-365-renewal-east-delhi': typeof Microsoft365Microsoft365RenewalEastDelhiRoute
+  '/microsoft-365/microsoft-365-renewal-ghaziabad': typeof Microsoft365Microsoft365RenewalGhaziabadRoute
+  '/microsoft-365/microsoft-365-renewal-gurgaon': typeof Microsoft365Microsoft365RenewalGurgaonRoute
+  '/microsoft-365/microsoft-365-renewal-mumbai': typeof Microsoft365Microsoft365RenewalMumbaiRoute
+  '/microsoft-365/microsoft-365-renewal-noida': typeof Microsoft365Microsoft365RenewalNoidaRoute
+  '/microsoft-365/microsoft-365-reseller-bangalore': typeof Microsoft365Microsoft365ResellerBangaloreRoute
+  '/microsoft-365/microsoft-365-reseller-delhi': typeof Microsoft365Microsoft365ResellerDelhiRoute
+  '/microsoft-365/microsoft-365-reseller-east-delhi': typeof Microsoft365Microsoft365ResellerEastDelhiRoute
+  '/microsoft-365/microsoft-365-reseller-ghaziabad': typeof Microsoft365Microsoft365ResellerGhaziabadRoute
+  '/microsoft-365/microsoft-365-reseller-gurgaon': typeof Microsoft365Microsoft365ResellerGurgaonRoute
+  '/microsoft-365/microsoft-365-reseller-mumbai': typeof Microsoft365Microsoft365ResellerMumbaiRoute
+  '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
+  '/aws/': typeof AwsIndexRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/ai-agents-solution'
+    | '/ai-automation-agency'
+    | '/ai-generated-content'
+    | '/ai-influencers-solution'
+    | '/ai-solution'
+    | '/amazon-web-services'
+    | '/aws'
+    | '/backup-archiving'
+    | '/branding-o-r-m'
+    | '/celebrity-influencer-collaborations'
+    | '/chatbot-solution'
+    | '/cloud-business-automation'
+    | '/cloud-telephony-solution'
+    | '/commercial-corporate-videos'
+    | '/conversion-rate-optimization'
+    | '/crm'
+    | '/cyber-security'
+    | '/data-migration-solution'
+    | '/data-security'
+    | '/digital-marketing-agency'
+    | '/ecommerce-marketing-solution'
+    | '/ecommerce-product-videos'
+    | '/ecommerce-solution'
+    | '/employee-training-solution'
+    | '/end-to-end-support'
+    | '/erp-solution'
+    | '/event-marketing'
+    | '/exhibition-marketing'
+    | '/g-suite-training-solution'
+    | '/google-cloud-platform'
     | '/google-workspace'
+    | '/graphics-solution'
+    | '/high-production-cinematic'
+    | '/hybrid-cloud'
+    | '/hybrid-mail'
+    | '/inbound-content-marketing'
+    | '/internet-leased-line-solution'
+    | '/lead-generation-company'
+    | '/lead-generation-solution'
+    | '/linkedin-automation-agency'
+    | '/managed-support'
     | '/microsoft-365'
+    | '/microsoft-azure'
+    | '/microsoft365-services'
+    | '/mobile-app-solution'
+    | '/mpls-solution'
+    | '/network-security'
+    | '/outreach-campaign'
+    | '/performance-marketing-agency'
+    | '/performance-marketing-solution'
+    | '/print-media-marketing'
+    | '/saas-solution'
+    | '/seo-aeo-agency'
+    | '/seo-solution'
+    | '/setup-implementation-solution'
+    | '/sip-trunk-solution'
+    | '/social-media-management'
+    | '/social-media-marketing-solution'
+    | '/ugc-social-media-videos'
+    | '/website-solution'
+    | '/zoho-mail'
+    | '/aws/aws-cloud-migration-services'
+    | '/aws/aws-cloud-services'
+    | '/aws/aws-database-services'
+    | '/aws/aws-ec2-services'
+    | '/aws/aws-hosting-services'
+    | '/aws/aws-reseller-ahmedabad'
+    | '/aws/aws-reseller-bangalore'
+    | '/aws/aws-reseller-chennai'
+    | '/aws/aws-reseller-delhi'
+    | '/aws/aws-reseller-hyderabad'
+    | '/aws/aws-reseller-kolkata'
+    | '/aws/aws-reseller-mumbai'
+    | '/aws/aws-reseller-pune'
+    | '/aws/aws-s3-services'
+    | '/google-workspace/google-workspace-best-price'
+    | '/google-workspace/google-workspace-business-plus'
+    | '/google-workspace/google-workspace-business-standard'
+    | '/google-workspace/google-workspace-business-starter'
+    | '/google-workspace/google-workspace-cost-savings'
+    | '/google-workspace/google-workspace-enterprise-partner'
+    | '/google-workspace/google-workspace-enterprise-plus'
+    | '/google-workspace/google-workspace-enterprise-standard'
+    | '/google-workspace/google-workspace-essentials'
+    | '/google-workspace/google-workspace-frontline-standard'
+    | '/google-workspace/google-workspace-frontline-starter'
+    | '/google-workspace/google-workspace-pricing'
+    | '/google-workspace/google-workspace-renewal-bangalore'
+    | '/google-workspace/google-workspace-renewal-delhi'
+    | '/google-workspace/google-workspace-renewal-east-delhi'
+    | '/google-workspace/google-workspace-renewal-ghaziabad'
+    | '/google-workspace/google-workspace-renewal-gurgaon'
+    | '/google-workspace/google-workspace-renewal-mumbai'
+    | '/google-workspace/google-workspace-renewal-noida'
+    | '/google-workspace/google-workspace-reseller-adilabad'
+    | '/google-workspace/google-workspace-reseller-agartala'
+    | '/google-workspace/google-workspace-reseller-agra'
+    | '/google-workspace/google-workspace-reseller-ahmedabad'
+    | '/google-workspace/google-workspace-reseller-ahmednagar'
+    | '/google-workspace/google-workspace-reseller-aizawl'
+    | '/google-workspace/google-workspace-reseller-akola'
+    | '/google-workspace/google-workspace-reseller-alappuzha'
+    | '/google-workspace/google-workspace-reseller-aligarh'
+    | '/google-workspace/google-workspace-reseller-allahabad'
+    | '/google-workspace/google-workspace-reseller-alwar'
+    | '/google-workspace/google-workspace-reseller-amaravati'
+    | '/google-workspace/google-workspace-reseller-ambala'
+    | '/google-workspace/google-workspace-reseller-ambattur'
+    | '/google-workspace/google-workspace-reseller-ambernath'
+    | '/google-workspace/google-workspace-reseller-amravati'
+    | '/google-workspace/google-workspace-reseller-amritsar'
+    | '/google-workspace/google-workspace-reseller-amroha'
+    | '/google-workspace/google-workspace-reseller-anand'
+    | '/google-workspace/google-workspace-reseller-anantapur'
+    | '/google-workspace/google-workspace-reseller-arrah'
+    | '/google-workspace/google-workspace-reseller-asansol'
+    | '/google-workspace/google-workspace-reseller-aurangabad'
+    | '/google-workspace/google-workspace-reseller-avadi'
+    | '/google-workspace/google-workspace-reseller-baddi'
+    | '/google-workspace/google-workspace-reseller-baharampur'
+    | '/google-workspace/google-workspace-reseller-bahraich'
+    | '/google-workspace/google-workspace-reseller-bally'
     | '/google-workspace/google-workspace-reseller-bangalore'
+    | '/google-workspace/google-workspace-reseller-baranagar'
+    | '/google-workspace/google-workspace-reseller-barasat'
+    | '/google-workspace/google-workspace-reseller-bardhaman'
+    | '/google-workspace/google-workspace-reseller-bareilly'
+    | '/google-workspace/google-workspace-reseller-bathinda'
+    | '/google-workspace/google-workspace-reseller-begusarai'
+    | '/google-workspace/google-workspace-reseller-belgaum'
+    | '/google-workspace/google-workspace-reseller-bellary'
+    | '/google-workspace/google-workspace-reseller-berhampur'
+    | '/google-workspace/google-workspace-reseller-bhagalpur'
+    | '/google-workspace/google-workspace-reseller-bharatpur'
+    | '/google-workspace/google-workspace-reseller-bhatpara'
+    | '/google-workspace/google-workspace-reseller-bhavnagar'
+    | '/google-workspace/google-workspace-reseller-bhilai'
+    | '/google-workspace/google-workspace-reseller-bhilwara'
+    | '/google-workspace/google-workspace-reseller-bhind'
+    | '/google-workspace/google-workspace-reseller-bhiwandi'
+    | '/google-workspace/google-workspace-reseller-bhiwani'
+    | '/google-workspace/google-workspace-reseller-bhopal'
+    | '/google-workspace/google-workspace-reseller-bhubaneswar'
+    | '/google-workspace/google-workspace-reseller-bhusawal'
+    | '/google-workspace/google-workspace-reseller-bidar'
+    | '/google-workspace/google-workspace-reseller-bidhan-nagar'
+    | '/google-workspace/google-workspace-reseller-bihar-sharif'
+    | '/google-workspace/google-workspace-reseller-bijapur'
+    | '/google-workspace/google-workspace-reseller-bikaner'
+    | '/google-workspace/google-workspace-reseller-bilaspur'
+    | '/google-workspace/google-workspace-reseller-bokaro'
+    | '/google-workspace/google-workspace-reseller-bulandshahr'
+    | '/google-workspace/google-workspace-reseller-burhanpur'
+    | '/google-workspace/google-workspace-reseller-chandigarh'
+    | '/google-workspace/google-workspace-reseller-chandrapur'
+    | '/google-workspace/google-workspace-reseller-chapra'
+    | '/google-workspace/google-workspace-reseller-chennai'
+    | '/google-workspace/google-workspace-reseller-chinsurah'
+    | '/google-workspace/google-workspace-reseller-chittoor'
+    | '/google-workspace/google-workspace-reseller-coimbatore'
+    | '/google-workspace/google-workspace-reseller-cuttack'
+    | '/google-workspace/google-workspace-reseller-danapur'
+    | '/google-workspace/google-workspace-reseller-darbhanga'
+    | '/google-workspace/google-workspace-reseller-davanagere'
+    | '/google-workspace/google-workspace-reseller-dehradun'
+    | '/google-workspace/google-workspace-reseller-delhi'
+    | '/google-workspace/google-workspace-reseller-deoghar'
+    | '/google-workspace/google-workspace-reseller-dewas'
+    | '/google-workspace/google-workspace-reseller-dhanbad'
+    | '/google-workspace/google-workspace-reseller-dhule'
+    | '/google-workspace/google-workspace-reseller-dindigul'
+    | '/google-workspace/google-workspace-reseller-durg'
+    | '/google-workspace/google-workspace-reseller-east-delhi'
+    | '/google-workspace/google-workspace-reseller-eluru'
+    | '/google-workspace/google-workspace-reseller-english-bazar'
+    | '/google-workspace/google-workspace-reseller-erode'
+    | '/google-workspace/google-workspace-reseller-etawah'
+    | '/google-workspace/google-workspace-reseller-faridabad'
+    | '/google-workspace/google-workspace-reseller-farrukhabad'
+    | '/google-workspace/google-workspace-reseller-fatehpur'
+    | '/google-workspace/google-workspace-reseller-firozabad'
+    | '/google-workspace/google-workspace-reseller-gadwal'
+    | '/google-workspace/google-workspace-reseller-gandhidham'
+    | '/google-workspace/google-workspace-reseller-gandhinagar'
+    | '/google-workspace/google-workspace-reseller-gaya'
+    | '/google-workspace/google-workspace-reseller-ghaziabad'
+    | '/google-workspace/google-workspace-reseller-gopalpur'
+    | '/google-workspace/google-workspace-reseller-gorakhpur'
+    | '/google-workspace/google-workspace-reseller-greater-noida'
+    | '/google-workspace/google-workspace-reseller-guna'
+    | '/google-workspace/google-workspace-reseller-guntur'
+    | '/google-workspace/google-workspace-reseller-gurgaon'
+    | '/google-workspace/google-workspace-reseller-guwahati'
+    | '/google-workspace/google-workspace-reseller-gwalior'
+    | '/google-workspace/google-workspace-reseller-hajipur'
+    | '/google-workspace/google-workspace-reseller-haldia'
+    | '/google-workspace/google-workspace-reseller-hapur'
+    | '/google-workspace/google-workspace-reseller-haridwar'
+    | '/google-workspace/google-workspace-reseller-hospet'
+    | '/google-workspace/google-workspace-reseller-howrah'
+    | '/google-workspace/google-workspace-reseller-hubli-dharwad'
+    | '/google-workspace/google-workspace-reseller-hugli'
+    | '/google-workspace/google-workspace-reseller-hyderabad'
+    | '/google-workspace/google-workspace-reseller-ichalkaranji'
+    | '/google-workspace/google-workspace-reseller-imphal'
+    | '/google-workspace/google-workspace-reseller-india'
+    | '/google-workspace/google-workspace-reseller-indore'
+    | '/google-workspace/google-workspace-reseller-jabalpur'
+    | '/google-workspace/google-workspace-reseller-jaipur'
+    | '/google-workspace/google-workspace-reseller-jalgaon'
+    | '/google-workspace/google-workspace-reseller-jalna'
+    | '/google-workspace/google-workspace-reseller-jalpaiguri'
+    | '/google-workspace/google-workspace-reseller-jammu'
+    | '/google-workspace/google-workspace-reseller-jamnagar'
+    | '/google-workspace/google-workspace-reseller-jamshedpur'
+    | '/google-workspace/google-workspace-reseller-jaunpur'
+    | '/google-workspace/google-workspace-reseller-jhansi'
+    | '/google-workspace/google-workspace-reseller-jodhpur'
+    | '/google-workspace/google-workspace-reseller-junagadh'
+    | '/google-workspace/google-workspace-reseller-kadapa'
+    | '/google-workspace/google-workspace-reseller-kakinada'
+    | '/google-workspace/google-workspace-reseller-kalyan-dombivali'
+    | '/google-workspace/google-workspace-reseller-kamarhati'
+    | '/google-workspace/google-workspace-reseller-kanchipuram'
+    | '/google-workspace/google-workspace-reseller-kannur'
+    | '/google-workspace/google-workspace-reseller-kanpur'
+    | '/google-workspace/google-workspace-reseller-karaikudi'
+    | '/google-workspace/google-workspace-reseller-karimnagar'
+    | '/google-workspace/google-workspace-reseller-karnal'
+    | '/google-workspace/google-workspace-reseller-katihar'
+    | '/google-workspace/google-workspace-reseller-khammam'
+    | '/google-workspace/google-workspace-reseller-khandwa'
+    | '/google-workspace/google-workspace-reseller-kharagpur'
+    | '/google-workspace/google-workspace-reseller-khora'
+    | '/google-workspace/google-workspace-reseller-kochi'
+    | '/google-workspace/google-workspace-reseller-kolhapur'
+    | '/google-workspace/google-workspace-reseller-kolkata'
+    | '/google-workspace/google-workspace-reseller-kollam'
+    | '/google-workspace/google-workspace-reseller-korba'
+    | '/google-workspace/google-workspace-reseller-kota'
+    | '/google-workspace/google-workspace-reseller-kottayam'
+    | '/google-workspace/google-workspace-reseller-kozhikode'
+    | '/google-workspace/google-workspace-reseller-kulti'
+    | '/google-workspace/google-workspace-reseller-kurnool'
+    | '/google-workspace/google-workspace-reseller-latur'
+    | '/google-workspace/google-workspace-reseller-loni'
+    | '/google-workspace/google-workspace-reseller-lucknow'
+    | '/google-workspace/google-workspace-reseller-ludhiana'
+    | '/google-workspace/google-workspace-reseller-madhyamgram'
+    | '/google-workspace/google-workspace-reseller-madurai'
+    | '/google-workspace/google-workspace-reseller-mahesana'
+    | '/google-workspace/google-workspace-reseller-maheshtala'
+    | '/google-workspace/google-workspace-reseller-malegaon'
+    | '/google-workspace/google-workspace-reseller-manesar'
+    | '/google-workspace/google-workspace-reseller-mangalore'
+    | '/google-workspace/google-workspace-reseller-mango'
+    | '/google-workspace/google-workspace-reseller-mau'
+    | '/google-workspace/google-workspace-reseller-meerut'
+    | '/google-workspace/google-workspace-reseller-miryalaguda'
+    | '/google-workspace/google-workspace-reseller-mirzapur'
+    | '/google-workspace/google-workspace-reseller-morena'
+    | '/google-workspace/google-workspace-reseller-morvi'
+    | '/google-workspace/google-workspace-reseller-mumbai'
+    | '/google-workspace/google-workspace-reseller-munger'
+    | '/google-workspace/google-workspace-reseller-murwara'
+    | '/google-workspace/google-workspace-reseller-muzaffarnagar'
+    | '/google-workspace/google-workspace-reseller-muzaffarpur'
+    | '/google-workspace/google-workspace-reseller-mysore'
+    | '/google-workspace/google-workspace-reseller-nadiad'
+    | '/google-workspace/google-workspace-reseller-nagarcoil'
+    | '/google-workspace/google-workspace-reseller-nagpur'
+    | '/google-workspace/google-workspace-reseller-naihati'
+    | '/google-workspace/google-workspace-reseller-nanded'
+    | '/google-workspace/google-workspace-reseller-nandyal'
+    | '/google-workspace/google-workspace-reseller-nashik'
+    | '/google-workspace/google-workspace-reseller-navi-mumbai'
+    | '/google-workspace/google-workspace-reseller-nellore'
+    | '/google-workspace/google-workspace-reseller-nepanagar'
+    | '/google-workspace/google-workspace-reseller-nizamabad'
+    | '/google-workspace/google-workspace-reseller-noida'
+    | '/google-workspace/google-workspace-reseller-north-dumdum'
+    | '/google-workspace/google-workspace-reseller-ongole'
+    | '/google-workspace/google-workspace-reseller-orai'
+    | '/google-workspace/google-workspace-reseller-ozhukarai'
+    | '/google-workspace/google-workspace-reseller-pali'
+    | '/google-workspace/google-workspace-reseller-pallavaram'
+    | '/google-workspace/google-workspace-reseller-panchkula'
+    | '/google-workspace/google-workspace-reseller-panihati'
+    | '/google-workspace/google-workspace-reseller-panipat'
+    | '/google-workspace/google-workspace-reseller-panvel'
+    | '/google-workspace/google-workspace-reseller-parbhani'
+    | '/google-workspace/google-workspace-reseller-patiala'
+    | '/google-workspace/google-workspace-reseller-patna'
+    | '/google-workspace/google-workspace-reseller-pimpri-chinchwad'
+    | '/google-workspace/google-workspace-reseller-puducherry'
+    | '/google-workspace/google-workspace-reseller-pune'
+    | '/google-workspace/google-workspace-reseller-purnia'
+    | '/google-workspace/google-workspace-reseller-rae-bareli'
+    | '/google-workspace/google-workspace-reseller-raichur'
+    | '/google-workspace/google-workspace-reseller-raiganj'
+    | '/google-workspace/google-workspace-reseller-raipur'
+    | '/google-workspace/google-workspace-reseller-rajahmundry'
+    | '/google-workspace/google-workspace-reseller-rajkot'
+    | '/google-workspace/google-workspace-reseller-rajpur-sonarpur'
+    | '/google-workspace/google-workspace-reseller-ramagundam'
+    | '/google-workspace/google-workspace-reseller-rampur'
+    | '/google-workspace/google-workspace-reseller-ranchi'
+    | '/google-workspace/google-workspace-reseller-ratlam'
+    | '/google-workspace/google-workspace-reseller-rewa'
+    | '/google-workspace/google-workspace-reseller-rohtak'
+    | '/google-workspace/google-workspace-reseller-roorkee'
+    | '/google-workspace/google-workspace-reseller-rourkela'
+    | '/google-workspace/google-workspace-reseller-sagar'
+    | '/google-workspace/google-workspace-reseller-saharanpur'
+    | '/google-workspace/google-workspace-reseller-salem'
+    | '/google-workspace/google-workspace-reseller-sambalpur'
+    | '/google-workspace/google-workspace-reseller-sambhal'
+    | '/google-workspace/google-workspace-reseller-sangli'
+    | '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad'
+    | '/google-workspace/google-workspace-reseller-satara'
+    | '/google-workspace/google-workspace-reseller-satna'
+    | '/google-workspace/google-workspace-reseller-secunderabad'
+    | '/google-workspace/google-workspace-reseller-serampore'
+    | '/google-workspace/google-workspace-reseller-shahjahanpur'
+    | '/google-workspace/google-workspace-reseller-shimla'
+    | '/google-workspace/google-workspace-reseller-shivamogga'
+    | '/google-workspace/google-workspace-reseller-shivpuri'
+    | '/google-workspace/google-workspace-reseller-sikar'
+    | '/google-workspace/google-workspace-reseller-siliguri'
+    | '/google-workspace/google-workspace-reseller-singrauli'
+    | '/google-workspace/google-workspace-reseller-sirsa'
+    | '/google-workspace/google-workspace-reseller-sivakasi'
+    | '/google-workspace/google-workspace-reseller-solapur'
+    | '/google-workspace/google-workspace-reseller-sonipat'
+    | '/google-workspace/google-workspace-reseller-sri-ganganagar'
+    | '/google-workspace/google-workspace-reseller-srinagar'
+    | '/google-workspace/google-workspace-reseller-sriperumbudur'
+    | '/google-workspace/google-workspace-reseller-surat'
+    | '/google-workspace/google-workspace-reseller-surendranagar-dudhrej'
+    | '/google-workspace/google-workspace-reseller-suryapet'
+    | '/google-workspace/google-workspace-reseller-thanjavur'
+    | '/google-workspace/google-workspace-reseller-thiruvananthapuram'
+    | '/google-workspace/google-workspace-reseller-thrissur'
+    | '/google-workspace/google-workspace-reseller-tiruchirappalli'
+    | '/google-workspace/google-workspace-reseller-tirunelveli'
+    | '/google-workspace/google-workspace-reseller-tirupati'
+    | '/google-workspace/google-workspace-reseller-tiruppur'
+    | '/google-workspace/google-workspace-reseller-tiruvottiyur'
+    | '/google-workspace/google-workspace-reseller-tumkur'
+    | '/google-workspace/google-workspace-reseller-udaipur'
+    | '/google-workspace/google-workspace-reseller-ujjain'
+    | '/google-workspace/google-workspace-reseller-ulhasnagar'
+    | '/google-workspace/google-workspace-reseller-uluberia'
+    | '/google-workspace/google-workspace-reseller-unnao'
+    | '/google-workspace/google-workspace-reseller-vadodara'
+    | '/google-workspace/google-workspace-reseller-varanasi'
+    | '/google-workspace/google-workspace-reseller-vasai-virar'
+    | '/google-workspace/google-workspace-reseller-vellore'
+    | '/google-workspace/google-workspace-reseller-vijayanagaram'
+    | '/google-workspace/google-workspace-reseller-vijayawada'
+    | '/google-workspace/google-workspace-reseller-visakhapatnam'
+    | '/google-workspace/google-workspace-reseller-warangal'
+    | '/google-workspace/google-workspace-reseller-yamunanagar'
+    | '/google-workspace/google-workspace-zero-downtime-migration'
     | '/google-workspace/pricing'
     | '/microsoft-365/comparison'
+    | '/microsoft-365/microsoft-365-business-basic'
+    | '/microsoft-365/microsoft-365-business-premium'
+    | '/microsoft-365/microsoft-365-business-standard'
+    | '/microsoft-365/microsoft-365-enterprise-e1'
+    | '/microsoft-365/microsoft-365-enterprise-e3'
+    | '/microsoft-365/microsoft-365-enterprise-e5'
+    | '/microsoft-365/microsoft-365-frontline-f1'
+    | '/microsoft-365/microsoft-365-frontline-f3'
+    | '/microsoft-365/microsoft-365-renewal-bangalore'
+    | '/microsoft-365/microsoft-365-renewal-delhi'
+    | '/microsoft-365/microsoft-365-renewal-east-delhi'
+    | '/microsoft-365/microsoft-365-renewal-ghaziabad'
+    | '/microsoft-365/microsoft-365-renewal-gurgaon'
+    | '/microsoft-365/microsoft-365-renewal-mumbai'
+    | '/microsoft-365/microsoft-365-renewal-noida'
+    | '/microsoft-365/microsoft-365-reseller-bangalore'
+    | '/microsoft-365/microsoft-365-reseller-delhi'
+    | '/microsoft-365/microsoft-365-reseller-east-delhi'
+    | '/microsoft-365/microsoft-365-reseller-ghaziabad'
+    | '/microsoft-365/microsoft-365-reseller-gurgaon'
+    | '/microsoft-365/microsoft-365-reseller-mumbai'
+    | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
+    | '/aws/'
     | '/google-workspace/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/ai-agents-solution'
+    | '/ai-automation-agency'
+    | '/ai-generated-content'
+    | '/ai-influencers-solution'
+    | '/ai-solution'
+    | '/amazon-web-services'
+    | '/backup-archiving'
+    | '/branding-o-r-m'
+    | '/celebrity-influencer-collaborations'
+    | '/chatbot-solution'
+    | '/cloud-business-automation'
+    | '/cloud-telephony-solution'
+    | '/commercial-corporate-videos'
+    | '/conversion-rate-optimization'
+    | '/crm'
+    | '/cyber-security'
+    | '/data-migration-solution'
+    | '/data-security'
+    | '/digital-marketing-agency'
+    | '/ecommerce-marketing-solution'
+    | '/ecommerce-product-videos'
+    | '/ecommerce-solution'
+    | '/employee-training-solution'
+    | '/end-to-end-support'
+    | '/erp-solution'
+    | '/event-marketing'
+    | '/exhibition-marketing'
+    | '/g-suite-training-solution'
+    | '/google-cloud-platform'
+    | '/graphics-solution'
+    | '/high-production-cinematic'
+    | '/hybrid-cloud'
+    | '/hybrid-mail'
+    | '/inbound-content-marketing'
+    | '/internet-leased-line-solution'
+    | '/lead-generation-company'
+    | '/lead-generation-solution'
+    | '/linkedin-automation-agency'
+    | '/managed-support'
     | '/microsoft-365'
+    | '/microsoft-azure'
+    | '/microsoft365-services'
+    | '/mobile-app-solution'
+    | '/mpls-solution'
+    | '/network-security'
+    | '/outreach-campaign'
+    | '/performance-marketing-agency'
+    | '/performance-marketing-solution'
+    | '/print-media-marketing'
+    | '/saas-solution'
+    | '/seo-aeo-agency'
+    | '/seo-solution'
+    | '/setup-implementation-solution'
+    | '/sip-trunk-solution'
+    | '/social-media-management'
+    | '/social-media-marketing-solution'
+    | '/ugc-social-media-videos'
+    | '/website-solution'
+    | '/zoho-mail'
+    | '/aws/aws-cloud-migration-services'
+    | '/aws/aws-cloud-services'
+    | '/aws/aws-database-services'
+    | '/aws/aws-ec2-services'
+    | '/aws/aws-hosting-services'
+    | '/aws/aws-reseller-ahmedabad'
+    | '/aws/aws-reseller-bangalore'
+    | '/aws/aws-reseller-chennai'
+    | '/aws/aws-reseller-delhi'
+    | '/aws/aws-reseller-hyderabad'
+    | '/aws/aws-reseller-kolkata'
+    | '/aws/aws-reseller-mumbai'
+    | '/aws/aws-reseller-pune'
+    | '/aws/aws-s3-services'
+    | '/google-workspace/google-workspace-best-price'
+    | '/google-workspace/google-workspace-business-plus'
+    | '/google-workspace/google-workspace-business-standard'
+    | '/google-workspace/google-workspace-business-starter'
+    | '/google-workspace/google-workspace-cost-savings'
+    | '/google-workspace/google-workspace-enterprise-partner'
+    | '/google-workspace/google-workspace-enterprise-plus'
+    | '/google-workspace/google-workspace-enterprise-standard'
+    | '/google-workspace/google-workspace-essentials'
+    | '/google-workspace/google-workspace-frontline-standard'
+    | '/google-workspace/google-workspace-frontline-starter'
+    | '/google-workspace/google-workspace-pricing'
+    | '/google-workspace/google-workspace-renewal-bangalore'
+    | '/google-workspace/google-workspace-renewal-delhi'
+    | '/google-workspace/google-workspace-renewal-east-delhi'
+    | '/google-workspace/google-workspace-renewal-ghaziabad'
+    | '/google-workspace/google-workspace-renewal-gurgaon'
+    | '/google-workspace/google-workspace-renewal-mumbai'
+    | '/google-workspace/google-workspace-renewal-noida'
+    | '/google-workspace/google-workspace-reseller-adilabad'
+    | '/google-workspace/google-workspace-reseller-agartala'
+    | '/google-workspace/google-workspace-reseller-agra'
+    | '/google-workspace/google-workspace-reseller-ahmedabad'
+    | '/google-workspace/google-workspace-reseller-ahmednagar'
+    | '/google-workspace/google-workspace-reseller-aizawl'
+    | '/google-workspace/google-workspace-reseller-akola'
+    | '/google-workspace/google-workspace-reseller-alappuzha'
+    | '/google-workspace/google-workspace-reseller-aligarh'
+    | '/google-workspace/google-workspace-reseller-allahabad'
+    | '/google-workspace/google-workspace-reseller-alwar'
+    | '/google-workspace/google-workspace-reseller-amaravati'
+    | '/google-workspace/google-workspace-reseller-ambala'
+    | '/google-workspace/google-workspace-reseller-ambattur'
+    | '/google-workspace/google-workspace-reseller-ambernath'
+    | '/google-workspace/google-workspace-reseller-amravati'
+    | '/google-workspace/google-workspace-reseller-amritsar'
+    | '/google-workspace/google-workspace-reseller-amroha'
+    | '/google-workspace/google-workspace-reseller-anand'
+    | '/google-workspace/google-workspace-reseller-anantapur'
+    | '/google-workspace/google-workspace-reseller-arrah'
+    | '/google-workspace/google-workspace-reseller-asansol'
+    | '/google-workspace/google-workspace-reseller-aurangabad'
+    | '/google-workspace/google-workspace-reseller-avadi'
+    | '/google-workspace/google-workspace-reseller-baddi'
+    | '/google-workspace/google-workspace-reseller-baharampur'
+    | '/google-workspace/google-workspace-reseller-bahraich'
+    | '/google-workspace/google-workspace-reseller-bally'
     | '/google-workspace/google-workspace-reseller-bangalore'
+    | '/google-workspace/google-workspace-reseller-baranagar'
+    | '/google-workspace/google-workspace-reseller-barasat'
+    | '/google-workspace/google-workspace-reseller-bardhaman'
+    | '/google-workspace/google-workspace-reseller-bareilly'
+    | '/google-workspace/google-workspace-reseller-bathinda'
+    | '/google-workspace/google-workspace-reseller-begusarai'
+    | '/google-workspace/google-workspace-reseller-belgaum'
+    | '/google-workspace/google-workspace-reseller-bellary'
+    | '/google-workspace/google-workspace-reseller-berhampur'
+    | '/google-workspace/google-workspace-reseller-bhagalpur'
+    | '/google-workspace/google-workspace-reseller-bharatpur'
+    | '/google-workspace/google-workspace-reseller-bhatpara'
+    | '/google-workspace/google-workspace-reseller-bhavnagar'
+    | '/google-workspace/google-workspace-reseller-bhilai'
+    | '/google-workspace/google-workspace-reseller-bhilwara'
+    | '/google-workspace/google-workspace-reseller-bhind'
+    | '/google-workspace/google-workspace-reseller-bhiwandi'
+    | '/google-workspace/google-workspace-reseller-bhiwani'
+    | '/google-workspace/google-workspace-reseller-bhopal'
+    | '/google-workspace/google-workspace-reseller-bhubaneswar'
+    | '/google-workspace/google-workspace-reseller-bhusawal'
+    | '/google-workspace/google-workspace-reseller-bidar'
+    | '/google-workspace/google-workspace-reseller-bidhan-nagar'
+    | '/google-workspace/google-workspace-reseller-bihar-sharif'
+    | '/google-workspace/google-workspace-reseller-bijapur'
+    | '/google-workspace/google-workspace-reseller-bikaner'
+    | '/google-workspace/google-workspace-reseller-bilaspur'
+    | '/google-workspace/google-workspace-reseller-bokaro'
+    | '/google-workspace/google-workspace-reseller-bulandshahr'
+    | '/google-workspace/google-workspace-reseller-burhanpur'
+    | '/google-workspace/google-workspace-reseller-chandigarh'
+    | '/google-workspace/google-workspace-reseller-chandrapur'
+    | '/google-workspace/google-workspace-reseller-chapra'
+    | '/google-workspace/google-workspace-reseller-chennai'
+    | '/google-workspace/google-workspace-reseller-chinsurah'
+    | '/google-workspace/google-workspace-reseller-chittoor'
+    | '/google-workspace/google-workspace-reseller-coimbatore'
+    | '/google-workspace/google-workspace-reseller-cuttack'
+    | '/google-workspace/google-workspace-reseller-danapur'
+    | '/google-workspace/google-workspace-reseller-darbhanga'
+    | '/google-workspace/google-workspace-reseller-davanagere'
+    | '/google-workspace/google-workspace-reseller-dehradun'
+    | '/google-workspace/google-workspace-reseller-delhi'
+    | '/google-workspace/google-workspace-reseller-deoghar'
+    | '/google-workspace/google-workspace-reseller-dewas'
+    | '/google-workspace/google-workspace-reseller-dhanbad'
+    | '/google-workspace/google-workspace-reseller-dhule'
+    | '/google-workspace/google-workspace-reseller-dindigul'
+    | '/google-workspace/google-workspace-reseller-durg'
+    | '/google-workspace/google-workspace-reseller-east-delhi'
+    | '/google-workspace/google-workspace-reseller-eluru'
+    | '/google-workspace/google-workspace-reseller-english-bazar'
+    | '/google-workspace/google-workspace-reseller-erode'
+    | '/google-workspace/google-workspace-reseller-etawah'
+    | '/google-workspace/google-workspace-reseller-faridabad'
+    | '/google-workspace/google-workspace-reseller-farrukhabad'
+    | '/google-workspace/google-workspace-reseller-fatehpur'
+    | '/google-workspace/google-workspace-reseller-firozabad'
+    | '/google-workspace/google-workspace-reseller-gadwal'
+    | '/google-workspace/google-workspace-reseller-gandhidham'
+    | '/google-workspace/google-workspace-reseller-gandhinagar'
+    | '/google-workspace/google-workspace-reseller-gaya'
+    | '/google-workspace/google-workspace-reseller-ghaziabad'
+    | '/google-workspace/google-workspace-reseller-gopalpur'
+    | '/google-workspace/google-workspace-reseller-gorakhpur'
+    | '/google-workspace/google-workspace-reseller-greater-noida'
+    | '/google-workspace/google-workspace-reseller-guna'
+    | '/google-workspace/google-workspace-reseller-guntur'
+    | '/google-workspace/google-workspace-reseller-gurgaon'
+    | '/google-workspace/google-workspace-reseller-guwahati'
+    | '/google-workspace/google-workspace-reseller-gwalior'
+    | '/google-workspace/google-workspace-reseller-hajipur'
+    | '/google-workspace/google-workspace-reseller-haldia'
+    | '/google-workspace/google-workspace-reseller-hapur'
+    | '/google-workspace/google-workspace-reseller-haridwar'
+    | '/google-workspace/google-workspace-reseller-hospet'
+    | '/google-workspace/google-workspace-reseller-howrah'
+    | '/google-workspace/google-workspace-reseller-hubli-dharwad'
+    | '/google-workspace/google-workspace-reseller-hugli'
+    | '/google-workspace/google-workspace-reseller-hyderabad'
+    | '/google-workspace/google-workspace-reseller-ichalkaranji'
+    | '/google-workspace/google-workspace-reseller-imphal'
+    | '/google-workspace/google-workspace-reseller-india'
+    | '/google-workspace/google-workspace-reseller-indore'
+    | '/google-workspace/google-workspace-reseller-jabalpur'
+    | '/google-workspace/google-workspace-reseller-jaipur'
+    | '/google-workspace/google-workspace-reseller-jalgaon'
+    | '/google-workspace/google-workspace-reseller-jalna'
+    | '/google-workspace/google-workspace-reseller-jalpaiguri'
+    | '/google-workspace/google-workspace-reseller-jammu'
+    | '/google-workspace/google-workspace-reseller-jamnagar'
+    | '/google-workspace/google-workspace-reseller-jamshedpur'
+    | '/google-workspace/google-workspace-reseller-jaunpur'
+    | '/google-workspace/google-workspace-reseller-jhansi'
+    | '/google-workspace/google-workspace-reseller-jodhpur'
+    | '/google-workspace/google-workspace-reseller-junagadh'
+    | '/google-workspace/google-workspace-reseller-kadapa'
+    | '/google-workspace/google-workspace-reseller-kakinada'
+    | '/google-workspace/google-workspace-reseller-kalyan-dombivali'
+    | '/google-workspace/google-workspace-reseller-kamarhati'
+    | '/google-workspace/google-workspace-reseller-kanchipuram'
+    | '/google-workspace/google-workspace-reseller-kannur'
+    | '/google-workspace/google-workspace-reseller-kanpur'
+    | '/google-workspace/google-workspace-reseller-karaikudi'
+    | '/google-workspace/google-workspace-reseller-karimnagar'
+    | '/google-workspace/google-workspace-reseller-karnal'
+    | '/google-workspace/google-workspace-reseller-katihar'
+    | '/google-workspace/google-workspace-reseller-khammam'
+    | '/google-workspace/google-workspace-reseller-khandwa'
+    | '/google-workspace/google-workspace-reseller-kharagpur'
+    | '/google-workspace/google-workspace-reseller-khora'
+    | '/google-workspace/google-workspace-reseller-kochi'
+    | '/google-workspace/google-workspace-reseller-kolhapur'
+    | '/google-workspace/google-workspace-reseller-kolkata'
+    | '/google-workspace/google-workspace-reseller-kollam'
+    | '/google-workspace/google-workspace-reseller-korba'
+    | '/google-workspace/google-workspace-reseller-kota'
+    | '/google-workspace/google-workspace-reseller-kottayam'
+    | '/google-workspace/google-workspace-reseller-kozhikode'
+    | '/google-workspace/google-workspace-reseller-kulti'
+    | '/google-workspace/google-workspace-reseller-kurnool'
+    | '/google-workspace/google-workspace-reseller-latur'
+    | '/google-workspace/google-workspace-reseller-loni'
+    | '/google-workspace/google-workspace-reseller-lucknow'
+    | '/google-workspace/google-workspace-reseller-ludhiana'
+    | '/google-workspace/google-workspace-reseller-madhyamgram'
+    | '/google-workspace/google-workspace-reseller-madurai'
+    | '/google-workspace/google-workspace-reseller-mahesana'
+    | '/google-workspace/google-workspace-reseller-maheshtala'
+    | '/google-workspace/google-workspace-reseller-malegaon'
+    | '/google-workspace/google-workspace-reseller-manesar'
+    | '/google-workspace/google-workspace-reseller-mangalore'
+    | '/google-workspace/google-workspace-reseller-mango'
+    | '/google-workspace/google-workspace-reseller-mau'
+    | '/google-workspace/google-workspace-reseller-meerut'
+    | '/google-workspace/google-workspace-reseller-miryalaguda'
+    | '/google-workspace/google-workspace-reseller-mirzapur'
+    | '/google-workspace/google-workspace-reseller-morena'
+    | '/google-workspace/google-workspace-reseller-morvi'
+    | '/google-workspace/google-workspace-reseller-mumbai'
+    | '/google-workspace/google-workspace-reseller-munger'
+    | '/google-workspace/google-workspace-reseller-murwara'
+    | '/google-workspace/google-workspace-reseller-muzaffarnagar'
+    | '/google-workspace/google-workspace-reseller-muzaffarpur'
+    | '/google-workspace/google-workspace-reseller-mysore'
+    | '/google-workspace/google-workspace-reseller-nadiad'
+    | '/google-workspace/google-workspace-reseller-nagarcoil'
+    | '/google-workspace/google-workspace-reseller-nagpur'
+    | '/google-workspace/google-workspace-reseller-naihati'
+    | '/google-workspace/google-workspace-reseller-nanded'
+    | '/google-workspace/google-workspace-reseller-nandyal'
+    | '/google-workspace/google-workspace-reseller-nashik'
+    | '/google-workspace/google-workspace-reseller-navi-mumbai'
+    | '/google-workspace/google-workspace-reseller-nellore'
+    | '/google-workspace/google-workspace-reseller-nepanagar'
+    | '/google-workspace/google-workspace-reseller-nizamabad'
+    | '/google-workspace/google-workspace-reseller-noida'
+    | '/google-workspace/google-workspace-reseller-north-dumdum'
+    | '/google-workspace/google-workspace-reseller-ongole'
+    | '/google-workspace/google-workspace-reseller-orai'
+    | '/google-workspace/google-workspace-reseller-ozhukarai'
+    | '/google-workspace/google-workspace-reseller-pali'
+    | '/google-workspace/google-workspace-reseller-pallavaram'
+    | '/google-workspace/google-workspace-reseller-panchkula'
+    | '/google-workspace/google-workspace-reseller-panihati'
+    | '/google-workspace/google-workspace-reseller-panipat'
+    | '/google-workspace/google-workspace-reseller-panvel'
+    | '/google-workspace/google-workspace-reseller-parbhani'
+    | '/google-workspace/google-workspace-reseller-patiala'
+    | '/google-workspace/google-workspace-reseller-patna'
+    | '/google-workspace/google-workspace-reseller-pimpri-chinchwad'
+    | '/google-workspace/google-workspace-reseller-puducherry'
+    | '/google-workspace/google-workspace-reseller-pune'
+    | '/google-workspace/google-workspace-reseller-purnia'
+    | '/google-workspace/google-workspace-reseller-rae-bareli'
+    | '/google-workspace/google-workspace-reseller-raichur'
+    | '/google-workspace/google-workspace-reseller-raiganj'
+    | '/google-workspace/google-workspace-reseller-raipur'
+    | '/google-workspace/google-workspace-reseller-rajahmundry'
+    | '/google-workspace/google-workspace-reseller-rajkot'
+    | '/google-workspace/google-workspace-reseller-rajpur-sonarpur'
+    | '/google-workspace/google-workspace-reseller-ramagundam'
+    | '/google-workspace/google-workspace-reseller-rampur'
+    | '/google-workspace/google-workspace-reseller-ranchi'
+    | '/google-workspace/google-workspace-reseller-ratlam'
+    | '/google-workspace/google-workspace-reseller-rewa'
+    | '/google-workspace/google-workspace-reseller-rohtak'
+    | '/google-workspace/google-workspace-reseller-roorkee'
+    | '/google-workspace/google-workspace-reseller-rourkela'
+    | '/google-workspace/google-workspace-reseller-sagar'
+    | '/google-workspace/google-workspace-reseller-saharanpur'
+    | '/google-workspace/google-workspace-reseller-salem'
+    | '/google-workspace/google-workspace-reseller-sambalpur'
+    | '/google-workspace/google-workspace-reseller-sambhal'
+    | '/google-workspace/google-workspace-reseller-sangli'
+    | '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad'
+    | '/google-workspace/google-workspace-reseller-satara'
+    | '/google-workspace/google-workspace-reseller-satna'
+    | '/google-workspace/google-workspace-reseller-secunderabad'
+    | '/google-workspace/google-workspace-reseller-serampore'
+    | '/google-workspace/google-workspace-reseller-shahjahanpur'
+    | '/google-workspace/google-workspace-reseller-shimla'
+    | '/google-workspace/google-workspace-reseller-shivamogga'
+    | '/google-workspace/google-workspace-reseller-shivpuri'
+    | '/google-workspace/google-workspace-reseller-sikar'
+    | '/google-workspace/google-workspace-reseller-siliguri'
+    | '/google-workspace/google-workspace-reseller-singrauli'
+    | '/google-workspace/google-workspace-reseller-sirsa'
+    | '/google-workspace/google-workspace-reseller-sivakasi'
+    | '/google-workspace/google-workspace-reseller-solapur'
+    | '/google-workspace/google-workspace-reseller-sonipat'
+    | '/google-workspace/google-workspace-reseller-sri-ganganagar'
+    | '/google-workspace/google-workspace-reseller-srinagar'
+    | '/google-workspace/google-workspace-reseller-sriperumbudur'
+    | '/google-workspace/google-workspace-reseller-surat'
+    | '/google-workspace/google-workspace-reseller-surendranagar-dudhrej'
+    | '/google-workspace/google-workspace-reseller-suryapet'
+    | '/google-workspace/google-workspace-reseller-thanjavur'
+    | '/google-workspace/google-workspace-reseller-thiruvananthapuram'
+    | '/google-workspace/google-workspace-reseller-thrissur'
+    | '/google-workspace/google-workspace-reseller-tiruchirappalli'
+    | '/google-workspace/google-workspace-reseller-tirunelveli'
+    | '/google-workspace/google-workspace-reseller-tirupati'
+    | '/google-workspace/google-workspace-reseller-tiruppur'
+    | '/google-workspace/google-workspace-reseller-tiruvottiyur'
+    | '/google-workspace/google-workspace-reseller-tumkur'
+    | '/google-workspace/google-workspace-reseller-udaipur'
+    | '/google-workspace/google-workspace-reseller-ujjain'
+    | '/google-workspace/google-workspace-reseller-ulhasnagar'
+    | '/google-workspace/google-workspace-reseller-uluberia'
+    | '/google-workspace/google-workspace-reseller-unnao'
+    | '/google-workspace/google-workspace-reseller-vadodara'
+    | '/google-workspace/google-workspace-reseller-varanasi'
+    | '/google-workspace/google-workspace-reseller-vasai-virar'
+    | '/google-workspace/google-workspace-reseller-vellore'
+    | '/google-workspace/google-workspace-reseller-vijayanagaram'
+    | '/google-workspace/google-workspace-reseller-vijayawada'
+    | '/google-workspace/google-workspace-reseller-visakhapatnam'
+    | '/google-workspace/google-workspace-reseller-warangal'
+    | '/google-workspace/google-workspace-reseller-yamunanagar'
+    | '/google-workspace/google-workspace-zero-downtime-migration'
     | '/google-workspace/pricing'
     | '/microsoft-365/comparison'
+    | '/microsoft-365/microsoft-365-business-basic'
+    | '/microsoft-365/microsoft-365-business-premium'
+    | '/microsoft-365/microsoft-365-business-standard'
+    | '/microsoft-365/microsoft-365-enterprise-e1'
+    | '/microsoft-365/microsoft-365-enterprise-e3'
+    | '/microsoft-365/microsoft-365-enterprise-e5'
+    | '/microsoft-365/microsoft-365-frontline-f1'
+    | '/microsoft-365/microsoft-365-frontline-f3'
+    | '/microsoft-365/microsoft-365-renewal-bangalore'
+    | '/microsoft-365/microsoft-365-renewal-delhi'
+    | '/microsoft-365/microsoft-365-renewal-east-delhi'
+    | '/microsoft-365/microsoft-365-renewal-ghaziabad'
+    | '/microsoft-365/microsoft-365-renewal-gurgaon'
+    | '/microsoft-365/microsoft-365-renewal-mumbai'
+    | '/microsoft-365/microsoft-365-renewal-noida'
+    | '/microsoft-365/microsoft-365-reseller-bangalore'
+    | '/microsoft-365/microsoft-365-reseller-delhi'
+    | '/microsoft-365/microsoft-365-reseller-east-delhi'
+    | '/microsoft-365/microsoft-365-reseller-ghaziabad'
+    | '/microsoft-365/microsoft-365-reseller-gurgaon'
+    | '/microsoft-365/microsoft-365-reseller-mumbai'
+    | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
+    | '/aws'
     | '/google-workspace'
   id:
     | '__root__'
     | '/'
+    | '/ai-agents-solution'
+    | '/ai-automation-agency'
+    | '/ai-generated-content'
+    | '/ai-influencers-solution'
+    | '/ai-solution'
+    | '/amazon-web-services'
+    | '/aws'
+    | '/backup-archiving'
+    | '/branding-o-r-m'
+    | '/celebrity-influencer-collaborations'
+    | '/chatbot-solution'
+    | '/cloud-business-automation'
+    | '/cloud-telephony-solution'
+    | '/commercial-corporate-videos'
+    | '/conversion-rate-optimization'
+    | '/crm'
+    | '/cyber-security'
+    | '/data-migration-solution'
+    | '/data-security'
+    | '/digital-marketing-agency'
+    | '/ecommerce-marketing-solution'
+    | '/ecommerce-product-videos'
+    | '/ecommerce-solution'
+    | '/employee-training-solution'
+    | '/end-to-end-support'
+    | '/erp-solution'
+    | '/event-marketing'
+    | '/exhibition-marketing'
+    | '/g-suite-training-solution'
+    | '/google-cloud-platform'
     | '/google-workspace'
+    | '/graphics-solution'
+    | '/high-production-cinematic'
+    | '/hybrid-cloud'
+    | '/hybrid-mail'
+    | '/inbound-content-marketing'
+    | '/internet-leased-line-solution'
+    | '/lead-generation-company'
+    | '/lead-generation-solution'
+    | '/linkedin-automation-agency'
+    | '/managed-support'
     | '/microsoft-365'
+    | '/microsoft-azure'
+    | '/microsoft365-services'
+    | '/mobile-app-solution'
+    | '/mpls-solution'
+    | '/network-security'
+    | '/outreach-campaign'
+    | '/performance-marketing-agency'
+    | '/performance-marketing-solution'
+    | '/print-media-marketing'
+    | '/saas-solution'
+    | '/seo-aeo-agency'
+    | '/seo-solution'
+    | '/setup-implementation-solution'
+    | '/sip-trunk-solution'
+    | '/social-media-management'
+    | '/social-media-marketing-solution'
+    | '/ugc-social-media-videos'
+    | '/website-solution'
+    | '/zoho-mail'
+    | '/aws/aws-cloud-migration-services'
+    | '/aws/aws-cloud-services'
+    | '/aws/aws-database-services'
+    | '/aws/aws-ec2-services'
+    | '/aws/aws-hosting-services'
+    | '/aws/aws-reseller-ahmedabad'
+    | '/aws/aws-reseller-bangalore'
+    | '/aws/aws-reseller-chennai'
+    | '/aws/aws-reseller-delhi'
+    | '/aws/aws-reseller-hyderabad'
+    | '/aws/aws-reseller-kolkata'
+    | '/aws/aws-reseller-mumbai'
+    | '/aws/aws-reseller-pune'
+    | '/aws/aws-s3-services'
+    | '/google-workspace/google-workspace-best-price'
+    | '/google-workspace/google-workspace-business-plus'
+    | '/google-workspace/google-workspace-business-standard'
+    | '/google-workspace/google-workspace-business-starter'
+    | '/google-workspace/google-workspace-cost-savings'
+    | '/google-workspace/google-workspace-enterprise-partner'
+    | '/google-workspace/google-workspace-enterprise-plus'
+    | '/google-workspace/google-workspace-enterprise-standard'
+    | '/google-workspace/google-workspace-essentials'
+    | '/google-workspace/google-workspace-frontline-standard'
+    | '/google-workspace/google-workspace-frontline-starter'
+    | '/google-workspace/google-workspace-pricing'
+    | '/google-workspace/google-workspace-renewal-bangalore'
+    | '/google-workspace/google-workspace-renewal-delhi'
+    | '/google-workspace/google-workspace-renewal-east-delhi'
+    | '/google-workspace/google-workspace-renewal-ghaziabad'
+    | '/google-workspace/google-workspace-renewal-gurgaon'
+    | '/google-workspace/google-workspace-renewal-mumbai'
+    | '/google-workspace/google-workspace-renewal-noida'
+    | '/google-workspace/google-workspace-reseller-adilabad'
+    | '/google-workspace/google-workspace-reseller-agartala'
+    | '/google-workspace/google-workspace-reseller-agra'
+    | '/google-workspace/google-workspace-reseller-ahmedabad'
+    | '/google-workspace/google-workspace-reseller-ahmednagar'
+    | '/google-workspace/google-workspace-reseller-aizawl'
+    | '/google-workspace/google-workspace-reseller-akola'
+    | '/google-workspace/google-workspace-reseller-alappuzha'
+    | '/google-workspace/google-workspace-reseller-aligarh'
+    | '/google-workspace/google-workspace-reseller-allahabad'
+    | '/google-workspace/google-workspace-reseller-alwar'
+    | '/google-workspace/google-workspace-reseller-amaravati'
+    | '/google-workspace/google-workspace-reseller-ambala'
+    | '/google-workspace/google-workspace-reseller-ambattur'
+    | '/google-workspace/google-workspace-reseller-ambernath'
+    | '/google-workspace/google-workspace-reseller-amravati'
+    | '/google-workspace/google-workspace-reseller-amritsar'
+    | '/google-workspace/google-workspace-reseller-amroha'
+    | '/google-workspace/google-workspace-reseller-anand'
+    | '/google-workspace/google-workspace-reseller-anantapur'
+    | '/google-workspace/google-workspace-reseller-arrah'
+    | '/google-workspace/google-workspace-reseller-asansol'
+    | '/google-workspace/google-workspace-reseller-aurangabad'
+    | '/google-workspace/google-workspace-reseller-avadi'
+    | '/google-workspace/google-workspace-reseller-baddi'
+    | '/google-workspace/google-workspace-reseller-baharampur'
+    | '/google-workspace/google-workspace-reseller-bahraich'
+    | '/google-workspace/google-workspace-reseller-bally'
     | '/google-workspace/google-workspace-reseller-bangalore'
+    | '/google-workspace/google-workspace-reseller-baranagar'
+    | '/google-workspace/google-workspace-reseller-barasat'
+    | '/google-workspace/google-workspace-reseller-bardhaman'
+    | '/google-workspace/google-workspace-reseller-bareilly'
+    | '/google-workspace/google-workspace-reseller-bathinda'
+    | '/google-workspace/google-workspace-reseller-begusarai'
+    | '/google-workspace/google-workspace-reseller-belgaum'
+    | '/google-workspace/google-workspace-reseller-bellary'
+    | '/google-workspace/google-workspace-reseller-berhampur'
+    | '/google-workspace/google-workspace-reseller-bhagalpur'
+    | '/google-workspace/google-workspace-reseller-bharatpur'
+    | '/google-workspace/google-workspace-reseller-bhatpara'
+    | '/google-workspace/google-workspace-reseller-bhavnagar'
+    | '/google-workspace/google-workspace-reseller-bhilai'
+    | '/google-workspace/google-workspace-reseller-bhilwara'
+    | '/google-workspace/google-workspace-reseller-bhind'
+    | '/google-workspace/google-workspace-reseller-bhiwandi'
+    | '/google-workspace/google-workspace-reseller-bhiwani'
+    | '/google-workspace/google-workspace-reseller-bhopal'
+    | '/google-workspace/google-workspace-reseller-bhubaneswar'
+    | '/google-workspace/google-workspace-reseller-bhusawal'
+    | '/google-workspace/google-workspace-reseller-bidar'
+    | '/google-workspace/google-workspace-reseller-bidhan-nagar'
+    | '/google-workspace/google-workspace-reseller-bihar-sharif'
+    | '/google-workspace/google-workspace-reseller-bijapur'
+    | '/google-workspace/google-workspace-reseller-bikaner'
+    | '/google-workspace/google-workspace-reseller-bilaspur'
+    | '/google-workspace/google-workspace-reseller-bokaro'
+    | '/google-workspace/google-workspace-reseller-bulandshahr'
+    | '/google-workspace/google-workspace-reseller-burhanpur'
+    | '/google-workspace/google-workspace-reseller-chandigarh'
+    | '/google-workspace/google-workspace-reseller-chandrapur'
+    | '/google-workspace/google-workspace-reseller-chapra'
+    | '/google-workspace/google-workspace-reseller-chennai'
+    | '/google-workspace/google-workspace-reseller-chinsurah'
+    | '/google-workspace/google-workspace-reseller-chittoor'
+    | '/google-workspace/google-workspace-reseller-coimbatore'
+    | '/google-workspace/google-workspace-reseller-cuttack'
+    | '/google-workspace/google-workspace-reseller-danapur'
+    | '/google-workspace/google-workspace-reseller-darbhanga'
+    | '/google-workspace/google-workspace-reseller-davanagere'
+    | '/google-workspace/google-workspace-reseller-dehradun'
+    | '/google-workspace/google-workspace-reseller-delhi'
+    | '/google-workspace/google-workspace-reseller-deoghar'
+    | '/google-workspace/google-workspace-reseller-dewas'
+    | '/google-workspace/google-workspace-reseller-dhanbad'
+    | '/google-workspace/google-workspace-reseller-dhule'
+    | '/google-workspace/google-workspace-reseller-dindigul'
+    | '/google-workspace/google-workspace-reseller-durg'
+    | '/google-workspace/google-workspace-reseller-east-delhi'
+    | '/google-workspace/google-workspace-reseller-eluru'
+    | '/google-workspace/google-workspace-reseller-english-bazar'
+    | '/google-workspace/google-workspace-reseller-erode'
+    | '/google-workspace/google-workspace-reseller-etawah'
+    | '/google-workspace/google-workspace-reseller-faridabad'
+    | '/google-workspace/google-workspace-reseller-farrukhabad'
+    | '/google-workspace/google-workspace-reseller-fatehpur'
+    | '/google-workspace/google-workspace-reseller-firozabad'
+    | '/google-workspace/google-workspace-reseller-gadwal'
+    | '/google-workspace/google-workspace-reseller-gandhidham'
+    | '/google-workspace/google-workspace-reseller-gandhinagar'
+    | '/google-workspace/google-workspace-reseller-gaya'
+    | '/google-workspace/google-workspace-reseller-ghaziabad'
+    | '/google-workspace/google-workspace-reseller-gopalpur'
+    | '/google-workspace/google-workspace-reseller-gorakhpur'
+    | '/google-workspace/google-workspace-reseller-greater-noida'
+    | '/google-workspace/google-workspace-reseller-guna'
+    | '/google-workspace/google-workspace-reseller-guntur'
+    | '/google-workspace/google-workspace-reseller-gurgaon'
+    | '/google-workspace/google-workspace-reseller-guwahati'
+    | '/google-workspace/google-workspace-reseller-gwalior'
+    | '/google-workspace/google-workspace-reseller-hajipur'
+    | '/google-workspace/google-workspace-reseller-haldia'
+    | '/google-workspace/google-workspace-reseller-hapur'
+    | '/google-workspace/google-workspace-reseller-haridwar'
+    | '/google-workspace/google-workspace-reseller-hospet'
+    | '/google-workspace/google-workspace-reseller-howrah'
+    | '/google-workspace/google-workspace-reseller-hubli-dharwad'
+    | '/google-workspace/google-workspace-reseller-hugli'
+    | '/google-workspace/google-workspace-reseller-hyderabad'
+    | '/google-workspace/google-workspace-reseller-ichalkaranji'
+    | '/google-workspace/google-workspace-reseller-imphal'
+    | '/google-workspace/google-workspace-reseller-india'
+    | '/google-workspace/google-workspace-reseller-indore'
+    | '/google-workspace/google-workspace-reseller-jabalpur'
+    | '/google-workspace/google-workspace-reseller-jaipur'
+    | '/google-workspace/google-workspace-reseller-jalgaon'
+    | '/google-workspace/google-workspace-reseller-jalna'
+    | '/google-workspace/google-workspace-reseller-jalpaiguri'
+    | '/google-workspace/google-workspace-reseller-jammu'
+    | '/google-workspace/google-workspace-reseller-jamnagar'
+    | '/google-workspace/google-workspace-reseller-jamshedpur'
+    | '/google-workspace/google-workspace-reseller-jaunpur'
+    | '/google-workspace/google-workspace-reseller-jhansi'
+    | '/google-workspace/google-workspace-reseller-jodhpur'
+    | '/google-workspace/google-workspace-reseller-junagadh'
+    | '/google-workspace/google-workspace-reseller-kadapa'
+    | '/google-workspace/google-workspace-reseller-kakinada'
+    | '/google-workspace/google-workspace-reseller-kalyan-dombivali'
+    | '/google-workspace/google-workspace-reseller-kamarhati'
+    | '/google-workspace/google-workspace-reseller-kanchipuram'
+    | '/google-workspace/google-workspace-reseller-kannur'
+    | '/google-workspace/google-workspace-reseller-kanpur'
+    | '/google-workspace/google-workspace-reseller-karaikudi'
+    | '/google-workspace/google-workspace-reseller-karimnagar'
+    | '/google-workspace/google-workspace-reseller-karnal'
+    | '/google-workspace/google-workspace-reseller-katihar'
+    | '/google-workspace/google-workspace-reseller-khammam'
+    | '/google-workspace/google-workspace-reseller-khandwa'
+    | '/google-workspace/google-workspace-reseller-kharagpur'
+    | '/google-workspace/google-workspace-reseller-khora'
+    | '/google-workspace/google-workspace-reseller-kochi'
+    | '/google-workspace/google-workspace-reseller-kolhapur'
+    | '/google-workspace/google-workspace-reseller-kolkata'
+    | '/google-workspace/google-workspace-reseller-kollam'
+    | '/google-workspace/google-workspace-reseller-korba'
+    | '/google-workspace/google-workspace-reseller-kota'
+    | '/google-workspace/google-workspace-reseller-kottayam'
+    | '/google-workspace/google-workspace-reseller-kozhikode'
+    | '/google-workspace/google-workspace-reseller-kulti'
+    | '/google-workspace/google-workspace-reseller-kurnool'
+    | '/google-workspace/google-workspace-reseller-latur'
+    | '/google-workspace/google-workspace-reseller-loni'
+    | '/google-workspace/google-workspace-reseller-lucknow'
+    | '/google-workspace/google-workspace-reseller-ludhiana'
+    | '/google-workspace/google-workspace-reseller-madhyamgram'
+    | '/google-workspace/google-workspace-reseller-madurai'
+    | '/google-workspace/google-workspace-reseller-mahesana'
+    | '/google-workspace/google-workspace-reseller-maheshtala'
+    | '/google-workspace/google-workspace-reseller-malegaon'
+    | '/google-workspace/google-workspace-reseller-manesar'
+    | '/google-workspace/google-workspace-reseller-mangalore'
+    | '/google-workspace/google-workspace-reseller-mango'
+    | '/google-workspace/google-workspace-reseller-mau'
+    | '/google-workspace/google-workspace-reseller-meerut'
+    | '/google-workspace/google-workspace-reseller-miryalaguda'
+    | '/google-workspace/google-workspace-reseller-mirzapur'
+    | '/google-workspace/google-workspace-reseller-morena'
+    | '/google-workspace/google-workspace-reseller-morvi'
+    | '/google-workspace/google-workspace-reseller-mumbai'
+    | '/google-workspace/google-workspace-reseller-munger'
+    | '/google-workspace/google-workspace-reseller-murwara'
+    | '/google-workspace/google-workspace-reseller-muzaffarnagar'
+    | '/google-workspace/google-workspace-reseller-muzaffarpur'
+    | '/google-workspace/google-workspace-reseller-mysore'
+    | '/google-workspace/google-workspace-reseller-nadiad'
+    | '/google-workspace/google-workspace-reseller-nagarcoil'
+    | '/google-workspace/google-workspace-reseller-nagpur'
+    | '/google-workspace/google-workspace-reseller-naihati'
+    | '/google-workspace/google-workspace-reseller-nanded'
+    | '/google-workspace/google-workspace-reseller-nandyal'
+    | '/google-workspace/google-workspace-reseller-nashik'
+    | '/google-workspace/google-workspace-reseller-navi-mumbai'
+    | '/google-workspace/google-workspace-reseller-nellore'
+    | '/google-workspace/google-workspace-reseller-nepanagar'
+    | '/google-workspace/google-workspace-reseller-nizamabad'
+    | '/google-workspace/google-workspace-reseller-noida'
+    | '/google-workspace/google-workspace-reseller-north-dumdum'
+    | '/google-workspace/google-workspace-reseller-ongole'
+    | '/google-workspace/google-workspace-reseller-orai'
+    | '/google-workspace/google-workspace-reseller-ozhukarai'
+    | '/google-workspace/google-workspace-reseller-pali'
+    | '/google-workspace/google-workspace-reseller-pallavaram'
+    | '/google-workspace/google-workspace-reseller-panchkula'
+    | '/google-workspace/google-workspace-reseller-panihati'
+    | '/google-workspace/google-workspace-reseller-panipat'
+    | '/google-workspace/google-workspace-reseller-panvel'
+    | '/google-workspace/google-workspace-reseller-parbhani'
+    | '/google-workspace/google-workspace-reseller-patiala'
+    | '/google-workspace/google-workspace-reseller-patna'
+    | '/google-workspace/google-workspace-reseller-pimpri-chinchwad'
+    | '/google-workspace/google-workspace-reseller-puducherry'
+    | '/google-workspace/google-workspace-reseller-pune'
+    | '/google-workspace/google-workspace-reseller-purnia'
+    | '/google-workspace/google-workspace-reseller-rae-bareli'
+    | '/google-workspace/google-workspace-reseller-raichur'
+    | '/google-workspace/google-workspace-reseller-raiganj'
+    | '/google-workspace/google-workspace-reseller-raipur'
+    | '/google-workspace/google-workspace-reseller-rajahmundry'
+    | '/google-workspace/google-workspace-reseller-rajkot'
+    | '/google-workspace/google-workspace-reseller-rajpur-sonarpur'
+    | '/google-workspace/google-workspace-reseller-ramagundam'
+    | '/google-workspace/google-workspace-reseller-rampur'
+    | '/google-workspace/google-workspace-reseller-ranchi'
+    | '/google-workspace/google-workspace-reseller-ratlam'
+    | '/google-workspace/google-workspace-reseller-rewa'
+    | '/google-workspace/google-workspace-reseller-rohtak'
+    | '/google-workspace/google-workspace-reseller-roorkee'
+    | '/google-workspace/google-workspace-reseller-rourkela'
+    | '/google-workspace/google-workspace-reseller-sagar'
+    | '/google-workspace/google-workspace-reseller-saharanpur'
+    | '/google-workspace/google-workspace-reseller-salem'
+    | '/google-workspace/google-workspace-reseller-sambalpur'
+    | '/google-workspace/google-workspace-reseller-sambhal'
+    | '/google-workspace/google-workspace-reseller-sangli'
+    | '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad'
+    | '/google-workspace/google-workspace-reseller-satara'
+    | '/google-workspace/google-workspace-reseller-satna'
+    | '/google-workspace/google-workspace-reseller-secunderabad'
+    | '/google-workspace/google-workspace-reseller-serampore'
+    | '/google-workspace/google-workspace-reseller-shahjahanpur'
+    | '/google-workspace/google-workspace-reseller-shimla'
+    | '/google-workspace/google-workspace-reseller-shivamogga'
+    | '/google-workspace/google-workspace-reseller-shivpuri'
+    | '/google-workspace/google-workspace-reseller-sikar'
+    | '/google-workspace/google-workspace-reseller-siliguri'
+    | '/google-workspace/google-workspace-reseller-singrauli'
+    | '/google-workspace/google-workspace-reseller-sirsa'
+    | '/google-workspace/google-workspace-reseller-sivakasi'
+    | '/google-workspace/google-workspace-reseller-solapur'
+    | '/google-workspace/google-workspace-reseller-sonipat'
+    | '/google-workspace/google-workspace-reseller-sri-ganganagar'
+    | '/google-workspace/google-workspace-reseller-srinagar'
+    | '/google-workspace/google-workspace-reseller-sriperumbudur'
+    | '/google-workspace/google-workspace-reseller-surat'
+    | '/google-workspace/google-workspace-reseller-surendranagar-dudhrej'
+    | '/google-workspace/google-workspace-reseller-suryapet'
+    | '/google-workspace/google-workspace-reseller-thanjavur'
+    | '/google-workspace/google-workspace-reseller-thiruvananthapuram'
+    | '/google-workspace/google-workspace-reseller-thrissur'
+    | '/google-workspace/google-workspace-reseller-tiruchirappalli'
+    | '/google-workspace/google-workspace-reseller-tirunelveli'
+    | '/google-workspace/google-workspace-reseller-tirupati'
+    | '/google-workspace/google-workspace-reseller-tiruppur'
+    | '/google-workspace/google-workspace-reseller-tiruvottiyur'
+    | '/google-workspace/google-workspace-reseller-tumkur'
+    | '/google-workspace/google-workspace-reseller-udaipur'
+    | '/google-workspace/google-workspace-reseller-ujjain'
+    | '/google-workspace/google-workspace-reseller-ulhasnagar'
+    | '/google-workspace/google-workspace-reseller-uluberia'
+    | '/google-workspace/google-workspace-reseller-unnao'
+    | '/google-workspace/google-workspace-reseller-vadodara'
+    | '/google-workspace/google-workspace-reseller-varanasi'
+    | '/google-workspace/google-workspace-reseller-vasai-virar'
+    | '/google-workspace/google-workspace-reseller-vellore'
+    | '/google-workspace/google-workspace-reseller-vijayanagaram'
+    | '/google-workspace/google-workspace-reseller-vijayawada'
+    | '/google-workspace/google-workspace-reseller-visakhapatnam'
+    | '/google-workspace/google-workspace-reseller-warangal'
+    | '/google-workspace/google-workspace-reseller-yamunanagar'
+    | '/google-workspace/google-workspace-zero-downtime-migration'
     | '/google-workspace/pricing'
     | '/microsoft-365/comparison'
+    | '/microsoft-365/microsoft-365-business-basic'
+    | '/microsoft-365/microsoft-365-business-premium'
+    | '/microsoft-365/microsoft-365-business-standard'
+    | '/microsoft-365/microsoft-365-enterprise-e1'
+    | '/microsoft-365/microsoft-365-enterprise-e3'
+    | '/microsoft-365/microsoft-365-enterprise-e5'
+    | '/microsoft-365/microsoft-365-frontline-f1'
+    | '/microsoft-365/microsoft-365-frontline-f3'
+    | '/microsoft-365/microsoft-365-renewal-bangalore'
+    | '/microsoft-365/microsoft-365-renewal-delhi'
+    | '/microsoft-365/microsoft-365-renewal-east-delhi'
+    | '/microsoft-365/microsoft-365-renewal-ghaziabad'
+    | '/microsoft-365/microsoft-365-renewal-gurgaon'
+    | '/microsoft-365/microsoft-365-renewal-mumbai'
+    | '/microsoft-365/microsoft-365-renewal-noida'
+    | '/microsoft-365/microsoft-365-reseller-bangalore'
+    | '/microsoft-365/microsoft-365-reseller-delhi'
+    | '/microsoft-365/microsoft-365-reseller-east-delhi'
+    | '/microsoft-365/microsoft-365-reseller-ghaziabad'
+    | '/microsoft-365/microsoft-365-reseller-gurgaon'
+    | '/microsoft-365/microsoft-365-reseller-mumbai'
+    | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
+    | '/aws/'
     | '/google-workspace/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiAgentsSolutionRoute: typeof AiAgentsSolutionRoute
+  AiAutomationAgencyRoute: typeof AiAutomationAgencyRoute
+  AiGeneratedContentRoute: typeof AiGeneratedContentRoute
+  AiInfluencersSolutionRoute: typeof AiInfluencersSolutionRoute
+  AiSolutionRoute: typeof AiSolutionRoute
+  AmazonWebServicesRoute: typeof AmazonWebServicesRoute
+  AwsRoute: typeof AwsRouteWithChildren
+  BackupArchivingRoute: typeof BackupArchivingRoute
+  BrandingORMRoute: typeof BrandingORMRoute
+  CelebrityInfluencerCollaborationsRoute: typeof CelebrityInfluencerCollaborationsRoute
+  ChatbotSolutionRoute: typeof ChatbotSolutionRoute
+  CloudBusinessAutomationRoute: typeof CloudBusinessAutomationRoute
+  CloudTelephonySolutionRoute: typeof CloudTelephonySolutionRoute
+  CommercialCorporateVideosRoute: typeof CommercialCorporateVideosRoute
+  ConversionRateOptimizationRoute: typeof ConversionRateOptimizationRoute
+  CrmRoute: typeof CrmRoute
+  CyberSecurityRoute: typeof CyberSecurityRoute
+  DataMigrationSolutionRoute: typeof DataMigrationSolutionRoute
+  DataSecurityRoute: typeof DataSecurityRoute
+  DigitalMarketingAgencyRoute: typeof DigitalMarketingAgencyRoute
+  EcommerceMarketingSolutionRoute: typeof EcommerceMarketingSolutionRoute
+  EcommerceProductVideosRoute: typeof EcommerceProductVideosRoute
+  EcommerceSolutionRoute: typeof EcommerceSolutionRoute
+  EmployeeTrainingSolutionRoute: typeof EmployeeTrainingSolutionRoute
+  EndToEndSupportRoute: typeof EndToEndSupportRoute
+  ErpSolutionRoute: typeof ErpSolutionRoute
+  EventMarketingRoute: typeof EventMarketingRoute
+  ExhibitionMarketingRoute: typeof ExhibitionMarketingRoute
+  GSuiteTrainingSolutionRoute: typeof GSuiteTrainingSolutionRoute
+  GoogleCloudPlatformRoute: typeof GoogleCloudPlatformRoute
   GoogleWorkspaceRoute: typeof GoogleWorkspaceRouteWithChildren
+  GraphicsSolutionRoute: typeof GraphicsSolutionRoute
+  HighProductionCinematicRoute: typeof HighProductionCinematicRoute
+  HybridCloudRoute: typeof HybridCloudRoute
+  HybridMailRoute: typeof HybridMailRoute
+  InboundContentMarketingRoute: typeof InboundContentMarketingRoute
+  InternetLeasedLineSolutionRoute: typeof InternetLeasedLineSolutionRoute
+  LeadGenerationCompanyRoute: typeof LeadGenerationCompanyRoute
+  LeadGenerationSolutionRoute: typeof LeadGenerationSolutionRoute
+  LinkedinAutomationAgencyRoute: typeof LinkedinAutomationAgencyRoute
+  ManagedSupportRoute: typeof ManagedSupportRoute
   Microsoft365Route: typeof Microsoft365RouteWithChildren
+  MicrosoftAzureRoute: typeof MicrosoftAzureRoute
+  Microsoft365ServicesRoute: typeof Microsoft365ServicesRoute
+  MobileAppSolutionRoute: typeof MobileAppSolutionRoute
+  MplsSolutionRoute: typeof MplsSolutionRoute
+  NetworkSecurityRoute: typeof NetworkSecurityRoute
+  OutreachCampaignRoute: typeof OutreachCampaignRoute
+  PerformanceMarketingAgencyRoute: typeof PerformanceMarketingAgencyRoute
+  PerformanceMarketingSolutionRoute: typeof PerformanceMarketingSolutionRoute
+  PrintMediaMarketingRoute: typeof PrintMediaMarketingRoute
+  SaasSolutionRoute: typeof SaasSolutionRoute
+  SeoAeoAgencyRoute: typeof SeoAeoAgencyRoute
+  SeoSolutionRoute: typeof SeoSolutionRoute
+  SetupImplementationSolutionRoute: typeof SetupImplementationSolutionRoute
+  SipTrunkSolutionRoute: typeof SipTrunkSolutionRoute
+  SocialMediaManagementRoute: typeof SocialMediaManagementRoute
+  SocialMediaMarketingSolutionRoute: typeof SocialMediaMarketingSolutionRoute
+  UgcSocialMediaVideosRoute: typeof UgcSocialMediaVideosRoute
+  WebsiteSolutionRoute: typeof WebsiteSolutionRoute
+  ZohoMailRoute: typeof ZohoMailRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -137,11 +5124,291 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ai-agents-solution': {
+      id: '/ai-agents-solution'
+      path: '/ai-agents-solution'
+      fullPath: '/ai-agents-solution'
+      preLoaderRoute: typeof AiAgentsSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-automation-agency': {
+      id: '/ai-automation-agency'
+      path: '/ai-automation-agency'
+      fullPath: '/ai-automation-agency'
+      preLoaderRoute: typeof AiAutomationAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-generated-content': {
+      id: '/ai-generated-content'
+      path: '/ai-generated-content'
+      fullPath: '/ai-generated-content'
+      preLoaderRoute: typeof AiGeneratedContentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-influencers-solution': {
+      id: '/ai-influencers-solution'
+      path: '/ai-influencers-solution'
+      fullPath: '/ai-influencers-solution'
+      preLoaderRoute: typeof AiInfluencersSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-solution': {
+      id: '/ai-solution'
+      path: '/ai-solution'
+      fullPath: '/ai-solution'
+      preLoaderRoute: typeof AiSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/amazon-web-services': {
+      id: '/amazon-web-services'
+      path: '/amazon-web-services'
+      fullPath: '/amazon-web-services'
+      preLoaderRoute: typeof AmazonWebServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aws': {
+      id: '/aws'
+      path: '/aws'
+      fullPath: '/aws'
+      preLoaderRoute: typeof AwsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/backup-archiving': {
+      id: '/backup-archiving'
+      path: '/backup-archiving'
+      fullPath: '/backup-archiving'
+      preLoaderRoute: typeof BackupArchivingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/branding-o-r-m': {
+      id: '/branding-o-r-m'
+      path: '/branding-o-r-m'
+      fullPath: '/branding-o-r-m'
+      preLoaderRoute: typeof BrandingORMRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/celebrity-influencer-collaborations': {
+      id: '/celebrity-influencer-collaborations'
+      path: '/celebrity-influencer-collaborations'
+      fullPath: '/celebrity-influencer-collaborations'
+      preLoaderRoute: typeof CelebrityInfluencerCollaborationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/chatbot-solution': {
+      id: '/chatbot-solution'
+      path: '/chatbot-solution'
+      fullPath: '/chatbot-solution'
+      preLoaderRoute: typeof ChatbotSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cloud-business-automation': {
+      id: '/cloud-business-automation'
+      path: '/cloud-business-automation'
+      fullPath: '/cloud-business-automation'
+      preLoaderRoute: typeof CloudBusinessAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cloud-telephony-solution': {
+      id: '/cloud-telephony-solution'
+      path: '/cloud-telephony-solution'
+      fullPath: '/cloud-telephony-solution'
+      preLoaderRoute: typeof CloudTelephonySolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-corporate-videos': {
+      id: '/commercial-corporate-videos'
+      path: '/commercial-corporate-videos'
+      fullPath: '/commercial-corporate-videos'
+      preLoaderRoute: typeof CommercialCorporateVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/conversion-rate-optimization': {
+      id: '/conversion-rate-optimization'
+      path: '/conversion-rate-optimization'
+      fullPath: '/conversion-rate-optimization'
+      preLoaderRoute: typeof ConversionRateOptimizationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/crm': {
+      id: '/crm'
+      path: '/crm'
+      fullPath: '/crm'
+      preLoaderRoute: typeof CrmRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/cyber-security': {
+      id: '/cyber-security'
+      path: '/cyber-security'
+      fullPath: '/cyber-security'
+      preLoaderRoute: typeof CyberSecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/data-migration-solution': {
+      id: '/data-migration-solution'
+      path: '/data-migration-solution'
+      fullPath: '/data-migration-solution'
+      preLoaderRoute: typeof DataMigrationSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/data-security': {
+      id: '/data-security'
+      path: '/data-security'
+      fullPath: '/data-security'
+      preLoaderRoute: typeof DataSecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/digital-marketing-agency': {
+      id: '/digital-marketing-agency'
+      path: '/digital-marketing-agency'
+      fullPath: '/digital-marketing-agency'
+      preLoaderRoute: typeof DigitalMarketingAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecommerce-marketing-solution': {
+      id: '/ecommerce-marketing-solution'
+      path: '/ecommerce-marketing-solution'
+      fullPath: '/ecommerce-marketing-solution'
+      preLoaderRoute: typeof EcommerceMarketingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecommerce-product-videos': {
+      id: '/ecommerce-product-videos'
+      path: '/ecommerce-product-videos'
+      fullPath: '/ecommerce-product-videos'
+      preLoaderRoute: typeof EcommerceProductVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ecommerce-solution': {
+      id: '/ecommerce-solution'
+      path: '/ecommerce-solution'
+      fullPath: '/ecommerce-solution'
+      preLoaderRoute: typeof EcommerceSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/employee-training-solution': {
+      id: '/employee-training-solution'
+      path: '/employee-training-solution'
+      fullPath: '/employee-training-solution'
+      preLoaderRoute: typeof EmployeeTrainingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/end-to-end-support': {
+      id: '/end-to-end-support'
+      path: '/end-to-end-support'
+      fullPath: '/end-to-end-support'
+      preLoaderRoute: typeof EndToEndSupportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/erp-solution': {
+      id: '/erp-solution'
+      path: '/erp-solution'
+      fullPath: '/erp-solution'
+      preLoaderRoute: typeof ErpSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/event-marketing': {
+      id: '/event-marketing'
+      path: '/event-marketing'
+      fullPath: '/event-marketing'
+      preLoaderRoute: typeof EventMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/exhibition-marketing': {
+      id: '/exhibition-marketing'
+      path: '/exhibition-marketing'
+      fullPath: '/exhibition-marketing'
+      preLoaderRoute: typeof ExhibitionMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/g-suite-training-solution': {
+      id: '/g-suite-training-solution'
+      path: '/g-suite-training-solution'
+      fullPath: '/g-suite-training-solution'
+      preLoaderRoute: typeof GSuiteTrainingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/google-cloud-platform': {
+      id: '/google-cloud-platform'
+      path: '/google-cloud-platform'
+      fullPath: '/google-cloud-platform'
+      preLoaderRoute: typeof GoogleCloudPlatformRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/google-workspace': {
       id: '/google-workspace'
       path: '/google-workspace'
       fullPath: '/google-workspace'
       preLoaderRoute: typeof GoogleWorkspaceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/graphics-solution': {
+      id: '/graphics-solution'
+      path: '/graphics-solution'
+      fullPath: '/graphics-solution'
+      preLoaderRoute: typeof GraphicsSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/high-production-cinematic': {
+      id: '/high-production-cinematic'
+      path: '/high-production-cinematic'
+      fullPath: '/high-production-cinematic'
+      preLoaderRoute: typeof HighProductionCinematicRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hybrid-cloud': {
+      id: '/hybrid-cloud'
+      path: '/hybrid-cloud'
+      fullPath: '/hybrid-cloud'
+      preLoaderRoute: typeof HybridCloudRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hybrid-mail': {
+      id: '/hybrid-mail'
+      path: '/hybrid-mail'
+      fullPath: '/hybrid-mail'
+      preLoaderRoute: typeof HybridMailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/inbound-content-marketing': {
+      id: '/inbound-content-marketing'
+      path: '/inbound-content-marketing'
+      fullPath: '/inbound-content-marketing'
+      preLoaderRoute: typeof InboundContentMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/internet-leased-line-solution': {
+      id: '/internet-leased-line-solution'
+      path: '/internet-leased-line-solution'
+      fullPath: '/internet-leased-line-solution'
+      preLoaderRoute: typeof InternetLeasedLineSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lead-generation-company': {
+      id: '/lead-generation-company'
+      path: '/lead-generation-company'
+      fullPath: '/lead-generation-company'
+      preLoaderRoute: typeof LeadGenerationCompanyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lead-generation-solution': {
+      id: '/lead-generation-solution'
+      path: '/lead-generation-solution'
+      fullPath: '/lead-generation-solution'
+      preLoaderRoute: typeof LeadGenerationSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/linkedin-automation-agency': {
+      id: '/linkedin-automation-agency'
+      path: '/linkedin-automation-agency'
+      fullPath: '/linkedin-automation-agency'
+      preLoaderRoute: typeof LinkedinAutomationAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/managed-support': {
+      id: '/managed-support'
+      path: '/managed-support'
+      fullPath: '/managed-support'
+      preLoaderRoute: typeof ManagedSupportRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/microsoft-365': {
@@ -151,6 +5418,244 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Microsoft365RouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/microsoft-azure': {
+      id: '/microsoft-azure'
+      path: '/microsoft-azure'
+      fullPath: '/microsoft-azure'
+      preLoaderRoute: typeof MicrosoftAzureRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/microsoft365-services': {
+      id: '/microsoft365-services'
+      path: '/microsoft365-services'
+      fullPath: '/microsoft365-services'
+      preLoaderRoute: typeof Microsoft365ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mobile-app-solution': {
+      id: '/mobile-app-solution'
+      path: '/mobile-app-solution'
+      fullPath: '/mobile-app-solution'
+      preLoaderRoute: typeof MobileAppSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mpls-solution': {
+      id: '/mpls-solution'
+      path: '/mpls-solution'
+      fullPath: '/mpls-solution'
+      preLoaderRoute: typeof MplsSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/network-security': {
+      id: '/network-security'
+      path: '/network-security'
+      fullPath: '/network-security'
+      preLoaderRoute: typeof NetworkSecurityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/outreach-campaign': {
+      id: '/outreach-campaign'
+      path: '/outreach-campaign'
+      fullPath: '/outreach-campaign'
+      preLoaderRoute: typeof OutreachCampaignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/performance-marketing-agency': {
+      id: '/performance-marketing-agency'
+      path: '/performance-marketing-agency'
+      fullPath: '/performance-marketing-agency'
+      preLoaderRoute: typeof PerformanceMarketingAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/performance-marketing-solution': {
+      id: '/performance-marketing-solution'
+      path: '/performance-marketing-solution'
+      fullPath: '/performance-marketing-solution'
+      preLoaderRoute: typeof PerformanceMarketingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/print-media-marketing': {
+      id: '/print-media-marketing'
+      path: '/print-media-marketing'
+      fullPath: '/print-media-marketing'
+      preLoaderRoute: typeof PrintMediaMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/saas-solution': {
+      id: '/saas-solution'
+      path: '/saas-solution'
+      fullPath: '/saas-solution'
+      preLoaderRoute: typeof SaasSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seo-aeo-agency': {
+      id: '/seo-aeo-agency'
+      path: '/seo-aeo-agency'
+      fullPath: '/seo-aeo-agency'
+      preLoaderRoute: typeof SeoAeoAgencyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/seo-solution': {
+      id: '/seo-solution'
+      path: '/seo-solution'
+      fullPath: '/seo-solution'
+      preLoaderRoute: typeof SeoSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/setup-implementation-solution': {
+      id: '/setup-implementation-solution'
+      path: '/setup-implementation-solution'
+      fullPath: '/setup-implementation-solution'
+      preLoaderRoute: typeof SetupImplementationSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sip-trunk-solution': {
+      id: '/sip-trunk-solution'
+      path: '/sip-trunk-solution'
+      fullPath: '/sip-trunk-solution'
+      preLoaderRoute: typeof SipTrunkSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/social-media-management': {
+      id: '/social-media-management'
+      path: '/social-media-management'
+      fullPath: '/social-media-management'
+      preLoaderRoute: typeof SocialMediaManagementRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/social-media-marketing-solution': {
+      id: '/social-media-marketing-solution'
+      path: '/social-media-marketing-solution'
+      fullPath: '/social-media-marketing-solution'
+      preLoaderRoute: typeof SocialMediaMarketingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ugc-social-media-videos': {
+      id: '/ugc-social-media-videos'
+      path: '/ugc-social-media-videos'
+      fullPath: '/ugc-social-media-videos'
+      preLoaderRoute: typeof UgcSocialMediaVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/website-solution': {
+      id: '/website-solution'
+      path: '/website-solution'
+      fullPath: '/website-solution'
+      preLoaderRoute: typeof WebsiteSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/zoho-mail': {
+      id: '/zoho-mail'
+      path: '/zoho-mail'
+      fullPath: '/zoho-mail'
+      preLoaderRoute: typeof ZohoMailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/aws/': {
+      id: '/aws/'
+      path: '/'
+      fullPath: '/aws/'
+      preLoaderRoute: typeof AwsIndexRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-cloud-migration-services': {
+      id: '/aws/aws-cloud-migration-services'
+      path: '/aws-cloud-migration-services'
+      fullPath: '/aws/aws-cloud-migration-services'
+      preLoaderRoute: typeof AwsAwsCloudMigrationServicesRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-cloud-services': {
+      id: '/aws/aws-cloud-services'
+      path: '/aws-cloud-services'
+      fullPath: '/aws/aws-cloud-services'
+      preLoaderRoute: typeof AwsAwsCloudServicesRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-database-services': {
+      id: '/aws/aws-database-services'
+      path: '/aws-database-services'
+      fullPath: '/aws/aws-database-services'
+      preLoaderRoute: typeof AwsAwsDatabaseServicesRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-ec2-services': {
+      id: '/aws/aws-ec2-services'
+      path: '/aws-ec2-services'
+      fullPath: '/aws/aws-ec2-services'
+      preLoaderRoute: typeof AwsAwsEc2ServicesRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-hosting-services': {
+      id: '/aws/aws-hosting-services'
+      path: '/aws-hosting-services'
+      fullPath: '/aws/aws-hosting-services'
+      preLoaderRoute: typeof AwsAwsHostingServicesRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-ahmedabad': {
+      id: '/aws/aws-reseller-ahmedabad'
+      path: '/aws-reseller-ahmedabad'
+      fullPath: '/aws/aws-reseller-ahmedabad'
+      preLoaderRoute: typeof AwsAwsResellerAhmedabadRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-bangalore': {
+      id: '/aws/aws-reseller-bangalore'
+      path: '/aws-reseller-bangalore'
+      fullPath: '/aws/aws-reseller-bangalore'
+      preLoaderRoute: typeof AwsAwsResellerBangaloreRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-chennai': {
+      id: '/aws/aws-reseller-chennai'
+      path: '/aws-reseller-chennai'
+      fullPath: '/aws/aws-reseller-chennai'
+      preLoaderRoute: typeof AwsAwsResellerChennaiRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-delhi': {
+      id: '/aws/aws-reseller-delhi'
+      path: '/aws-reseller-delhi'
+      fullPath: '/aws/aws-reseller-delhi'
+      preLoaderRoute: typeof AwsAwsResellerDelhiRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-hyderabad': {
+      id: '/aws/aws-reseller-hyderabad'
+      path: '/aws-reseller-hyderabad'
+      fullPath: '/aws/aws-reseller-hyderabad'
+      preLoaderRoute: typeof AwsAwsResellerHyderabadRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-kolkata': {
+      id: '/aws/aws-reseller-kolkata'
+      path: '/aws-reseller-kolkata'
+      fullPath: '/aws/aws-reseller-kolkata'
+      preLoaderRoute: typeof AwsAwsResellerKolkataRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-mumbai': {
+      id: '/aws/aws-reseller-mumbai'
+      path: '/aws-reseller-mumbai'
+      fullPath: '/aws/aws-reseller-mumbai'
+      preLoaderRoute: typeof AwsAwsResellerMumbaiRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-reseller-pune': {
+      id: '/aws/aws-reseller-pune'
+      path: '/aws-reseller-pune'
+      fullPath: '/aws/aws-reseller-pune'
+      preLoaderRoute: typeof AwsAwsResellerPuneRouteImport
+      parentRoute: typeof AwsRoute
+    }
+    '/aws/aws-s3-services': {
+      id: '/aws/aws-s3-services'
+      path: '/aws-s3-services'
+      fullPath: '/aws/aws-s3-services'
+      preLoaderRoute: typeof AwsAwsS3ServicesRouteImport
+      parentRoute: typeof AwsRoute
+    }
     '/google-workspace/': {
       id: '/google-workspace/'
       path: '/'
@@ -158,11 +5663,2027 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GoogleWorkspaceIndexRouteImport
       parentRoute: typeof GoogleWorkspaceRoute
     }
+    '/google-workspace/google-workspace-best-price': {
+      id: '/google-workspace/google-workspace-best-price'
+      path: '/google-workspace-best-price'
+      fullPath: '/google-workspace/google-workspace-best-price'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceBestPriceRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-business-plus': {
+      id: '/google-workspace/google-workspace-business-plus'
+      path: '/google-workspace-business-plus'
+      fullPath: '/google-workspace/google-workspace-business-plus'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-business-standard': {
+      id: '/google-workspace/google-workspace-business-standard'
+      path: '/google-workspace-business-standard'
+      fullPath: '/google-workspace/google-workspace-business-standard'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-business-starter': {
+      id: '/google-workspace/google-workspace-business-starter'
+      path: '/google-workspace-business-starter'
+      fullPath: '/google-workspace/google-workspace-business-starter'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessStarterRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-cost-savings': {
+      id: '/google-workspace/google-workspace-cost-savings'
+      path: '/google-workspace-cost-savings'
+      fullPath: '/google-workspace/google-workspace-cost-savings'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceCostSavingsRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-enterprise-partner': {
+      id: '/google-workspace/google-workspace-enterprise-partner'
+      path: '/google-workspace-enterprise-partner'
+      fullPath: '/google-workspace/google-workspace-enterprise-partner'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-enterprise-plus': {
+      id: '/google-workspace/google-workspace-enterprise-plus'
+      path: '/google-workspace-enterprise-plus'
+      fullPath: '/google-workspace/google-workspace-enterprise-plus'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceEnterprisePlusRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-enterprise-standard': {
+      id: '/google-workspace/google-workspace-enterprise-standard'
+      path: '/google-workspace-enterprise-standard'
+      fullPath: '/google-workspace/google-workspace-enterprise-standard'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-essentials': {
+      id: '/google-workspace/google-workspace-essentials'
+      path: '/google-workspace-essentials'
+      fullPath: '/google-workspace/google-workspace-essentials'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceEssentialsRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-frontline-standard': {
+      id: '/google-workspace/google-workspace-frontline-standard'
+      path: '/google-workspace-frontline-standard'
+      fullPath: '/google-workspace/google-workspace-frontline-standard'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceFrontlineStandardRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-frontline-starter': {
+      id: '/google-workspace/google-workspace-frontline-starter'
+      path: '/google-workspace-frontline-starter'
+      fullPath: '/google-workspace/google-workspace-frontline-starter'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceFrontlineStarterRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-pricing': {
+      id: '/google-workspace/google-workspace-pricing'
+      path: '/google-workspace-pricing'
+      fullPath: '/google-workspace/google-workspace-pricing'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspacePricingRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-bangalore': {
+      id: '/google-workspace/google-workspace-renewal-bangalore'
+      path: '/google-workspace-renewal-bangalore'
+      fullPath: '/google-workspace/google-workspace-renewal-bangalore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-delhi': {
+      id: '/google-workspace/google-workspace-renewal-delhi'
+      path: '/google-workspace-renewal-delhi'
+      fullPath: '/google-workspace/google-workspace-renewal-delhi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalDelhiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-east-delhi': {
+      id: '/google-workspace/google-workspace-renewal-east-delhi'
+      path: '/google-workspace-renewal-east-delhi'
+      fullPath: '/google-workspace/google-workspace-renewal-east-delhi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-ghaziabad': {
+      id: '/google-workspace/google-workspace-renewal-ghaziabad'
+      path: '/google-workspace-renewal-ghaziabad'
+      fullPath: '/google-workspace/google-workspace-renewal-ghaziabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-gurgaon': {
+      id: '/google-workspace/google-workspace-renewal-gurgaon'
+      path: '/google-workspace-renewal-gurgaon'
+      fullPath: '/google-workspace/google-workspace-renewal-gurgaon'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-mumbai': {
+      id: '/google-workspace/google-workspace-renewal-mumbai'
+      path: '/google-workspace-renewal-mumbai'
+      fullPath: '/google-workspace/google-workspace-renewal-mumbai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-renewal-noida': {
+      id: '/google-workspace/google-workspace-renewal-noida'
+      path: '/google-workspace-renewal-noida'
+      fullPath: '/google-workspace/google-workspace-renewal-noida'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalNoidaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-adilabad': {
+      id: '/google-workspace/google-workspace-reseller-adilabad'
+      path: '/google-workspace-reseller-adilabad'
+      fullPath: '/google-workspace/google-workspace-reseller-adilabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAdilabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-agartala': {
+      id: '/google-workspace/google-workspace-reseller-agartala'
+      path: '/google-workspace-reseller-agartala'
+      fullPath: '/google-workspace/google-workspace-reseller-agartala'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAgartalaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-agra': {
+      id: '/google-workspace/google-workspace-reseller-agra'
+      path: '/google-workspace-reseller-agra'
+      fullPath: '/google-workspace/google-workspace-reseller-agra'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAgraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ahmedabad': {
+      id: '/google-workspace/google-workspace-reseller-ahmedabad'
+      path: '/google-workspace-reseller-ahmedabad'
+      fullPath: '/google-workspace/google-workspace-reseller-ahmedabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ahmednagar': {
+      id: '/google-workspace/google-workspace-reseller-ahmednagar'
+      path: '/google-workspace-reseller-ahmednagar'
+      fullPath: '/google-workspace/google-workspace-reseller-ahmednagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-aizawl': {
+      id: '/google-workspace/google-workspace-reseller-aizawl'
+      path: '/google-workspace-reseller-aizawl'
+      fullPath: '/google-workspace/google-workspace-reseller-aizawl'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAizawlRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-akola': {
+      id: '/google-workspace/google-workspace-reseller-akola'
+      path: '/google-workspace-reseller-akola'
+      fullPath: '/google-workspace/google-workspace-reseller-akola'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAkolaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-alappuzha': {
+      id: '/google-workspace/google-workspace-reseller-alappuzha'
+      path: '/google-workspace-reseller-alappuzha'
+      fullPath: '/google-workspace/google-workspace-reseller-alappuzha'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-aligarh': {
+      id: '/google-workspace/google-workspace-reseller-aligarh'
+      path: '/google-workspace-reseller-aligarh'
+      fullPath: '/google-workspace/google-workspace-reseller-aligarh'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAligarhRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-allahabad': {
+      id: '/google-workspace/google-workspace-reseller-allahabad'
+      path: '/google-workspace-reseller-allahabad'
+      fullPath: '/google-workspace/google-workspace-reseller-allahabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAllahabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-alwar': {
+      id: '/google-workspace/google-workspace-reseller-alwar'
+      path: '/google-workspace-reseller-alwar'
+      fullPath: '/google-workspace/google-workspace-reseller-alwar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAlwarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-amaravati': {
+      id: '/google-workspace/google-workspace-reseller-amaravati'
+      path: '/google-workspace-reseller-amaravati'
+      fullPath: '/google-workspace/google-workspace-reseller-amaravati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ambala': {
+      id: '/google-workspace/google-workspace-reseller-ambala'
+      path: '/google-workspace-reseller-ambala'
+      fullPath: '/google-workspace/google-workspace-reseller-ambala'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmbalaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ambattur': {
+      id: '/google-workspace/google-workspace-reseller-ambattur'
+      path: '/google-workspace-reseller-ambattur'
+      fullPath: '/google-workspace/google-workspace-reseller-ambattur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmbatturRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ambernath': {
+      id: '/google-workspace/google-workspace-reseller-ambernath'
+      path: '/google-workspace-reseller-ambernath'
+      fullPath: '/google-workspace/google-workspace-reseller-ambernath'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmbernathRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-amravati': {
+      id: '/google-workspace/google-workspace-reseller-amravati'
+      path: '/google-workspace-reseller-amravati'
+      fullPath: '/google-workspace/google-workspace-reseller-amravati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmravatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-amritsar': {
+      id: '/google-workspace/google-workspace-reseller-amritsar'
+      path: '/google-workspace-reseller-amritsar'
+      fullPath: '/google-workspace/google-workspace-reseller-amritsar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmritsarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-amroha': {
+      id: '/google-workspace/google-workspace-reseller-amroha'
+      path: '/google-workspace-reseller-amroha'
+      fullPath: '/google-workspace/google-workspace-reseller-amroha'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmrohaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-anand': {
+      id: '/google-workspace/google-workspace-reseller-anand'
+      path: '/google-workspace-reseller-anand'
+      fullPath: '/google-workspace/google-workspace-reseller-anand'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAnandRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-anantapur': {
+      id: '/google-workspace/google-workspace-reseller-anantapur'
+      path: '/google-workspace-reseller-anantapur'
+      fullPath: '/google-workspace/google-workspace-reseller-anantapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAnantapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-arrah': {
+      id: '/google-workspace/google-workspace-reseller-arrah'
+      path: '/google-workspace-reseller-arrah'
+      fullPath: '/google-workspace/google-workspace-reseller-arrah'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerArrahRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-asansol': {
+      id: '/google-workspace/google-workspace-reseller-asansol'
+      path: '/google-workspace-reseller-asansol'
+      fullPath: '/google-workspace/google-workspace-reseller-asansol'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAsansolRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-aurangabad': {
+      id: '/google-workspace/google-workspace-reseller-aurangabad'
+      path: '/google-workspace-reseller-aurangabad'
+      fullPath: '/google-workspace/google-workspace-reseller-aurangabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAurangabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-avadi': {
+      id: '/google-workspace/google-workspace-reseller-avadi'
+      path: '/google-workspace-reseller-avadi'
+      fullPath: '/google-workspace/google-workspace-reseller-avadi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAvadiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-baddi': {
+      id: '/google-workspace/google-workspace-reseller-baddi'
+      path: '/google-workspace-reseller-baddi'
+      fullPath: '/google-workspace/google-workspace-reseller-baddi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBaddiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-baharampur': {
+      id: '/google-workspace/google-workspace-reseller-baharampur'
+      path: '/google-workspace-reseller-baharampur'
+      fullPath: '/google-workspace/google-workspace-reseller-baharampur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBaharampurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bahraich': {
+      id: '/google-workspace/google-workspace-reseller-bahraich'
+      path: '/google-workspace-reseller-bahraich'
+      fullPath: '/google-workspace/google-workspace-reseller-bahraich'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBahraichRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bally': {
+      id: '/google-workspace/google-workspace-reseller-bally'
+      path: '/google-workspace-reseller-bally'
+      fullPath: '/google-workspace/google-workspace-reseller-bally'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBallyRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
     '/google-workspace/google-workspace-reseller-bangalore': {
       id: '/google-workspace/google-workspace-reseller-bangalore'
       path: '/google-workspace-reseller-bangalore'
       fullPath: '/google-workspace/google-workspace-reseller-bangalore'
       preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-baranagar': {
+      id: '/google-workspace/google-workspace-reseller-baranagar'
+      path: '/google-workspace-reseller-baranagar'
+      fullPath: '/google-workspace/google-workspace-reseller-baranagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBaranagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-barasat': {
+      id: '/google-workspace/google-workspace-reseller-barasat'
+      path: '/google-workspace-reseller-barasat'
+      fullPath: '/google-workspace/google-workspace-reseller-barasat'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBarasatRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bardhaman': {
+      id: '/google-workspace/google-workspace-reseller-bardhaman'
+      path: '/google-workspace-reseller-bardhaman'
+      fullPath: '/google-workspace/google-workspace-reseller-bardhaman'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBardhamanRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bareilly': {
+      id: '/google-workspace/google-workspace-reseller-bareilly'
+      path: '/google-workspace-reseller-bareilly'
+      fullPath: '/google-workspace/google-workspace-reseller-bareilly'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBareillyRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bathinda': {
+      id: '/google-workspace/google-workspace-reseller-bathinda'
+      path: '/google-workspace-reseller-bathinda'
+      fullPath: '/google-workspace/google-workspace-reseller-bathinda'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBathindaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-begusarai': {
+      id: '/google-workspace/google-workspace-reseller-begusarai'
+      path: '/google-workspace-reseller-begusarai'
+      fullPath: '/google-workspace/google-workspace-reseller-begusarai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-belgaum': {
+      id: '/google-workspace/google-workspace-reseller-belgaum'
+      path: '/google-workspace-reseller-belgaum'
+      fullPath: '/google-workspace/google-workspace-reseller-belgaum'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBelgaumRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bellary': {
+      id: '/google-workspace/google-workspace-reseller-bellary'
+      path: '/google-workspace-reseller-bellary'
+      fullPath: '/google-workspace/google-workspace-reseller-bellary'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBellaryRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-berhampur': {
+      id: '/google-workspace/google-workspace-reseller-berhampur'
+      path: '/google-workspace-reseller-berhampur'
+      fullPath: '/google-workspace/google-workspace-reseller-berhampur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBerhampurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhagalpur': {
+      id: '/google-workspace/google-workspace-reseller-bhagalpur'
+      path: '/google-workspace-reseller-bhagalpur'
+      fullPath: '/google-workspace/google-workspace-reseller-bhagalpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bharatpur': {
+      id: '/google-workspace/google-workspace-reseller-bharatpur'
+      path: '/google-workspace-reseller-bharatpur'
+      fullPath: '/google-workspace/google-workspace-reseller-bharatpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBharatpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhatpara': {
+      id: '/google-workspace/google-workspace-reseller-bhatpara'
+      path: '/google-workspace-reseller-bhatpara'
+      fullPath: '/google-workspace/google-workspace-reseller-bhatpara'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhatparaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhavnagar': {
+      id: '/google-workspace/google-workspace-reseller-bhavnagar'
+      path: '/google-workspace-reseller-bhavnagar'
+      fullPath: '/google-workspace/google-workspace-reseller-bhavnagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhilai': {
+      id: '/google-workspace/google-workspace-reseller-bhilai'
+      path: '/google-workspace-reseller-bhilai'
+      fullPath: '/google-workspace/google-workspace-reseller-bhilai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhilaiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhilwara': {
+      id: '/google-workspace/google-workspace-reseller-bhilwara'
+      path: '/google-workspace-reseller-bhilwara'
+      fullPath: '/google-workspace/google-workspace-reseller-bhilwara'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhind': {
+      id: '/google-workspace/google-workspace-reseller-bhind'
+      path: '/google-workspace-reseller-bhind'
+      fullPath: '/google-workspace/google-workspace-reseller-bhind'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhindRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhiwandi': {
+      id: '/google-workspace/google-workspace-reseller-bhiwandi'
+      path: '/google-workspace-reseller-bhiwandi'
+      fullPath: '/google-workspace/google-workspace-reseller-bhiwandi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhiwani': {
+      id: '/google-workspace/google-workspace-reseller-bhiwani'
+      path: '/google-workspace-reseller-bhiwani'
+      fullPath: '/google-workspace/google-workspace-reseller-bhiwani'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhopal': {
+      id: '/google-workspace/google-workspace-reseller-bhopal'
+      path: '/google-workspace-reseller-bhopal'
+      fullPath: '/google-workspace/google-workspace-reseller-bhopal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhopalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhubaneswar': {
+      id: '/google-workspace/google-workspace-reseller-bhubaneswar'
+      path: '/google-workspace-reseller-bhubaneswar'
+      fullPath: '/google-workspace/google-workspace-reseller-bhubaneswar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bhusawal': {
+      id: '/google-workspace/google-workspace-reseller-bhusawal'
+      path: '/google-workspace-reseller-bhusawal'
+      fullPath: '/google-workspace/google-workspace-reseller-bhusawal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhusawalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bidar': {
+      id: '/google-workspace/google-workspace-reseller-bidar'
+      path: '/google-workspace-reseller-bidar'
+      fullPath: '/google-workspace/google-workspace-reseller-bidar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBidarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bidhan-nagar': {
+      id: '/google-workspace/google-workspace-reseller-bidhan-nagar'
+      path: '/google-workspace-reseller-bidhan-nagar'
+      fullPath: '/google-workspace/google-workspace-reseller-bidhan-nagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bihar-sharif': {
+      id: '/google-workspace/google-workspace-reseller-bihar-sharif'
+      path: '/google-workspace-reseller-bihar-sharif'
+      fullPath: '/google-workspace/google-workspace-reseller-bihar-sharif'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bijapur': {
+      id: '/google-workspace/google-workspace-reseller-bijapur'
+      path: '/google-workspace-reseller-bijapur'
+      fullPath: '/google-workspace/google-workspace-reseller-bijapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBijapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bikaner': {
+      id: '/google-workspace/google-workspace-reseller-bikaner'
+      path: '/google-workspace-reseller-bikaner'
+      fullPath: '/google-workspace/google-workspace-reseller-bikaner'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBikanerRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bilaspur': {
+      id: '/google-workspace/google-workspace-reseller-bilaspur'
+      path: '/google-workspace-reseller-bilaspur'
+      fullPath: '/google-workspace/google-workspace-reseller-bilaspur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBilaspurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bokaro': {
+      id: '/google-workspace/google-workspace-reseller-bokaro'
+      path: '/google-workspace-reseller-bokaro'
+      fullPath: '/google-workspace/google-workspace-reseller-bokaro'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBokaroRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-bulandshahr': {
+      id: '/google-workspace/google-workspace-reseller-bulandshahr'
+      path: '/google-workspace-reseller-bulandshahr'
+      fullPath: '/google-workspace/google-workspace-reseller-bulandshahr'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-burhanpur': {
+      id: '/google-workspace/google-workspace-reseller-burhanpur'
+      path: '/google-workspace-reseller-burhanpur'
+      fullPath: '/google-workspace/google-workspace-reseller-burhanpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-chandigarh': {
+      id: '/google-workspace/google-workspace-reseller-chandigarh'
+      path: '/google-workspace-reseller-chandigarh'
+      fullPath: '/google-workspace/google-workspace-reseller-chandigarh'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChandigarhRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-chandrapur': {
+      id: '/google-workspace/google-workspace-reseller-chandrapur'
+      path: '/google-workspace-reseller-chandrapur'
+      fullPath: '/google-workspace/google-workspace-reseller-chandrapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChandrapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-chapra': {
+      id: '/google-workspace/google-workspace-reseller-chapra'
+      path: '/google-workspace-reseller-chapra'
+      fullPath: '/google-workspace/google-workspace-reseller-chapra'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChapraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-chennai': {
+      id: '/google-workspace/google-workspace-reseller-chennai'
+      path: '/google-workspace-reseller-chennai'
+      fullPath: '/google-workspace/google-workspace-reseller-chennai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChennaiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-chinsurah': {
+      id: '/google-workspace/google-workspace-reseller-chinsurah'
+      path: '/google-workspace-reseller-chinsurah'
+      fullPath: '/google-workspace/google-workspace-reseller-chinsurah'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChinsurahRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-chittoor': {
+      id: '/google-workspace/google-workspace-reseller-chittoor'
+      path: '/google-workspace-reseller-chittoor'
+      fullPath: '/google-workspace/google-workspace-reseller-chittoor'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChittoorRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-coimbatore': {
+      id: '/google-workspace/google-workspace-reseller-coimbatore'
+      path: '/google-workspace-reseller-coimbatore'
+      fullPath: '/google-workspace/google-workspace-reseller-coimbatore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-cuttack': {
+      id: '/google-workspace/google-workspace-reseller-cuttack'
+      path: '/google-workspace-reseller-cuttack'
+      fullPath: '/google-workspace/google-workspace-reseller-cuttack'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerCuttackRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-danapur': {
+      id: '/google-workspace/google-workspace-reseller-danapur'
+      path: '/google-workspace-reseller-danapur'
+      fullPath: '/google-workspace/google-workspace-reseller-danapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDanapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-darbhanga': {
+      id: '/google-workspace/google-workspace-reseller-darbhanga'
+      path: '/google-workspace-reseller-darbhanga'
+      fullPath: '/google-workspace/google-workspace-reseller-darbhanga'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-davanagere': {
+      id: '/google-workspace/google-workspace-reseller-davanagere'
+      path: '/google-workspace-reseller-davanagere'
+      fullPath: '/google-workspace/google-workspace-reseller-davanagere'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDavanagereRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-dehradun': {
+      id: '/google-workspace/google-workspace-reseller-dehradun'
+      path: '/google-workspace-reseller-dehradun'
+      fullPath: '/google-workspace/google-workspace-reseller-dehradun'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDehradunRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-delhi': {
+      id: '/google-workspace/google-workspace-reseller-delhi'
+      path: '/google-workspace-reseller-delhi'
+      fullPath: '/google-workspace/google-workspace-reseller-delhi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDelhiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-deoghar': {
+      id: '/google-workspace/google-workspace-reseller-deoghar'
+      path: '/google-workspace-reseller-deoghar'
+      fullPath: '/google-workspace/google-workspace-reseller-deoghar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDeogharRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-dewas': {
+      id: '/google-workspace/google-workspace-reseller-dewas'
+      path: '/google-workspace-reseller-dewas'
+      fullPath: '/google-workspace/google-workspace-reseller-dewas'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDewasRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-dhanbad': {
+      id: '/google-workspace/google-workspace-reseller-dhanbad'
+      path: '/google-workspace-reseller-dhanbad'
+      fullPath: '/google-workspace/google-workspace-reseller-dhanbad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDhanbadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-dhule': {
+      id: '/google-workspace/google-workspace-reseller-dhule'
+      path: '/google-workspace-reseller-dhule'
+      fullPath: '/google-workspace/google-workspace-reseller-dhule'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDhuleRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-dindigul': {
+      id: '/google-workspace/google-workspace-reseller-dindigul'
+      path: '/google-workspace-reseller-dindigul'
+      fullPath: '/google-workspace/google-workspace-reseller-dindigul'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDindigulRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-durg': {
+      id: '/google-workspace/google-workspace-reseller-durg'
+      path: '/google-workspace-reseller-durg'
+      fullPath: '/google-workspace/google-workspace-reseller-durg'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDurgRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-east-delhi': {
+      id: '/google-workspace/google-workspace-reseller-east-delhi'
+      path: '/google-workspace-reseller-east-delhi'
+      fullPath: '/google-workspace/google-workspace-reseller-east-delhi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-eluru': {
+      id: '/google-workspace/google-workspace-reseller-eluru'
+      path: '/google-workspace-reseller-eluru'
+      fullPath: '/google-workspace/google-workspace-reseller-eluru'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEluruRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-english-bazar': {
+      id: '/google-workspace/google-workspace-reseller-english-bazar'
+      path: '/google-workspace-reseller-english-bazar'
+      fullPath: '/google-workspace/google-workspace-reseller-english-bazar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-erode': {
+      id: '/google-workspace/google-workspace-reseller-erode'
+      path: '/google-workspace-reseller-erode'
+      fullPath: '/google-workspace/google-workspace-reseller-erode'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerErodeRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-etawah': {
+      id: '/google-workspace/google-workspace-reseller-etawah'
+      path: '/google-workspace-reseller-etawah'
+      fullPath: '/google-workspace/google-workspace-reseller-etawah'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEtawahRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-faridabad': {
+      id: '/google-workspace/google-workspace-reseller-faridabad'
+      path: '/google-workspace-reseller-faridabad'
+      fullPath: '/google-workspace/google-workspace-reseller-faridabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFaridabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-farrukhabad': {
+      id: '/google-workspace/google-workspace-reseller-farrukhabad'
+      path: '/google-workspace-reseller-farrukhabad'
+      fullPath: '/google-workspace/google-workspace-reseller-farrukhabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-fatehpur': {
+      id: '/google-workspace/google-workspace-reseller-fatehpur'
+      path: '/google-workspace-reseller-fatehpur'
+      fullPath: '/google-workspace/google-workspace-reseller-fatehpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFatehpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-firozabad': {
+      id: '/google-workspace/google-workspace-reseller-firozabad'
+      path: '/google-workspace-reseller-firozabad'
+      fullPath: '/google-workspace/google-workspace-reseller-firozabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFirozabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gadwal': {
+      id: '/google-workspace/google-workspace-reseller-gadwal'
+      path: '/google-workspace-reseller-gadwal'
+      fullPath: '/google-workspace/google-workspace-reseller-gadwal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGadwalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gandhidham': {
+      id: '/google-workspace/google-workspace-reseller-gandhidham'
+      path: '/google-workspace-reseller-gandhidham'
+      fullPath: '/google-workspace/google-workspace-reseller-gandhidham'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gandhinagar': {
+      id: '/google-workspace/google-workspace-reseller-gandhinagar'
+      path: '/google-workspace-reseller-gandhinagar'
+      fullPath: '/google-workspace/google-workspace-reseller-gandhinagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gaya': {
+      id: '/google-workspace/google-workspace-reseller-gaya'
+      path: '/google-workspace-reseller-gaya'
+      fullPath: '/google-workspace/google-workspace-reseller-gaya'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGayaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ghaziabad': {
+      id: '/google-workspace/google-workspace-reseller-ghaziabad'
+      path: '/google-workspace-reseller-ghaziabad'
+      fullPath: '/google-workspace/google-workspace-reseller-ghaziabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gopalpur': {
+      id: '/google-workspace/google-workspace-reseller-gopalpur'
+      path: '/google-workspace-reseller-gopalpur'
+      fullPath: '/google-workspace/google-workspace-reseller-gopalpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGopalpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gorakhpur': {
+      id: '/google-workspace/google-workspace-reseller-gorakhpur'
+      path: '/google-workspace-reseller-gorakhpur'
+      fullPath: '/google-workspace/google-workspace-reseller-gorakhpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-greater-noida': {
+      id: '/google-workspace/google-workspace-reseller-greater-noida'
+      path: '/google-workspace-reseller-greater-noida'
+      fullPath: '/google-workspace/google-workspace-reseller-greater-noida'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-guna': {
+      id: '/google-workspace/google-workspace-reseller-guna'
+      path: '/google-workspace-reseller-guna'
+      fullPath: '/google-workspace/google-workspace-reseller-guna'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGunaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-guntur': {
+      id: '/google-workspace/google-workspace-reseller-guntur'
+      path: '/google-workspace-reseller-guntur'
+      fullPath: '/google-workspace/google-workspace-reseller-guntur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGunturRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gurgaon': {
+      id: '/google-workspace/google-workspace-reseller-gurgaon'
+      path: '/google-workspace-reseller-gurgaon'
+      fullPath: '/google-workspace/google-workspace-reseller-gurgaon'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGurgaonRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-guwahati': {
+      id: '/google-workspace/google-workspace-reseller-guwahati'
+      path: '/google-workspace-reseller-guwahati'
+      fullPath: '/google-workspace/google-workspace-reseller-guwahati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-gwalior': {
+      id: '/google-workspace/google-workspace-reseller-gwalior'
+      path: '/google-workspace-reseller-gwalior'
+      fullPath: '/google-workspace/google-workspace-reseller-gwalior'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGwaliorRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-hajipur': {
+      id: '/google-workspace/google-workspace-reseller-hajipur'
+      path: '/google-workspace-reseller-hajipur'
+      fullPath: '/google-workspace/google-workspace-reseller-hajipur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHajipurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-haldia': {
+      id: '/google-workspace/google-workspace-reseller-haldia'
+      path: '/google-workspace-reseller-haldia'
+      fullPath: '/google-workspace/google-workspace-reseller-haldia'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHaldiaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-hapur': {
+      id: '/google-workspace/google-workspace-reseller-hapur'
+      path: '/google-workspace-reseller-hapur'
+      fullPath: '/google-workspace/google-workspace-reseller-hapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-haridwar': {
+      id: '/google-workspace/google-workspace-reseller-haridwar'
+      path: '/google-workspace-reseller-haridwar'
+      fullPath: '/google-workspace/google-workspace-reseller-haridwar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHaridwarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-hospet': {
+      id: '/google-workspace/google-workspace-reseller-hospet'
+      path: '/google-workspace-reseller-hospet'
+      fullPath: '/google-workspace/google-workspace-reseller-hospet'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHospetRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-howrah': {
+      id: '/google-workspace/google-workspace-reseller-howrah'
+      path: '/google-workspace-reseller-howrah'
+      fullPath: '/google-workspace/google-workspace-reseller-howrah'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHowrahRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-hubli-dharwad': {
+      id: '/google-workspace/google-workspace-reseller-hubli-dharwad'
+      path: '/google-workspace-reseller-hubli-dharwad'
+      fullPath: '/google-workspace/google-workspace-reseller-hubli-dharwad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-hugli': {
+      id: '/google-workspace/google-workspace-reseller-hugli'
+      path: '/google-workspace-reseller-hugli'
+      fullPath: '/google-workspace/google-workspace-reseller-hugli'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHugliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-hyderabad': {
+      id: '/google-workspace/google-workspace-reseller-hyderabad'
+      path: '/google-workspace-reseller-hyderabad'
+      fullPath: '/google-workspace/google-workspace-reseller-hyderabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHyderabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ichalkaranji': {
+      id: '/google-workspace/google-workspace-reseller-ichalkaranji'
+      path: '/google-workspace-reseller-ichalkaranji'
+      fullPath: '/google-workspace/google-workspace-reseller-ichalkaranji'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-imphal': {
+      id: '/google-workspace/google-workspace-reseller-imphal'
+      path: '/google-workspace-reseller-imphal'
+      fullPath: '/google-workspace/google-workspace-reseller-imphal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerImphalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-india': {
+      id: '/google-workspace/google-workspace-reseller-india'
+      path: '/google-workspace-reseller-india'
+      fullPath: '/google-workspace/google-workspace-reseller-india'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerIndiaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-indore': {
+      id: '/google-workspace/google-workspace-reseller-indore'
+      path: '/google-workspace-reseller-indore'
+      fullPath: '/google-workspace/google-workspace-reseller-indore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerIndoreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jabalpur': {
+      id: '/google-workspace/google-workspace-reseller-jabalpur'
+      path: '/google-workspace-reseller-jabalpur'
+      fullPath: '/google-workspace/google-workspace-reseller-jabalpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJabalpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jaipur': {
+      id: '/google-workspace/google-workspace-reseller-jaipur'
+      path: '/google-workspace-reseller-jaipur'
+      fullPath: '/google-workspace/google-workspace-reseller-jaipur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJaipurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jalgaon': {
+      id: '/google-workspace/google-workspace-reseller-jalgaon'
+      path: '/google-workspace-reseller-jalgaon'
+      fullPath: '/google-workspace/google-workspace-reseller-jalgaon'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJalgaonRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jalna': {
+      id: '/google-workspace/google-workspace-reseller-jalna'
+      path: '/google-workspace-reseller-jalna'
+      fullPath: '/google-workspace/google-workspace-reseller-jalna'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJalnaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jalpaiguri': {
+      id: '/google-workspace/google-workspace-reseller-jalpaiguri'
+      path: '/google-workspace-reseller-jalpaiguri'
+      fullPath: '/google-workspace/google-workspace-reseller-jalpaiguri'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jammu': {
+      id: '/google-workspace/google-workspace-reseller-jammu'
+      path: '/google-workspace-reseller-jammu'
+      fullPath: '/google-workspace/google-workspace-reseller-jammu'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJammuRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jamnagar': {
+      id: '/google-workspace/google-workspace-reseller-jamnagar'
+      path: '/google-workspace-reseller-jamnagar'
+      fullPath: '/google-workspace/google-workspace-reseller-jamnagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJamnagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jamshedpur': {
+      id: '/google-workspace/google-workspace-reseller-jamshedpur'
+      path: '/google-workspace-reseller-jamshedpur'
+      fullPath: '/google-workspace/google-workspace-reseller-jamshedpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jaunpur': {
+      id: '/google-workspace/google-workspace-reseller-jaunpur'
+      path: '/google-workspace-reseller-jaunpur'
+      fullPath: '/google-workspace/google-workspace-reseller-jaunpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJaunpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jhansi': {
+      id: '/google-workspace/google-workspace-reseller-jhansi'
+      path: '/google-workspace-reseller-jhansi'
+      fullPath: '/google-workspace/google-workspace-reseller-jhansi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJhansiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-jodhpur': {
+      id: '/google-workspace/google-workspace-reseller-jodhpur'
+      path: '/google-workspace-reseller-jodhpur'
+      fullPath: '/google-workspace/google-workspace-reseller-jodhpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJodhpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-junagadh': {
+      id: '/google-workspace/google-workspace-reseller-junagadh'
+      path: '/google-workspace-reseller-junagadh'
+      fullPath: '/google-workspace/google-workspace-reseller-junagadh'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJunagadhRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kadapa': {
+      id: '/google-workspace/google-workspace-reseller-kadapa'
+      path: '/google-workspace-reseller-kadapa'
+      fullPath: '/google-workspace/google-workspace-reseller-kadapa'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKadapaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kakinada': {
+      id: '/google-workspace/google-workspace-reseller-kakinada'
+      path: '/google-workspace-reseller-kakinada'
+      fullPath: '/google-workspace/google-workspace-reseller-kakinada'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKakinadaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kalyan-dombivali': {
+      id: '/google-workspace/google-workspace-reseller-kalyan-dombivali'
+      path: '/google-workspace-reseller-kalyan-dombivali'
+      fullPath: '/google-workspace/google-workspace-reseller-kalyan-dombivali'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kamarhati': {
+      id: '/google-workspace/google-workspace-reseller-kamarhati'
+      path: '/google-workspace-reseller-kamarhati'
+      fullPath: '/google-workspace/google-workspace-reseller-kamarhati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kanchipuram': {
+      id: '/google-workspace/google-workspace-reseller-kanchipuram'
+      path: '/google-workspace-reseller-kanchipuram'
+      fullPath: '/google-workspace/google-workspace-reseller-kanchipuram'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kannur': {
+      id: '/google-workspace/google-workspace-reseller-kannur'
+      path: '/google-workspace-reseller-kannur'
+      fullPath: '/google-workspace/google-workspace-reseller-kannur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKannurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kanpur': {
+      id: '/google-workspace/google-workspace-reseller-kanpur'
+      path: '/google-workspace-reseller-kanpur'
+      fullPath: '/google-workspace/google-workspace-reseller-kanpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKanpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-karaikudi': {
+      id: '/google-workspace/google-workspace-reseller-karaikudi'
+      path: '/google-workspace-reseller-karaikudi'
+      fullPath: '/google-workspace/google-workspace-reseller-karaikudi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-karimnagar': {
+      id: '/google-workspace/google-workspace-reseller-karimnagar'
+      path: '/google-workspace-reseller-karimnagar'
+      fullPath: '/google-workspace/google-workspace-reseller-karimnagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-karnal': {
+      id: '/google-workspace/google-workspace-reseller-karnal'
+      path: '/google-workspace-reseller-karnal'
+      fullPath: '/google-workspace/google-workspace-reseller-karnal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKarnalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-katihar': {
+      id: '/google-workspace/google-workspace-reseller-katihar'
+      path: '/google-workspace-reseller-katihar'
+      fullPath: '/google-workspace/google-workspace-reseller-katihar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKatiharRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-khammam': {
+      id: '/google-workspace/google-workspace-reseller-khammam'
+      path: '/google-workspace-reseller-khammam'
+      fullPath: '/google-workspace/google-workspace-reseller-khammam'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKhammamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-khandwa': {
+      id: '/google-workspace/google-workspace-reseller-khandwa'
+      path: '/google-workspace-reseller-khandwa'
+      fullPath: '/google-workspace/google-workspace-reseller-khandwa'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKhandwaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kharagpur': {
+      id: '/google-workspace/google-workspace-reseller-kharagpur'
+      path: '/google-workspace-reseller-kharagpur'
+      fullPath: '/google-workspace/google-workspace-reseller-kharagpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKharagpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-khora': {
+      id: '/google-workspace/google-workspace-reseller-khora'
+      path: '/google-workspace-reseller-khora'
+      fullPath: '/google-workspace/google-workspace-reseller-khora'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKhoraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kochi': {
+      id: '/google-workspace/google-workspace-reseller-kochi'
+      path: '/google-workspace-reseller-kochi'
+      fullPath: '/google-workspace/google-workspace-reseller-kochi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKochiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kolhapur': {
+      id: '/google-workspace/google-workspace-reseller-kolhapur'
+      path: '/google-workspace-reseller-kolhapur'
+      fullPath: '/google-workspace/google-workspace-reseller-kolhapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKolhapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kolkata': {
+      id: '/google-workspace/google-workspace-reseller-kolkata'
+      path: '/google-workspace-reseller-kolkata'
+      fullPath: '/google-workspace/google-workspace-reseller-kolkata'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKolkataRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kollam': {
+      id: '/google-workspace/google-workspace-reseller-kollam'
+      path: '/google-workspace-reseller-kollam'
+      fullPath: '/google-workspace/google-workspace-reseller-kollam'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKollamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-korba': {
+      id: '/google-workspace/google-workspace-reseller-korba'
+      path: '/google-workspace-reseller-korba'
+      fullPath: '/google-workspace/google-workspace-reseller-korba'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKorbaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kota': {
+      id: '/google-workspace/google-workspace-reseller-kota'
+      path: '/google-workspace-reseller-kota'
+      fullPath: '/google-workspace/google-workspace-reseller-kota'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKotaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kottayam': {
+      id: '/google-workspace/google-workspace-reseller-kottayam'
+      path: '/google-workspace-reseller-kottayam'
+      fullPath: '/google-workspace/google-workspace-reseller-kottayam'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKottayamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kozhikode': {
+      id: '/google-workspace/google-workspace-reseller-kozhikode'
+      path: '/google-workspace-reseller-kozhikode'
+      fullPath: '/google-workspace/google-workspace-reseller-kozhikode'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kulti': {
+      id: '/google-workspace/google-workspace-reseller-kulti'
+      path: '/google-workspace-reseller-kulti'
+      fullPath: '/google-workspace/google-workspace-reseller-kulti'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKultiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-kurnool': {
+      id: '/google-workspace/google-workspace-reseller-kurnool'
+      path: '/google-workspace-reseller-kurnool'
+      fullPath: '/google-workspace/google-workspace-reseller-kurnool'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKurnoolRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-latur': {
+      id: '/google-workspace/google-workspace-reseller-latur'
+      path: '/google-workspace-reseller-latur'
+      fullPath: '/google-workspace/google-workspace-reseller-latur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLaturRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-loni': {
+      id: '/google-workspace/google-workspace-reseller-loni'
+      path: '/google-workspace-reseller-loni'
+      fullPath: '/google-workspace/google-workspace-reseller-loni'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLoniRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-lucknow': {
+      id: '/google-workspace/google-workspace-reseller-lucknow'
+      path: '/google-workspace-reseller-lucknow'
+      fullPath: '/google-workspace/google-workspace-reseller-lucknow'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLucknowRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ludhiana': {
+      id: '/google-workspace/google-workspace-reseller-ludhiana'
+      path: '/google-workspace-reseller-ludhiana'
+      fullPath: '/google-workspace/google-workspace-reseller-ludhiana'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLudhianaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-madhyamgram': {
+      id: '/google-workspace/google-workspace-reseller-madhyamgram'
+      path: '/google-workspace-reseller-madhyamgram'
+      fullPath: '/google-workspace/google-workspace-reseller-madhyamgram'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-madurai': {
+      id: '/google-workspace/google-workspace-reseller-madurai'
+      path: '/google-workspace-reseller-madurai'
+      fullPath: '/google-workspace/google-workspace-reseller-madurai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMaduraiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mahesana': {
+      id: '/google-workspace/google-workspace-reseller-mahesana'
+      path: '/google-workspace-reseller-mahesana'
+      fullPath: '/google-workspace/google-workspace-reseller-mahesana'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMahesanaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-maheshtala': {
+      id: '/google-workspace/google-workspace-reseller-maheshtala'
+      path: '/google-workspace-reseller-maheshtala'
+      fullPath: '/google-workspace/google-workspace-reseller-maheshtala'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-malegaon': {
+      id: '/google-workspace/google-workspace-reseller-malegaon'
+      path: '/google-workspace-reseller-malegaon'
+      fullPath: '/google-workspace/google-workspace-reseller-malegaon'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMalegaonRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-manesar': {
+      id: '/google-workspace/google-workspace-reseller-manesar'
+      path: '/google-workspace-reseller-manesar'
+      fullPath: '/google-workspace/google-workspace-reseller-manesar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerManesarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mangalore': {
+      id: '/google-workspace/google-workspace-reseller-mangalore'
+      path: '/google-workspace-reseller-mangalore'
+      fullPath: '/google-workspace/google-workspace-reseller-mangalore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMangaloreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mango': {
+      id: '/google-workspace/google-workspace-reseller-mango'
+      path: '/google-workspace-reseller-mango'
+      fullPath: '/google-workspace/google-workspace-reseller-mango'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMangoRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mau': {
+      id: '/google-workspace/google-workspace-reseller-mau'
+      path: '/google-workspace-reseller-mau'
+      fullPath: '/google-workspace/google-workspace-reseller-mau'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMauRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-meerut': {
+      id: '/google-workspace/google-workspace-reseller-meerut'
+      path: '/google-workspace-reseller-meerut'
+      fullPath: '/google-workspace/google-workspace-reseller-meerut'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMeerutRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-miryalaguda': {
+      id: '/google-workspace/google-workspace-reseller-miryalaguda'
+      path: '/google-workspace-reseller-miryalaguda'
+      fullPath: '/google-workspace/google-workspace-reseller-miryalaguda'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mirzapur': {
+      id: '/google-workspace/google-workspace-reseller-mirzapur'
+      path: '/google-workspace-reseller-mirzapur'
+      fullPath: '/google-workspace/google-workspace-reseller-mirzapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMirzapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-morena': {
+      id: '/google-workspace/google-workspace-reseller-morena'
+      path: '/google-workspace-reseller-morena'
+      fullPath: '/google-workspace/google-workspace-reseller-morena'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMorenaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-morvi': {
+      id: '/google-workspace/google-workspace-reseller-morvi'
+      path: '/google-workspace-reseller-morvi'
+      fullPath: '/google-workspace/google-workspace-reseller-morvi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMorviRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mumbai': {
+      id: '/google-workspace/google-workspace-reseller-mumbai'
+      path: '/google-workspace-reseller-mumbai'
+      fullPath: '/google-workspace/google-workspace-reseller-mumbai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMumbaiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-munger': {
+      id: '/google-workspace/google-workspace-reseller-munger'
+      path: '/google-workspace-reseller-munger'
+      fullPath: '/google-workspace/google-workspace-reseller-munger'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMungerRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-murwara': {
+      id: '/google-workspace/google-workspace-reseller-murwara'
+      path: '/google-workspace-reseller-murwara'
+      fullPath: '/google-workspace/google-workspace-reseller-murwara'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMurwaraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-muzaffarnagar': {
+      id: '/google-workspace/google-workspace-reseller-muzaffarnagar'
+      path: '/google-workspace-reseller-muzaffarnagar'
+      fullPath: '/google-workspace/google-workspace-reseller-muzaffarnagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-muzaffarpur': {
+      id: '/google-workspace/google-workspace-reseller-muzaffarpur'
+      path: '/google-workspace-reseller-muzaffarpur'
+      fullPath: '/google-workspace/google-workspace-reseller-muzaffarpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-mysore': {
+      id: '/google-workspace/google-workspace-reseller-mysore'
+      path: '/google-workspace-reseller-mysore'
+      fullPath: '/google-workspace/google-workspace-reseller-mysore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMysoreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nadiad': {
+      id: '/google-workspace/google-workspace-reseller-nadiad'
+      path: '/google-workspace-reseller-nadiad'
+      fullPath: '/google-workspace/google-workspace-reseller-nadiad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNadiadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nagarcoil': {
+      id: '/google-workspace/google-workspace-reseller-nagarcoil'
+      path: '/google-workspace-reseller-nagarcoil'
+      fullPath: '/google-workspace/google-workspace-reseller-nagarcoil'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nagpur': {
+      id: '/google-workspace/google-workspace-reseller-nagpur'
+      path: '/google-workspace-reseller-nagpur'
+      fullPath: '/google-workspace/google-workspace-reseller-nagpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNagpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-naihati': {
+      id: '/google-workspace/google-workspace-reseller-naihati'
+      path: '/google-workspace-reseller-naihati'
+      fullPath: '/google-workspace/google-workspace-reseller-naihati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNaihatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nanded': {
+      id: '/google-workspace/google-workspace-reseller-nanded'
+      path: '/google-workspace-reseller-nanded'
+      fullPath: '/google-workspace/google-workspace-reseller-nanded'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNandedRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nandyal': {
+      id: '/google-workspace/google-workspace-reseller-nandyal'
+      path: '/google-workspace-reseller-nandyal'
+      fullPath: '/google-workspace/google-workspace-reseller-nandyal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNandyalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nashik': {
+      id: '/google-workspace/google-workspace-reseller-nashik'
+      path: '/google-workspace-reseller-nashik'
+      fullPath: '/google-workspace/google-workspace-reseller-nashik'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNashikRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-navi-mumbai': {
+      id: '/google-workspace/google-workspace-reseller-navi-mumbai'
+      path: '/google-workspace-reseller-navi-mumbai'
+      fullPath: '/google-workspace/google-workspace-reseller-navi-mumbai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nellore': {
+      id: '/google-workspace/google-workspace-reseller-nellore'
+      path: '/google-workspace-reseller-nellore'
+      fullPath: '/google-workspace/google-workspace-reseller-nellore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNelloreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nepanagar': {
+      id: '/google-workspace/google-workspace-reseller-nepanagar'
+      path: '/google-workspace-reseller-nepanagar'
+      fullPath: '/google-workspace/google-workspace-reseller-nepanagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNepanagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-nizamabad': {
+      id: '/google-workspace/google-workspace-reseller-nizamabad'
+      path: '/google-workspace-reseller-nizamabad'
+      fullPath: '/google-workspace/google-workspace-reseller-nizamabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNizamabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-noida': {
+      id: '/google-workspace/google-workspace-reseller-noida'
+      path: '/google-workspace-reseller-noida'
+      fullPath: '/google-workspace/google-workspace-reseller-noida'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNoidaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-north-dumdum': {
+      id: '/google-workspace/google-workspace-reseller-north-dumdum'
+      path: '/google-workspace-reseller-north-dumdum'
+      fullPath: '/google-workspace/google-workspace-reseller-north-dumdum'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ongole': {
+      id: '/google-workspace/google-workspace-reseller-ongole'
+      path: '/google-workspace-reseller-ongole'
+      fullPath: '/google-workspace/google-workspace-reseller-ongole'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerOngoleRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-orai': {
+      id: '/google-workspace/google-workspace-reseller-orai'
+      path: '/google-workspace-reseller-orai'
+      fullPath: '/google-workspace/google-workspace-reseller-orai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerOraiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ozhukarai': {
+      id: '/google-workspace/google-workspace-reseller-ozhukarai'
+      path: '/google-workspace-reseller-ozhukarai'
+      fullPath: '/google-workspace/google-workspace-reseller-ozhukarai'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-pali': {
+      id: '/google-workspace/google-workspace-reseller-pali'
+      path: '/google-workspace-reseller-pali'
+      fullPath: '/google-workspace/google-workspace-reseller-pali'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPaliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-pallavaram': {
+      id: '/google-workspace/google-workspace-reseller-pallavaram'
+      path: '/google-workspace-reseller-pallavaram'
+      fullPath: '/google-workspace/google-workspace-reseller-pallavaram'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPallavaramRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-panchkula': {
+      id: '/google-workspace/google-workspace-reseller-panchkula'
+      path: '/google-workspace-reseller-panchkula'
+      fullPath: '/google-workspace/google-workspace-reseller-panchkula'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-panihati': {
+      id: '/google-workspace/google-workspace-reseller-panihati'
+      path: '/google-workspace-reseller-panihati'
+      fullPath: '/google-workspace/google-workspace-reseller-panihati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanihatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-panipat': {
+      id: '/google-workspace/google-workspace-reseller-panipat'
+      path: '/google-workspace-reseller-panipat'
+      fullPath: '/google-workspace/google-workspace-reseller-panipat'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanipatRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-panvel': {
+      id: '/google-workspace/google-workspace-reseller-panvel'
+      path: '/google-workspace-reseller-panvel'
+      fullPath: '/google-workspace/google-workspace-reseller-panvel'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanvelRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-parbhani': {
+      id: '/google-workspace/google-workspace-reseller-parbhani'
+      path: '/google-workspace-reseller-parbhani'
+      fullPath: '/google-workspace/google-workspace-reseller-parbhani'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerParbhaniRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-patiala': {
+      id: '/google-workspace/google-workspace-reseller-patiala'
+      path: '/google-workspace-reseller-patiala'
+      fullPath: '/google-workspace/google-workspace-reseller-patiala'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPatialaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-patna': {
+      id: '/google-workspace/google-workspace-reseller-patna'
+      path: '/google-workspace-reseller-patna'
+      fullPath: '/google-workspace/google-workspace-reseller-patna'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPatnaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-pimpri-chinchwad': {
+      id: '/google-workspace/google-workspace-reseller-pimpri-chinchwad'
+      path: '/google-workspace-reseller-pimpri-chinchwad'
+      fullPath: '/google-workspace/google-workspace-reseller-pimpri-chinchwad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-puducherry': {
+      id: '/google-workspace/google-workspace-reseller-puducherry'
+      path: '/google-workspace-reseller-puducherry'
+      fullPath: '/google-workspace/google-workspace-reseller-puducherry'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPuducherryRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-pune': {
+      id: '/google-workspace/google-workspace-reseller-pune'
+      path: '/google-workspace-reseller-pune'
+      fullPath: '/google-workspace/google-workspace-reseller-pune'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPuneRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-purnia': {
+      id: '/google-workspace/google-workspace-reseller-purnia'
+      path: '/google-workspace-reseller-purnia'
+      fullPath: '/google-workspace/google-workspace-reseller-purnia'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPurniaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rae-bareli': {
+      id: '/google-workspace/google-workspace-reseller-rae-bareli'
+      path: '/google-workspace-reseller-rae-bareli'
+      fullPath: '/google-workspace/google-workspace-reseller-rae-bareli'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-raichur': {
+      id: '/google-workspace/google-workspace-reseller-raichur'
+      path: '/google-workspace-reseller-raichur'
+      fullPath: '/google-workspace/google-workspace-reseller-raichur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaichurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-raiganj': {
+      id: '/google-workspace/google-workspace-reseller-raiganj'
+      path: '/google-workspace-reseller-raiganj'
+      fullPath: '/google-workspace/google-workspace-reseller-raiganj'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaiganjRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-raipur': {
+      id: '/google-workspace/google-workspace-reseller-raipur'
+      path: '/google-workspace-reseller-raipur'
+      fullPath: '/google-workspace/google-workspace-reseller-raipur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaipurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rajahmundry': {
+      id: '/google-workspace/google-workspace-reseller-rajahmundry'
+      path: '/google-workspace-reseller-rajahmundry'
+      fullPath: '/google-workspace/google-workspace-reseller-rajahmundry'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rajkot': {
+      id: '/google-workspace/google-workspace-reseller-rajkot'
+      path: '/google-workspace-reseller-rajkot'
+      fullPath: '/google-workspace/google-workspace-reseller-rajkot'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRajkotRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rajpur-sonarpur': {
+      id: '/google-workspace/google-workspace-reseller-rajpur-sonarpur'
+      path: '/google-workspace-reseller-rajpur-sonarpur'
+      fullPath: '/google-workspace/google-workspace-reseller-rajpur-sonarpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ramagundam': {
+      id: '/google-workspace/google-workspace-reseller-ramagundam'
+      path: '/google-workspace-reseller-ramagundam'
+      fullPath: '/google-workspace/google-workspace-reseller-ramagundam'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRamagundamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rampur': {
+      id: '/google-workspace/google-workspace-reseller-rampur'
+      path: '/google-workspace-reseller-rampur'
+      fullPath: '/google-workspace/google-workspace-reseller-rampur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRampurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ranchi': {
+      id: '/google-workspace/google-workspace-reseller-ranchi'
+      path: '/google-workspace-reseller-ranchi'
+      fullPath: '/google-workspace/google-workspace-reseller-ranchi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRanchiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ratlam': {
+      id: '/google-workspace/google-workspace-reseller-ratlam'
+      path: '/google-workspace-reseller-ratlam'
+      fullPath: '/google-workspace/google-workspace-reseller-ratlam'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRatlamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rewa': {
+      id: '/google-workspace/google-workspace-reseller-rewa'
+      path: '/google-workspace-reseller-rewa'
+      fullPath: '/google-workspace/google-workspace-reseller-rewa'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRewaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rohtak': {
+      id: '/google-workspace/google-workspace-reseller-rohtak'
+      path: '/google-workspace-reseller-rohtak'
+      fullPath: '/google-workspace/google-workspace-reseller-rohtak'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRohtakRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-roorkee': {
+      id: '/google-workspace/google-workspace-reseller-roorkee'
+      path: '/google-workspace-reseller-roorkee'
+      fullPath: '/google-workspace/google-workspace-reseller-roorkee'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-rourkela': {
+      id: '/google-workspace/google-workspace-reseller-rourkela'
+      path: '/google-workspace-reseller-rourkela'
+      fullPath: '/google-workspace/google-workspace-reseller-rourkela'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRourkelaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sagar': {
+      id: '/google-workspace/google-workspace-reseller-sagar'
+      path: '/google-workspace-reseller-sagar'
+      fullPath: '/google-workspace/google-workspace-reseller-sagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-saharanpur': {
+      id: '/google-workspace/google-workspace-reseller-saharanpur'
+      path: '/google-workspace-reseller-saharanpur'
+      fullPath: '/google-workspace/google-workspace-reseller-saharanpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-salem': {
+      id: '/google-workspace/google-workspace-reseller-salem'
+      path: '/google-workspace-reseller-salem'
+      fullPath: '/google-workspace/google-workspace-reseller-salem'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSalemRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sambalpur': {
+      id: '/google-workspace/google-workspace-reseller-sambalpur'
+      path: '/google-workspace-reseller-sambalpur'
+      fullPath: '/google-workspace/google-workspace-reseller-sambalpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSambalpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sambhal': {
+      id: '/google-workspace/google-workspace-reseller-sambhal'
+      path: '/google-workspace-reseller-sambhal'
+      fullPath: '/google-workspace/google-workspace-reseller-sambhal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSambhalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sangli': {
+      id: '/google-workspace/google-workspace-reseller-sangli'
+      path: '/google-workspace-reseller-sangli'
+      fullPath: '/google-workspace/google-workspace-reseller-sangli'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSangliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad': {
+      id: '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad'
+      path: '/google-workspace-reseller-sangli-miraj-kupwad'
+      fullPath: '/google-workspace/google-workspace-reseller-sangli-miraj-kupwad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-satara': {
+      id: '/google-workspace/google-workspace-reseller-satara'
+      path: '/google-workspace-reseller-satara'
+      fullPath: '/google-workspace/google-workspace-reseller-satara'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSataraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-satna': {
+      id: '/google-workspace/google-workspace-reseller-satna'
+      path: '/google-workspace-reseller-satna'
+      fullPath: '/google-workspace/google-workspace-reseller-satna'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSatnaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-secunderabad': {
+      id: '/google-workspace/google-workspace-reseller-secunderabad'
+      path: '/google-workspace-reseller-secunderabad'
+      fullPath: '/google-workspace/google-workspace-reseller-secunderabad'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-serampore': {
+      id: '/google-workspace/google-workspace-reseller-serampore'
+      path: '/google-workspace-reseller-serampore'
+      fullPath: '/google-workspace/google-workspace-reseller-serampore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSeramporeRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-shahjahanpur': {
+      id: '/google-workspace/google-workspace-reseller-shahjahanpur'
+      path: '/google-workspace-reseller-shahjahanpur'
+      fullPath: '/google-workspace/google-workspace-reseller-shahjahanpur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-shimla': {
+      id: '/google-workspace/google-workspace-reseller-shimla'
+      path: '/google-workspace-reseller-shimla'
+      fullPath: '/google-workspace/google-workspace-reseller-shimla'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShimlaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-shivamogga': {
+      id: '/google-workspace/google-workspace-reseller-shivamogga'
+      path: '/google-workspace-reseller-shivamogga'
+      fullPath: '/google-workspace/google-workspace-reseller-shivamogga'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-shivpuri': {
+      id: '/google-workspace/google-workspace-reseller-shivpuri'
+      path: '/google-workspace-reseller-shivpuri'
+      fullPath: '/google-workspace/google-workspace-reseller-shivpuri'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShivpuriRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sikar': {
+      id: '/google-workspace/google-workspace-reseller-sikar'
+      path: '/google-workspace-reseller-sikar'
+      fullPath: '/google-workspace/google-workspace-reseller-sikar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSikarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-siliguri': {
+      id: '/google-workspace/google-workspace-reseller-siliguri'
+      path: '/google-workspace-reseller-siliguri'
+      fullPath: '/google-workspace/google-workspace-reseller-siliguri'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSiliguriRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-singrauli': {
+      id: '/google-workspace/google-workspace-reseller-singrauli'
+      path: '/google-workspace-reseller-singrauli'
+      fullPath: '/google-workspace/google-workspace-reseller-singrauli'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSingrauliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sirsa': {
+      id: '/google-workspace/google-workspace-reseller-sirsa'
+      path: '/google-workspace-reseller-sirsa'
+      fullPath: '/google-workspace/google-workspace-reseller-sirsa'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSirsaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sivakasi': {
+      id: '/google-workspace/google-workspace-reseller-sivakasi'
+      path: '/google-workspace-reseller-sivakasi'
+      fullPath: '/google-workspace/google-workspace-reseller-sivakasi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSivakasiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-solapur': {
+      id: '/google-workspace/google-workspace-reseller-solapur'
+      path: '/google-workspace-reseller-solapur'
+      fullPath: '/google-workspace/google-workspace-reseller-solapur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSolapurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sonipat': {
+      id: '/google-workspace/google-workspace-reseller-sonipat'
+      path: '/google-workspace-reseller-sonipat'
+      fullPath: '/google-workspace/google-workspace-reseller-sonipat'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSonipatRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sri-ganganagar': {
+      id: '/google-workspace/google-workspace-reseller-sri-ganganagar'
+      path: '/google-workspace-reseller-sri-ganganagar'
+      fullPath: '/google-workspace/google-workspace-reseller-sri-ganganagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-srinagar': {
+      id: '/google-workspace/google-workspace-reseller-srinagar'
+      path: '/google-workspace-reseller-srinagar'
+      fullPath: '/google-workspace/google-workspace-reseller-srinagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSrinagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-sriperumbudur': {
+      id: '/google-workspace/google-workspace-reseller-sriperumbudur'
+      path: '/google-workspace-reseller-sriperumbudur'
+      fullPath: '/google-workspace/google-workspace-reseller-sriperumbudur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-surat': {
+      id: '/google-workspace/google-workspace-reseller-surat'
+      path: '/google-workspace-reseller-surat'
+      fullPath: '/google-workspace/google-workspace-reseller-surat'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSuratRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-surendranagar-dudhrej': {
+      id: '/google-workspace/google-workspace-reseller-surendranagar-dudhrej'
+      path: '/google-workspace-reseller-surendranagar-dudhrej'
+      fullPath: '/google-workspace/google-workspace-reseller-surendranagar-dudhrej'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-suryapet': {
+      id: '/google-workspace/google-workspace-reseller-suryapet'
+      path: '/google-workspace-reseller-suryapet'
+      fullPath: '/google-workspace/google-workspace-reseller-suryapet'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSuryapetRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-thanjavur': {
+      id: '/google-workspace/google-workspace-reseller-thanjavur'
+      path: '/google-workspace-reseller-thanjavur'
+      fullPath: '/google-workspace/google-workspace-reseller-thanjavur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerThanjavurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-thiruvananthapuram': {
+      id: '/google-workspace/google-workspace-reseller-thiruvananthapuram'
+      path: '/google-workspace-reseller-thiruvananthapuram'
+      fullPath: '/google-workspace/google-workspace-reseller-thiruvananthapuram'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-thrissur': {
+      id: '/google-workspace/google-workspace-reseller-thrissur'
+      path: '/google-workspace-reseller-thrissur'
+      fullPath: '/google-workspace/google-workspace-reseller-thrissur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerThrissurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-tiruchirappalli': {
+      id: '/google-workspace/google-workspace-reseller-tiruchirappalli'
+      path: '/google-workspace-reseller-tiruchirappalli'
+      fullPath: '/google-workspace/google-workspace-reseller-tiruchirappalli'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-tirunelveli': {
+      id: '/google-workspace/google-workspace-reseller-tirunelveli'
+      path: '/google-workspace-reseller-tirunelveli'
+      fullPath: '/google-workspace/google-workspace-reseller-tirunelveli'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-tirupati': {
+      id: '/google-workspace/google-workspace-reseller-tirupati'
+      path: '/google-workspace-reseller-tirupati'
+      fullPath: '/google-workspace/google-workspace-reseller-tirupati'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTirupatiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-tiruppur': {
+      id: '/google-workspace/google-workspace-reseller-tiruppur'
+      path: '/google-workspace-reseller-tiruppur'
+      fullPath: '/google-workspace/google-workspace-reseller-tiruppur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTiruppurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-tiruvottiyur': {
+      id: '/google-workspace/google-workspace-reseller-tiruvottiyur'
+      path: '/google-workspace-reseller-tiruvottiyur'
+      fullPath: '/google-workspace/google-workspace-reseller-tiruvottiyur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-tumkur': {
+      id: '/google-workspace/google-workspace-reseller-tumkur'
+      path: '/google-workspace-reseller-tumkur'
+      fullPath: '/google-workspace/google-workspace-reseller-tumkur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTumkurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-udaipur': {
+      id: '/google-workspace/google-workspace-reseller-udaipur'
+      path: '/google-workspace-reseller-udaipur'
+      fullPath: '/google-workspace/google-workspace-reseller-udaipur'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUdaipurRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ujjain': {
+      id: '/google-workspace/google-workspace-reseller-ujjain'
+      path: '/google-workspace-reseller-ujjain'
+      fullPath: '/google-workspace/google-workspace-reseller-ujjain'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUjjainRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-ulhasnagar': {
+      id: '/google-workspace/google-workspace-reseller-ulhasnagar'
+      path: '/google-workspace-reseller-ulhasnagar'
+      fullPath: '/google-workspace/google-workspace-reseller-ulhasnagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-uluberia': {
+      id: '/google-workspace/google-workspace-reseller-uluberia'
+      path: '/google-workspace-reseller-uluberia'
+      fullPath: '/google-workspace/google-workspace-reseller-uluberia'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUluberiaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-unnao': {
+      id: '/google-workspace/google-workspace-reseller-unnao'
+      path: '/google-workspace-reseller-unnao'
+      fullPath: '/google-workspace/google-workspace-reseller-unnao'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUnnaoRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-vadodara': {
+      id: '/google-workspace/google-workspace-reseller-vadodara'
+      path: '/google-workspace-reseller-vadodara'
+      fullPath: '/google-workspace/google-workspace-reseller-vadodara'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVadodaraRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-varanasi': {
+      id: '/google-workspace/google-workspace-reseller-varanasi'
+      path: '/google-workspace-reseller-varanasi'
+      fullPath: '/google-workspace/google-workspace-reseller-varanasi'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVaranasiRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-vasai-virar': {
+      id: '/google-workspace/google-workspace-reseller-vasai-virar'
+      path: '/google-workspace-reseller-vasai-virar'
+      fullPath: '/google-workspace/google-workspace-reseller-vasai-virar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-vellore': {
+      id: '/google-workspace/google-workspace-reseller-vellore'
+      path: '/google-workspace-reseller-vellore'
+      fullPath: '/google-workspace/google-workspace-reseller-vellore'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVelloreRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-vijayanagaram': {
+      id: '/google-workspace/google-workspace-reseller-vijayanagaram'
+      path: '/google-workspace-reseller-vijayanagaram'
+      fullPath: '/google-workspace/google-workspace-reseller-vijayanagaram'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-vijayawada': {
+      id: '/google-workspace/google-workspace-reseller-vijayawada'
+      path: '/google-workspace-reseller-vijayawada'
+      fullPath: '/google-workspace/google-workspace-reseller-vijayawada'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-visakhapatnam': {
+      id: '/google-workspace/google-workspace-reseller-visakhapatnam'
+      path: '/google-workspace-reseller-visakhapatnam'
+      fullPath: '/google-workspace/google-workspace-reseller-visakhapatnam'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-warangal': {
+      id: '/google-workspace/google-workspace-reseller-warangal'
+      path: '/google-workspace-reseller-warangal'
+      fullPath: '/google-workspace/google-workspace-reseller-warangal'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerWarangalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-reseller-yamunanagar': {
+      id: '/google-workspace/google-workspace-reseller-yamunanagar'
+      path: '/google-workspace-reseller-yamunanagar'
+      fullPath: '/google-workspace/google-workspace-reseller-yamunanagar'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/google-workspace-zero-downtime-migration': {
+      id: '/google-workspace/google-workspace-zero-downtime-migration'
+      path: '/google-workspace-zero-downtime-migration'
+      fullPath: '/google-workspace/google-workspace-zero-downtime-migration'
+      preLoaderRoute: typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRouteImport
       parentRoute: typeof GoogleWorkspaceRoute
     }
     '/google-workspace/pricing': {
@@ -179,6 +7700,160 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Microsoft365ComparisonRouteImport
       parentRoute: typeof Microsoft365Route
     }
+    '/microsoft-365/microsoft-365-business-basic': {
+      id: '/microsoft-365/microsoft-365-business-basic'
+      path: '/microsoft-365-business-basic'
+      fullPath: '/microsoft-365/microsoft-365-business-basic'
+      preLoaderRoute: typeof Microsoft365Microsoft365BusinessBasicRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-business-premium': {
+      id: '/microsoft-365/microsoft-365-business-premium'
+      path: '/microsoft-365-business-premium'
+      fullPath: '/microsoft-365/microsoft-365-business-premium'
+      preLoaderRoute: typeof Microsoft365Microsoft365BusinessPremiumRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-business-standard': {
+      id: '/microsoft-365/microsoft-365-business-standard'
+      path: '/microsoft-365-business-standard'
+      fullPath: '/microsoft-365/microsoft-365-business-standard'
+      preLoaderRoute: typeof Microsoft365Microsoft365BusinessStandardRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-enterprise-e1': {
+      id: '/microsoft-365/microsoft-365-enterprise-e1'
+      path: '/microsoft-365-enterprise-e1'
+      fullPath: '/microsoft-365/microsoft-365-enterprise-e1'
+      preLoaderRoute: typeof Microsoft365Microsoft365EnterpriseE1RouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-enterprise-e3': {
+      id: '/microsoft-365/microsoft-365-enterprise-e3'
+      path: '/microsoft-365-enterprise-e3'
+      fullPath: '/microsoft-365/microsoft-365-enterprise-e3'
+      preLoaderRoute: typeof Microsoft365Microsoft365EnterpriseE3RouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-enterprise-e5': {
+      id: '/microsoft-365/microsoft-365-enterprise-e5'
+      path: '/microsoft-365-enterprise-e5'
+      fullPath: '/microsoft-365/microsoft-365-enterprise-e5'
+      preLoaderRoute: typeof Microsoft365Microsoft365EnterpriseE5RouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-frontline-f1': {
+      id: '/microsoft-365/microsoft-365-frontline-f1'
+      path: '/microsoft-365-frontline-f1'
+      fullPath: '/microsoft-365/microsoft-365-frontline-f1'
+      preLoaderRoute: typeof Microsoft365Microsoft365FrontlineF1RouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-frontline-f3': {
+      id: '/microsoft-365/microsoft-365-frontline-f3'
+      path: '/microsoft-365-frontline-f3'
+      fullPath: '/microsoft-365/microsoft-365-frontline-f3'
+      preLoaderRoute: typeof Microsoft365Microsoft365FrontlineF3RouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-bangalore': {
+      id: '/microsoft-365/microsoft-365-renewal-bangalore'
+      path: '/microsoft-365-renewal-bangalore'
+      fullPath: '/microsoft-365/microsoft-365-renewal-bangalore'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalBangaloreRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-delhi': {
+      id: '/microsoft-365/microsoft-365-renewal-delhi'
+      path: '/microsoft-365-renewal-delhi'
+      fullPath: '/microsoft-365/microsoft-365-renewal-delhi'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalDelhiRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-east-delhi': {
+      id: '/microsoft-365/microsoft-365-renewal-east-delhi'
+      path: '/microsoft-365-renewal-east-delhi'
+      fullPath: '/microsoft-365/microsoft-365-renewal-east-delhi'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalEastDelhiRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-ghaziabad': {
+      id: '/microsoft-365/microsoft-365-renewal-ghaziabad'
+      path: '/microsoft-365-renewal-ghaziabad'
+      fullPath: '/microsoft-365/microsoft-365-renewal-ghaziabad'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalGhaziabadRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-gurgaon': {
+      id: '/microsoft-365/microsoft-365-renewal-gurgaon'
+      path: '/microsoft-365-renewal-gurgaon'
+      fullPath: '/microsoft-365/microsoft-365-renewal-gurgaon'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalGurgaonRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-mumbai': {
+      id: '/microsoft-365/microsoft-365-renewal-mumbai'
+      path: '/microsoft-365-renewal-mumbai'
+      fullPath: '/microsoft-365/microsoft-365-renewal-mumbai'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalMumbaiRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-renewal-noida': {
+      id: '/microsoft-365/microsoft-365-renewal-noida'
+      path: '/microsoft-365-renewal-noida'
+      fullPath: '/microsoft-365/microsoft-365-renewal-noida'
+      preLoaderRoute: typeof Microsoft365Microsoft365RenewalNoidaRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-bangalore': {
+      id: '/microsoft-365/microsoft-365-reseller-bangalore'
+      path: '/microsoft-365-reseller-bangalore'
+      fullPath: '/microsoft-365/microsoft-365-reseller-bangalore'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerBangaloreRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-delhi': {
+      id: '/microsoft-365/microsoft-365-reseller-delhi'
+      path: '/microsoft-365-reseller-delhi'
+      fullPath: '/microsoft-365/microsoft-365-reseller-delhi'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerDelhiRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-east-delhi': {
+      id: '/microsoft-365/microsoft-365-reseller-east-delhi'
+      path: '/microsoft-365-reseller-east-delhi'
+      fullPath: '/microsoft-365/microsoft-365-reseller-east-delhi'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerEastDelhiRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-ghaziabad': {
+      id: '/microsoft-365/microsoft-365-reseller-ghaziabad'
+      path: '/microsoft-365-reseller-ghaziabad'
+      fullPath: '/microsoft-365/microsoft-365-reseller-ghaziabad'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerGhaziabadRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-gurgaon': {
+      id: '/microsoft-365/microsoft-365-reseller-gurgaon'
+      path: '/microsoft-365-reseller-gurgaon'
+      fullPath: '/microsoft-365/microsoft-365-reseller-gurgaon'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerGurgaonRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-mumbai': {
+      id: '/microsoft-365/microsoft-365-reseller-mumbai'
+      path: '/microsoft-365-reseller-mumbai'
+      fullPath: '/microsoft-365/microsoft-365-reseller-mumbai'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerMumbaiRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/microsoft-365-reseller-noida': {
+      id: '/microsoft-365/microsoft-365-reseller-noida'
+      path: '/microsoft-365-reseller-noida'
+      fullPath: '/microsoft-365/microsoft-365-reseller-noida'
+      preLoaderRoute: typeof Microsoft365Microsoft365ResellerNoidaRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
     '/microsoft-365/pricing': {
       id: '/microsoft-365/pricing'
       path: '/pricing'
@@ -189,15 +7864,917 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface AwsRouteChildren {
+  AwsAwsCloudMigrationServicesRoute: typeof AwsAwsCloudMigrationServicesRoute
+  AwsAwsCloudServicesRoute: typeof AwsAwsCloudServicesRoute
+  AwsAwsDatabaseServicesRoute: typeof AwsAwsDatabaseServicesRoute
+  AwsAwsEc2ServicesRoute: typeof AwsAwsEc2ServicesRoute
+  AwsAwsHostingServicesRoute: typeof AwsAwsHostingServicesRoute
+  AwsAwsResellerAhmedabadRoute: typeof AwsAwsResellerAhmedabadRoute
+  AwsAwsResellerBangaloreRoute: typeof AwsAwsResellerBangaloreRoute
+  AwsAwsResellerChennaiRoute: typeof AwsAwsResellerChennaiRoute
+  AwsAwsResellerDelhiRoute: typeof AwsAwsResellerDelhiRoute
+  AwsAwsResellerHyderabadRoute: typeof AwsAwsResellerHyderabadRoute
+  AwsAwsResellerKolkataRoute: typeof AwsAwsResellerKolkataRoute
+  AwsAwsResellerMumbaiRoute: typeof AwsAwsResellerMumbaiRoute
+  AwsAwsResellerPuneRoute: typeof AwsAwsResellerPuneRoute
+  AwsAwsS3ServicesRoute: typeof AwsAwsS3ServicesRoute
+  AwsIndexRoute: typeof AwsIndexRoute
+}
+
+const AwsRouteChildren: AwsRouteChildren = {
+  AwsAwsCloudMigrationServicesRoute: AwsAwsCloudMigrationServicesRoute,
+  AwsAwsCloudServicesRoute: AwsAwsCloudServicesRoute,
+  AwsAwsDatabaseServicesRoute: AwsAwsDatabaseServicesRoute,
+  AwsAwsEc2ServicesRoute: AwsAwsEc2ServicesRoute,
+  AwsAwsHostingServicesRoute: AwsAwsHostingServicesRoute,
+  AwsAwsResellerAhmedabadRoute: AwsAwsResellerAhmedabadRoute,
+  AwsAwsResellerBangaloreRoute: AwsAwsResellerBangaloreRoute,
+  AwsAwsResellerChennaiRoute: AwsAwsResellerChennaiRoute,
+  AwsAwsResellerDelhiRoute: AwsAwsResellerDelhiRoute,
+  AwsAwsResellerHyderabadRoute: AwsAwsResellerHyderabadRoute,
+  AwsAwsResellerKolkataRoute: AwsAwsResellerKolkataRoute,
+  AwsAwsResellerMumbaiRoute: AwsAwsResellerMumbaiRoute,
+  AwsAwsResellerPuneRoute: AwsAwsResellerPuneRoute,
+  AwsAwsS3ServicesRoute: AwsAwsS3ServicesRoute,
+  AwsIndexRoute: AwsIndexRoute,
+}
+
+const AwsRouteWithChildren = AwsRoute._addFileChildren(AwsRouteChildren)
+
 interface GoogleWorkspaceRouteChildren {
+  GoogleWorkspaceGoogleWorkspaceBestPriceRoute: typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
+  GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
+  GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
+  GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute
+  GoogleWorkspaceGoogleWorkspaceCostSavingsRoute: typeof GoogleWorkspaceGoogleWorkspaceCostSavingsRoute
+  GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute: typeof GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute
+  GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute: typeof GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute
+  GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute: typeof GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute
+  GoogleWorkspaceGoogleWorkspaceEssentialsRoute: typeof GoogleWorkspaceGoogleWorkspaceEssentialsRoute
+  GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute: typeof GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute
+  GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute: typeof GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute
+  GoogleWorkspaceGoogleWorkspacePricingRoute: typeof GoogleWorkspaceGoogleWorkspacePricingRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute
+  GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute: typeof GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAgraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAgraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAnandRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAnandRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerArrahRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerArrahRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBallyRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBallyRoute
   GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhindRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhindRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBidarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBidarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute
+  GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute
+  GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerChapraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChapraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute
+  GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute
+  GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDewasRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDewasRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute
+  GoogleWorkspaceGoogleWorkspaceResellerDurgRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerDurgRoute
+  GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerEluruRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEluruRoute
+  GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerErodeRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerErodeRoute
+  GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute
+  GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGayaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGayaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGunaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGunaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGunturRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGunturRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHospetRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHospetRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHugliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHugliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerImphalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerImphalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJammuRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJammuRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKannurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKannurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKochiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKochiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKollamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKollamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKotaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKotaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKultiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKultiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute
+  GoogleWorkspaceGoogleWorkspaceResellerLaturRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLaturRoute
+  GoogleWorkspaceGoogleWorkspaceResellerLoniRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLoniRoute
+  GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute
+  GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute
+  GoogleWorkspaceGoogleWorkspaceResellerManesarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerManesarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMangoRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMangoRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMauRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMauRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMorviRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMorviRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMungerRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMungerRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNandedRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNandedRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNashikRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNashikRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute
+  GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute
+  GoogleWorkspaceGoogleWorkspaceResellerOraiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerOraiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPaliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPaliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute
+  GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPuneRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPuneRoute
+  GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRampurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRampurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRewaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRewaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute
+  GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSalemRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSalemRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSangliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSangliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSataraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSataraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute
+  GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSikarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSikarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSuratRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSuratRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute
+  GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute
+  GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute
+  GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute
+  GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute
+  GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute
+  GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute
+  GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute
+  GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute
+  GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
+  GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute: typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   GoogleWorkspacePricingRoute: typeof GoogleWorkspacePricingRoute
   GoogleWorkspaceIndexRoute: typeof GoogleWorkspaceIndexRoute
 }
 
 const GoogleWorkspaceRouteChildren: GoogleWorkspaceRouteChildren = {
+  GoogleWorkspaceGoogleWorkspaceBestPriceRoute:
+    GoogleWorkspaceGoogleWorkspaceBestPriceRoute,
+  GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute:
+    GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute,
+  GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute:
+    GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute,
+  GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute:
+    GoogleWorkspaceGoogleWorkspaceBusinessStarterRoute,
+  GoogleWorkspaceGoogleWorkspaceCostSavingsRoute:
+    GoogleWorkspaceGoogleWorkspaceCostSavingsRoute,
+  GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute:
+    GoogleWorkspaceGoogleWorkspaceEnterprisePartnerRoute,
+  GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute:
+    GoogleWorkspaceGoogleWorkspaceEnterprisePlusRoute,
+  GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute:
+    GoogleWorkspaceGoogleWorkspaceEnterpriseStandardRoute,
+  GoogleWorkspaceGoogleWorkspaceEssentialsRoute:
+    GoogleWorkspaceGoogleWorkspaceEssentialsRoute,
+  GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute:
+    GoogleWorkspaceGoogleWorkspaceFrontlineStandardRoute,
+  GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute:
+    GoogleWorkspaceGoogleWorkspaceFrontlineStarterRoute,
+  GoogleWorkspaceGoogleWorkspacePricingRoute:
+    GoogleWorkspaceGoogleWorkspacePricingRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalBangaloreRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalDelhiRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalEastDelhiRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalGhaziabadRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalGurgaonRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalMumbaiRoute,
+  GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute:
+    GoogleWorkspaceGoogleWorkspaceRenewalNoidaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAdilabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAgartalaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAgraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAgraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAhmedabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAhmednagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAizawlRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAkolaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAlappuzhaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAligarhRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAllahabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAlwarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmaravatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmbalaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmbatturRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmbernathRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmravatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmritsarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAmrohaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAnandRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAnandRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAnantapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerArrahRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerArrahRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAsansolRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAurangabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerAvadiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBaddiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBaharampurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBahraichRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBallyRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBallyRoute,
   GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute:
     GoogleWorkspaceGoogleWorkspaceResellerBangaloreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBaranagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBarasatRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBardhamanRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBareillyRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBathindaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBegusaraiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBelgaumRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBellaryRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBerhampurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhagalpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBharatpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhatparaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhavnagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhilaiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhilwaraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhindRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhindRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhiwandiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhiwaniRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhopalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhubaneswarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBhusawalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBidarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBidarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBidhanNagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBiharSharifRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBijapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBikanerRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBilaspurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBokaroRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBulandshahrRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerBurhanpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerChandigarhRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerChandrapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerChapraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerChapraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerChennaiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerChinsurahRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerChittoorRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerCoimbatoreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerCuttackRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDanapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDarbhangaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDavanagereRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDehradunRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDelhiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDeogharRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDewasRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDewasRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDhanbadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDhuleRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDindigulRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerDurgRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerDurgRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerEastDelhiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerEluruRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerEluruRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerEnglishBazarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerErodeRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerErodeRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerEtawahRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerFaridabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerFarrukhabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerFatehpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerFirozabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGadwalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGandhidhamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGandhinagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGayaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGayaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGhaziabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGopalpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGorakhpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGreaterNoidaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGunaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGunaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGunturRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGunturRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGurgaonRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGuwahatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerGwaliorRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHajipurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHaldiaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHaridwarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHospetRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHospetRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHowrahRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHubliDharwadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHugliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHugliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerHyderabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerIchalkaranjiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerImphalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerImphalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerIndiaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerIndoreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJabalpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJaipurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJalgaonRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJalnaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJalpaiguriRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJammuRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJammuRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJamnagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJamshedpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJaunpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJhansiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJodhpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerJunagadhRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKadapaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKakinadaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKalyanDombivaliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKamarhatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKanchipuramRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKannurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKannurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKanpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKaraikudiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKarimnagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKarnalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKatiharRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKhammamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKhandwaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKharagpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKhoraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKochiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKochiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKolhapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKolkataRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKollamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKollamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKorbaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKotaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKotaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKottayamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKozhikodeRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKultiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKultiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerKurnoolRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerLaturRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerLaturRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerLoniRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerLoniRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerLucknowRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerLudhianaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMadhyamgramRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMaduraiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMahesanaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMaheshtalaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMalegaonRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerManesarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerManesarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMangaloreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMangoRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMangoRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMauRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMauRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMeerutRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMiryalagudaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMirzapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMorenaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMorviRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMorviRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMumbaiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMungerRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMungerRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMurwaraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMuzaffarnagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMuzaffarpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerMysoreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNadiadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNagarcoilRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNagpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNaihatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNandedRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNandedRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNandyalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNashikRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNashikRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNaviMumbaiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNelloreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNepanagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNizamabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNoidaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerNorthDumdumRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerOngoleRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerOraiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerOraiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerOzhukaraiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPaliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPaliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPallavaramRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPanchkulaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPanihatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPanipatRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPanvelRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerParbhaniRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPatialaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPatnaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPimpriChinchwadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPuducherryRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPuneRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPuneRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerPurniaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRaeBareliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRaichurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRaiganjRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRaipurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRajahmundryRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRajkotRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRajpurSonarpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRamagundamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRampurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRampurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRanchiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRatlamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRewaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRewaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRohtakRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRoorkeeRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerRourkelaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSaharanpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSalemRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSalemRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSambalpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSambhalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSangliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSangliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSangliMirajKupwadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSataraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSataraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSatnaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSecunderabadRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSeramporeRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerShahjahanpurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerShimlaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerShivamoggaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerShivpuriRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSikarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSikarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSiliguriRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSingrauliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSirsaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSivakasiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSolapurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSonipatRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSriGanganagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSrinagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSriperumbudurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSuratRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSuratRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSurendranagarDudhrejRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerSuryapetRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerThanjavurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerThiruvananthapuramRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerThrissurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerTiruchirappalliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerTirunelveliRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerTirupatiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerTiruppurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerTiruvottiyurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerTumkurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerUdaipurRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerUjjainRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerUlhasnagarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerUluberiaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerUnnaoRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVadodaraRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVaranasiRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVasaiVirarRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVelloreRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVijayanagaramRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVijayawadaRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerVisakhapatnamRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerWarangalRoute,
+  GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute:
+    GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute,
+  GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute:
+    GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute,
   GoogleWorkspacePricingRoute: GoogleWorkspacePricingRoute,
   GoogleWorkspaceIndexRoute: GoogleWorkspaceIndexRoute,
 }
@@ -208,11 +8785,77 @@ const GoogleWorkspaceRouteWithChildren = GoogleWorkspaceRoute._addFileChildren(
 
 interface Microsoft365RouteChildren {
   Microsoft365ComparisonRoute: typeof Microsoft365ComparisonRoute
+  Microsoft365Microsoft365BusinessBasicRoute: typeof Microsoft365Microsoft365BusinessBasicRoute
+  Microsoft365Microsoft365BusinessPremiumRoute: typeof Microsoft365Microsoft365BusinessPremiumRoute
+  Microsoft365Microsoft365BusinessStandardRoute: typeof Microsoft365Microsoft365BusinessStandardRoute
+  Microsoft365Microsoft365EnterpriseE1Route: typeof Microsoft365Microsoft365EnterpriseE1Route
+  Microsoft365Microsoft365EnterpriseE3Route: typeof Microsoft365Microsoft365EnterpriseE3Route
+  Microsoft365Microsoft365EnterpriseE5Route: typeof Microsoft365Microsoft365EnterpriseE5Route
+  Microsoft365Microsoft365FrontlineF1Route: typeof Microsoft365Microsoft365FrontlineF1Route
+  Microsoft365Microsoft365FrontlineF3Route: typeof Microsoft365Microsoft365FrontlineF3Route
+  Microsoft365Microsoft365RenewalBangaloreRoute: typeof Microsoft365Microsoft365RenewalBangaloreRoute
+  Microsoft365Microsoft365RenewalDelhiRoute: typeof Microsoft365Microsoft365RenewalDelhiRoute
+  Microsoft365Microsoft365RenewalEastDelhiRoute: typeof Microsoft365Microsoft365RenewalEastDelhiRoute
+  Microsoft365Microsoft365RenewalGhaziabadRoute: typeof Microsoft365Microsoft365RenewalGhaziabadRoute
+  Microsoft365Microsoft365RenewalGurgaonRoute: typeof Microsoft365Microsoft365RenewalGurgaonRoute
+  Microsoft365Microsoft365RenewalMumbaiRoute: typeof Microsoft365Microsoft365RenewalMumbaiRoute
+  Microsoft365Microsoft365RenewalNoidaRoute: typeof Microsoft365Microsoft365RenewalNoidaRoute
+  Microsoft365Microsoft365ResellerBangaloreRoute: typeof Microsoft365Microsoft365ResellerBangaloreRoute
+  Microsoft365Microsoft365ResellerDelhiRoute: typeof Microsoft365Microsoft365ResellerDelhiRoute
+  Microsoft365Microsoft365ResellerEastDelhiRoute: typeof Microsoft365Microsoft365ResellerEastDelhiRoute
+  Microsoft365Microsoft365ResellerGhaziabadRoute: typeof Microsoft365Microsoft365ResellerGhaziabadRoute
+  Microsoft365Microsoft365ResellerGurgaonRoute: typeof Microsoft365Microsoft365ResellerGurgaonRoute
+  Microsoft365Microsoft365ResellerMumbaiRoute: typeof Microsoft365Microsoft365ResellerMumbaiRoute
+  Microsoft365Microsoft365ResellerNoidaRoute: typeof Microsoft365Microsoft365ResellerNoidaRoute
   Microsoft365PricingRoute: typeof Microsoft365PricingRoute
 }
 
 const Microsoft365RouteChildren: Microsoft365RouteChildren = {
   Microsoft365ComparisonRoute: Microsoft365ComparisonRoute,
+  Microsoft365Microsoft365BusinessBasicRoute:
+    Microsoft365Microsoft365BusinessBasicRoute,
+  Microsoft365Microsoft365BusinessPremiumRoute:
+    Microsoft365Microsoft365BusinessPremiumRoute,
+  Microsoft365Microsoft365BusinessStandardRoute:
+    Microsoft365Microsoft365BusinessStandardRoute,
+  Microsoft365Microsoft365EnterpriseE1Route:
+    Microsoft365Microsoft365EnterpriseE1Route,
+  Microsoft365Microsoft365EnterpriseE3Route:
+    Microsoft365Microsoft365EnterpriseE3Route,
+  Microsoft365Microsoft365EnterpriseE5Route:
+    Microsoft365Microsoft365EnterpriseE5Route,
+  Microsoft365Microsoft365FrontlineF1Route:
+    Microsoft365Microsoft365FrontlineF1Route,
+  Microsoft365Microsoft365FrontlineF3Route:
+    Microsoft365Microsoft365FrontlineF3Route,
+  Microsoft365Microsoft365RenewalBangaloreRoute:
+    Microsoft365Microsoft365RenewalBangaloreRoute,
+  Microsoft365Microsoft365RenewalDelhiRoute:
+    Microsoft365Microsoft365RenewalDelhiRoute,
+  Microsoft365Microsoft365RenewalEastDelhiRoute:
+    Microsoft365Microsoft365RenewalEastDelhiRoute,
+  Microsoft365Microsoft365RenewalGhaziabadRoute:
+    Microsoft365Microsoft365RenewalGhaziabadRoute,
+  Microsoft365Microsoft365RenewalGurgaonRoute:
+    Microsoft365Microsoft365RenewalGurgaonRoute,
+  Microsoft365Microsoft365RenewalMumbaiRoute:
+    Microsoft365Microsoft365RenewalMumbaiRoute,
+  Microsoft365Microsoft365RenewalNoidaRoute:
+    Microsoft365Microsoft365RenewalNoidaRoute,
+  Microsoft365Microsoft365ResellerBangaloreRoute:
+    Microsoft365Microsoft365ResellerBangaloreRoute,
+  Microsoft365Microsoft365ResellerDelhiRoute:
+    Microsoft365Microsoft365ResellerDelhiRoute,
+  Microsoft365Microsoft365ResellerEastDelhiRoute:
+    Microsoft365Microsoft365ResellerEastDelhiRoute,
+  Microsoft365Microsoft365ResellerGhaziabadRoute:
+    Microsoft365Microsoft365ResellerGhaziabadRoute,
+  Microsoft365Microsoft365ResellerGurgaonRoute:
+    Microsoft365Microsoft365ResellerGurgaonRoute,
+  Microsoft365Microsoft365ResellerMumbaiRoute:
+    Microsoft365Microsoft365ResellerMumbaiRoute,
+  Microsoft365Microsoft365ResellerNoidaRoute:
+    Microsoft365Microsoft365ResellerNoidaRoute,
   Microsoft365PricingRoute: Microsoft365PricingRoute,
 }
 
@@ -222,8 +8865,68 @@ const Microsoft365RouteWithChildren = Microsoft365Route._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiAgentsSolutionRoute: AiAgentsSolutionRoute,
+  AiAutomationAgencyRoute: AiAutomationAgencyRoute,
+  AiGeneratedContentRoute: AiGeneratedContentRoute,
+  AiInfluencersSolutionRoute: AiInfluencersSolutionRoute,
+  AiSolutionRoute: AiSolutionRoute,
+  AmazonWebServicesRoute: AmazonWebServicesRoute,
+  AwsRoute: AwsRouteWithChildren,
+  BackupArchivingRoute: BackupArchivingRoute,
+  BrandingORMRoute: BrandingORMRoute,
+  CelebrityInfluencerCollaborationsRoute:
+    CelebrityInfluencerCollaborationsRoute,
+  ChatbotSolutionRoute: ChatbotSolutionRoute,
+  CloudBusinessAutomationRoute: CloudBusinessAutomationRoute,
+  CloudTelephonySolutionRoute: CloudTelephonySolutionRoute,
+  CommercialCorporateVideosRoute: CommercialCorporateVideosRoute,
+  ConversionRateOptimizationRoute: ConversionRateOptimizationRoute,
+  CrmRoute: CrmRoute,
+  CyberSecurityRoute: CyberSecurityRoute,
+  DataMigrationSolutionRoute: DataMigrationSolutionRoute,
+  DataSecurityRoute: DataSecurityRoute,
+  DigitalMarketingAgencyRoute: DigitalMarketingAgencyRoute,
+  EcommerceMarketingSolutionRoute: EcommerceMarketingSolutionRoute,
+  EcommerceProductVideosRoute: EcommerceProductVideosRoute,
+  EcommerceSolutionRoute: EcommerceSolutionRoute,
+  EmployeeTrainingSolutionRoute: EmployeeTrainingSolutionRoute,
+  EndToEndSupportRoute: EndToEndSupportRoute,
+  ErpSolutionRoute: ErpSolutionRoute,
+  EventMarketingRoute: EventMarketingRoute,
+  ExhibitionMarketingRoute: ExhibitionMarketingRoute,
+  GSuiteTrainingSolutionRoute: GSuiteTrainingSolutionRoute,
+  GoogleCloudPlatformRoute: GoogleCloudPlatformRoute,
   GoogleWorkspaceRoute: GoogleWorkspaceRouteWithChildren,
+  GraphicsSolutionRoute: GraphicsSolutionRoute,
+  HighProductionCinematicRoute: HighProductionCinematicRoute,
+  HybridCloudRoute: HybridCloudRoute,
+  HybridMailRoute: HybridMailRoute,
+  InboundContentMarketingRoute: InboundContentMarketingRoute,
+  InternetLeasedLineSolutionRoute: InternetLeasedLineSolutionRoute,
+  LeadGenerationCompanyRoute: LeadGenerationCompanyRoute,
+  LeadGenerationSolutionRoute: LeadGenerationSolutionRoute,
+  LinkedinAutomationAgencyRoute: LinkedinAutomationAgencyRoute,
+  ManagedSupportRoute: ManagedSupportRoute,
   Microsoft365Route: Microsoft365RouteWithChildren,
+  MicrosoftAzureRoute: MicrosoftAzureRoute,
+  Microsoft365ServicesRoute: Microsoft365ServicesRoute,
+  MobileAppSolutionRoute: MobileAppSolutionRoute,
+  MplsSolutionRoute: MplsSolutionRoute,
+  NetworkSecurityRoute: NetworkSecurityRoute,
+  OutreachCampaignRoute: OutreachCampaignRoute,
+  PerformanceMarketingAgencyRoute: PerformanceMarketingAgencyRoute,
+  PerformanceMarketingSolutionRoute: PerformanceMarketingSolutionRoute,
+  PrintMediaMarketingRoute: PrintMediaMarketingRoute,
+  SaasSolutionRoute: SaasSolutionRoute,
+  SeoAeoAgencyRoute: SeoAeoAgencyRoute,
+  SeoSolutionRoute: SeoSolutionRoute,
+  SetupImplementationSolutionRoute: SetupImplementationSolutionRoute,
+  SipTrunkSolutionRoute: SipTrunkSolutionRoute,
+  SocialMediaManagementRoute: SocialMediaManagementRoute,
+  SocialMediaMarketingSolutionRoute: SocialMediaMarketingSolutionRoute,
+  UgcSocialMediaVideosRoute: UgcSocialMediaVideosRoute,
+  WebsiteSolutionRoute: WebsiteSolutionRoute,
+  ZohoMailRoute: ZohoMailRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

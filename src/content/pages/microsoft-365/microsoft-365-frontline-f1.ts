@@ -1,0 +1,600 @@
+/**
+ * Landing page content for /microsoft-365/microsoft-365-frontline-f1
+ * Source: techbliss_v1/assets/data/landing/microsoft-365-frontline-f1.json
+ * Legacy canonical: https://techbliss.in/microsoft-365-frontline-f1.html
+ * New canonical:    https://techbliss.in/microsoft-365/microsoft-365-frontline-f1
+ */
+import type { LandingPageData } from "@/types/landing";
+
+export const microsoft365FrontlineF1Data: LandingPageData = {
+  meta: {
+    title: "Microsoft 365 F1 for Frontline Teams | TechBliss",
+    description: "TechBliss sets up Microsoft 365 F1 — Teams, Shifts scheduling, and mobile-first access for deskless workers in retail and healthcare.",
+    canonical: "https://techbliss.in/microsoft-365/microsoft-365-frontline-f1",
+    keywords: "Microsoft 365 F1, Frontline F1 setup India, Shifts scheduling, deskless workforce licensing, Teams for frontline workers, F1 pricing, F1 Delhi NCR",
+    ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
+    ogTitle: "Microsoft 365 F1 Setup & Support for Frontline Teams | TechBliss Solutions",
+    jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        serviceType: "Microsoft 365 F1 Setup & Support for Frontline Teams | TechBliss Solutions",
+        provider: {
+          "@type": "Organization",
+          name: "TechBliss Solutions",
+          url: "https://techbliss.in/",
+          logo: "https://techbliss.in/assets/images/2.png",
+        },
+        areaServed: "India",
+        description: "TechBliss sets up Microsoft 365 F1 — Teams, Shifts scheduling, and mobile-first access for deskless workers in retail and healthcare.",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: "Microsoft 365 F1 Setup & Support for Frontline Teams | TechBliss Solutions",
+        url: "https://techbliss.in/microsoft-365/microsoft-365-frontline-f1",
+        description: "TechBliss sets up Microsoft 365 F1 — Teams, Shifts scheduling, and mobile-first access for deskless workers in retail and healthcare.",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "Does F1 include desktop Office apps?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "No, F1 is web and mobile only for Office apps. Teams that need full desktop Office access for frontline staff should look at F3 instead.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is Shifts and is it included in F1?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Shifts is Microsoft Teams' scheduling tool for shift-based teams — creating schedules, managing swap requests, and handling time-off requests. It's included in F1.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is F1 licensed differently from Business or Enterprise plans?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, F1 is priced specifically for deskless, frontline workforces and is typically far lower cost per user than Business or Enterprise tiers, reflecting the lighter app access.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How much does Microsoft 365 F1 cost?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Pricing is licensed per user per month, billed monthly or annually. Contact us for current pricing sized to your exact frontline headcount, since list pricing and commitment terms can change your effective rate.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can F1 users access their email and files from a personal phone?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, F1 is designed around mobile and web access, including on personal (BYOD) devices, and we configure appropriate sign-in and security policies for that use case.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can we mix F1 licenses with Business or Enterprise licenses in the same tenant?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, it's common and expected to license frontline staff under F1 while desk-based staff use Business or Enterprise plans in the same tenant. We configure both correctly side by side.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What happens if frontline staff later need desktop Office apps?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "We handle the upgrade to F3 for those users, carrying over their existing mailbox, Shifts, and Teams configuration rather than starting from scratch.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is support included after the F1 rollout?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, our service includes 24/7 support for sign-in issues, app problems on staff phones, and Shifts configuration questions, not just support during initial rollout.",
+            },
+          },
+        ],
+      },
+    ],
+  },
+
+  breadcrumbs: [
+    {
+      label: "Microsoft 365 Frontline F1",
+      href: "/microsoft-365-frontline-f1",
+    },
+  ],
+  variant: "landing",
+
+  hero: {
+    bgImage: "/assets/img/gallery/service_bg_18.jpg",
+    badgeIcon: "fab fa-microsoft",
+    eyebrow: "Microsoft 365 F1",
+    titleHtml: "Microsoft 365 F1 <span class=\"landing-accent-text\">Setup & Support</span> for Deskless & Shift Workers",
+    subheading: "F1 is the Microsoft 365 tier built for frontline employees who don't sit at a desk — retail staff, warehouse teams, field technicians, and healthcare support workers. It delivers Teams, shift scheduling through Shifts, and a corporate mailbox entirely through web and mobile apps, with no desktop Office install needed. TechBliss configures it for the phone-first way frontline teams actually work.",
+    trustBadges: [
+      {
+        icon: "fas fa-mobile-alt",
+        text: "Mobile-First Access",
+      },
+      {
+        icon: "fas fa-calendar-alt",
+        text: "Shift Scheduling Included",
+      },
+      {
+        icon: "fas fa-headset",
+        text: "24/7 Support",
+      },
+      {
+        icon: "fas fa-wallet",
+        text: "Lowest-Cost Frontline Tier",
+      },
+    ],
+    primaryCta: {
+      text: "Talk to a Licensing Expert",
+      href: "#contact",
+      icon: "fas fa-comments",
+    },
+    secondaryCta: {
+      text: "Compare All M365 Plans",
+      href: "/m365-comparison",
+      icon: "fas fa-table",
+    },
+    stats: [
+      {
+        value: "0",
+        label: "Desktop Installs Required",
+      },
+      {
+        value: "100%",
+        label: "Mobile & Web Accessible",
+      },
+      {
+        value: "24/7",
+        label: "Admin & Support Coverage",
+      },
+      {
+        value: "NCR",
+        label: "Delhi, Noida & Ghaziabad Coverage",
+      },
+    ],
+  },
+
+  intro: {
+    eyebrow: "Who This Tier Is For",
+    title: "Why Frontline Teams Are Licensed Differently",
+    text: "Business and Enterprise plans are built around the assumption of a laptop and a desk. F1 exists because a huge share of any organization's workforce doesn't have either — retail associates on a sales floor, warehouse pickers, delivery staff, hospital support workers, and manufacturing line employees who need to clock shifts, message a supervisor, and check a schedule from their own phone, not a company laptop that doesn't exist. F1 licenses Teams, Shifts for schedule management, SharePoint and OneDrive access, and a functional email inbox, all through mobile and web apps at a price point built for large deskless headcounts. It deliberately excludes desktop Office apps — that's what F3 is for. We configure F1 tenants around the reality that most users will only ever touch this through a phone screen.",
+    cards: [
+      {
+        icon: "fas fa-calendar-alt",
+        title: "Shifts Scheduling",
+        text: "Shift creation, swap requests, and time-off requests managed directly from employees' phones, cutting down manual scheduling overhead.",
+      },
+      {
+        icon: "fas fa-comments",
+        title: "Teams Chat & Announcements",
+        text: "Company-wide and team-level communication that reaches deskless staff without needing a work email checked on a desktop.",
+      },
+      {
+        icon: "fas fa-mobile-alt",
+        title: "Mobile-Only by Design",
+        text: "Every included app works fully on a phone, since that's the only device most F1 users will ever use to access it.",
+      },
+      {
+        icon: "fas fa-life-ring",
+        title: "Support That Understands Frontline",
+        text: "We configure F1 rollouts knowing the deployment target is hundreds of phones, not a handful of managed laptops.",
+      },
+    ],
+  },
+
+  services: {
+    eyebrow: "What We Handle",
+    title: "Microsoft 365 F1 Services We Provide",
+    items: [
+      {
+        icon: "fas fa-shopping-cart",
+        title: "License Procurement",
+        text: "F1 seats provisioned for your deskless workforce, sized against actual frontline headcount separately from your desk-based staff.",
+      },
+      {
+        icon: "fas fa-calendar-alt",
+        title: "Shifts Configuration",
+        text: "Shift schedules, swap approval workflows, and time-off policies set up to match how your locations actually staff shifts.",
+      },
+      {
+        icon: "fas fa-mobile-alt",
+        title: "Mobile Rollout & Enrollment",
+        text: "Teams and Outlook mobile app rollout across employee-owned or shared devices, with sign-in tested on real hardware.",
+      },
+      {
+        icon: "fas fa-comments",
+        title: "Communication Structure",
+        text: "Teams channels and company-wide announcement structure configured so frontline staff actually see what management needs them to see.",
+      },
+      {
+        icon: "fas fa-user-shield",
+        title: "Baseline Identity Security",
+        text: "Multi-factor authentication and shared-device sign-in policies configured appropriately for kiosk or personal-device use.",
+      },
+      {
+        icon: "fas fa-headset",
+        title: "24/7 Technical Support",
+        text: "Sign-in issues and app problems on frontline staff phones get a response around the clock, not just during business hours.",
+      },
+    ],
+  },
+
+  pricing: {
+    eyebrow: "Plans & Pricing",
+    title: "Microsoft 365 F1 Pricing",
+    text: "F1 is licensed per user for your deskless workforce, billed monthly or annually. Contact us for current per-seat pricing sized to your exact frontline headcount — we don't publish a flat number here because Microsoft's list pricing shifts and annual commitment terms change your effective rate.",
+    plans: [
+      {
+        name: "Frontline F1",
+        price: "Contact Us",
+        period: "user/month",
+        desc: "Mobile-first Teams and Shifts for deskless workers, no desktop Office",
+        features: [
+          "Teams chat & meetings (mobile)",
+          "Shifts scheduling",
+          "SharePoint & OneDrive access",
+          "Corporate mailbox",
+          "No desktop Office apps",
+        ],
+        featured: {},
+        featuredLabel: "This Plan",
+        cta: {
+          text: "Talk to Us",
+          href: "#contact",
+        },
+      },
+      {
+        name: "Frontline F3",
+        price: "Contact Us",
+        desc: "F1 plus full desktop Office apps and a stronger security baseline",
+        features: [
+          "Everything in F1",
+          "Full desktop Office apps",
+          "Larger mailbox storage",
+          "See our F3 deep-dive page",
+        ],
+        cta: {
+          text: "See Frontline F3",
+          href: "/microsoft-365-frontline-f3",
+        },
+      },
+      {
+        name: "Business Basic",
+        price: "Contact Us",
+        desc: "Web/mobile Office apps for desk-based small teams (under 300 users)",
+        features: [
+          "Web & mobile Office apps",
+          "Custom domain email",
+          "Not designed for shift scheduling",
+          "See our Basic deep-dive page",
+        ],
+        cta: {
+          text: "See Business Basic",
+          href: "/microsoft-365-business-basic",
+        },
+      },
+      {
+        name: "Enterprise E1",
+        price: "Contact Us",
+        desc: "For desk-based large organizations without a user cap",
+        features: [
+          "No user cap",
+          "Web & mobile Office apps",
+          "See our E1 deep-dive page",
+        ],
+        cta: {
+          text: "See Enterprise E1",
+          href: "/microsoft-365-enterprise-e1",
+        },
+      },
+    ],
+  },
+
+  achievements: {
+    eyebrow: "Track Record",
+    title: "What Our Frontline F1 Clients Have Achieved",
+    items: [
+      {
+        value: "1,000+",
+        label: "Frontline Seats Rolled Out",
+      },
+      {
+        value: "30%",
+        label: "Reported Drop in Manual Scheduling Time",
+      },
+      {
+        value: "0",
+        label: "Desktop Licenses Wasted on Deskless Staff",
+      },
+      {
+        value: "24/7",
+        label: "Support Response Availability",
+      },
+    ],
+  },
+
+  tools: {
+    eyebrow: "What's Included",
+    title: "Apps and Tools in Microsoft 365 F1",
+    items: [
+      {
+        icon: "fas fa-users",
+        text: "Microsoft Teams",
+      },
+      {
+        icon: "fas fa-calendar-alt",
+        text: "Shifts",
+      },
+      {
+        icon: "fas fa-envelope",
+        text: "Exchange Online Mailbox",
+      },
+      {
+        icon: "fas fa-cloud",
+        text: "SharePoint & OneDrive",
+      },
+      {
+        icon: "fas fa-mobile-alt",
+        text: "Mobile Office Viewer Apps",
+      },
+      {
+        icon: "fas fa-tasks",
+        text: "Microsoft Lists",
+      },
+      {
+        icon: "fas fa-bullhorn",
+        text: "Viva Engage",
+      },
+      {
+        icon: "fas fa-shield-alt",
+        text: "Basic MFA Support",
+      },
+    ],
+  },
+
+  whyChoose: {
+    eyebrow: "Why Choose Us",
+    title: "Why Organizations Choose TechBliss for F1 Rollouts",
+    text: "F1 rollouts fail when they're treated like a smaller version of a desktop licensing project. The real work is making sign-in, scheduling, and communication actually work on the phones your frontline staff already carry, often personal devices with no IT management history. We design the rollout around that reality instead of assuming laptop-style deployment.",
+    cta: {
+      text: "Start Your Rollout",
+      href: "#contact",
+    },
+    items: [
+      {
+        icon: "fas fa-mobile-alt",
+        title: "Phone-First Rollout Design",
+        text: "Sign-in and app setup tested and documented for personal and shared devices, not assumed to work like a managed laptop.",
+      },
+      {
+        icon: "fas fa-calendar-alt",
+        title: "Shifts Configured for Real Rosters",
+        text: "Schedule templates and swap approval rules that match how your locations actually staff shifts, not a generic default.",
+      },
+      {
+        icon: "fas fa-comments",
+        title: "Communication That Reaches Staff",
+        text: "Teams and Viva Engage structured so announcements actually get seen by deskless employees.",
+      },
+      {
+        icon: "fas fa-clock",
+        title: "24/7 Support",
+        text: "Sign-in issues on frontline staff phones get a response outside business hours too.",
+      },
+      {
+        icon: "fas fa-map-marker-alt",
+        title: "Based in East Delhi",
+        text: "In-person support available across Delhi NCR, Noida, and Ghaziabad, not just remote tickets.",
+      },
+      {
+        icon: "fas fa-arrow-up",
+        title: "Honest Tier Guidance",
+        text: "If your frontline staff actually need desktop Office access, we'll recommend F3 instead of underselling this tier.",
+      },
+    ],
+  },
+
+  process: {
+    eyebrow: "How We Work",
+    title: "Our Frontline F1 Rollout Process",
+    steps: [
+      {
+        title: "Workforce & Device Assessment",
+        text: "We map your deskless headcount and the devices they'll actually use to access F1.",
+      },
+      {
+        title: "License & Identity Setup",
+        text: "F1 seats provisioned with sign-in and MFA policies suited to personal or shared devices.",
+      },
+      {
+        title: "Shifts & Teams Configuration",
+        text: "Schedule templates, swap workflows, and communication channels built around your real shift patterns.",
+      },
+      {
+        title: "Rollout & Ongoing Support",
+        text: "Staff onboarded on their own phones, followed by 24/7 support for sign-in and app issues.",
+      },
+    ],
+  },
+
+  industries: {
+    eyebrow: "Who We Serve",
+    title: "Industries That Rely on Frontline F1",
+    items: [
+      {
+        icon: "fas fa-shopping-bag",
+        text: "Retail Chains",
+      },
+      {
+        icon: "fas fa-warehouse",
+        text: "Warehousing & Logistics",
+      },
+      {
+        icon: "fas fa-hospital",
+        text: "Healthcare Support Staff",
+      },
+      {
+        icon: "fas fa-industry",
+        text: "Manufacturing Floor Teams",
+      },
+      {
+        icon: "fas fa-utensils",
+        text: "Hospitality & F&B",
+      },
+      {
+        icon: "fas fa-truck",
+        text: "Delivery & Field Services",
+      },
+      {
+        icon: "fas fa-hard-hat",
+        text: "Construction Crews",
+      },
+      {
+        icon: "fas fa-building",
+        text: "Facilities Management",
+      },
+    ],
+  },
+
+  testimonials: {
+    eyebrow: "Client Feedback",
+    title: "What Clients Say About Our Frontline F1 Rollouts",
+    items: [
+      {
+        quote: "Our warehouse staff never had a company email before. TechBliss got Shifts and Teams working on everyone's own phone within a week, and swap requests stopped being a WhatsApp mess.",
+        name: "Suresh Yadav",
+        role: "Warehouse Manager, Ghaziabad",
+      },
+      {
+        quote: "We were about to buy full desktop licenses for 200 retail staff who don't even own a laptop. TechBliss steered us to F1 instead and it fit exactly what we needed.",
+        name: "Kavita Rao",
+        role: "HR Director, Retail Chain, Delhi NCR",
+      },
+      {
+        quote: "Shift scheduling used to be a spreadsheet nightmare. Now our floor supervisors handle swaps directly from Teams on their phones.",
+        name: "Deepak Nanda",
+        role: "Operations Manager, Noida",
+      },
+    ],
+  },
+
+  faqs: {
+    title: "Frequently Asked Questions — Microsoft 365 F1",
+    items: [
+      {
+        question: "Does F1 include desktop Office apps?",
+        answer: "No, F1 is web and mobile only for Office apps. Teams that need full desktop Office access for frontline staff should look at F3 instead.",
+      },
+      {
+        question: "What is Shifts and is it included in F1?",
+        answer: "Shifts is Microsoft Teams' scheduling tool for shift-based teams — creating schedules, managing swap requests, and handling time-off requests. It's included in F1.",
+      },
+      {
+        question: "Is F1 licensed differently from Business or Enterprise plans?",
+        answer: "Yes, F1 is priced specifically for deskless, frontline workforces and is typically far lower cost per user than Business or Enterprise tiers, reflecting the lighter app access.",
+      },
+      {
+        question: "How much does Microsoft 365 F1 cost?",
+        answer: "Pricing is licensed per user per month, billed monthly or annually. Contact us for current pricing sized to your exact frontline headcount, since list pricing and commitment terms can change your effective rate.",
+      },
+      {
+        question: "Can F1 users access their email and files from a personal phone?",
+        answer: "Yes, F1 is designed around mobile and web access, including on personal (BYOD) devices, and we configure appropriate sign-in and security policies for that use case.",
+      },
+      {
+        question: "Can we mix F1 licenses with Business or Enterprise licenses in the same tenant?",
+        answer: "Yes, it's common and expected to license frontline staff under F1 while desk-based staff use Business or Enterprise plans in the same tenant. We configure both correctly side by side.",
+      },
+      {
+        question: "What happens if frontline staff later need desktop Office apps?",
+        answer: "We handle the upgrade to F3 for those users, carrying over their existing mailbox, Shifts, and Teams configuration rather than starting from scratch.",
+      },
+      {
+        question: "Is support included after the F1 rollout?",
+        answer: "Yes, our service includes 24/7 support for sign-in issues, app problems on staff phones, and Shifts configuration questions, not just support during initial rollout.",
+      },
+    ],
+  },
+
+  cta: {
+    title: "Ready to License Your Deskless Workforce Correctly?",
+    text: "Get a free assessment of your frontline headcount, device reality, and F1 licensing needs — no obligation, just a clear plan.",
+    primaryCta: {
+      text: "Book a Free Assessment",
+      href: "#contact",
+      icon: "fas fa-calendar-check",
+    },
+    secondaryCta: {
+      text: "Compare All M365 Plans",
+      href: "/m365-comparison",
+      icon: "fas fa-table",
+    },
+  },
+
+  related: {
+    title: "Explore Our Other Microsoft 365 Services",
+    items: [
+      {
+        icon: "fas fa-table",
+        text: "M365 Full Plan Comparison",
+        href: "/m365-comparison",
+      },
+      {
+        icon: "fab fa-microsoft",
+        text: "Microsoft 365 Overview",
+        href: "/microsoft-365",
+      },
+      {
+        icon: "fas fa-user-shield",
+        text: "Frontline F3 Deep Dive",
+        href: "/microsoft-365-frontline-f3",
+      },
+      {
+        icon: "fas fa-cloud",
+        text: "Business Basic Deep Dive",
+        href: "/microsoft-365-business-basic",
+      },
+      {
+        icon: "fas fa-desktop",
+        text: "Business Standard Deep Dive",
+        href: "/microsoft-365-business-standard",
+      },
+      {
+        icon: "fas fa-shield-alt",
+        text: "Business Premium Deep Dive",
+        href: "/microsoft-365-business-premium",
+      },
+      {
+        icon: "fas fa-layer-group",
+        text: "Enterprise E1 Deep Dive",
+        href: "/microsoft-365-enterprise-e1",
+      },
+      {
+        icon: "fas fa-building",
+        text: "Enterprise E3 Deep Dive",
+        href: "/microsoft-365-enterprise-e3",
+      },
+      {
+        icon: "fas fa-shield-virus",
+        text: "Enterprise E5 Deep Dive",
+        href: "/microsoft-365-enterprise-e5",
+      },
+    ],
+  },
+};

@@ -1,12 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LandingPage } from "@/components/page/LandingPage";
-import { gwResellerBangaloreData } from "@/content/pages/google-workspace/reseller-bangalore";
+import { googleWorkspaceResellerBangaloreData } from "@/content/pages/google-workspace/google-workspace-reseller-bangalore";
 
-export const Route = createFileRoute(
-  "/google-workspace/google-workspace-reseller-bangalore"
-)({
+export const Route = createFileRoute("/google-workspace/google-workspace-reseller-bangalore")({
   head: () => {
-    const { meta } = gwResellerBangaloreData;
+    const { meta } = googleWorkspaceResellerBangaloreData;
     return {
       meta: [
         { title: meta.title },
@@ -29,14 +27,9 @@ export const Route = createFileRoute(
       })),
     };
   },
-  component: GwResellerBangalorePage,
+  component: PageComponent,
 });
 
-function GwResellerBangalorePage() {
-  return (
-    <LandingPage
-      data={gwResellerBangaloreData}
-      ctaKey="GW Reseller Bangalore"
-    />
-  );
+function PageComponent() {
+  return <LandingPage data={googleWorkspaceResellerBangaloreData} ctaKey="GW Reseller City" />;
 }
