@@ -1280,30 +1280,40 @@ export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: s
   const {
     hero, trustBar, intro, services, pricing, achievements, tools,
     whyChoose, process, localCity, industries, testimonials, faqs,
-    midCta, finalCta, related, serviceHub,
+    midCta, finalCta, related, serviceHub, variant,
   } = data;
 
   return (
     <PageWrapper>
       <Breadcrumbs crumbs={data.breadcrumbs} />
 
-      {hero && <Hero hero={hero} ctaKey={ctaKey} />}
-      {trustBar && <TrustBar data={trustBar} />}
-      {achievements && <AchievementsRow data={achievements} />}
-      {intro && <IntroSection data={intro} />}
-      {services && <ServicesSection data={services} />}
-      {pricing && <PricingSection data={pricing} ctaKey={ctaKey} />}
-      {tools && <ToolsSection data={tools} />}
-      {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
-      {process && <ProcessSection data={process} />}
-      {localCity && <LocalCitySection data={localCity} ctaKey={ctaKey} />}
-      {industries && <IndustriesSection data={industries} />}
-      {testimonials && <TestimonialsSection data={testimonials} />}
-      {faqs && <FaqSection data={faqs} />}
-      {midCta && !finalCta && <MidCtaSection data={midCta} ctaKey={ctaKey} />}
-      {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
-      {serviceHub && <ServiceHubSection data={serviceHub} ctaKey={ctaKey} />}
-      {related && <RelatedSection data={related} />}
+      {variant === 'hub' ? (
+        <>
+          {serviceHub && <ServiceHubSection data={serviceHub} ctaKey={ctaKey} />}
+          {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
+          {related && <RelatedSection data={related} />}
+        </>
+      ) : (
+        <>
+          {hero && <Hero hero={hero} ctaKey={ctaKey} />}
+          {trustBar && <TrustBar data={trustBar} />}
+          {achievements && <AchievementsRow data={achievements} />}
+          {intro && <IntroSection data={intro} />}
+          {services && <ServicesSection data={services} />}
+          {pricing && <PricingSection data={pricing} ctaKey={ctaKey} />}
+          {tools && <ToolsSection data={tools} />}
+          {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
+          {process && <ProcessSection data={process} />}
+          {localCity && <LocalCitySection data={localCity} ctaKey={ctaKey} />}
+          {industries && <IndustriesSection data={industries} />}
+          {testimonials && <TestimonialsSection data={testimonials} />}
+          {faqs && <FaqSection data={faqs} />}
+          {midCta && !finalCta && <MidCtaSection data={midCta} ctaKey={ctaKey} />}
+          {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
+          {serviceHub && <ServiceHubSection data={serviceHub} ctaKey={ctaKey} />}
+          {related && <RelatedSection data={related} />}
+        </>
+      )}
     </PageWrapper>
   );
 }
