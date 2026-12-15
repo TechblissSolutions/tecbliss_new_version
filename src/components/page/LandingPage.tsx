@@ -18,6 +18,7 @@ import { PageWrapper } from "./PageWrapper";
 import { Reveal, SplitHeading, Eyebrow, Magnetic, MeshBg, EASE, Tile, TILES } from "@/components/home/ui";
 import { openLead } from "@/content/home";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
+import { FACTS } from "@/content/facts";
 import { BrandVideo } from "@/components/home/BrandVideo";
 
 // ─── constants ───────────────────────────────────────────────────────────────
@@ -935,13 +936,79 @@ const HUB_PRODUCTS: Array<{ k: TileKey; label: string }> = [
   { k: "sheets",   label: "Sheets" },
 ];
 
+function HubVideoSection({ data }: { data: { url: string; posterUrl?: string; caption?: string } }) {
+  const [playing, setPlaying] = useState(false);
+  return (
+    <section id="hub-video" className={SECTION_ALT}>
+      <div className="mx-auto max-w-4xl px-5">
+        <Reveal>
+          <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-6 text-center">See How It Works</h2>
+        </Reveal>
+        <div className="relative overflow-hidden rounded-2xl border bg-surface aspect-video shadow-soft">
+          {playing ? (
+            <iframe
+              src={`${data.url}${data.url.includes("?") ? "&" : "?"}autoplay=1`}
+              allow="autoplay; fullscreen; picture-in-picture"
+              allowFullScreen
+              className="absolute inset-0 h-full w-full"
+              title="Service overview video"
+            />
+          ) : (
+            <button
+              onClick={() => setPlaying(true)}
+              className="absolute inset-0 flex items-center justify-center group bg-surface/80 hover:bg-surface/90 transition-colors"
+              aria-label="Play service overview video"
+            >
+              {data.posterUrl && (
+                <img src={data.posterUrl} alt="" aria-hidden className="absolute inset-0 h-full w-full object-cover" />
+              )}
+              <span className="relative z-10 flex h-16 w-16 items-center justify-center rounded-full bg-deep/90 text-white shadow-lg group-hover:scale-105 transition-transform">
+                <Play size={22} className="ml-1" />
+              </span>
+            </button>
+          )}
+        </div>
+        {data.caption && (
+          <p className="mt-3 text-center text-sm text-muted-foreground">{data.caption}</p>
+        )}
+      </div>
+    </section>
+  );
+}
+
+function HubCityDirectory({ data }: { data: { title: string; description?: string; items: { text: string; href: string }[] } }) {
+  return (
+    <section className={SECTION_ALT}>
+      <div className="mx-auto max-w-7xl px-5">
+        <Reveal>
+          <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-3">{data.title}</h2>
+          {data.description && <p className="text-muted-foreground mb-8 max-w-2xl">{data.description}</p>}
+        </Reveal>
+        <Reveal delay={0.06}>
+          <div className="flex flex-wrap gap-3">
+            {data.items.map((item, i) => (
+              <Link
+                key={i}
+                to={item.href}
+                className="inline-flex items-center gap-1.5 rounded-full border bg-background px-4 py-2 text-sm font-medium text-ink hover:bg-primary hover:text-white hover:border-primary transition-colors"
+              >
+                <MapPin size={12} /> {item.text} <ArrowRight size={13} />
+              </Link>
+            ))}
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
 function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData["serviceHub"]>; ctaKey?: string }) {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const shouldReduceMotion = useReducedMotion();
 
   return (
     <>
-      {/* ── Hub hero — light, premium, product showcase + inline lead form ── */}
+      {/* 1 ── Hub Hero */}
       <section className="relative overflow-hidden bg-surface min-h-[85vh] flex items-center py-[clamp(80px,8vw,128px)]">
         <MeshBg tone="mix" />
         <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
@@ -949,7 +1016,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         <div className="relative z-10 mx-auto max-w-7xl px-5 w-full">
           <div className="grid lg:grid-cols-[1fr_400px] xl:grid-cols-[1fr_440px] gap-14 items-center">
 
-            {/* LEFT — headline · overview · trust chips · form */}
+            {/* LEFT — headline · overview · trust chips · CTAs */}
             <div>
               <Reveal>
                 <span className="inline-flex items-center gap-2 rounded-full border border-primary/25 bg-primary/[0.07] px-4 py-1.5 text-sm font-semibold text-primary mb-6">
@@ -970,14 +1037,14 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                 </p>
               </Reveal>
 
-              {/* Trust chips */}
+              {/* Trust chips — values from FACTS */}
               <Reveal delay={0.16}>
                 <div className="mt-6 flex flex-wrap gap-2.5">
                   {[
                     { icon: Shield, label: "Google Authorised" },
                     { icon: Clock,  label: "Setup in 24 hrs" },
-                    { icon: Users,  label: "500+ Businesses" },
-                    { icon: Award,  label: "10 Yrs Experience" },
+                    { icon: Users,  label: `${FACTS.businessesServed} Businesses` },
+                    { icon: Award,  label: FACTS.experienceLabel },
                   ].map(({ icon: Icon, label }) => (
                     <span key={label} className="inline-flex items-center gap-1.5 rounded-full border bg-surface px-3 py-1.5 text-xs font-medium text-muted-foreground">
                       <Icon size={11} className="text-amber" /> {label}
@@ -986,7 +1053,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                 </div>
               </Reveal>
 
-              {/* CTA button — opens lead popup */}
+              {/* CTAs */}
               <Reveal delay={0.21}>
                 <div className="mt-8 flex flex-wrap gap-3">
                   <Magnetic
@@ -998,6 +1065,11 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                   <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/30 bg-[#25D366]/[0.06] px-5 py-3 text-sm font-medium text-[#1a9e4a] hover:bg-[#25D366]/[0.12] transition-colors">
                     <MessageCircle size={15} /> WhatsApp
                   </a>
+                  {data.serviceVideo && (
+                    <a href="#hub-video" className="inline-flex items-center gap-2 rounded-xl border border-border px-5 py-3 text-sm font-medium text-muted-foreground hover:text-ink transition-colors">
+                      <Play size={14} /> Watch how it works
+                    </a>
+                  )}
                 </div>
               </Reveal>
             </div>
@@ -1010,50 +1082,45 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                   <img src={data.image} alt={data.imageAlt ?? ""} className="h-full w-full object-cover" loading="lazy" />
                 </div>
               ) : (
-              /* Product card */
-              <div className="rounded-2xl border bg-background shadow-soft p-5">
-                <div className="flex items-center justify-between mb-5">
-                  <div className="flex items-center gap-3">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
-                      <Zap size={16} className="text-primary" strokeWidth={2} />
+                <div className="rounded-2xl border bg-background shadow-soft p-5">
+                  <div className="flex items-center justify-between mb-5">
+                    <div className="flex items-center gap-3">
+                      <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 ring-1 ring-primary/20">
+                        <Zap size={16} className="text-primary" strokeWidth={2} />
+                      </div>
+                      <div>
+                        <p className="text-sm font-bold text-ink leading-none">Google Workspace</p>
+                        <p className="text-[11px] text-muted-foreground mt-0.5">Business Suite</p>
+                      </div>
                     </div>
-                    <div>
-                      <p className="text-sm font-bold text-ink leading-none">Google Workspace</p>
-                      <p className="text-[11px] text-muted-foreground mt-0.5">Business Suite</p>
-                    </div>
+                    <span className="text-[10px] font-bold bg-amber/15 text-amber-700 border border-amber/25 px-2.5 py-1 rounded-full tracking-wide">
+                      PARTNER
+                    </span>
                   </div>
-                  <span className="text-[10px] font-bold bg-amber/15 text-amber-700 border border-amber/25 px-2.5 py-1 rounded-full tracking-wide">
-                    PARTNER
-                  </span>
+                  <div className="grid grid-cols-3 gap-2">
+                    {HUB_PRODUCTS.map(({ k, label }) => (
+                      <div
+                        key={k}
+                        className="flex flex-col items-center gap-1.5 rounded-xl bg-surface hover:bg-primary/5 border border-transparent hover:border-primary/15 transition-all p-3 cursor-default"
+                      >
+                        <Tile k={k} size={40} />
+                        <span className="text-[10px] text-muted-foreground font-medium leading-none">{label}</span>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="mt-4 flex items-center gap-2 rounded-xl bg-primary/[0.06] border border-primary/15 px-4 py-2.5">
+                    <Check size={13} className="text-primary shrink-0" />
+                    <span className="text-[11px] text-ink/65">All apps · Custom domain · 24/7 support · Migration</span>
+                  </div>
                 </div>
-
-                {/* 3 × 2 product grid */}
-                <div className="grid grid-cols-3 gap-2">
-                  {HUB_PRODUCTS.map(({ k, label }) => (
-                    <div
-                      key={k}
-                      className="flex flex-col items-center gap-1.5 rounded-xl bg-surface hover:bg-primary/5 border border-transparent hover:border-primary/15 transition-all p-3 cursor-default"
-                    >
-                      <Tile k={k} size={40} />
-                      <span className="text-[10px] text-muted-foreground font-medium leading-none">{label}</span>
-                    </div>
-                  ))}
-                </div>
-
-                {/* Bottom inclusion strip */}
-                <div className="mt-4 flex items-center gap-2 rounded-xl bg-primary/[0.06] border border-primary/15 px-4 py-2.5">
-                  <Check size={13} className="text-primary shrink-0" />
-                  <span className="text-[11px] text-ink/65">All apps · Custom domain · 24/7 support · Migration</span>
-                </div>
-              </div>
               )}
 
-              {/* 3-col stat cards */}
+              {/* Stat cards — values from FACTS */}
               <div className="grid grid-cols-3 gap-3">
                 {[
-                  { v: "500+",  l: "Businesses" },
-                  { v: "10 Yr", l: "Experience" },
-                  { v: "4.9★",  l: "Rating" },
+                  { v: FACTS.businessesServed, l: "Businesses" },
+                  { v: `${FACTS.experienceYears}+`, l: "Years Exp." },
+                  { v: FACTS.rating, l: "Rating" },
                 ].map(s => (
                   <div key={s.l} className="rounded-2xl border bg-surface shadow-soft p-4 text-center">
                     <p className="font-heading text-[22px] font-extrabold text-primary leading-none">{s.v}</p>
@@ -1062,7 +1129,6 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                 ))}
               </div>
 
-              {/* Subtle bottom caption */}
               <p className="text-center text-xs text-muted-foreground/60">
                 Trusted by businesses across India
               </p>
@@ -1072,22 +1138,77 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         </div>
       </section>
 
-      {/* ── Brand video ── */}
-      <BrandVideo />
+      {/* 2 ── Trust Strip */}
+      {data.trustStrip && <TrustBar data={data.trustStrip} />}
 
-      {/* ── Additional info strip ── */}
-      {data.additionalInfo && (
-        <section className="bg-surface border-b py-10">
-          <div className="mx-auto max-w-7xl px-5">
-            <p className="max-w-4xl text-base text-muted-foreground leading-relaxed">{data.additionalInfo}</p>
+      {/* 3 ── Plans comparison + pricing CTA */}
+      {data.comparisonTable && (
+        <>
+          <section className={SECTION_ALT}>
+            <div className="mx-auto max-w-7xl px-5">
+              <Reveal>
+                <Eyebrow>Pricing</Eyebrow>
+                <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mt-3 mb-2">Google Workspace Plans &amp; Pricing</h2>
+                <p className="text-muted-foreground mb-8 max-w-2xl">Flexible plans for every business size — from solo founders to enterprise teams. All prices in INR, billed annually.</p>
+              </Reveal>
+              <Reveal delay={0.08}>
+                <div className="overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
+                  <table className="w-full text-sm">
+                    <thead>
+                      <tr className="bg-deep text-white">
+                        {data.comparisonTable.headers.map((h, i) => (
+                          <th key={i} className={`px-5 py-4 text-left font-heading font-semibold whitespace-nowrap ${i === 1 ? "text-amber" : ""}`}>{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {data.comparisonTable.rows.map((row, ri) => {
+                        const isPopular = ri === 1;
+                        return (
+                          <tr key={ri} className={`border-b last:border-b-0 transition-colors ${isPopular ? "bg-primary/5 hover:bg-primary/10" : ri % 2 === 0 ? "bg-background hover:bg-primary/5" : "bg-surface/40 hover:bg-primary/5"}`}>
+                            {row.map((cell, ci) => (
+                              <td key={ci} className={`px-5 py-4 ${
+                                ci === 0
+                                  ? "font-semibold text-ink"
+                                  : ci === 1
+                                  ? "font-bold text-primary text-base"
+                                  : "text-ink"
+                              }`}>
+                                {ci === 0 && isPopular ? (
+                                  <span className="flex items-center gap-2">
+                                    {cell}
+                                    <span className="inline-flex items-center rounded-full bg-amber/15 px-2 py-0.5 text-[10px] font-bold text-amber uppercase tracking-wide">Popular</span>
+                                  </span>
+                                ) : cell}
+                              </td>
+                            ))}
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+                <p className="mt-3 text-xs text-muted-foreground">* Prices shown are indicative annual billing rates (ex-GST). Contact us for exact reseller pricing and volume discounts.{data.comparisonLastUpdated ? ` Last updated: ${data.comparisonLastUpdated}.` : ""}</p>
+              </Reveal>
+            </div>
+          </section>
+          <div className="bg-primary/[0.04] border-b border-primary/10 py-6">
+            <div className="mx-auto max-w-7xl px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div>
+                <p className="font-heading font-semibold text-ink text-sm">Want the full plan comparison?</p>
+                <p className="text-xs text-muted-foreground mt-0.5">Every feature, storage limit, and admin control across all plans.</p>
+              </div>
+              <Link to="/google-workspace/pricing" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-white hover:bg-primary/90 transition-colors whitespace-nowrap shrink-0">
+                View Full Pricing <ArrowRight size={14} />
+              </Link>
+            </div>
           </div>
-        </section>
+        </>
       )}
 
-      {/* ── Key Benefits + Key Features as icon cards ── */}
+      {/* 4 ── Key Benefits + Features */}
       {(data.keyBenefits || data.keyFeatures) && (
         <section className={SECTION_ALT}>
-          <MeshBg tone="mix" />
           <div className="relative z-10 mx-auto max-w-7xl px-5">
             {data.keyBenefits && (
               <div className="mb-14">
@@ -1133,104 +1254,25 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         </section>
       )}
 
-      {/* ── Comparison table ── */}
-      {data.comparisonTable && (
-        <section className={SECTION_ALT}>
-          <div className="mx-auto max-w-7xl px-5">
-            <Reveal>
-              <Eyebrow>Pricing</Eyebrow>
-              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mt-3 mb-2">Google Workspace Plans &amp; Pricing</h2>
-              <p className="text-muted-foreground mb-8 max-w-2xl">Flexible plans for every business size — from solo founders to enterprise teams. All prices in INR, billed annually.</p>
-            </Reveal>
-            <Reveal delay={0.08}>
-              <div className="overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
-                <table className="w-full text-sm">
-                  <thead>
-                    <tr className="bg-primary text-white">
-                      {data.comparisonTable.headers.map((h, i) => (
-                        <th key={i} className={`px-5 py-4 text-left font-heading font-semibold whitespace-nowrap ${i === 1 ? "text-amber" : ""}`}>{h}</th>
-                      ))}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {data.comparisonTable.rows.map((row, ri) => {
-                      const isPopular = ri === 1;
-                      return (
-                        <tr key={ri} className={`border-b last:border-b-0 transition-colors ${isPopular ? "bg-primary/5 hover:bg-primary/10" : ri % 2 === 0 ? "bg-background hover:bg-primary/5" : "bg-surface/40 hover:bg-primary/5"}`}>
-                          {row.map((cell, ci) => (
-                            <td key={ci} className={`px-5 py-4 ${
-                              ci === 0
-                                ? "font-semibold text-ink"
-                                : ci === 1
-                                ? "font-bold text-primary text-base"
-                                : "text-muted-foreground"
-                            }`}>
-                              {ci === 0 && isPopular ? (
-                                <span className="flex items-center gap-2">
-                                  {cell}
-                                  <span className="inline-flex items-center rounded-full bg-amber/15 px-2 py-0.5 text-[10px] font-bold text-amber uppercase tracking-wide">Popular</span>
-                                </span>
-                              ) : cell}
-                            </td>
-                          ))}
-                        </tr>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
-              <p className="mt-3 text-xs text-muted-foreground">* Prices shown are indicative annual billing rates (ex-GST). Contact us for exact reseller pricing and volume discounts.{data.lastUpdated ? ` Last updated: ${data.lastUpdated}.` : ""}</p>
-            </Reveal>
-          </div>
-        </section>
-      )}
+      {/* 5 ── Service Video (click-to-load) */}
+      {data.serviceVideo && <HubVideoSection data={data.serviceVideo} />}
 
-      {/* ── Pricing page CTA ── */}
-      {data.comparisonTable && (
-        <div className="bg-primary/[0.04] border-b border-primary/10 py-6">
-          <div className="mx-auto max-w-7xl px-5 flex flex-col sm:flex-row items-center justify-between gap-4">
-            <div>
-              <p className="font-heading font-semibold text-ink text-sm">Want the full plan comparison?</p>
-              <p className="text-xs text-muted-foreground mt-0.5">Every feature, storage limit, and admin control across all plans.</p>
-            </div>
-            <Link to="/google-workspace/pricing" className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-white hover:bg-primary/90 transition-colors whitespace-nowrap shrink-0">
-              View Full Pricing <ArrowRight size={14} />
-            </Link>
-          </div>
-        </div>
-      )}
+      {/* 6 ── Why TechBliss */}
+      {data.whyChoose && <WhyChooseSection data={data.whyChoose} ctaKey={ctaKey ?? ""} />}
 
-      {/* ── Benefits with product — icon card grid ── */}
-      {data.benefitsWithProduct && data.benefitsWithProduct.length > 0 && (
-        <section className="relative overflow-hidden bg-surface py-[clamp(64px,7vw,112px)]">
-          <MeshBg tone="mix" />
-          <div className="relative z-10 mx-auto max-w-7xl px-5">
-            <Reveal>
-              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">Benefits With TechBliss</h2>
-            </Reveal>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-              {data.benefitsWithProduct.map((b, i) => {
-                const BIcon = HUB_BENEFIT_ICONS[i % HUB_BENEFIT_ICONS.length] ?? Zap;
-                const accentBorder = i % 3 === 0 ? "border-t-primary" : i % 3 === 1 ? "border-t-amber" : "border-t-mint";
-                const iconCls = i % 3 === 0 ? "bg-primary/10 text-primary" : i % 3 === 1 ? "bg-amber/10 text-amber" : "bg-mint/10 text-mint";
-                return (
-                  <Reveal key={i} delay={i * 0.06}>
-                    <div className={`rounded-2xl border border-t-2 ${accentBorder} bg-background p-6 hover:shadow-soft transition-shadow`}>
-                      <span aria-hidden className={`flex h-10 w-10 items-center justify-center rounded-xl ${iconCls} mb-4`}>
-                        <BIcon size={18} strokeWidth={1.8} />
-                      </span>
-                      <h3 className="font-heading text-base font-semibold text-ink">{b.title}</h3>
-                      <p className="mt-2 text-sm text-muted-foreground leading-relaxed">{b.text}</p>
-                    </div>
-                  </Reveal>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-      )}
+      {/* 7 ── Process */}
+      {data.process && <ProcessSection data={data.process} />}
 
-      {/* ── Hub FAQs ── */}
+      {/* 8 ── Brand Video */}
+      <BrandVideo />
+
+      {/* 9 ── City Directory */}
+      {data.cityDirectory && <HubCityDirectory data={data.cityDirectory} />}
+
+      {/* 10 ── Testimonials */}
+      {data.testimonials && <TestimonialsSection data={data.testimonials} />}
+
+      {/* 11 ── FAQ */}
       {data.faqs && data.faqs.length > 0 && (
         <section className={SECTION_ALT}>
           <div className="mx-auto max-w-4xl px-5">
@@ -1239,33 +1281,31 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
             </Reveal>
             <div className="space-y-3">
               {data.faqs.map((faq, i) => (
-                <Reveal key={i} delay={i * 0.04}>
-                  <div className={`rounded-2xl border bg-background overflow-hidden ${openFaq === i ? "shadow-soft" : ""}`}>
-                    <button
-                      onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                      className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-sm font-semibold text-ink hover:bg-surface/50 transition-colors"
-                      aria-expanded={openFaq === i}
-                    >
-                      <span>{faq.question}</span>
-                      <span className="shrink-0 text-primary">
-                        {openFaq === i ? <Minus size={16} /> : <Plus size={16} />}
-                      </span>
-                    </button>
-                    <AnimatePresence initial={false}>
-                      {openFaq === i && (
-                        <motion.div
-                          key="answer"
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: "auto", opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.3, ease: EASE }}
-                        >
-                          <p className="px-6 pb-5 text-sm text-muted-foreground leading-relaxed border-t pt-4">{faq.answer}</p>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
-                  </div>
-                </Reveal>
+                <div key={i} className={`rounded-2xl border bg-background overflow-hidden ${openFaq === i ? "shadow-soft" : ""}`}>
+                  <button
+                    onClick={() => setOpenFaq(openFaq === i ? null : i)}
+                    className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-sm font-semibold text-ink hover:bg-surface/50 transition-colors"
+                    aria-expanded={openFaq === i}
+                  >
+                    <span>{faq.question}</span>
+                    <span className="shrink-0 text-primary">
+                      {openFaq === i ? <Minus size={16} /> : <Plus size={16} />}
+                    </span>
+                  </button>
+                  <AnimatePresence initial={false}>
+                    {openFaq === i && (
+                      <motion.div
+                        key="answer"
+                        initial={{ height: 0, opacity: 0 }}
+                        animate={{ height: "auto", opacity: 1 }}
+                        exit={{ height: 0, opacity: 0 }}
+                        transition={{ duration: 0.3, ease: EASE }}
+                      >
+                        <p className="px-6 pb-5 text-sm text-muted-foreground leading-relaxed border-t pt-4">{faq.answer}</p>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </div>
               ))}
             </div>
           </div>

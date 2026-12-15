@@ -58,7 +58,7 @@ export const googleWorkspaceHubData: LandingPageData = {
       "Gmail, Docs, Sheets, and Meet are already how most teams work day to day — the hard part of Google Workspace isn't the tools, it's the switch. We handle the migration from your current provider, whether that's Outlook, Zoho, or an on-premise Exchange server: moving mailboxes and calendars, setting up the domain's MX, SPF, and DKIM records correctly the first time, and configuring the admin console so your IT contact isn't fielding password-reset tickets the week after go-live. Once the mail is flowing, we set up shared drives with proper storage governance so files stay with the team instead of disappearing when someone leaves.",
     additionalInfo:
       "Licenses are the easy part — getting a sales team to actually use a shared Drive folder instead of emailing attachments back and forth is the harder one. Every rollout we run includes hands-on training across more than 60 modules, from Gmail filters to approval workflows in Sheets, and support doesn't stop at go-live: if an admin console setting looks wrong late on a Friday, someone on our side is reachable to fix it. We're based in East Delhi and set up and support Google Workspace for businesses across Delhi NCR, Ghaziabad, and Noida.",
-    lastUpdated: "16 July 2026",
+    comparisonLastUpdated: "16 July 2026",
     comparisonTable: {
       headers: ["Plan", "Price (annual billing)", "Storage per user", "Google Meet", "Best for"],
       rows: [
@@ -110,6 +110,72 @@ export const googleWorkspaceHubData: LandingPageData = {
           "Yes, our team is reachable by phone and email for setup issues, admin console questions, and account problems after go-live.",
       },
     ],
+    trustStrip: {
+      prefix: "Trusted across India",
+      badges: [
+        { label: "Google Authorised Reseller", icon: "award" },
+        { label: "Since 2016", icon: "clock" },
+        { label: "500+ Businesses", icon: "users" },
+        { label: "13+ Years Experience", icon: "shield" },
+        { label: "24/7 Support", icon: "headphones" },
+      ],
+    },
+    serviceVideo: {
+      // TODO: Replace with real GWS overview video URL before launch
+      url: "https://www.youtube.com/embed/TODO_GWS_VIDEO_ID",
+      posterUrl: "/gws-hub-poster.jpg",
+      caption: "See how TechBliss sets up and migrates Google Workspace for your team",
+    },
+    whyChoose: {
+      eyebrow: "Why TechBliss",
+      title: "The Partner, Not Just the Reseller",
+      text: "Thousands of resellers sell Google Workspace licenses. We set it up, migrate your data, train your team, and stay on call when something goes wrong.",
+      items: [
+        // TODO: Fill with 4–6 real differentiators verified with the team; do NOT invent stats
+        { icon: "award",       title: "TODO: Differentiator 1",  text: "TODO: Supporting detail — real, verifiable fact" },
+        { icon: "shield",      title: "TODO: Differentiator 2",  text: "TODO: Supporting detail — real, verifiable fact" },
+        { icon: "users",       title: "TODO: Differentiator 3",  text: "TODO: Supporting detail — real, verifiable fact" },
+        { icon: "clock",       title: "TODO: Differentiator 4",  text: "TODO: Supporting detail — real, verifiable fact" },
+      ],
+    },
+    process: {
+      eyebrow: "How It Works",
+      title: "From Quote to Go-Live in Days, Not Weeks",
+      steps: [
+        // TODO: Fill with actual onboarding steps verified with the team; do NOT invent timelines
+        { title: "TODO: Step 1 title", text: "TODO: Step 1 description" },
+        { title: "TODO: Step 2 title", text: "TODO: Step 2 description" },
+        { title: "TODO: Step 3 title", text: "TODO: Step 3 description" },
+        { title: "TODO: Step 4 title", text: "TODO: Step 4 description" },
+      ],
+    },
+    cityDirectory: {
+      title: "Google Workspace Reseller in India",
+      description: "We serve businesses across major Indian cities.",
+      items: [
+        { text: "Google Workspace Reseller in Bangalore", href: "/google-workspace/google-workspace-reseller-bangalore" },
+        { text: "Google Workspace Reseller in Delhi",     href: "/google-workspace/google-workspace-reseller-delhi" },
+        { text: "Google Workspace Reseller in Noida",     href: "/google-workspace/google-workspace-reseller-noida" },
+        { text: "Google Workspace Reseller in Gurgaon",   href: "/google-workspace/google-workspace-reseller-gurgaon" },
+        { text: "Google Workspace Reseller in Mumbai",    href: "/google-workspace/google-workspace-reseller-mumbai" },
+      ],
+    },
+    testimonials: {
+      eyebrow: "What Our Clients Say",
+      title: "Trusted by Teams Across India",
+      items: [
+        // TODO: Replace with real, verified client testimonials; do NOT fabricate quotes or names
+        { quote: "TODO: Real client quote", name: "TODO: Client Name", role: "TODO: Role", company: "TODO: Company", city: "TODO: City", stars: 5 },
+        { quote: "TODO: Real client quote", name: "TODO: Client Name", role: "TODO: Role", company: "TODO: Company", city: "TODO: City", stars: 5 },
+        { quote: "TODO: Real client quote", name: "TODO: Client Name", role: "TODO: Role", company: "TODO: Company", city: "TODO: City", stars: 5 },
+      ],
+    },
+  },
+
+  finalCta: {
+    title: "Ready to Switch to Google Workspace?",
+    text: "Get a free setup consultation, honest pricing, and a migration plan — from a team that has done this for over 500 businesses.",
+    primaryCta: { text: "Get My Free Quote", href: "#contact" },
   },
 
   related: {

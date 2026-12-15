@@ -190,10 +190,17 @@ export interface LandingPageData {
     videoUrl?: string    // playable video — play button shown over image when set
     additionalInfo?: string
     lastUpdated?: string
+    comparisonLastUpdated?: string  // shown below comparison table (data-driven)
     comparisonTable?: PsmComparisonTable
     keyBenefits?: string[]
     keyFeatures?: string[]
     benefitsWithProduct?: PsmBenefit[]
     faqs?: LrFaqItem[]
+    trustStrip?: LrTrustBar
+    serviceVideo?: { url: string; posterUrl?: string; caption?: string }
+    whyChoose?: LrWhyChoose
+    process?: LrProcess
+    cityDirectory?: { title: string; description?: string; items: { text: string; href: string }[] }
+    testimonials?: LrTestimonials
   }
 }
