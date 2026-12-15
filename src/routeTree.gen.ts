@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdsLandingPageRouteImport } from './routes/ads-landing-page'
 import { Route as AiAgentsSolutionRouteImport } from './routes/ai-agents-solution'
 import { Route as AiAutomationAgencyRouteImport } from './routes/ai-automation-agency'
 import { Route as AiGeneratedContentRouteImport } from './routes/ai-generated-content'
@@ -24,6 +25,7 @@ import { Route as ChatbotSolutionRouteImport } from './routes/chatbot-solution'
 import { Route as CloudBusinessAutomationRouteImport } from './routes/cloud-business-automation'
 import { Route as CloudTelephonySolutionRouteImport } from './routes/cloud-telephony-solution'
 import { Route as CommercialCorporateVideosRouteImport } from './routes/commercial-corporate-videos'
+import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ConversionRateOptimizationRouteImport } from './routes/conversion-rate-optimization'
 import { Route as CrmRouteImport } from './routes/crm'
 import { Route as CyberSecurityRouteImport } from './routes/cyber-security'
@@ -71,6 +73,10 @@ import { Route as SocialMediaMarketingSolutionRouteImport } from './routes/socia
 import { Route as UgcSocialMediaVideosRouteImport } from './routes/ugc-social-media-videos'
 import { Route as WebsiteSolutionRouteImport } from './routes/website-solution'
 import { Route as ZohoMailRouteImport } from './routes/zoho-mail'
+import { Route as AdsLandingPageGoogleWorkspaceBestPriceRouteImport } from './routes/ads-landing-page/google-workspace-best-price'
+import { Route as AdsLandingPageGoogleWorkspaceCostSavingsRouteImport } from './routes/ads-landing-page/google-workspace-cost-savings'
+import { Route as AdsLandingPageGoogleWorkspaceEnterprisePartnerRouteImport } from './routes/ads-landing-page/google-workspace-enterprise-partner'
+import { Route as AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRouteImport } from './routes/ads-landing-page/google-workspace-zero-downtime-migration'
 import { Route as AwsIndexRouteImport } from './routes/aws/index'
 import { Route as AwsAwsCloudMigrationServicesRouteImport } from './routes/aws/aws-cloud-migration-services'
 import { Route as AwsAwsCloudServicesRouteImport } from './routes/aws/aws-cloud-services'
@@ -407,6 +413,11 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdsLandingPageRoute = AdsLandingPageRouteImport.update({
+  id: '/ads-landing-page',
+  path: '/ads-landing-page',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AiAgentsSolutionRoute = AiAgentsSolutionRouteImport.update({
   id: '/ai-agents-solution',
   path: '/ai-agents-solution',
@@ -479,6 +490,11 @@ const CommercialCorporateVideosRoute =
     path: '/commercial-corporate-videos',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ConversionRateOptimizationRoute =
   ConversionRateOptimizationRouteImport.update({
     id: '/conversion-rate-optimization',
@@ -723,6 +739,30 @@ const ZohoMailRoute = ZohoMailRouteImport.update({
   path: '/zoho-mail',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdsLandingPageGoogleWorkspaceBestPriceRoute =
+  AdsLandingPageGoogleWorkspaceBestPriceRouteImport.update({
+    id: '/google-workspace-best-price',
+    path: '/google-workspace-best-price',
+    getParentRoute: () => AdsLandingPageRoute,
+  } as any)
+const AdsLandingPageGoogleWorkspaceCostSavingsRoute =
+  AdsLandingPageGoogleWorkspaceCostSavingsRouteImport.update({
+    id: '/google-workspace-cost-savings',
+    path: '/google-workspace-cost-savings',
+    getParentRoute: () => AdsLandingPageRoute,
+  } as any)
+const AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute =
+  AdsLandingPageGoogleWorkspaceEnterprisePartnerRouteImport.update({
+    id: '/google-workspace-enterprise-partner',
+    path: '/google-workspace-enterprise-partner',
+    getParentRoute: () => AdsLandingPageRoute,
+  } as any)
+const AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute =
+  AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRouteImport.update({
+    id: '/google-workspace-zero-downtime-migration',
+    path: '/google-workspace-zero-downtime-migration',
+    getParentRoute: () => AdsLandingPageRoute,
+  } as any)
 const AwsIndexRoute = AwsIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -2688,6 +2728,7 @@ const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ads-landing-page': typeof AdsLandingPageRouteWithChildren
   '/ai-agents-solution': typeof AiAgentsSolutionRoute
   '/ai-automation-agency': typeof AiAutomationAgencyRoute
   '/ai-generated-content': typeof AiGeneratedContentRoute
@@ -2702,6 +2743,7 @@ export interface FileRoutesByFullPath {
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
   '/cloud-telephony-solution': typeof CloudTelephonySolutionRoute
   '/commercial-corporate-videos': typeof CommercialCorporateVideosRoute
+  '/contact': typeof ContactRoute
   '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
   '/crm': typeof CrmRoute
   '/cyber-security': typeof CyberSecurityRoute
@@ -2749,6 +2791,10 @@ export interface FileRoutesByFullPath {
   '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
   '/website-solution': typeof WebsiteSolutionRoute
   '/zoho-mail': typeof ZohoMailRoute
+  '/ads-landing-page/google-workspace-best-price': typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
+  '/ads-landing-page/google-workspace-cost-savings': typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
+  '/ads-landing-page/google-workspace-enterprise-partner': typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
+  '/ads-landing-page/google-workspace-zero-downtime-migration': typeof AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute
   '/aws/aws-cloud-migration-services': typeof AwsAwsCloudMigrationServicesRoute
   '/aws/aws-cloud-services': typeof AwsAwsCloudServicesRoute
   '/aws/aws-database-services': typeof AwsAwsDatabaseServicesRoute
@@ -3082,6 +3128,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ads-landing-page': typeof AdsLandingPageRouteWithChildren
   '/ai-agents-solution': typeof AiAgentsSolutionRoute
   '/ai-automation-agency': typeof AiAutomationAgencyRoute
   '/ai-generated-content': typeof AiGeneratedContentRoute
@@ -3095,6 +3142,7 @@ export interface FileRoutesByTo {
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
   '/cloud-telephony-solution': typeof CloudTelephonySolutionRoute
   '/commercial-corporate-videos': typeof CommercialCorporateVideosRoute
+  '/contact': typeof ContactRoute
   '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
   '/crm': typeof CrmRoute
   '/cyber-security': typeof CyberSecurityRoute
@@ -3141,6 +3189,10 @@ export interface FileRoutesByTo {
   '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
   '/website-solution': typeof WebsiteSolutionRoute
   '/zoho-mail': typeof ZohoMailRoute
+  '/ads-landing-page/google-workspace-best-price': typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
+  '/ads-landing-page/google-workspace-cost-savings': typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
+  '/ads-landing-page/google-workspace-enterprise-partner': typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
+  '/ads-landing-page/google-workspace-zero-downtime-migration': typeof AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute
   '/aws/aws-cloud-migration-services': typeof AwsAwsCloudMigrationServicesRoute
   '/aws/aws-cloud-services': typeof AwsAwsCloudServicesRoute
   '/aws/aws-database-services': typeof AwsAwsDatabaseServicesRoute
@@ -3475,6 +3527,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ads-landing-page': typeof AdsLandingPageRouteWithChildren
   '/ai-agents-solution': typeof AiAgentsSolutionRoute
   '/ai-automation-agency': typeof AiAutomationAgencyRoute
   '/ai-generated-content': typeof AiGeneratedContentRoute
@@ -3489,6 +3542,7 @@ export interface FileRoutesById {
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
   '/cloud-telephony-solution': typeof CloudTelephonySolutionRoute
   '/commercial-corporate-videos': typeof CommercialCorporateVideosRoute
+  '/contact': typeof ContactRoute
   '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
   '/crm': typeof CrmRoute
   '/cyber-security': typeof CyberSecurityRoute
@@ -3536,6 +3590,10 @@ export interface FileRoutesById {
   '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
   '/website-solution': typeof WebsiteSolutionRoute
   '/zoho-mail': typeof ZohoMailRoute
+  '/ads-landing-page/google-workspace-best-price': typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
+  '/ads-landing-page/google-workspace-cost-savings': typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
+  '/ads-landing-page/google-workspace-enterprise-partner': typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
+  '/ads-landing-page/google-workspace-zero-downtime-migration': typeof AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute
   '/aws/aws-cloud-migration-services': typeof AwsAwsCloudMigrationServicesRoute
   '/aws/aws-cloud-services': typeof AwsAwsCloudServicesRoute
   '/aws/aws-database-services': typeof AwsAwsDatabaseServicesRoute
@@ -3871,6 +3929,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/ads-landing-page'
     | '/ai-agents-solution'
     | '/ai-automation-agency'
     | '/ai-generated-content'
@@ -3885,6 +3944,7 @@ export interface FileRouteTypes {
     | '/cloud-business-automation'
     | '/cloud-telephony-solution'
     | '/commercial-corporate-videos'
+    | '/contact'
     | '/conversion-rate-optimization'
     | '/crm'
     | '/cyber-security'
@@ -3932,6 +3992,10 @@ export interface FileRouteTypes {
     | '/ugc-social-media-videos'
     | '/website-solution'
     | '/zoho-mail'
+    | '/ads-landing-page/google-workspace-best-price'
+    | '/ads-landing-page/google-workspace-cost-savings'
+    | '/ads-landing-page/google-workspace-enterprise-partner'
+    | '/ads-landing-page/google-workspace-zero-downtime-migration'
     | '/aws/aws-cloud-migration-services'
     | '/aws/aws-cloud-services'
     | '/aws/aws-database-services'
@@ -4265,6 +4329,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/ads-landing-page'
     | '/ai-agents-solution'
     | '/ai-automation-agency'
     | '/ai-generated-content'
@@ -4278,6 +4343,7 @@ export interface FileRouteTypes {
     | '/cloud-business-automation'
     | '/cloud-telephony-solution'
     | '/commercial-corporate-videos'
+    | '/contact'
     | '/conversion-rate-optimization'
     | '/crm'
     | '/cyber-security'
@@ -4324,6 +4390,10 @@ export interface FileRouteTypes {
     | '/ugc-social-media-videos'
     | '/website-solution'
     | '/zoho-mail'
+    | '/ads-landing-page/google-workspace-best-price'
+    | '/ads-landing-page/google-workspace-cost-savings'
+    | '/ads-landing-page/google-workspace-enterprise-partner'
+    | '/ads-landing-page/google-workspace-zero-downtime-migration'
     | '/aws/aws-cloud-migration-services'
     | '/aws/aws-cloud-services'
     | '/aws/aws-database-services'
@@ -4657,6 +4727,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/ads-landing-page'
     | '/ai-agents-solution'
     | '/ai-automation-agency'
     | '/ai-generated-content'
@@ -4671,6 +4742,7 @@ export interface FileRouteTypes {
     | '/cloud-business-automation'
     | '/cloud-telephony-solution'
     | '/commercial-corporate-videos'
+    | '/contact'
     | '/conversion-rate-optimization'
     | '/crm'
     | '/cyber-security'
@@ -4718,6 +4790,10 @@ export interface FileRouteTypes {
     | '/ugc-social-media-videos'
     | '/website-solution'
     | '/zoho-mail'
+    | '/ads-landing-page/google-workspace-best-price'
+    | '/ads-landing-page/google-workspace-cost-savings'
+    | '/ads-landing-page/google-workspace-enterprise-partner'
+    | '/ads-landing-page/google-workspace-zero-downtime-migration'
     | '/aws/aws-cloud-migration-services'
     | '/aws/aws-cloud-services'
     | '/aws/aws-database-services'
@@ -5052,6 +5128,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdsLandingPageRoute: typeof AdsLandingPageRouteWithChildren
   AiAgentsSolutionRoute: typeof AiAgentsSolutionRoute
   AiAutomationAgencyRoute: typeof AiAutomationAgencyRoute
   AiGeneratedContentRoute: typeof AiGeneratedContentRoute
@@ -5066,6 +5143,7 @@ export interface RootRouteChildren {
   CloudBusinessAutomationRoute: typeof CloudBusinessAutomationRoute
   CloudTelephonySolutionRoute: typeof CloudTelephonySolutionRoute
   CommercialCorporateVideosRoute: typeof CommercialCorporateVideosRoute
+  ContactRoute: typeof ContactRoute
   ConversionRateOptimizationRoute: typeof ConversionRateOptimizationRoute
   CrmRoute: typeof CrmRoute
   CyberSecurityRoute: typeof CyberSecurityRoute
@@ -5122,6 +5200,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ads-landing-page': {
+      id: '/ads-landing-page'
+      path: '/ads-landing-page'
+      fullPath: '/ads-landing-page'
+      preLoaderRoute: typeof AdsLandingPageRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ai-agents-solution': {
@@ -5220,6 +5305,13 @@ declare module '@tanstack/react-router' {
       path: '/commercial-corporate-videos'
       fullPath: '/commercial-corporate-videos'
       preLoaderRoute: typeof CommercialCorporateVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/conversion-rate-optimization': {
@@ -5550,6 +5642,34 @@ declare module '@tanstack/react-router' {
       fullPath: '/zoho-mail'
       preLoaderRoute: typeof ZohoMailRouteImport
       parentRoute: typeof rootRouteImport
+    }
+    '/ads-landing-page/google-workspace-best-price': {
+      id: '/ads-landing-page/google-workspace-best-price'
+      path: '/google-workspace-best-price'
+      fullPath: '/ads-landing-page/google-workspace-best-price'
+      preLoaderRoute: typeof AdsLandingPageGoogleWorkspaceBestPriceRouteImport
+      parentRoute: typeof AdsLandingPageRoute
+    }
+    '/ads-landing-page/google-workspace-cost-savings': {
+      id: '/ads-landing-page/google-workspace-cost-savings'
+      path: '/google-workspace-cost-savings'
+      fullPath: '/ads-landing-page/google-workspace-cost-savings'
+      preLoaderRoute: typeof AdsLandingPageGoogleWorkspaceCostSavingsRouteImport
+      parentRoute: typeof AdsLandingPageRoute
+    }
+    '/ads-landing-page/google-workspace-enterprise-partner': {
+      id: '/ads-landing-page/google-workspace-enterprise-partner'
+      path: '/google-workspace-enterprise-partner'
+      fullPath: '/ads-landing-page/google-workspace-enterprise-partner'
+      preLoaderRoute: typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRouteImport
+      parentRoute: typeof AdsLandingPageRoute
+    }
+    '/ads-landing-page/google-workspace-zero-downtime-migration': {
+      id: '/ads-landing-page/google-workspace-zero-downtime-migration'
+      path: '/google-workspace-zero-downtime-migration'
+      fullPath: '/ads-landing-page/google-workspace-zero-downtime-migration'
+      preLoaderRoute: typeof AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRouteImport
+      parentRoute: typeof AdsLandingPageRoute
     }
     '/aws/': {
       id: '/aws/'
@@ -7864,6 +7984,28 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface AdsLandingPageRouteChildren {
+  AdsLandingPageGoogleWorkspaceBestPriceRoute: typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
+  AdsLandingPageGoogleWorkspaceCostSavingsRoute: typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
+  AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute: typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
+  AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute: typeof AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute
+}
+
+const AdsLandingPageRouteChildren: AdsLandingPageRouteChildren = {
+  AdsLandingPageGoogleWorkspaceBestPriceRoute:
+    AdsLandingPageGoogleWorkspaceBestPriceRoute,
+  AdsLandingPageGoogleWorkspaceCostSavingsRoute:
+    AdsLandingPageGoogleWorkspaceCostSavingsRoute,
+  AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute:
+    AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute,
+  AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute:
+    AdsLandingPageGoogleWorkspaceZeroDowntimeMigrationRoute,
+}
+
+const AdsLandingPageRouteWithChildren = AdsLandingPageRoute._addFileChildren(
+  AdsLandingPageRouteChildren,
+)
+
 interface AwsRouteChildren {
   AwsAwsCloudMigrationServicesRoute: typeof AwsAwsCloudMigrationServicesRoute
   AwsAwsCloudServicesRoute: typeof AwsAwsCloudServicesRoute
@@ -8865,6 +9007,7 @@ const Microsoft365RouteWithChildren = Microsoft365Route._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdsLandingPageRoute: AdsLandingPageRouteWithChildren,
   AiAgentsSolutionRoute: AiAgentsSolutionRoute,
   AiAutomationAgencyRoute: AiAutomationAgencyRoute,
   AiGeneratedContentRoute: AiGeneratedContentRoute,
@@ -8880,6 +9023,7 @@ const rootRouteChildren: RootRouteChildren = {
   CloudBusinessAutomationRoute: CloudBusinessAutomationRoute,
   CloudTelephonySolutionRoute: CloudTelephonySolutionRoute,
   CommercialCorporateVideosRoute: CommercialCorporateVideosRoute,
+  ContactRoute: ContactRoute,
   ConversionRateOptimizationRoute: ConversionRateOptimizationRoute,
   CrmRoute: CrmRoute,
   CyberSecurityRoute: CyberSecurityRoute,

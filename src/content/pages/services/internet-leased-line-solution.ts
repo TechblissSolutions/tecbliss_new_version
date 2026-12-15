@@ -203,30 +203,6 @@ export const internetLeasedLineSolutionData: LandingPageData = {
       },
     ],
   },
-  testimonials: {
-    eyebrow: "What Our Clients Say",
-    title: "Trusted Across India",
-    items: [
-      {
-        name: "Rajesh M.",
-        company: "Manufacturing Co., Pune",
-        text: "TechBliss handled our Internet Leased Line rollout without any downtime. Highly recommended.",
-        rating: 5,
-      },
-      {
-        name: "Priya S.",
-        company: "SaaS Startup, Bangalore",
-        text: "Professional team, fast deployment, and excellent post-sales support. TechBliss is our go-to partner.",
-        rating: 5,
-      },
-      {
-        name: "Amit K.",
-        company: "Logistics Firm, Delhi",
-        text: "Their expertise in Internet Leased Line saved us weeks of setup time and significantly reduced our IT costs.",
-        rating: 5,
-      },
-    ],
-  },
   faqs: {
     eyebrow: "FAQs",
     title: "Frequently Asked Questions about Internet Leased Line",

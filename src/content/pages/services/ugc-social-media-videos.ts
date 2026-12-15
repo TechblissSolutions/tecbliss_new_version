@@ -203,30 +203,6 @@ export const ugcSocialMediaVideosData: LandingPageData = {
       },
     ],
   },
-  testimonials: {
-    eyebrow: "What Our Clients Say",
-    title: "Trusted Across India",
-    items: [
-      {
-        name: "Rajesh M.",
-        company: "Manufacturing Co., Pune",
-        text: "TechBliss handled our UGC & Social Media Videos rollout without any downtime. Highly recommended.",
-        rating: 5,
-      },
-      {
-        name: "Priya S.",
-        company: "SaaS Startup, Bangalore",
-        text: "Professional team, fast deployment, and excellent post-sales support. TechBliss is our go-to partner.",
-        rating: 5,
-      },
-      {
-        name: "Amit K.",
-        company: "Logistics Firm, Delhi",
-        text: "Their expertise in UGC & Social Media Videos saved us weeks of setup time and significantly reduced our IT costs.",
-        rating: 5,
-      },
-    ],
-  },
   faqs: {
     eyebrow: "FAQs",
     title: "Frequently Asked Questions about UGC & Social Media Videos",
