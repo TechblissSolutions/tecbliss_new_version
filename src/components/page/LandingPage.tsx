@@ -941,9 +941,7 @@ function HubVideoSection({ data }: { data: { url: string; posterUrl?: string; ca
   return (
     <section id="hub-video" className={SECTION_ALT}>
       <div className="mx-auto max-w-4xl px-5">
-        <Reveal>
-          <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-6 text-center">See How It Works</h2>
-        </Reveal>
+        <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-6 text-center">See How It Works</h2>
         <div className="relative overflow-hidden rounded-2xl border bg-surface aspect-video shadow-soft">
           {playing ? (
             <iframe
@@ -980,23 +978,19 @@ function HubCityDirectory({ data }: { data: { title: string; description?: strin
   return (
     <section className={SECTION_ALT}>
       <div className="mx-auto max-w-7xl px-5">
-        <Reveal>
-          <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-3">{data.title}</h2>
-          {data.description && <p className="text-muted-foreground mb-8 max-w-2xl">{data.description}</p>}
-        </Reveal>
-        <Reveal delay={0.06}>
-          <div className="flex flex-wrap gap-3">
-            {data.items.map((item, i) => (
-              <Link
-                key={i}
-                to={item.href}
-                className="inline-flex items-center gap-1.5 rounded-full border bg-background px-4 py-2 text-sm font-medium text-ink hover:bg-primary hover:text-white hover:border-primary transition-colors"
-              >
-                <MapPin size={12} /> {item.text} <ArrowRight size={13} />
-              </Link>
-            ))}
-          </div>
-        </Reveal>
+        <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-3">{data.title}</h2>
+        {data.description && <p className="text-muted-foreground mb-8 max-w-2xl">{data.description}</p>}
+        <div className="flex flex-wrap gap-3">
+          {data.items.map((item, i) => (
+            <Link
+              key={i}
+              to={item.href}
+              className="inline-flex items-center gap-1.5 rounded-full border bg-background px-4 py-2 text-sm font-medium text-ink hover:bg-primary hover:text-white hover:border-primary transition-colors"
+            >
+              <MapPin size={12} /> {item.text} <ArrowRight size={13} />
+            </Link>
+          ))}
+        </div>
       </div>
     </section>
   );
@@ -1146,13 +1140,10 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         <>
           <section className={SECTION_ALT}>
             <div className="mx-auto max-w-7xl px-5">
-              <Reveal>
-                <Eyebrow>Pricing</Eyebrow>
-                <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mt-3 mb-2">Google Workspace Plans &amp; Pricing</h2>
-                <p className="text-muted-foreground mb-8 max-w-2xl">Flexible plans for every business size — from solo founders to enterprise teams. All prices in INR, billed annually.</p>
-              </Reveal>
-              <Reveal delay={0.08}>
-                <div className="overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
+              <Eyebrow>Pricing</Eyebrow>
+              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mt-3 mb-2">Google Workspace Plans &amp; Pricing</h2>
+              <p className="text-muted-foreground mb-8 max-w-2xl">Flexible plans for every business size — from solo founders to enterprise teams. All prices in INR, billed annually.</p>
+              <div className="overflow-x-auto rounded-2xl border border-primary/15 shadow-soft">
                   <table className="w-full text-sm">
                     <thead>
                       <tr className="bg-deep text-white">
@@ -1188,8 +1179,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                     </tbody>
                   </table>
                 </div>
-                <p className="mt-3 text-xs text-muted-foreground">* Prices shown are indicative annual billing rates (ex-GST). Contact us for exact reseller pricing and volume discounts.{data.comparisonLastUpdated ? ` Last updated: ${data.comparisonLastUpdated}.` : ""}</p>
-              </Reveal>
+              <p className="mt-3 text-xs text-muted-foreground">* Prices shown are indicative annual billing rates (ex-GST). Contact us for exact reseller pricing and volume discounts.{data.comparisonLastUpdated ? ` Last updated: ${data.comparisonLastUpdated}.` : ""}</p>
             </div>
           </section>
           <div className="bg-primary/[0.04] border-b border-primary/10 py-6">
@@ -1212,22 +1202,18 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
           <div className="relative z-10 mx-auto max-w-7xl px-5">
             {data.keyBenefits && (
               <div className="mb-14">
-                <Reveal>
-                  <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">Why This Service Works</h2>
-                </Reveal>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">Why This Service Works</h2>
+                <div className="grid gap-5 grid-cols-[repeat(auto-fill,minmax(280px,1fr))]">
                   {data.keyBenefits.map((b, i) => {
                     const BIcon = HUB_BENEFIT_ICONS[i % HUB_BENEFIT_ICONS.length] ?? Zap;
                     const accent = i % 3 === 0 ? "bg-primary/10 text-primary" : i % 3 === 1 ? "bg-amber/10 text-amber" : "bg-mint/10 text-mint";
                     return (
-                      <Reveal key={i} delay={i * 0.06}>
-                        <div className="flex gap-4 rounded-2xl border bg-background p-5 hover:shadow-soft transition-shadow">
-                          <span aria-hidden className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${accent}`}>
-                            <BIcon size={18} strokeWidth={1.8} />
-                          </span>
-                          <p className="text-sm text-ink leading-relaxed mt-0.5">{b}</p>
-                        </div>
-                      </Reveal>
+                      <div key={i} className="flex gap-4 rounded-2xl border bg-background p-5 hover:shadow-soft transition-shadow">
+                        <span aria-hidden className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl ${accent}`}>
+                          <BIcon size={18} strokeWidth={1.8} />
+                        </span>
+                        <p className="text-sm text-ink leading-relaxed mt-0.5">{b}</p>
+                      </div>
                     );
                   })}
                 </div>
@@ -1235,17 +1221,13 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
             )}
             {data.keyFeatures && (
               <div>
-                <Reveal>
-                  <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">What's Included</h2>
-                </Reveal>
-                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">What's Included</h2>
+                <div className="grid gap-5 grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
                   {data.keyFeatures.map((f, i) => (
-                    <Reveal key={i} delay={i * 0.05}>
-                      <div className="flex gap-3 rounded-xl border bg-surface p-4">
-                        <Check size={16} className="mt-0.5 shrink-0 text-primary" />
-                        <span className="text-sm text-ink leading-relaxed">{f}</span>
-                      </div>
-                    </Reveal>
+                    <div key={i} className="flex gap-3 rounded-xl border bg-surface p-4">
+                      <Check size={16} className="mt-0.5 shrink-0 text-primary" />
+                      <span className="text-sm text-ink leading-relaxed">{f}</span>
+                    </div>
                   ))}
                 </div>
               </div>
@@ -1276,9 +1258,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
       {data.faqs && data.faqs.length > 0 && (
         <section className={SECTION_ALT}>
           <div className="mx-auto max-w-4xl px-5">
-            <Reveal>
-              <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8 text-center">Frequently Asked Questions</h2>
-            </Reveal>
+            <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8 text-center">Frequently Asked Questions</h2>
             <div className="space-y-3">
               {data.faqs.map((faq, i) => (
                 <div key={i} className={`rounded-2xl border bg-background overflow-hidden ${openFaq === i ? "shadow-soft" : ""}`}>

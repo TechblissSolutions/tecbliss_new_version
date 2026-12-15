@@ -51,7 +51,7 @@ export const googleWorkspaceHubData: LandingPageData = {
   variant: 'hub',
 
   serviceHub: {
-    h1: "Google Workspace Services | Setup & Support | TechBliss",
+    h1: "Google Workspace Setup, Migration & 24/7 Support for Indian Businesses",
     image: "/gws-hub-poster.jpg",
     imageAlt: "Google Workspace app cluster — Gmail, Drive, Meet, Docs, Sheets",
     overview:

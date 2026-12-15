@@ -5,7 +5,6 @@ import appCluster from "@/assets/app-cluster.jpg";
 import supportDesk from "@/assets/support-desk.jpg";
 import growthMeeting from "@/assets/growth-meeting.jpg";
 import heroTeam from "@/assets/hero-team.jpg";
-import logo from "@/assets/techbliss-logo.png.asset.json";
 import { partners, whatWeDo, steps, suites, growthNodes, stats, faqs, footerCols, openLead, GROWTH_URL, PHONE, PHONE_HREF, WHATSAPP_HREF, EMAIL } from "@/content/home";
 import { Counter, EASE, Magnetic, MeshBg, Reveal, SplitHeading, Tile, spotMove, type TILES } from "./ui";
 import { VideoCard } from "./VideoCard";
@@ -396,7 +395,7 @@ export function Footer() {
     <footer className="relative bg-background pb-10 pt-20">
       <div className="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-6">
         <div className="md:col-span-2">
-          <img src={logo.url} alt="TechBliss" width={180} height={43} className="h-10 w-auto" loading="lazy" />
+          <img src="/logo/logo.png" alt="TechBliss" width={180} height={43} className="h-10 w-auto" loading="lazy" />
           <p className="mt-4 max-w-[34ch] text-sm text-muted-foreground">Your cloud workspace, supported. Your growth, engineered. East Delhi, serving Delhi NCR and India.</p>
           <a href={PHONE_HREF} className="mt-4 inline-block font-heading font-semibold text-deep">{PHONE}</a>
         </div>

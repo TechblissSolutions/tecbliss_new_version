@@ -11,6 +11,7 @@ import { useRef, useCallback } from "react";
 import { Play } from "lucide-react";
 import { VideoCard } from "./VideoCard";
 import { EASE, Reveal } from "./ui";
+import { FACTS } from "@/content/facts";
 
 /* ── ReactBits: Aurora background ── */
 function Aurora() {
@@ -158,10 +159,10 @@ export function BrandVideo() {
         <Reveal className="mt-10">
           <div className="flex flex-wrap justify-center gap-6 text-center">
             {[
-              ["500+", "Businesses served"],
-              ["10,000+", "Users managed"],
-              ["24/7", "Human support"],
-              ["13+", "Years experience"],
+              [FACTS.businessesServed, FACTS.businessesLabel],
+              [FACTS.usersManaged, FACTS.usersManagedLabel],
+              [FACTS.support, FACTS.supportLabel],
+              [`${FACTS.experienceYears}+`, "Years experience"],
             ].map(([n, l]) => (
               <div key={l} className="glass rounded-2xl px-7 py-4 min-w-[120px]">
                 <p className="font-heading text-3xl font-bold text-primary">{n}</p>
