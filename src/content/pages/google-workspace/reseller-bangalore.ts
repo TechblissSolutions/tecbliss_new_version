@@ -64,8 +64,8 @@ export const gwResellerBangaloreData: LandingPageData = {
   },
 
   breadcrumbs: [
-    { label: "Google Workspace Reseller", href: "/google-workspace-reseller" },
-    { label: "Bangalore" },
+    { label: "Google Workspace", href: "/google-workspace/" },
+    { label: "Google Workspace Reseller in Bangalore" },
   ],
   variant: 'city',
 

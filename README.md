@@ -27,3 +27,29 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## Page data schema
+
+Every service/landing page exports a `LandingPageData` object (typed in
+`src/types/landing.ts`). The table below lists which JSON-LD schemas are
+required per page type. See `src/utils/json-ld.ts` for ready-made helpers.
+
+| Page type         | Required JSON-LD schemas                                    |
+| ----------------- | ----------------------------------------------------------- |
+| Hub page          | `LocalBusiness`, `BreadcrumbList`, `Service`, `FAQPage`     |
+| City landing page | `LocalBusiness`, `BreadcrumbList`, `Service`, `FAQPage`     |
+| Pricing page      | `LocalBusiness`, `BreadcrumbList`, `Product` (per plan)     |
+| Blog post         | `Article`, `BreadcrumbList`                                 |
+| About page        | `LocalBusiness`, `BreadcrumbList`                           |
+| Contact page      | `LocalBusiness`, `BreadcrumbList`                           |
+
+### CI check
+
+Run the landing-page readiness gate before merging:
+
+```sh
+bun run check:landing
+```
+
+This checks every file under `src/content/pages/` for required `meta.*`
+fields, breadcrumb presence, and hero completeness. Exit 0 = all pass.
