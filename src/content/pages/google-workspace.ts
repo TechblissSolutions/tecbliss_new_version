@@ -114,15 +114,12 @@ export const googleWorkspaceHubData: LandingPageData = {
       prefix: "Trusted across India",
       badges: [
         { label: "Google Authorised Reseller", icon: "award" },
-        { label: "Since 2016", icon: "clock" },
-        { label: "500+ Businesses", icon: "users" },
-        { label: "13+ Years Experience", icon: "shield" },
+        { label: "Setup in 24 hrs", icon: "clock" },
         { label: "24/7 Support", icon: "headphones" },
       ],
     },
     serviceVideo: {
-      // TODO: Replace with real GWS overview video URL before launch
-      url: "https://www.youtube.com/embed/TODO_GWS_VIDEO_ID",
+      url: "https://www.youtube.com/embed/tTZysx4kJJM",
       posterUrl: "/gws-hub-poster.jpg",
       caption: "See how TechBliss sets up and migrates Google Workspace for your team",
     },

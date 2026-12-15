@@ -20,10 +20,13 @@ import { openLead } from "@/content/home";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
 import { FACTS } from "@/content/facts";
 import { BrandVideo } from "@/components/home/BrandVideo";
+import { FinalCta } from "@/components/home/Sections";
 
 // ─── constants ───────────────────────────────────────────────────────────────
 const SECTION = "relative overflow-hidden py-[clamp(88px,10vw,140px)]";
 const SECTION_ALT = "relative overflow-hidden py-[clamp(88px,10vw,140px)] bg-surface";
+const HUB_SECTION = "relative overflow-hidden py-[clamp(56px,6vw,80px)]";
+const HUB_SECTION_ALT = "relative overflow-hidden py-[clamp(56px,6vw,80px)] bg-surface";
 
 // ─── icon mapper (FA class → Lucide) ─────────────────────────────────────────
 const ICON_MAP: Record<string, React.ElementType> = {
@@ -499,10 +502,10 @@ function ToolsSection({ data }: { data: NonNullable<LandingPageData["tools"]> })
 }
 
 // ─── WHY CHOOSE ───────────────────────────────────────────────────────────────
-function WhyChooseSection({ data, ctaKey }: { data: NonNullable<LandingPageData["whyChoose"]>; ctaKey: string }) {
+function WhyChooseSection({ data, ctaKey, hubMode = false }: { data: NonNullable<LandingPageData["whyChoose"]>; ctaKey: string; hubMode?: boolean }) {
   return (
-    <section className={SECTION}>
-      <MeshBg tone="mix" />
+    <section className={hubMode ? HUB_SECTION_ALT : SECTION}>
+      {!hubMode && <MeshBg tone="mix" />}
       <div className="relative z-10 mx-auto max-w-7xl px-5">
         <div className="grid lg:grid-cols-[1fr_1fr] gap-14 items-start">
           <div>
@@ -570,7 +573,7 @@ function ProcessStep({ step, index, isActive }: { step: LrProcessStep; index: nu
   );
 }
 
-function ProcessSection({ data }: { data: NonNullable<LandingPageData["process"]> }) {
+function ProcessSection({ data, hubMode = false }: { data: NonNullable<LandingPageData["process"]>; hubMode?: boolean }) {
   const [activeStep, setActiveStep] = useState(0);
   const stepRefs = useRef<(HTMLDivElement | null)[]>([]);
 
@@ -586,8 +589,8 @@ function ProcessSection({ data }: { data: NonNullable<LandingPageData["process"]
   }, []);
 
   return (
-    <section className={SECTION_ALT}>
-      <MeshBg tone="mix" />
+    <section className={hubMode ? HUB_SECTION_ALT : SECTION_ALT}>
+      {!hubMode && <MeshBg tone="mix" />}
       <div className="relative z-10 mx-auto max-w-7xl px-5">
         <div className="grid lg:grid-cols-[1fr_1fr] gap-14 items-start">
           <div>
@@ -681,10 +684,10 @@ function IndustriesSection({ data }: { data: NonNullable<LandingPageData["indust
 }
 
 // ─── TESTIMONIALS (editorial — not card-grid) ─────────────────────────────────
-function TestimonialsSection({ data }: { data: NonNullable<LandingPageData["testimonials"]> }) {
+function TestimonialsSection({ data, hubMode = false }: { data: NonNullable<LandingPageData["testimonials"]>; hubMode?: boolean }) {
   return (
-    <section className={SECTION}>
-      <MeshBg tone="mix" />
+    <section className={hubMode ? HUB_SECTION_ALT : SECTION}>
+      {!hubMode && <MeshBg tone="mix" />}
       <div className="relative z-10 mx-auto max-w-7xl px-5">
         <div className="mb-12">
           {data.eyebrow && <Eyebrow>{data.eyebrow}</Eyebrow>}
@@ -939,7 +942,7 @@ const HUB_PRODUCTS: Array<{ k: TileKey; label: string }> = [
 function HubVideoSection({ data }: { data: { url: string; posterUrl?: string; caption?: string } }) {
   const [playing, setPlaying] = useState(false);
   return (
-    <section id="hub-video" className={SECTION_ALT}>
+    <section id="hub-video" className={HUB_SECTION_ALT}>
       <div className="mx-auto max-w-4xl px-5">
         <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-6 text-center">See How It Works</h2>
         <div className="relative overflow-hidden rounded-2xl border bg-surface aspect-video shadow-soft">
@@ -976,7 +979,7 @@ function HubVideoSection({ data }: { data: { url: string; posterUrl?: string; ca
 
 function HubCityDirectory({ data }: { data: { title: string; description?: string; items: { text: string; href: string }[] } }) {
   return (
-    <section className={SECTION_ALT}>
+    <section className={HUB_SECTION_ALT}>
       <div className="mx-auto max-w-7xl px-5">
         <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-3">{data.title}</h2>
         {data.description && <p className="text-muted-foreground mb-8 max-w-2xl">{data.description}</p>}
@@ -1059,7 +1062,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
                   <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/30 bg-[#25D366]/[0.06] px-5 py-3 text-sm font-medium text-[#1a9e4a] hover:bg-[#25D366]/[0.12] transition-colors">
                     <MessageCircle size={15} /> WhatsApp
                   </a>
-                  {data.serviceVideo && (
+                  {data.serviceVideo && !data.serviceVideo.url.includes("TODO") && (
                     <a href="#hub-video" className="inline-flex items-center gap-2 rounded-xl border border-border px-5 py-3 text-sm font-medium text-muted-foreground hover:text-ink transition-colors">
                       <Play size={14} /> Watch how it works
                     </a>
@@ -1138,7 +1141,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
       {/* 3 ── Plans comparison + pricing CTA */}
       {data.comparisonTable && (
         <>
-          <section className={SECTION_ALT}>
+          <section className={HUB_SECTION_ALT}>
             <div className="mx-auto max-w-7xl px-5">
               <Eyebrow>Pricing</Eyebrow>
               <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mt-3 mb-2">Google Workspace Plans &amp; Pricing</h2>
@@ -1198,7 +1201,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
 
       {/* 4 ── Key Benefits + Features */}
       {(data.keyBenefits || data.keyFeatures) && (
-        <section className={SECTION_ALT}>
+        <section className={HUB_SECTION}>
           <div className="relative z-10 mx-auto max-w-7xl px-5">
             {data.keyBenefits && (
               <div className="mb-14">
@@ -1222,7 +1225,7 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
             {data.keyFeatures && (
               <div>
                 <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8">What's Included</h2>
-                <div className="grid gap-5 grid-cols-[repeat(auto-fill,minmax(260px,1fr))]">
+                <div className="grid gap-5 grid-cols-[repeat(auto-fit,minmax(min(220px,100%),1fr))]">
                   {data.keyFeatures.map((f, i) => (
                     <div key={i} className="flex gap-3 rounded-xl border bg-surface p-4">
                       <Check size={16} className="mt-0.5 shrink-0 text-primary" />
@@ -1237,26 +1240,26 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
       )}
 
       {/* 5 ── Service Video (click-to-load) */}
-      {data.serviceVideo && <HubVideoSection data={data.serviceVideo} />}
+      {data.serviceVideo && !data.serviceVideo.url.includes("TODO") && <HubVideoSection data={data.serviceVideo} />}
 
       {/* 6 ── Why TechBliss */}
-      {data.whyChoose && <WhyChooseSection data={data.whyChoose} ctaKey={ctaKey ?? ""} />}
+      {data.whyChoose && <WhyChooseSection data={data.whyChoose} ctaKey={ctaKey ?? ""} hubMode />}
 
       {/* 7 ── Process */}
-      {data.process && <ProcessSection data={data.process} />}
+      {data.process && <ProcessSection data={data.process} hubMode />}
 
       {/* 8 ── Brand Video */}
-      <BrandVideo />
+      <BrandVideo hubMode />
 
       {/* 9 ── City Directory */}
       {data.cityDirectory && <HubCityDirectory data={data.cityDirectory} />}
 
       {/* 10 ── Testimonials */}
-      {data.testimonials && <TestimonialsSection data={data.testimonials} />}
+      {data.testimonials && <TestimonialsSection data={data.testimonials} hubMode />}
 
       {/* 11 ── FAQ */}
       {data.faqs && data.faqs.length > 0 && (
-        <section className={SECTION_ALT}>
+        <section className={HUB_SECTION_ALT}>
           <div className="mx-auto max-w-4xl px-5">
             <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-8 text-center">Frequently Asked Questions</h2>
             <div className="space-y-3">
@@ -1310,7 +1313,7 @@ export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: s
       {variant === 'hub' ? (
         <>
           {serviceHub && <ServiceHubSection data={serviceHub} ctaKey={ctaKey} />}
-          {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
+          <FinalCta />
           {related && <RelatedSection data={related} />}
         </>
       ) : (

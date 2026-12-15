@@ -5,6 +5,28 @@
 //     React/TanStack dedupe, error logger plugins, and sandbox detection (port/host/strictPort).
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { readFileSync, readdirSync } from "node:fs";
+import { join, extname } from "node:path";
+
+function todoWarnPlugin() {
+  return {
+    name: "todo-warn",
+    apply: "serve" as const,
+    buildStart() {
+      const scan = (dir: string): void => {
+        for (const entry of readdirSync(dir, { withFileTypes: true })) {
+          const full = join(dir, entry.name);
+          if (entry.isDirectory()) { scan(full); continue; }
+          if (![".ts", ".tsx"].includes(extname(entry.name))) continue;
+          const lines = readFileSync(full, "utf-8").split("\n");
+          const hits = lines.flatMap((l, i) => l.includes("TODO:") ? [i + 1] : []);
+          if (hits.length) console.warn(`\x1b[33m⚠ todo-warn\x1b[0m ${full.replace(process.cwd() + "/", "")} — TODO(s) on line(s): ${hits.join(", ")}`);
+        }
+      };
+      scan(join(process.cwd(), "src/content"));
+    },
+  };
+}
 
 export default defineConfig({
   tanstackStart: {
@@ -15,5 +37,6 @@ export default defineConfig({
   vite: {
     // Pre-bundle animation/icon libs with React so a late re-optimisation can't load a second React copy.
     optimizeDeps: { include: ["framer-motion", "react-icons/si", "lucide-react"] },
+    plugins: [todoWarnPlugin()],
   },
 });
