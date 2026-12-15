@@ -7,152 +7,292 @@
 import type { LandingPageData } from "@/types/landing";
 
 export const aiInfluencersSolutionData: LandingPageData = {
-    meta: {
-      title: "Ai Influencers Solution | TechBliss",
-      canonical: "https://techbliss.in/ai-influencers-solution",
-      ogImage: "assets/img/products/ai-influencers.jpeg",
-      ogTitle: "Ai Influencers Solution",
-      jsonLd: [
-        {
-          "@context": "https://schema.org",
-          "@type": "Service",
-          serviceType: "Ai Influencers Solution",
-          provider: {
-            "@type": "Organization",
-            name: "TechBliss Solutions",
-            url: "https://techbliss.in/",
-            logo: "https://techbliss.in/assets/images/2.png",
-          },
-          areaServed: "India",
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "WebPage",
-          name: "Ai Influencers Solution",
-          url: "https://techbliss.in/ai-influencers-solution",
-        },
-        {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "How do AI influencers create songs, photos, and videos?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Generative AI models produce the persona's visual likeness and voice consistently across content, built from a reference design established at the start of the project rather than generated fresh and inconsistently each time.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Can AI-generated content be customized for my brand?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Yes — the persona's look, voice, and personality are designed around your brand from the outset, not adapted from a stock template.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "What industries can benefit from AI influencers?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Entertainment, fashion, advertising, and e-commerce brands looking for a consistent recurring character tend to get the most value, since the format rewards ongoing use rather than a single campaign.",
-              },
-            },
-          ],
-        },
-      ],
-    },
-    breadcrumbs: [
+  meta: {
+    title: "Ai Influencers Solution | TechBliss",
+    canonical: "https://techbliss.in/ai-influencers-solution",
+    ogImage: "assets/img/products/ai-influencers.jpeg",
+    ogTitle: "Ai Influencers Solution | TechBliss",
+    jsonLd: [
       {
-        label: "Ai Influencers Solution",
-        href: "/ai-influencers-solution",
+        "@context": "https://schema.org",
+        "@type": "Service",
+        serviceType: "Ai Influencers Solution | TechBliss",
+        provider: {
+          "@type": "Organization",
+          name: "TechBliss Solutions",
+          url: "https://techbliss.in/",
+          logo: "https://techbliss.in/assets/images/2.png",
+        },
+        areaServed: "India",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        name: "Ai Influencers Solution | TechBliss",
+        url: "https://techbliss.in/ai-influencers-solution",
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "How do AI influencers create songs, photos, and videos?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Generative AI models produce the persona's visual likeness and voice consistently across content, built from a reference design established at the start of the project rather than generated fresh and inconsistently each time.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Can AI-generated content be customized for my brand?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes — the persona's look, voice, and personality are designed around your brand from the outset, not adapted from a stock template.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What industries can benefit from AI influencers?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Entertainment, fashion, advertising, and e-commerce brands looking for a consistent recurring character tend to get the most value, since the format rewards ongoing use rather than a single campaign.",
+            },
+          },
+        ],
       },
     ],
-    variant: "hub",
-    intro: {
-      eyebrow: "Overview",
-      title: "Ai Influencers Solution | TechBliss",
-      body: "T h i",
+  },
+  breadcrumbs: [
+    {
+      label: "AI Influencers (Songs, Photos, Videos)",
+      href: "/ai-influencers-solution",
     },
-    services: {
-      eyebrow: "What We Offer",
-      title: "Ai Influencers Solution Services",
-      items: [
-        {
-          icon: "cog",
-          title: "AI-Generated Music Composition for Branding & Advertising",
-          body: "AI-Generated Music Composition for Branding & Advertising",
-        },
-        {
-          icon: "cog",
-          title: "Realistic AI Photos for Social Media & Marketing Campaigns",
-          body: "Realistic AI Photos for Social Media & Marketing Campaigns",
-        },
-        {
-          icon: "cog",
-          title: "AI-Driven Video Production with Human-Like Expressions & Speech",
-          body: "AI-Driven Video Production with Human-Like Expressions & Speech",
-        },
-        {
-          icon: "cog",
-          title: "Seamless Integration with Social Media, Ads, and Digital Campaigns",
-          body: "Seamless Integration with Social Media, Ads, and Digital Campaigns",
-        },
-        {
-          icon: "cog",
-          title: "Performance Analytics & AI Optimization for Targeted Engagement",
-          body: "Performance Analytics & AI Optimization for Targeted Engagement",
-        },
-      ],
+  ],
+  variant: "hub",
+  hero: {
+    image: "assets/img/products/ai-influencers.jpeg",
+    imageAlt: "AI Influencers (Songs, Photos, Videos) - TechBliss",
+    eyebrow: "AI Influencers (Songs, Photos, Videos) by TechBliss",
+    titleHtml: "AI Influencers (Songs, Photos, Videos)",
+    subheading: "TechBliss delivers end-to-end AI Influencers (Songs, Photos, Videos) — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
+    trustBadges: [
+      {
+        icon: "fas fa-check-circle",
+        text: "Certified Experts",
+      },
+      {
+        icon: "fas fa-headset",
+        text: "24/7 Support",
+      },
+      {
+        icon: "fas fa-shield-alt",
+        text: "Secure & Compliant",
+      },
+      {
+        icon: "fas fa-bolt",
+        text: "Fast Deployment",
+      },
+    ],
+    primaryCta: {
+      text: "Get a Free Consultation",
+      href: "#contact",
+      icon: "fas fa-comments",
     },
-    whyChoose: {
-      eyebrow: "Why TechBliss",
-      title: "Why Choose TechBliss for Ai Influencers Solution?",
-      items: [
-        {
-          icon: "check",
-          title: "AI-Generated Songs",
-          body: "AI-Generated Songs – Create unique, brand-aligned music tracks with AI-powered composition.",
-        },
-        {
-          icon: "check",
-          title: "Lifelike AI Photos",
-          body: "Lifelike AI Photos – Generate stunning images of AI influencers for campaigns and branding.",
-        },
-        {
-          icon: "check",
-          title: "Automated Video Production",
-          body: "Automated Video Production – AI-driven influencers can produce high-quality videos with engaging storytelling.",
-        },
-        {
-          icon: "check",
-          title: "Cost-Effective Content Creation",
-          body: "Cost-Effective Content Creation – Reduce production costs while maintaining high creative quality.",
-        },
-        {
-          icon: "check",
-          title: "Customizable AI Personalities",
-          body: "Customizable AI Personalities – Tailor AI influencers to fit your brand’s identity and style.",
-        },
-      ],
+    secondaryCta: {
+      text: "View All Services",
+      href: "/services",
+      icon: "fas fa-th",
     },
-    faqs: {
-      eyebrow: "FAQs",
-      title: "Frequently Asked Questions",
-      items: [
-        {
-          question: "How do AI influencers create songs, photos, and videos?",
-          answer: "Generative AI models produce the persona's visual likeness and voice consistently across content, built from a reference design established at the start of the project rather than generated fresh and inconsistently each time.",
-        },
-        {
-          question: "Can AI-generated content be customized for my brand?",
-          answer: "Yes — the persona's look, voice, and personality are designed around your brand from the outset, not adapted from a stock template.",
-        },
-        {
-          question: "What industries can benefit from AI influencers?",
-          answer: "Entertainment, fashion, advertising, and e-commerce brands looking for a consistent recurring character tend to get the most value, since the format rewards ongoing use rather than a single campaign.",
-        },
-      ],
+  },
+  trustBar: {
+    prefix: "Trusted by 500+ businesses across India",
+    badges: [
+      {
+        label: "Certified Partner",
+        icon: "fas fa-award",
+      },
+      {
+        label: "13+ Years Experience",
+        icon: "fas fa-clock",
+      },
+      {
+        label: "500+ Clients Served",
+        icon: "fas fa-users",
+      },
+      {
+        label: "24/7 Support",
+        icon: "fas fa-headset",
+      },
+      {
+        label: "Pan-India Coverage",
+        icon: "fas fa-map-marker-alt",
+      },
+    ],
+  },
+  services: {
+    eyebrow: "What We Provide",
+    title: "AI Influencers (Songs, Photos, Videos) Services",
+    items: [
+      {
+        icon: "fas fa-cogs",
+        title: "AI-Powered Creativity",
+        text: "Harness AI to create music, images, and videos that enhance brand storytelling.",
+      },
+      {
+        icon: "fas fa-headset",
+        title: "Scalable & Future-Ready Content",
+        text: "Produce unlimited high-quality digital assets with AI-driven efficiency.",
+      },
+    ],
+  },
+  whyChoose: {
+    eyebrow: "Why TechBliss",
+    title: "Why Choose TechBliss for AI Influencers (Songs, Photos, Videos)?",
+    items: [
+      {
+        icon: "fas fa-shield-alt",
+        title: "AI-Generated Songs",
+        body: "AI-Generated Songs – Create unique, brand-aligned music tracks with AI-powered composition.",
+      },
+      {
+        icon: "fas fa-cloud",
+        title: "Lifelike AI Photos",
+        body: "Lifelike AI Photos – Generate stunning images of AI influencers for campaigns and branding.",
+      },
+      {
+        icon: "fas fa-sync",
+        title: "Automated Video Production",
+        body: "Automated Video Production – AI-driven influencers can produce high-quality videos with engaging storytelling.",
+      },
+      {
+        icon: "fas fa-users",
+        title: "Cost-Effective Content Creation",
+        body: "Cost-Effective Content Creation – Reduce production costs while maintaining high creative quality.",
+      },
+      {
+        icon: "fas fa-chart-bar",
+        title: "Customizable AI Personalities",
+        body: "Customizable AI Personalities – Tailor AI influencers to fit your brand’s identity and style.",
+      },
+    ],
+  },
+  process: {
+    eyebrow: "How It Works",
+    title: "Our Proven Delivery Process",
+    steps: [
+      {
+        number: "01",
+        title: "Discovery & Assessment",
+        text: "We evaluate your current setup, business goals, and technical requirements to design the right solution.",
+      },
+      {
+        number: "02",
+        title: "Solution Design",
+        text: "Our architects create a tailored plan covering deployment, security, integrations, and training.",
+      },
+      {
+        number: "03",
+        title: "Implementation",
+        text: "We deploy, configure, and test everything — with zero disruption to your ongoing operations.",
+      },
+      {
+        number: "04",
+        title: "Support & Optimization",
+        text: "Post-launch, our team is available 24/7 to handle issues and continuously optimize your setup.",
+      },
+    ],
+  },
+  testimonials: {
+    eyebrow: "What Our Clients Say",
+    title: "Trusted Across India",
+    items: [
+      {
+        name: "Rajesh M.",
+        company: "Manufacturing Co., Pune",
+        text: "TechBliss handled our AI Influencers (Songs, Photos, Videos) rollout without any downtime. Highly recommended.",
+        rating: 5,
+      },
+      {
+        name: "Priya S.",
+        company: "SaaS Startup, Bangalore",
+        text: "Professional team, fast deployment, and excellent post-sales support. TechBliss is our go-to partner.",
+        rating: 5,
+      },
+      {
+        name: "Amit K.",
+        company: "Logistics Firm, Delhi",
+        text: "Their expertise in AI Influencers (Songs, Photos, Videos) saved us weeks of setup time and significantly reduced our IT costs.",
+        rating: 5,
+      },
+    ],
+  },
+  faqs: {
+    eyebrow: "FAQs",
+    title: "Frequently Asked Questions about AI Influencers (Songs, Photos, Videos)",
+    items: [
+      {
+        question: "How do AI influencers create songs, photos, and videos?",
+        answer: "Generative AI models produce the persona's visual likeness and voice consistently across content, built from a reference design established at the start of the project rather than generated fresh and inconsistently each time.",
+      },
+      {
+        question: "Can AI-generated content be customized for my brand?",
+        answer: "Yes — the persona's look, voice, and personality are designed around your brand from the outset, not adapted from a stock template.",
+      },
+      {
+        question: "What industries can benefit from AI influencers?",
+        answer: "Entertainment, fashion, advertising, and e-commerce brands looking for a consistent recurring character tend to get the most value, since the format rewards ongoing use rather than a single campaign.",
+      },
+    ],
+  },
+  midCta: {
+    eyebrow: "Ready to Get Started?",
+    title: "Start Your AI Influencers (Songs, Photos, Videos) Journey Today",
+    text: "Let our certified experts handle your AI Influencers (Songs, Photos, Videos) implementation end-to-end.",
+    primaryCta: {
+      text: "Book a Free Consultation",
+      href: "#contact",
+      icon: "fas fa-calendar-check",
     },
-  };
+    secondaryCta: {
+      text: "Call Us Now",
+      href: "tel:+919311002702",
+      icon: "fas fa-phone",
+    },
+  },
+  finalCta: {
+    eyebrow: "Get in Touch",
+    title: "Talk to a TechBliss Expert",
+    text: "Our team is available Monday–Saturday, 9am–7pm IST. Reach us by phone, email, or the form below.",
+    primaryCta: {
+      text: "Contact Us Now",
+      href: "#contact",
+      icon: "fas fa-envelope",
+    },
+  },
+  related: {
+    title: "Related Services",
+    items: [
+      {
+        title: "Google Workspace",
+        href: "/google-workspace",
+        icon: "fas fa-th",
+      },
+      {
+        title: "Microsoft 365",
+        href: "/microsoft-365",
+        icon: "fab fa-microsoft",
+      },
+      {
+        title: "AWS Cloud",
+        href: "/aws",
+        icon: "fab fa-aws",
+      },
+      {
+        title: "Managed Support",
+        href: "/managed-support",
+        icon: "fas fa-headset",
+      },
+    ],
+  },
+};
