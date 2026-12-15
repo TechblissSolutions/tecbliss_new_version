@@ -5,7 +5,55 @@
  * New canonical:    https://techbliss.in/google-workspace
  * SEO baseline preserved verbatim — do NOT edit copy without comparing to v1.
  */
-import type { LandingPageData } from "@/types/landing";
+import type { LandingPageData, LrPlan } from "@/types/landing";
+
+/** Canonical GWS pricing — single source of truth for hub + all city pages */
+export const GWS_PRICING_PLANS: LrPlan[] = [
+  {
+    name: "Business Starter",
+    price: "₹136",
+    period: "/user/mo",
+    desc: "30 GB pooled storage · 100-person Meet",
+    features: [
+      "Business email (Gmail)",
+      "30 GB pooled cloud storage",
+      "100-participant video meetings",
+      "Google Docs, Sheets, Slides",
+      "Security & admin controls",
+    ],
+    cta: { text: "Get Starter", href: "#contact" },
+  },
+  {
+    name: "Business Standard",
+    price: "₹736",
+    period: "/user/mo",
+    desc: "2 TB pooled storage · recording + noise cancellation",
+    features: [
+      "Everything in Starter",
+      "2 TB pooled cloud storage",
+      "150-participant Meet + recording",
+      "Noise cancellation & attendance tracking",
+      "eSignature with Docs",
+    ],
+    featured: true,
+    featuredLabel: "Most Popular",
+    cta: { text: "Get Standard", href: "#contact" },
+  },
+  {
+    name: "Business Plus",
+    price: "₹1,380",
+    period: "/user/mo",
+    desc: "5 TB pooled · 500-person Meet · eDiscovery & Vault",
+    features: [
+      "Everything in Standard",
+      "5 TB pooled cloud storage",
+      "500-participant Meet + attendance",
+      "Vault for eDiscovery & archiving",
+      "Advanced endpoint management",
+    ],
+    cta: { text: "Get Plus", href: "#contact" },
+  },
+];
 
 export const googleWorkspaceHubData: LandingPageData = {
   meta: {
@@ -52,6 +100,8 @@ export const googleWorkspaceHubData: LandingPageData = {
 
   serviceHub: {
     h1: "Google Workspace Setup, Migration & 24/7 Support for Indian Businesses",
+    overviewShort:
+      "Authorised Google Workspace reseller for Indian businesses: we handle migration from Outlook, Zoho, or on-premise Exchange, configure MX/SPF/DKIM the first time, and provide 24/7 post-go-live support.",
     image: "/gws-hub-poster.jpg",
     imageAlt: "Google Workspace app cluster — Gmail, Drive, Meet, Docs, Sheets",
     overview:
@@ -120,7 +170,7 @@ export const googleWorkspaceHubData: LandingPageData = {
     },
     serviceVideo: {
       url: "https://www.youtube.com/embed/tTZysx4kJJM",
-      posterUrl: "/gws-hub-poster.jpg",
+      posterUrl: "/gws-service-video-poster.jpg",
       caption: "See how TechBliss sets up and migrates Google Workspace for your team",
     },
     whyChoose: {

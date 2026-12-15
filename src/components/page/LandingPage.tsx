@@ -319,6 +319,38 @@ function IntroSection({ data }: { data: NonNullable<LandingPageData["intro"]> })
 
 // ─── SERVICES ────────────────────────────────────────────────────────────────
 function ServicesSection({ data }: { data: NonNullable<LandingPageData["services"]> }) {
+  if (data.layout === 'light') {
+    return (
+      <section className={SECTION_ALT}>
+        <div className="mx-auto max-w-7xl px-5">
+          <Reveal>
+            <h2 className="font-heading text-[clamp(26px,3vw,40px)] font-bold text-ink leading-tight max-w-3xl mb-10">
+              {data.title}
+            </h2>
+          </Reveal>
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {data.items.map((item, i) => {
+              const Icon = resolveIcon(item.icon);
+              return (
+                <Reveal key={i} delay={i * 0.05}>
+                  <div className="flex gap-4">
+                    <span aria-hidden className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                      <Icon size={18} strokeWidth={1.8} />
+                    </span>
+                    <div>
+                      <h3 className="font-heading text-sm font-semibold text-ink">{item.title}</h3>
+                      <p className="mt-1 text-sm text-muted-foreground leading-relaxed">{item.text}</p>
+                    </div>
+                  </div>
+                </Reveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section className="relative overflow-hidden py-[clamp(64px,7vw,112px)] bg-deep">
       <div aria-hidden className="pointer-events-none absolute inset-0 dot-grid opacity-15" />
@@ -1029,8 +1061,8 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
               </Reveal>
 
               <Reveal delay={0.12}>
-                <p className="mt-5 max-w-lg text-[15px] text-muted-foreground leading-[1.75]">
-                  {data.overview}
+                <p className="mt-5 max-w-lg text-[17px] text-muted-foreground leading-[1.75]">
+                  {data.overviewShort ?? data.overview}
                 </p>
               </Reveal>
 
@@ -1239,8 +1271,8 @@ function ServiceHubSection({ data, ctaKey }: { data: NonNullable<LandingPageData
         </section>
       )}
 
-      {/* 5 ── Service Video (click-to-load) */}
-      {data.serviceVideo && !data.serviceVideo.url.includes("TODO") && <HubVideoSection data={data.serviceVideo} />}
+      {/* 5 ── Service Video (click-to-load) — only renders when a distinct poster image is set */}
+      {data.serviceVideo && !data.serviceVideo.url.includes("TODO") && data.serviceVideo.posterUrl && <HubVideoSection data={data.serviceVideo} />}
 
       {/* 6 ── Why TechBliss */}
       {data.whyChoose && <WhyChooseSection data={data.whyChoose} ctaKey={ctaKey ?? ""} hubMode />}
@@ -1316,7 +1348,23 @@ export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: s
           <FinalCta />
           {related && <RelatedSection data={related} />}
         </>
+      ) : variant === 'city' ? (
+        /* City branch — optimised order for local service pages */
+        <>
+          {hero && <Hero hero={hero} ctaKey={ctaKey} />}
+          {trustBar && <TrustBar data={trustBar} />}
+          {localCity && <LocalCitySection data={localCity} ctaKey={ctaKey} />}
+          {pricing && <PricingSection data={pricing} ctaKey={ctaKey} />}
+          {services && <ServicesSection data={services} />}
+          {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
+          {process && <ProcessSection data={process} />}
+          {testimonials && <TestimonialsSection data={testimonials} />}
+          {faqs && <FaqSection data={faqs} />}
+          <FinalCta />
+          {related && <RelatedSection data={related} />}
+        </>
       ) : (
+        /* Generic landing branch */
         <>
           {hero && <Hero hero={hero} ctaKey={ctaKey} />}
           {trustBar && <TrustBar data={trustBar} />}

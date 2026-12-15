@@ -33,11 +33,14 @@ export interface LrServices {
   eyebrow?: string
   title: string
   items: LrServiceItem[]
+  layout?: 'grid' | 'light'  // 'grid' = dark card grid (default); 'light' = light background rows
 }
 
 export interface LrPlan {
   name: string
   price: string
+  listPrice?: string      // struck-through original price, e.g. "₹150"
+  discountLabel?: string  // discount badge text, e.g. "Save 9%"
   priceMonthly?: string
   period?: string
   desc?: string
@@ -185,6 +188,7 @@ export interface LandingPageData {
   serviceHub?: {
     h1: string
     overview: string
+    overviewShort?: string  // 2-3 line hero summary; falls back to overview if absent
     image?: string       // right-column poster image (desktop right, mobile below CTA)
     imageAlt?: string
     videoUrl?: string    // playable video — play button shown over image when set

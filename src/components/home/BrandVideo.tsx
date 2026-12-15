@@ -155,22 +155,24 @@ export function BrandVideo({ hubMode = false }: { hubMode?: boolean }) {
           </GlowCard>
         </Reveal>
 
-        {/* quick-stat row */}
-        <Reveal className="mt-10">
-          <div className="flex flex-wrap justify-center gap-6 text-center">
-            {[
-              [FACTS.businessesServed, FACTS.businessesLabel],
-              [FACTS.usersManaged, FACTS.usersManagedLabel],
-              [FACTS.support, FACTS.supportLabel],
-              [`${FACTS.experienceYears}+`, "Years experience"],
-            ].map(([n, l]) => (
-              <div key={l} className="glass rounded-2xl px-7 py-4 min-w-[120px]">
-                <p className="font-heading text-3xl font-bold text-primary">{n}</p>
-                <p className="mt-1 text-sm text-muted-foreground">{l}</p>
-              </div>
-            ))}
-          </div>
-        </Reveal>
+        {/* quick-stat row — hidden in hub mode (metrics shown once in hero) */}
+        {!hubMode && (
+          <Reveal className="mt-10">
+            <div className="flex flex-wrap justify-center gap-6 text-center">
+              {[
+                [FACTS.businessesServed, FACTS.businessesLabel],
+                [FACTS.usersManaged, FACTS.usersManagedLabel],
+                [FACTS.support, FACTS.supportLabel],
+                [`${FACTS.experienceYears}+`, "Years experience"],
+              ].map(([n, l]) => (
+                <div key={l} className="glass rounded-2xl px-7 py-4 min-w-[120px]">
+                  <p className="font-heading text-3xl font-bold text-primary">{n}</p>
+                  <p className="mt-1 text-sm text-muted-foreground">{l}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
+        )}
       </div>
     </section>
   );

@@ -7,6 +7,7 @@
  * Copy preserved verbatim — do NOT edit without comparing to v1 JSON source.
  */
 import type { LandingPageData } from "@/types/landing";
+import { GWS_PRICING_PLANS } from "@/content/pages/google-workspace";
 
 export const gwResellerBangaloreData: LandingPageData = {
   meta: {
@@ -66,13 +67,13 @@ export const gwResellerBangaloreData: LandingPageData = {
     { label: "Google Workspace Reseller", href: "/google-workspace-reseller" },
     { label: "Bangalore" },
   ],
+  variant: 'city',
 
   hero: {
-    image: "/gws-bangalore-poster.jpg",
-    imageAlt: "Support desk — TechBliss team helping Bangalore businesses with Google Workspace",
+    image: "/gws-hub-poster.jpg",
+    imageAlt: "Google Workspace app cluster — Gmail, Drive, Meet, Docs, Sheets",
     eyebrow: "Authorized Google Workspace Reseller in Bangalore",
-    titleHtml:
-      'Google Workspace <span class="landing-accent-text">Reseller</span> in Bangalore',
+    titleHtml: "Google Workspace Reseller in Bangalore",
     subheading:
       "Bangalore's tech economy runs from early-stage SaaS startups in Koramangala to enterprise IT teams in Whitefield and electronics manufacturers in Electronic City. TechBliss handles licensing, domain verification, and mailbox migration directly — no ticket queue, one contact throughout.",
     trustBadges: [
@@ -80,12 +81,6 @@ export const gwResellerBangaloreData: LandingPageData = {
       { icon: "fas fa-headset", text: "24/7 Support" },
       { icon: "fas fa-exchange-alt", text: "Zero-Downtime Migration" },
       { icon: "fas fa-graduation-cap", text: "60+ Training Modules" },
-    ],
-    stats: [
-      { value: "13+", label: "Years Supporting Cloud Migrations" },
-      { value: "24/7", label: "Admin Console Support" },
-      { value: "60+", label: "Training Modules Delivered" },
-      { value: "Bangalore", label: "Bangalore Coverage" },
     ],
     primaryCta: { text: "Talk to a Reseller Expert", href: "#contact", icon: "fas fa-comments" },
     secondaryCta: { text: "See Workspace Pricing", href: "/google-workspace-pricing", icon: "fas fa-rupee-sign" },
@@ -102,46 +97,8 @@ export const gwResellerBangaloreData: LandingPageData = {
     ],
   },
 
-  achievements: {
-    eyebrow: "Track Record",
-    title: "Google Workspace Reseller Results",
-    items: [
-      { value: "500+", label: "Mailboxes Migrated" },
-      { value: "24hr", label: "Average Migration Turnaround" },
-      { value: "40%", label: "Fewer Support Tickets Post-Onboarding" },
-      { value: "100%", label: "Domains Kept Live During Cutover" },
-    ],
-  },
-
-  intro: {
-    eyebrow: "Why Buy Through a Reseller",
-    title: "What a Google Workspace Reseller Does for Bangalore Businesses",
-    text: "Koramangala startups, Whitefield IT firms, and Electronic City manufacturers each have different headcounts, storage needs, and admin requirements. TechBliss handles licensing, domain verification, and mailbox migration for Bangalore businesses — directly, with one contact, so the tier and training are sized to your team rather than Google's default checkout recommendation.",
-    cards: [
-      {
-        icon: "fas fa-cogs",
-        title: "Correct Setup the First Time",
-        text: "MX records, SPF, DKIM, and DMARC configured correctly before go-live, so mail actually lands in inboxes instead of spam folders from day one.",
-      },
-      {
-        icon: "fas fa-layer-group",
-        title: "The Right License Tier",
-        text: "We size Business Starter, Standard, Business Plus, or Enterprise against your actual storage and security needs, not the tier Google's checkout page nudges you toward.",
-      },
-      {
-        icon: "fas fa-life-ring",
-        title: "A Human to Call",
-        text: "When Google's own support queue feels endless, our team already knows your domain, your admin console history, and your prior tickets.",
-      },
-      {
-        icon: "fas fa-route",
-        title: "Migration Without the Chaos",
-        text: "Historical mail, calendars, and contacts moved from Outlook, Zoho, or on-premise Exchange with a rollback plan in place before anything switches over.",
-      },
-    ],
-  },
-
   services: {
+    layout: 'light' as const,
     eyebrow: "What We Handle",
     title: "Google Workspace Reseller Services We Provide",
     items: [
@@ -182,76 +139,7 @@ export const gwResellerBangaloreData: LandingPageData = {
     eyebrow: "Plans & Pricing",
     title: "Google Workspace Plans Available Through Your Reseller",
     text: "Every plan below is provisioned, migrated, and supported by your Google Workspace reseller at TechBliss — pick the tier that matches your team size and storage needs today; upgrading later doesn't require re-onboarding your domain.",
-    plans: [
-      {
-        name: "Business Starter",
-        price: "₹144",
-        period: "user/month",
-        desc: "For small teams just starting their first business domain",
-        features: [
-          "30 GB storage per user",
-          "Gmail with custom domain",
-          "Meet for up to 100 participants",
-          "Standard admin console",
-        ],
-        cta: { text: "Choose Starter", href: "#contact" },
-      },
-      {
-        name: "Business Standard",
-        price: "₹738",
-        period: "user/month",
-        desc: "For growing teams that have outgrown basic storage",
-        features: [
-          "2 TB storage per user",
-          "Meet recording included",
-          "Up to 150 participants",
-          "Shared drive governance",
-        ],
-        featured: true,
-        featuredLabel: "Most Popular",
-        cta: { text: "Choose Standard", href: "#contact" },
-      },
-      {
-        name: "Business Plus",
-        price: "₹1,380",
-        period: "user/month",
-        desc: "For teams that need enhanced security and eDiscovery",
-        features: [
-          "5 TB storage per user",
-          "Attendance tracking in Meet",
-          "Vault for eDiscovery",
-          "Advanced endpoint management",
-        ],
-        cta: { text: "Choose Plus", href: "#contact" },
-      },
-      {
-        name: "Enterprise",
-        price: "Custom",
-        desc: "For larger organizations needing advanced admin controls",
-        features: [
-          "Storage as needed",
-          "Up to 1,000 Meet participants",
-          "Noise cancellation & DLP",
-          "Dedicated account manager",
-        ],
-        cta: { text: "Talk to Sales", href: "#contact" },
-      },
-    ],
-  },
-
-  tools: {
-    eyebrow: "What's Included",
-    title: "Google Workspace Apps You Get Through Your Reseller",
-    items: [
-      { icon: "fas fa-envelope", text: "Gmail" },
-      { icon: "fas fa-hdd", text: "Drive" },
-      { icon: "fas fa-file-alt", text: "Docs" },
-      { icon: "fas fa-table", text: "Sheets" },
-      { icon: "fas fa-video", text: "Meet" },
-      { icon: "fas fa-calendar-alt", text: "Calendar" },
-      { icon: "fas fa-shield-alt", text: "Vault" },
-      { icon: "fas fa-users-cog", text: "Admin Console" },
-    ],
+    plans: GWS_PRICING_PLANS,
   },
 
   whyChoose: {
@@ -313,21 +201,6 @@ export const gwResellerBangaloreData: LandingPageData = {
         title: "Training & Ongoing Support",
         text: "Staff training sessions delivered, followed by 24/7 support for admin console and account issues.",
       },
-    ],
-  },
-
-  industries: {
-    eyebrow: "Who We Serve",
-    title: "Industries We Support as Your Bangalore Google Workspace Reseller",
-    items: [
-      { icon: "fas fa-rocket", text: "SaaS & Early-Stage Startups" },
-      { icon: "fas fa-laptop-code", text: "IT & Software Services" },
-      { icon: "fas fa-microchip", text: "Electronics Manufacturing" },
-      { icon: "fas fa-brain", text: "AI & Deep-Tech Companies" },
-      { icon: "fas fa-hospital", text: "Healthcare & Biotech" },
-      { icon: "fas fa-graduation-cap", text: "Ed-Tech Companies" },
-      { icon: "fas fa-building", text: "Corporate GCCs & Captives" },
-      { icon: "fas fa-warehouse", text: "E-commerce & Logistics" },
     ],
   },
 
