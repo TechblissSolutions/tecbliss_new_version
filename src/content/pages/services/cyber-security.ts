@@ -69,7 +69,7 @@ export const cyberSecurityData: LandingPageData = {
       href: "/cyber-security",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/cyber-security.jpeg",
     imageAlt: "Cyber Security - TechBliss",

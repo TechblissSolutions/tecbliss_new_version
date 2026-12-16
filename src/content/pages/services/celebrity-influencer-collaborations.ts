@@ -69,7 +69,7 @@ export const celebrityInfluencerCollaborationsData: LandingPageData = {
       href: "/celebrity-influencer-collaborations",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/celebrity-influencer.jpeg",
     imageAlt: "Celebrity & Influencer Collaborations - TechBliss",

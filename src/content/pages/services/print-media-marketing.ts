@@ -73,7 +73,7 @@ export const printMediaMarketingData: LandingPageData = {
       href: "/print-media-marketing",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/print-media-marketing.jpeg",
     imageAlt: "Print Media Marketing - TechBliss",

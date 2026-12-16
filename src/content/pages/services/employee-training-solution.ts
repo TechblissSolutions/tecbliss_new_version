@@ -69,7 +69,7 @@ export const employeeTrainingSolutionData: LandingPageData = {
       href: "/employee-training-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/employee-training.jpeg",
     imageAlt: "Employee Training - TechBliss",

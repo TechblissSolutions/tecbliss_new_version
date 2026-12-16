@@ -114,7 +114,7 @@ export const microsoft365EnterpriseE3Data: LandingPageData = {
       href: "/microsoft-365-enterprise-e3",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

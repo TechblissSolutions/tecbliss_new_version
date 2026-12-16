@@ -114,7 +114,7 @@ export const microsoft365BusinessBasicData: LandingPageData = {
       href: "/microsoft-365-business-basic",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

@@ -69,7 +69,7 @@ export const hybridMailData: LandingPageData = {
       href: "/hybrid-mail",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/hybrid-mail.jpeg",
     imageAlt: "Hybrid Mail - TechBliss",

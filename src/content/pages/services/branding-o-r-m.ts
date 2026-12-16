@@ -69,7 +69,7 @@ export const brandingORMData: LandingPageData = {
       href: "/branding-o-r-m",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/branding-orm.jpeg",
     imageAlt: "Branding & Online Reputation Management (ORM) - TechBliss",

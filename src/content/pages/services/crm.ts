@@ -73,7 +73,7 @@ export const crmData: LandingPageData = {
       href: "/crm",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/crm.jpeg",
     imageAlt: "Customer Relationship Management (CRM) - TechBliss",

@@ -73,7 +73,7 @@ export const zohoMailData: LandingPageData = {
       href: "/zoho-mail",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/zoho-mail.jpeg",
     imageAlt: "Zoho Mail - TechBliss",

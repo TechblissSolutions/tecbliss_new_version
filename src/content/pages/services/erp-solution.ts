@@ -73,7 +73,7 @@ export const erpSolutionData: LandingPageData = {
       href: "/erp-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/erp-solution.jpeg",
     imageAlt: "ERP Solution - TechBliss",

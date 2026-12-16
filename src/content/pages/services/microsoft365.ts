@@ -69,7 +69,7 @@ export const microsoft365Data: LandingPageData = {
       href: "/microsoft365",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/microsoft-365.jpeg",
     imageAlt: "Microsoft 365 - TechBliss",

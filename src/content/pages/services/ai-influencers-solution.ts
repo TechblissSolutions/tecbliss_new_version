@@ -69,7 +69,7 @@ export const aiInfluencersSolutionData: LandingPageData = {
       href: "/ai-influencers-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ai-influencers.jpeg",
     imageAlt: "AI Influencers (Songs, Photos, Videos) - TechBliss",

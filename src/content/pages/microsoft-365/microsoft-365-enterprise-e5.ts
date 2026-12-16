@@ -114,7 +114,7 @@ export const microsoft365EnterpriseE5Data: LandingPageData = {
       href: "/microsoft-365-enterprise-e5",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

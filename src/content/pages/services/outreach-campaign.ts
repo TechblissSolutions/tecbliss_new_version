@@ -69,7 +69,7 @@ export const outreachCampaignData: LandingPageData = {
       href: "/outreach-campaign",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/outreach-campaign.jpeg",
     imageAlt: "Outreach Campaign - TechBliss",

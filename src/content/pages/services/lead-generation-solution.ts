@@ -69,7 +69,7 @@ export const leadGenerationSolutionData: LandingPageData = {
       href: "/lead-generation-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/lead-generation.jpeg",
     imageAlt: "Lead Generation - TechBliss",

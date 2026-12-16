@@ -73,7 +73,7 @@ export const backupArchivingData: LandingPageData = {
       href: "/backup-archiving",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/backup-archiving.jpeg",
     imageAlt: "Backup & Archiving - TechBliss",

@@ -106,7 +106,7 @@ export const awsCloudServicesData: LandingPageData = {
       href: "/aws-cloud-services",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/aws.png",

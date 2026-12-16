@@ -73,7 +73,7 @@ export const saasSolutionData: LandingPageData = {
       href: "/saas-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/saas-solution.jpeg",
     imageAlt: "SaaS Solution - TechBliss",

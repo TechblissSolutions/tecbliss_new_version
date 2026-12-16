@@ -1343,9 +1343,22 @@ export function LandingPage({ data, ctaKey }: { data: LandingPageData; ctaKey: s
       <Breadcrumbs crumbs={data.breadcrumbs} />
 
       {variant === 'hub' ? (
+        /* Hub branch — service and non-city landing pages */
         <>
+          {hero && <Hero hero={hero} ctaKey={ctaKey} />}
+          {trustBar && <TrustBar data={trustBar} />}
+          {achievements && <AchievementsRow data={achievements} />}
+          {intro && <IntroSection data={intro} />}
+          {services && <ServicesSection data={services} />}
+          {pricing && <PricingSection data={pricing} ctaKey={ctaKey} />}
+          {tools && <ToolsSection data={tools} />}
+          {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
+          {process && <ProcessSection data={process} />}
+          {testimonials && <TestimonialsSection data={testimonials} />}
+          {faqs && <FaqSection data={faqs} />}
+          {midCta && <MidCtaSection data={midCta} ctaKey={ctaKey} />}
+          {finalCta && <FinalCtaSection data={finalCta} ctaKey={ctaKey} />}
           {serviceHub && <ServiceHubSection data={serviceHub} ctaKey={ctaKey} />}
-          <FinalCta />
           {related && <RelatedSection data={related} />}
         </>
       ) : variant === 'city' ? (

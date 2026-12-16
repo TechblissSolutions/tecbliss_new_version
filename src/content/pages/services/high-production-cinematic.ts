@@ -69,7 +69,7 @@ export const highProductionCinematicData: LandingPageData = {
       href: "/high-production-cinematic",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/high-production-cinematic.jpeg",
     imageAlt: "High-Production Cinematic Content - TechBliss",

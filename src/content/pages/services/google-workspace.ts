@@ -73,7 +73,7 @@ export const googleWorkspaceData: LandingPageData = {
       href: "/google-workspace",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/google-workspace.jpeg",
     imageAlt: "Google Workspace - TechBliss",

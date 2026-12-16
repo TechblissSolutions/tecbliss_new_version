@@ -69,7 +69,7 @@ export const setupImplementationSolutionData: LandingPageData = {
       href: "/setup-implementation-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/setup-implementation.jpeg",
     imageAlt: "Setup & Implementation - TechBliss",

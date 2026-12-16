@@ -69,7 +69,7 @@ export const dataMigrationSolutionData: LandingPageData = {
       href: "/data-migration-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/data-migration.jpeg",
     imageAlt: "Data Migration - TechBliss",

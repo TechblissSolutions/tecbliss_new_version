@@ -69,7 +69,7 @@ export const inboundContentMarketingData: LandingPageData = {
       href: "/inbound-content-marketing",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/inbound-content-marketing.jpeg",
     imageAlt: "Inbound Content Marketing - TechBliss",

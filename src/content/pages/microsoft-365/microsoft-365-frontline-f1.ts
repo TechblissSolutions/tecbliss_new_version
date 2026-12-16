@@ -114,7 +114,7 @@ export const microsoft365FrontlineF1Data: LandingPageData = {
       href: "/microsoft-365-frontline-f1",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

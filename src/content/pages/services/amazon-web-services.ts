@@ -69,7 +69,7 @@ export const amazonWebServicesData: LandingPageData = {
       href: "/amazon-web-services",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/amazon-web-services.jpeg",
     imageAlt: "Amazon Web Services (AWS) - TechBliss",

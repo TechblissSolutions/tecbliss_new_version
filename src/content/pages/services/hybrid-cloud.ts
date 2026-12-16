@@ -73,7 +73,7 @@ export const hybridCloudData: LandingPageData = {
       href: "/hybrid-cloud",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/hybrid-cloud.jpeg",
     imageAlt: "Hybrid Cloud - TechBliss",

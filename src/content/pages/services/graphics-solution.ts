@@ -69,7 +69,7 @@ export const graphicsSolutionData: LandingPageData = {
       href: "/graphics-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/graphics-solution.jpeg",
     imageAlt: "Graphics Solution - TechBliss",

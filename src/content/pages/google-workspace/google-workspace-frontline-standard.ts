@@ -122,7 +122,7 @@ export const googleWorkspaceFrontlineStandardData: LandingPageData = {
       href: "/google-workspace-frontline-standard",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/gws-banner.png",

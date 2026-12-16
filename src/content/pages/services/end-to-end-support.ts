@@ -69,7 +69,7 @@ export const endToEndSupportData: LandingPageData = {
       href: "/end-to-end-support",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/end-to-end-support.jpeg",
     imageAlt: "End-to-End Support - TechBliss",

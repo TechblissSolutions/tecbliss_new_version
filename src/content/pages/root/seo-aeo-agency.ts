@@ -114,7 +114,7 @@ export const seoAeoAgencyData: LandingPageData = {
       href: "/seo-aeo-agency",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

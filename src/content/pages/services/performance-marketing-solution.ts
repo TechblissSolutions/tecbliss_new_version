@@ -69,7 +69,7 @@ export const performanceMarketingSolutionData: LandingPageData = {
       href: "/performance-marketing-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/performance-marketing.jpeg",
     imageAlt: "Performance Marketing - TechBliss",

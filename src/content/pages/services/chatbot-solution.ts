@@ -69,7 +69,7 @@ export const chatbotSolutionData: LandingPageData = {
       href: "/chatbot-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/chatbot.jpeg",
     imageAlt: "Chatbot - TechBliss",

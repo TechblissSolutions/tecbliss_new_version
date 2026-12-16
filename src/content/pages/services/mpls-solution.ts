@@ -69,7 +69,7 @@ export const mplsSolutionData: LandingPageData = {
       href: "/mpls-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/mpls.jpeg",
     imageAlt: "MPLS (Multiprotocol Label Switching) - TechBliss",

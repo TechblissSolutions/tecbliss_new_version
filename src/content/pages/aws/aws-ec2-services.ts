@@ -106,7 +106,7 @@ export const awsEc2ServicesData: LandingPageData = {
       href: "/aws-ec2-services",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/aws.png",

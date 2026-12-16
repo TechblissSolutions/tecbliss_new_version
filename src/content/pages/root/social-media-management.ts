@@ -114,7 +114,7 @@ export const socialMediaManagementData: LandingPageData = {
       href: "/social-media-management",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

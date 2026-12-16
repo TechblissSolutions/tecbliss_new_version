@@ -114,7 +114,7 @@ export const leadGenerationCompanyData: LandingPageData = {
       href: "/lead-generation-company",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

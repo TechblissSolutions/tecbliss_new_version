@@ -69,7 +69,7 @@ export const commercialCorporateVideosData: LandingPageData = {
       href: "/commercial-corporate-videos",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/commercial-corporate-videos.jpeg",
     imageAlt: "Commercial & Corporate Videos - TechBliss",

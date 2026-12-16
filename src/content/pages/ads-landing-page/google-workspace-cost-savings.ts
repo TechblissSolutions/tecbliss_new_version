@@ -86,7 +86,7 @@ export const googleWorkspaceCostSavingsAdsData: LandingPageData = {
       href: "/google-workspace-cost-savings",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/gws-banner.png",

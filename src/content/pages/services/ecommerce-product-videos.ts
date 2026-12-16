@@ -73,7 +73,7 @@ export const ecommerceProductVideosData: LandingPageData = {
       href: "/ecommerce-product-videos",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ecommerce-product-videos.jpeg",
     imageAlt: "E-Commerce & Product Videos - TechBliss",

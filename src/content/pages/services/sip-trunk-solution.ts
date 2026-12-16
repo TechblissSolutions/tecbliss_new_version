@@ -69,7 +69,7 @@ export const sipTrunkSolutionData: LandingPageData = {
       href: "/sip-trunk-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/sip-trunk.jpeg",
     imageAlt: "SIP Trunk - TechBliss",

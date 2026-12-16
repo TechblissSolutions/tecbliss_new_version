@@ -73,7 +73,7 @@ export const dataSecurityData: LandingPageData = {
       href: "/data-security",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/data-security.jpeg",
     imageAlt: "Data Security - TechBliss",

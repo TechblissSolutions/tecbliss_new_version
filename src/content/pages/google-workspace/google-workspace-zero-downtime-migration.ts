@@ -86,7 +86,7 @@ export const googleWorkspaceZeroDowntimeMigrationData: LandingPageData = {
       href: "/google-workspace-zero-downtime-migration",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/gws-banner.png",

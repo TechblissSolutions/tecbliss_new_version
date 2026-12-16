@@ -69,7 +69,7 @@ export const conversionRateOptimizationData: LandingPageData = {
       href: "/conversion-rate-optimization",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/conversion-rate-optimization.jpeg",
     imageAlt: "Conversion Rate Optimization (CRO) - TechBliss",

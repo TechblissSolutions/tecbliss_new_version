@@ -73,7 +73,7 @@ export const managedSupportData: LandingPageData = {
       href: "/managed-support",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/managed-support.jpeg",
     imageAlt: "Managed Support - TechBliss",

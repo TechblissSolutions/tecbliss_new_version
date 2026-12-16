@@ -73,7 +73,7 @@ export const googleCloudPlatformData: LandingPageData = {
       href: "/google-cloud-platform",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/google-cloud-platform.jpeg",
     imageAlt: "Google Cloud Platform (GCP) - TechBliss",

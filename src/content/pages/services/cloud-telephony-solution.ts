@@ -69,7 +69,7 @@ export const cloudTelephonySolutionData: LandingPageData = {
       href: "/cloud-telephony-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/cloud-telephony.jpeg",
     imageAlt: "Cloud Telephony - TechBliss",

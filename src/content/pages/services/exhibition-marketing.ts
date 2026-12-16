@@ -73,7 +73,7 @@ export const exhibitionMarketingData: LandingPageData = {
       href: "/exhibition-marketing",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/exhibition-marketing.jpeg",
     imageAlt: "Exhibition Marketing - TechBliss",

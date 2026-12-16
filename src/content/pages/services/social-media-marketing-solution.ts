@@ -69,7 +69,7 @@ export const socialMediaMarketingSolutionData: LandingPageData = {
       href: "/social-media-marketing-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/social-media-marketing.jpeg",
     imageAlt: "Social Media Marketing (SMM) - TechBliss",

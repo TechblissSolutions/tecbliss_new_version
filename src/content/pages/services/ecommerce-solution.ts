@@ -69,7 +69,7 @@ export const ecommerceSolutionData: LandingPageData = {
       href: "/ecommerce-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ecommerce-solution.jpeg",
     imageAlt: "e-Commerce Solution - TechBliss",

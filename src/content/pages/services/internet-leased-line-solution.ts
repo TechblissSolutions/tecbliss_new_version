@@ -69,7 +69,7 @@ export const internetLeasedLineSolutionData: LandingPageData = {
       href: "/internet-leased-line-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/internet-leased-line.jpeg",
     imageAlt: "Internet Leased Line - TechBliss",

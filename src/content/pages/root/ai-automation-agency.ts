@@ -114,7 +114,7 @@ export const aiAutomationAgencyData: LandingPageData = {
       href: "/ai-automation-agency",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

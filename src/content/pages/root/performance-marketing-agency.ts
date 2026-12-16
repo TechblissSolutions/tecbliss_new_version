@@ -114,7 +114,7 @@ export const performanceMarketingAgencyData: LandingPageData = {
       href: "/performance-marketing-agency",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

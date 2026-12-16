@@ -69,7 +69,7 @@ export const aiAgentsSolutionData: LandingPageData = {
       href: "/ai-agents-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ai-agents.jpeg",
     imageAlt: "AI Agents - TechBliss",

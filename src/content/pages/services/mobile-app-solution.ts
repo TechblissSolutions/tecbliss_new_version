@@ -69,7 +69,7 @@ export const mobileAppSolutionData: LandingPageData = {
       href: "/mobile-app-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/mobile-app-solution.jpeg",
     imageAlt: "Mobile App Solution - TechBliss",

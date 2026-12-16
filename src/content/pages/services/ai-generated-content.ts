@@ -69,7 +69,7 @@ export const aiGeneratedContentData: LandingPageData = {
       href: "/ai-generated-content",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ai-generated-content.jpeg",
     imageAlt: "Custom AI-Generated Content (Songs, Photos, Videos) - TechBliss",

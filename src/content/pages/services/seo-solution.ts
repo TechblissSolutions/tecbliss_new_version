@@ -69,7 +69,7 @@ export const seoSolutionData: LandingPageData = {
       href: "/seo-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/seo-solution.jpeg",
     imageAlt: "Search Engine Optimization (SEO) - TechBliss",

@@ -69,7 +69,7 @@ export const ugcSocialMediaVideosData: LandingPageData = {
       href: "/ugc-social-media-videos",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ugc-social-media-videos.jpeg",
     imageAlt: "UGC & Social Media Videos - TechBliss",

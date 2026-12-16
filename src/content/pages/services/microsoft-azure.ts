@@ -73,7 +73,7 @@ export const microsoftAzureData: LandingPageData = {
       href: "/microsoft-azure",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/microsoft-azure.jpeg",
     imageAlt: "Microsoft Azure - TechBliss",

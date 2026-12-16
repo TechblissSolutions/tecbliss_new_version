@@ -122,7 +122,7 @@ export const googleWorkspaceBusinessStarterData: LandingPageData = {
       href: "/google-workspace-business-starter",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/gws-banner.png",

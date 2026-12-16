@@ -73,7 +73,7 @@ export const networkSecurityData: LandingPageData = {
       href: "/network-security",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/network-security.jpeg",
     imageAlt: "Network Security - TechBliss",

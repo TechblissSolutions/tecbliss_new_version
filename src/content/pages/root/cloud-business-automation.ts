@@ -114,7 +114,7 @@ export const cloudBusinessAutomationData: LandingPageData = {
       href: "/cloud-business-automation",
     },
   ],
-  variant: "landing",
+  variant: 'hub',
 
   hero: {
     bgImage: "/assets/img/gallery/service_bg_18.jpg",

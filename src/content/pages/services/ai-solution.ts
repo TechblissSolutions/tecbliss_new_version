@@ -73,7 +73,7 @@ export const aiSolutionData: LandingPageData = {
       href: "/ai-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/ai-solution.jpeg",
     imageAlt: "AI Solution - TechBliss",

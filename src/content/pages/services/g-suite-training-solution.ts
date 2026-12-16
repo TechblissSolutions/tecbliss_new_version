@@ -69,7 +69,7 @@ export const gSuiteTrainingSolutionData: LandingPageData = {
       href: "/g-suite-training-solution",
     },
   ],
-  variant: "hub",
+  variant: 'hub',
   hero: {
     image: "assets/img/products/g-suite-training.jpeg",
     imageAlt: "G-Suite Training - TechBliss",
