@@ -1,4 +1,19 @@
 // All homepage copy lives here so it can be ported to the static HTML site.
+export const featuredBlogPosts = [
+  {
+    slug: "supercharge-your-business-with-google-workspace-a-smart-guide-by-techbliss",
+    title: "Supercharge Your Business with Google Workspace: A Smart Guide by TechBliss",
+  },
+  {
+    slug: "how-techbliss-elevates-your-microsoft-365-experience",
+    title: "How TechBliss Elevates Your Microsoft 365 Experience",
+  },
+  {
+    slug: "smart-lead-generation-by-techbliss-turn-clicks-into-clients",
+    title: "Smart Lead Generation by TechBliss: Turn Clicks Into Clients",
+  },
+] as const;
+
 export const PHONE = "+91 9716813099";
 export const PHONE_HREF = "tel:+919716813099";
 export const WHATSAPP_HREF = "https://wa.me/919716813099";

@@ -219,25 +219,26 @@ function UserCalculator({
       <div className="flex items-center rounded-full border border-primary/25 bg-surface overflow-hidden shadow-sm">
         <button
           onClick={() => onChange(Math.max(1, count - 1))}
-          className="w-10 h-10 flex items-center justify-center text-primary hover:bg-primary/[0.08] font-bold text-xl transition-colors leading-none"
+          className="w-11 h-11 flex items-center justify-center text-deep hover:bg-primary/[0.08] font-bold text-xl transition-colors leading-none focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-deep"
           aria-label="Decrease users"
         >
           −
         </button>
         <input
           type="number"
+          aria-label="Team size in users"
           value={count}
           onChange={(e) => {
             const v = parseInt(e.target.value);
             if (!isNaN(v) && v >= 1 && v <= 10000) onChange(v);
           }}
-          className="w-16 text-center py-2 font-bold text-ink bg-transparent outline-none text-base [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+          className="h-11 w-16 text-center font-bold text-ink bg-transparent text-base focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-deep [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
           min={1}
           max={10000}
         />
         <button
           onClick={() => onChange(Math.min(10000, count + 1))}
-          className="w-10 h-10 flex items-center justify-center text-primary hover:bg-primary/[0.08] font-bold text-xl transition-colors leading-none"
+          className="w-11 h-11 flex items-center justify-center text-deep hover:bg-primary/[0.08] font-bold text-xl transition-colors leading-none focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-deep"
           aria-label="Increase users"
         >
           +

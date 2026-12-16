@@ -69,11 +69,8 @@ export function Hero() {
             animate={{ opacity: isActive ? 1 : 0 }}
             transition={{ duration: 0.3 }}
             aria-hidden={isActive ? undefined : true}
+            inert={!isActive}
             className={isActive ? "relative z-10" : "absolute inset-0 z-0 pointer-events-none"}
-            ref={(el) => {
-              if (!el) return;
-              isActive ? el.removeAttribute("inert") : el.setAttribute("inert", "");
-            }}
             onFocusCapture={isActive ? pause : undefined}
             onPointerDownCapture={isActive ? pause : undefined}
             onClickCapture={isActive ? pause : undefined}

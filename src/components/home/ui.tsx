@@ -35,8 +35,10 @@ export function Tile({ k, size = 56, className = "" }: { k: keyof typeof TILES; 
       className={`glass flex flex-col items-center justify-center gap-0.5 rounded-2xl ${className}`}
       style={{ width: size, height: size }}
       title={t.label}
+      role={branded ? "img" : undefined}
+      aria-label={branded ? t.label : undefined}
     >
-      <span className={branded ? "" : "text-deep"}>
+      <span aria-hidden="true" className={branded ? "" : "text-deep"}>
         <t.Icon size={size * 0.42} {...(t.color ? { color: t.color } : {})} />
       </span>
       {!branded && <span className="text-[9px] font-medium text-muted-foreground">{t.label}</span>}

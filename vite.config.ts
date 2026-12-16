@@ -32,7 +32,7 @@ const localBuildDir = process.env["TECHBLISS_BUILD_DIR"];
 
 export default defineConfig({
   nitro: {
-    defaultPreset: "node-server",
+    preset: process.env["NITRO_PRESET"] ?? process.env["SERVER_PRESET"] ?? "node-server",
     ...(localBuildDir && {
       output: {
         dir: localBuildDir,

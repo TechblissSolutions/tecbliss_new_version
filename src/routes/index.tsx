@@ -2,7 +2,7 @@
 import { PageWrapper } from "@/components/page/PageWrapper";
 import { Hero } from "@/components/home/HeroSwitcher";
 import { HeroV3 } from "@/components/home/HeroVariants";
-import { TrustMarquee, WhatWeDo, HowItWorks, ChooseSuite, Proof, Faq, FinalCta } from "@/components/home/Sections";
+import { TrustMarquee, WhatWeDo, HowItWorks, ChooseSuite, Proof, BlogPreview, Faq, FinalCta } from "@/components/home/Sections";
 import { BrandVideo } from "@/components/home/BrandVideo";
 import { v1SchemaScripts } from "@/content/legacy-schema";
 import { faqs } from "@/content/home";
@@ -42,6 +42,7 @@ function Index() {
       <HowItWorks />
       <BrandVideo />
       <Proof />
+      <BlogPreview />
       <Faq />
       <FinalCta />
     </PageWrapper>

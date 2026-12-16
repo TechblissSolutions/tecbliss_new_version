@@ -583,14 +583,14 @@ function ProcessStep({ step, index, isActive }: { step: LrProcessStep; index: nu
   const shouldReduceMotion = useReducedMotion();
   return (
     <motion.div
-      {...(!shouldReduceMotion && { animate: { opacity: isActive ? 1 : 0.45, x: isActive ? 0 : -6 } })}
+      {...(!shouldReduceMotion && { animate: { x: isActive ? 0 : -6 } })}
       transition={{ duration: 0.4, ease: EASE }}
       className="flex gap-5"
     >
       <div className="relative flex flex-col items-center">
         <motion.div
           {...(!shouldReduceMotion && { animate: {
-            background: isActive ? "linear-gradient(135deg, var(--primary), var(--deep))" : "var(--muted)",
+            background: isActive ? "var(--deep)" : "var(--muted)",
             color: isActive ? "white" : "var(--muted-foreground)",
             boxShadow: isActive ? "0 0 0 4px color-mix(in oklab, var(--primary) 20%, transparent)" : "none",
           }})}
@@ -1234,7 +1234,7 @@ function ServiceHubSection({ data, ctaKey, pricingContent, children }: {
                     <thead>
                       <tr className="bg-deep text-white">
                         {comparisonTable.headers.map((h, i) => (
-                          <th key={i} scope="col" className={`px-5 py-4 text-left font-heading font-semibold whitespace-nowrap ${serviceHub && i === 1 ? "text-amber" : ""}`}>{h}</th>
+                          <th key={i} scope="col" className="px-5 py-4 text-left font-heading font-semibold whitespace-nowrap">{h}</th>
                         ))}
                       </tr>
                     </thead>
@@ -1247,12 +1247,12 @@ function ServiceHubSection({ data, ctaKey, pricingContent, children }: {
                                 {isPopular ? (
                                   <span className="flex items-center gap-2">
                                     {label}
-                                    <span className="inline-flex items-center rounded-full bg-amber/15 px-2 py-0.5 text-[10px] font-bold text-amber uppercase tracking-wide">Popular</span>
+                                    <span className="inline-flex items-center rounded-full bg-amber/15 px-2 py-0.5 text-[10px] font-bold text-ink uppercase tracking-wide">Popular</span>
                                   </span>
                                 ) : label}
                             </th>
                             {cells.map((cell, ci) => (
-                              <td key={ci} className={`px-5 py-4 ${serviceHub && ci === 0 ? "font-bold text-primary text-base" : "text-ink"}`}>{cell}</td>
+                              <td key={ci} className={`px-5 py-4 ${serviceHub && ci === 0 ? "font-bold text-deep text-base" : "text-ink"}`}>{cell}</td>
                             ))}
                           </tr>
                         );
@@ -1272,7 +1272,7 @@ function ServiceHubSection({ data, ctaKey, pricingContent, children }: {
                 <p className="font-heading font-semibold text-ink text-sm">Want the full plan comparison?</p>
                 <p className="text-xs text-muted-foreground mt-0.5">Every feature, storage limit, and admin control across all plans.</p>
               </div>
-              <Link to={fullPricing.href} className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-white hover:bg-primary/90 transition-colors whitespace-nowrap shrink-0">
+              <Link to={fullPricing.href} className="inline-flex items-center gap-2 rounded-xl bg-deep px-5 py-2.5 text-sm font-semibold text-white hover:bg-ink transition-colors whitespace-nowrap shrink-0">
                 {fullPricing.text} <ArrowRight size={14} />
               </Link>
             </div>
@@ -1333,7 +1333,7 @@ function ServiceHubSection({ data, ctaKey, pricingContent, children }: {
         <section data-page-section="testimonials" className={HUB_SECTION_ALT}>
           <div className="mx-auto max-w-7xl px-5">
             <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink">Google Workspace customer stories</h2>
-            <Link to={serviceHub.proofLink.href} className="mt-4 inline-flex items-center gap-2 font-semibold text-primary underline underline-offset-4">
+            <Link to={serviceHub.proofLink.href} className="mt-4 inline-flex items-center gap-2 font-semibold text-deep underline underline-offset-4">
               {serviceHub.proofLink.text} <ArrowRight size={14} aria-hidden />
             </Link>
           </div>

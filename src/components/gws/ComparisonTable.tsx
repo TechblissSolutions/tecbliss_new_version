@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Check, Minus, ChevronDown } from "lucide-react";
 import { openLead } from "@/content/home";
 
@@ -137,23 +137,26 @@ export function GWSComparisonTable({ planPrices }: { planPrices?: Readonly<Recor
   };
 
   const colWidth = 148;
-  const featureColWidth = 256;
-  const tableMinWidth = featureColWidth + GWS_PLANS.length * colWidth;
+  const featureColWidth = "clamp(144px, 42vw, 256px)";
+  const tableMinWidth = `calc(${featureColWidth} + ${GWS_PLANS.length * colWidth}px)`;
 
   return (
     <div className="max-w-[1200px] mx-auto px-4 pb-4">
       <div
-        className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white"
+        className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep"
+        role="region"
+        aria-label="Google Workspace plan comparison"
+        tabIndex={0}
         style={{ WebkitOverflowScrolling: "touch" }}
       >
-        <table className="border-collapse w-full" style={{ minWidth: `${tableMinWidth}px` }}>
+        <table className="border-collapse w-full" style={{ minWidth: tableMinWidth }}>
           <thead>
             <tr>
               <th
                 className="sticky left-0 z-30 bg-white border-b border-r border-slate-200 py-4 px-4 text-left"
                 style={{ width: `${featureColWidth}px`, minWidth: `${featureColWidth}px` }}
               >
-                <span className="text-xs font-semibold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-semibold uppercase tracking-widest text-muted-foreground">
                   Feature
                 </span>
               </th>
@@ -170,25 +173,23 @@ export function GWSComparisonTable({ planPrices }: { planPrices?: Readonly<Recor
                   <div className="flex flex-col items-center gap-1">
                     {plan.popular === true && (
                       <span
-                        className="text-[9px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full text-white"
-                        style={{ background: plan.color }}
+                        className="text-[9px] font-bold uppercase tracking-widest px-2 py-0.5 rounded-full bg-deep text-white"
                       >
                         Popular
                       </span>
                     )}
                     <span className="text-sm font-bold text-slate-800 leading-tight">{plan.full}</span>
                     <div className="mt-0.5">
-                      <span className="text-xl font-black" style={{ color: plan.color }}>
+                      <span className="text-xl font-black text-deep">
                         {planPrices?.[plan.full] ?? plan.price}
                       </span>
                       {plan.period && (
-                        <span className="block text-[10px] text-slate-400 leading-tight">{plan.period}</span>
+                        <span className="block text-[10px] text-muted-foreground leading-tight">{plan.period}</span>
                       )}
                     </div>
                     <button
                       onClick={() => openLead(`GWS Comparison - ${plan.full}`)}
-                      className="mt-2 w-full rounded-lg px-2 py-1.5 text-xs font-bold text-white transition-opacity hover:opacity-85 active:scale-95"
-                      style={{ background: plan.color }}
+                      className="mt-2 min-h-11 w-full rounded-lg bg-deep px-2 text-xs font-bold text-white transition-colors hover:bg-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep"
                     >
                       Get {plan.label}
                     </button>
@@ -202,27 +203,26 @@ export function GWSComparisonTable({ planPrices }: { planPrices?: Readonly<Recor
             {GWS_GROUPS.map((group, gi) => {
               const isOpen = openGroups.has(gi);
               return (
-                <>
+                <Fragment key={group.title}>
                   <tr
-                    key={`grp-${gi}`}
                     className="cursor-pointer select-none bg-slate-50 hover:bg-slate-100/80 transition-colors"
                     onClick={() => toggleGroup(gi)}
                   >
                     <td
-                      className="sticky left-0 z-10 bg-slate-50 border-y border-r border-slate-200 py-3 px-4"
+                      className="sticky left-0 z-10 bg-slate-50 border-y border-r border-slate-200 px-4"
                       style={{ width: `${featureColWidth}px` }}
                     >
-                      <div className="flex items-center gap-2">
+                      <button type="button" aria-expanded={isOpen} className="flex min-h-11 w-full cursor-pointer items-center gap-2 text-left focus-visible:outline-2 focus-visible:outline-deep">
                         <ChevronDown
                           size={14}
                           className="text-slate-400 transition-transform duration-200 flex-shrink-0"
                           style={{ transform: isOpen ? "rotate(0deg)" : "rotate(-90deg)" }}
                         />
                         <span className="text-sm font-semibold text-slate-700">{group.title}</span>
-                        <span className="ml-auto text-xs text-slate-400 flex-shrink-0">
+                        <span className="ml-auto text-xs text-muted-foreground">
                           {group.rows.length} features
                         </span>
-                      </div>
+                      </button>
                     </td>
                     {GWS_PLANS.map((plan) => (
                       <td
@@ -256,7 +256,7 @@ export function GWSComparisonTable({ planPrices }: { planPrices?: Readonly<Recor
                         ))}
                       </tr>
                     ))}
-                </>
+                </Fragment>
               );
             })}
           </tbody>
