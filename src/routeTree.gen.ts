@@ -20,6 +20,7 @@ import { Route as AmazonWebServicesRouteImport } from './routes/amazon-web-servi
 import { Route as AwsRouteImport } from './routes/aws'
 import { Route as BackupArchivingRouteImport } from './routes/backup-archiving'
 import { Route as BrandingORMRouteImport } from './routes/branding-o-r-m'
+import { Route as CareersRouteImport } from './routes/careers'
 import { Route as CelebrityInfluencerCollaborationsRouteImport } from './routes/celebrity-influencer-collaborations'
 import { Route as ChatbotSolutionRouteImport } from './routes/chatbot-solution'
 import { Route as CloudBusinessAutomationRouteImport } from './routes/cloud-business-automation'
@@ -458,6 +459,11 @@ const BackupArchivingRoute = BackupArchivingRouteImport.update({
 const BrandingORMRoute = BrandingORMRouteImport.update({
   id: '/branding-o-r-m',
   path: '/branding-o-r-m',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CareersRoute = CareersRouteImport.update({
+  id: '/careers',
+  path: '/careers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CelebrityInfluencerCollaborationsRoute =
@@ -2716,6 +2722,7 @@ export interface FileRoutesByFullPath {
   '/aws': typeof AwsRouteWithChildren
   '/backup-archiving': typeof BackupArchivingRoute
   '/branding-o-r-m': typeof BrandingORMRoute
+  '/careers': typeof CareersRoute
   '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
   '/chatbot-solution': typeof ChatbotSolutionRoute
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
@@ -3112,6 +3119,7 @@ export interface FileRoutesByTo {
   '/amazon-web-services': typeof AmazonWebServicesRoute
   '/backup-archiving': typeof BackupArchivingRoute
   '/branding-o-r-m': typeof BrandingORMRoute
+  '/careers': typeof CareersRoute
   '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
   '/chatbot-solution': typeof ChatbotSolutionRoute
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
@@ -3509,6 +3517,7 @@ export interface FileRoutesById {
   '/aws': typeof AwsRouteWithChildren
   '/backup-archiving': typeof BackupArchivingRoute
   '/branding-o-r-m': typeof BrandingORMRoute
+  '/careers': typeof CareersRoute
   '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
   '/chatbot-solution': typeof ChatbotSolutionRoute
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
@@ -3908,6 +3917,7 @@ export interface FileRouteTypes {
     | '/aws'
     | '/backup-archiving'
     | '/branding-o-r-m'
+    | '/careers'
     | '/celebrity-influencer-collaborations'
     | '/chatbot-solution'
     | '/cloud-business-automation'
@@ -4304,6 +4314,7 @@ export interface FileRouteTypes {
     | '/amazon-web-services'
     | '/backup-archiving'
     | '/branding-o-r-m'
+    | '/careers'
     | '/celebrity-influencer-collaborations'
     | '/chatbot-solution'
     | '/cloud-business-automation'
@@ -4700,6 +4711,7 @@ export interface FileRouteTypes {
     | '/aws'
     | '/backup-archiving'
     | '/branding-o-r-m'
+    | '/careers'
     | '/celebrity-influencer-collaborations'
     | '/chatbot-solution'
     | '/cloud-business-automation'
@@ -5098,6 +5110,7 @@ export interface RootRouteChildren {
   AwsRoute: typeof AwsRouteWithChildren
   BackupArchivingRoute: typeof BackupArchivingRoute
   BrandingORMRoute: typeof BrandingORMRoute
+  CareersRoute: typeof CareersRoute
   CelebrityInfluencerCollaborationsRoute: typeof CelebrityInfluencerCollaborationsRoute
   ChatbotSolutionRoute: typeof ChatbotSolutionRoute
   CloudBusinessAutomationRoute: typeof CloudBusinessAutomationRoute
@@ -5231,6 +5244,13 @@ declare module '@tanstack/react-router' {
       path: '/branding-o-r-m'
       fullPath: '/branding-o-r-m'
       preLoaderRoute: typeof BrandingORMRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/careers': {
+      id: '/careers'
+      path: '/careers'
+      fullPath: '/careers'
+      preLoaderRoute: typeof CareersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/celebrity-influencer-collaborations': {
@@ -8935,6 +8955,7 @@ const rootRouteChildren: RootRouteChildren = {
   AwsRoute: AwsRouteWithChildren,
   BackupArchivingRoute: BackupArchivingRoute,
   BrandingORMRoute: BrandingORMRoute,
+  CareersRoute: CareersRoute,
   CelebrityInfluencerCollaborationsRoute:
     CelebrityInfluencerCollaborationsRoute,
   ChatbotSolutionRoute: ChatbotSolutionRoute,
