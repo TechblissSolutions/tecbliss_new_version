@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { Calendar, ChevronLeft, ChevronRight } from "lucide-react";
 import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 import { PageWrapper } from "@/components/page/PageWrapper";
+import { blogPostsQuery, type WPPost } from "@/lib/wordpress";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
 
 export const Route = createFileRoute("/blog/")({
@@ -11,6 +12,10 @@ export const Route = createFileRoute("/blog/")({
   validateSearch: (search: Record<string, unknown>): { page?: number } => {
     const page = Number(search["page"]);
     return Number.isSafeInteger(page) && page > 1 ? { page } : {};
+  },
+  loaderDeps: ({ search }) => ({ page: search.page ?? 1 }),
+  loader: ({ context, deps }) => {
+    if (typeof window !== "undefined") void context.queryClient.prefetchQuery(blogPostsQuery(deps.page));
   },
   head: () => ({
     meta: [
@@ -53,36 +58,6 @@ export const Route = createFileRoute("/blog/")({
   }),
 });
 
-const WP_API = "https://techbliss.in/blog/wp-json/wp/v2";
-
-export interface WPPost {
-  id: number;
-  slug: string;
-  date: string;
-  title: { rendered: string };
-  excerpt: { rendered: string };
-  content: { rendered: string };
-  _embedded?: {
-    "wp:featuredmedia"?: Array<{
-      source_url: string;
-      alt_text: string;
-      media_details?: { sizes?: { medium_large?: { source_url: string } } };
-    }>;
-    author?: Array<{ name: string }>;
-    "wp:term"?: Array<Array<{ name: string; slug: string }>>;
-  };
-}
-
-async function fetchPosts(page: number, signal: AbortSignal): Promise<{ posts: WPPost[]; totalPages: number }> {
-  const response = await fetch(
-    `${WP_API}/posts?per_page=10&page=${page}&_embed=wp:featuredmedia,wp:term&_fields=id,slug,date,title,excerpt,_embedded,_links`,
-    { signal: AbortSignal.any([signal, AbortSignal.timeout(20_000)]) },
-  );
-  if (!response.ok) throw new Error(`WP API ${response.status}`);
-
-  return { posts: await response.json(), totalPages: Number(response.headers.get("x-wp-totalpages")) || page };
-}
-
 function stripHtml(html: string) {
   return html.replace(/<[^>]*>/g, "").replace(/&[^;]+;/g, " ").trim();
 }
@@ -114,7 +89,7 @@ function PostCard({ post, i }: { post: WPPost; i: number }) {
       className="group bg-white rounded-2xl border border-slate-100 hover:border-[oklch(0.6_0.16_245)] hover:shadow-md transition-all overflow-hidden flex flex-col"
     >
       {img && (
-        <Link to="/blog/$slug" params={{ slug: post.slug }}>
+        <Link to="/blog/$slug" params={{ slug: post.slug }} preload="intent">
           <div className="aspect-video overflow-hidden bg-slate-100">
             <img
               src={img}
@@ -138,7 +113,7 @@ function PostCard({ post, i }: { post: WPPost; i: number }) {
             ))}
           </div>
         )}
-        <Link to="/blog/$slug" params={{ slug: post.slug }}>
+        <Link to="/blog/$slug" params={{ slug: post.slug }} preload="intent">
           <h2
             className="mb-2 font-heading text-lg font-bold leading-snug text-ink [overflow-wrap:anywhere] group-hover:text-deep"
             dangerouslySetInnerHTML={{ __html: post.title.rendered }}
@@ -157,12 +132,7 @@ function PostCard({ post, i }: { post: WPPost; i: number }) {
 
 function BlogIndexPage() {
   const page = Route.useSearch().page ?? 1;
-  const { data, isLoading, isError, refetch } = useQuery({
-    queryKey: ["wp-posts", page],
-    queryFn: ({ signal }) => fetchPosts(page, signal),
-    staleTime: 5 * 60 * 1000,
-    retry: false,
-  });
+  const { data, isLoading, isError, refetch } = useQuery(blogPostsQuery(page));
   const posts = data?.posts;
 
   return (
@@ -233,13 +203,13 @@ function BlogIndexPage() {
               {data && data.totalPages > 1 && (
                 <nav aria-label="Blog pagination" className="mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-5">
                   {page > 1 && (
-                    <Link to="/blog" search={page === 2 ? {} : { page: page - 1 }} className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-border bg-background px-3 font-semibold text-deep hover:border-primary">
+                    <Link to="/blog" search={page === 2 ? {} : { page: page - 1 }} preload="intent" className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-border bg-background px-3 font-semibold text-deep hover:border-primary">
                       <ChevronLeft aria-hidden="true" size={16} /> Previous
                     </Link>
                   )}
                   <span className="text-sm text-muted-foreground">Page {page} of {data.totalPages}</span>
                   {page < data.totalPages && (
-                    <Link to="/blog" search={{ page: page + 1 }} className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-border bg-background px-3 font-semibold text-deep hover:border-primary">
+                    <Link to="/blog" search={{ page: page + 1 }} preload="intent" className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-border bg-background px-3 font-semibold text-deep hover:border-primary">
                       Next <ChevronRight aria-hidden="true" size={16} />
                     </Link>
                   )}

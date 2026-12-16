@@ -379,6 +379,19 @@ Lighthouse 13.4.0 used mobile simulated throttling for both builds, with 150 ms 
 | Generic copy and repeated visual patterns | Unslop found repeated delivery-process wording, generic hero badges, duplicate enquiry prompts, repeated rounded-card accents, and recurring hero gradients. All 51 records in `src/content/pages/services/` reuse “Our Proven Delivery Process,” “zero disruption,” and “Talk to a TechBliss Expert.” Claims and approved section design remain pending owner review. Impeccable flagged two existing rounded cards with thick accent borders. |
 | Shared-component scope | Ponytail review kept fixes in the existing hero, landing page, pricing table, and homepage section components. The Blog section shows a single link per article and one index link. |
 
+## Homepage videos and WordPress loading follow-up
+
+The homepage brand section now offers the five supplied videos for Brand, Growth, Migration, Support and Cloud. The preview loads one YouTube player on demand. The existing Google Workspace video stays on its service page. The five supplied IDs returned the expected public YouTube metadata. Chromium checked playback controls and embed targets at 360 and 1366 px. [Local preview](http://127.0.0.1:4347/)
+
+The Blog index and articles now use a shared, same-origin WordPress endpoint. It keeps only the fields the site renders, combines duplicate requests, and serves cached posts while refreshing them in the background. The article sidebar reuses the index feed. Browser checks covered the index images, pagination, article body and shared sidebar request.
+
+| Local production request | Response size | First byte on cache miss | First byte on cache hit |
+|---|---:|---:|---:|
+| Blog page 1 | 11,479 bytes | 8.80 s | 1.42 ms |
+| Sample Microsoft 365 article | 6,427 bytes | 6.95 s | 1.27 ms |
+
+The original embedded Blog page 1 request transferred 400,901 bytes. A first request for uncached content still depends on the WordPress origin. These timings were measured locally. The production build and all 17 unit tests passed. The TypeScript count remains 412, with zero new diagnostics.
+
 ## Pending release items
 
 - Real lead delivery and external destinations were outside the local test.

@@ -4,6 +4,7 @@ import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 import { rewriteLegacyPath } from "./lib/legacy-paths";
 import { submitLead } from "./lib/lead-webhook.server";
+import { serveWordPressPosts } from "./lib/wordpress.server";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -51,7 +52,9 @@ function isH3SwallowedErrorBody(body: string): boolean {
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
-      if (new URL(request.url).pathname === "/api/enquiry") {
+      const { pathname } = new URL(request.url);
+      if (pathname === "/api/blog") return await serveWordPressPosts(request);
+      if (pathname === "/api/enquiry") {
         const runtime = (request as Request & { runtime?: { cloudflare?: { env?: LeadBindings } } }).runtime;
         const bindings = runtime?.cloudflare?.env ?? (env as LeadBindings | undefined);
         return await submitLead(request, bindings?.GHL_WEBHOOK_URL ?? process.env["GHL_WEBHOOK_URL"]);

@@ -7,11 +7,12 @@
  *   • GlowCard   — video container with mouse-tracked spotlight glow
  */
 import { motion, useMotionValue, useSpring } from "framer-motion";
-import { useRef, useCallback } from "react";
+import { useRef, useCallback, useState } from "react";
 import { Play } from "lucide-react";
 import { VideoCard } from "./VideoCard";
 import { EASE, Reveal } from "./ui";
 import { FACTS } from "@/content/facts";
+import { homepageVideos } from "@/content/home";
 
 /* ── ReactBits: Aurora background ── */
 function Aurora() {
@@ -106,6 +107,78 @@ function GlowCard({ children }: { children: React.ReactNode }) {
   );
 }
 
+function HomepageVideoPlayer() {
+  const [playing, setPlaying] = useState<(typeof homepageVideos)[number] | null>(null);
+  const focusPlayer = useRef(false);
+  const active = playing ?? homepageVideos[0];
+
+  return (
+    <div aria-label="TechBliss videos" className="mt-12">
+      <div className="relative aspect-video min-h-[200px] overflow-hidden rounded-2xl bg-ink">
+        {playing ? (
+          <iframe
+            key={playing.id}
+            ref={(player) => {
+              if (player && focusPlayer.current) {
+                focusPlayer.current = false;
+                player.focus();
+              }
+            }}
+            title={playing.title}
+            src={`https://www.youtube-nocookie.com/embed/${playing.id}?autoplay=1&playsinline=1&rel=0`}
+            allow="autoplay; encrypted-media; picture-in-picture"
+            allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
+            className="absolute inset-0 h-full w-full border-0"
+          />
+        ) : (
+          <button
+            type="button"
+            aria-label={`Play ${active.title}`}
+            onClick={() => {
+              focusPlayer.current = true;
+              setPlaying(active);
+            }}
+            className="group absolute inset-0 grid w-full cursor-pointer place-items-center focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-white"
+          >
+            <img
+              src={`https://i.ytimg.com/vi/${active.id}/hqdefault.jpg`}
+              alt=""
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover"
+            />
+            <span className="absolute inset-0 bg-ink/30" aria-hidden="true" />
+            <span className="relative grid size-16 place-items-center rounded-full bg-deep text-white shadow-soft group-hover:bg-ink sm:size-20">
+              <Play className="ml-1 size-7" fill="currentColor" aria-hidden="true" />
+            </span>
+          </button>
+        )}
+      </div>
+      <div className="mt-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
+        <h3 className="font-heading text-xl font-semibold text-ink">{active.title}</h3>
+        <a href={`https://youtu.be/${active.id}`} className="inline-flex min-h-11 items-center font-semibold text-deep underline underline-offset-4">
+          Watch on YouTube
+        </a>
+      </div>
+      <ul className="mt-4 flex flex-wrap gap-2" aria-label="Video topics">
+        {homepageVideos.map((video) => (
+          <li key={video.id}>
+            <button
+              type="button"
+              aria-pressed={video.id === active.id}
+              onClick={() => setPlaying(video)}
+              className="min-h-11 cursor-pointer rounded-full border border-border bg-background px-4 text-sm font-semibold text-deep hover:border-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep aria-pressed:border-deep aria-pressed:bg-deep aria-pressed:text-white"
+            >
+              {video.topic}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function BrandVideo({ hubMode = false }: { hubMode?: boolean }) {
   return (
     <section data-page-section={hubMode ? "brand-video" : undefined} className="relative overflow-hidden bg-surface py-[clamp(80px,9vw,120px)]">
@@ -131,8 +204,7 @@ export function BrandVideo({ hubMode = false }: { hubMode?: boolean }) {
           </p>
         </Reveal>
 
-        {/* video */}
-        <Reveal className="mt-12">
+        {hubMode ? <Reveal className="mt-12">
           <GlowCard>
             <div className="relative aspect-video w-full bg-ink">
               <VideoCard
@@ -153,7 +225,7 @@ export function BrandVideo({ hubMode = false }: { hubMode?: boolean }) {
               </motion.div>
             </div>
           </GlowCard>
-        </Reveal>
+        </Reveal> : <HomepageVideoPlayer />}
 
         {/* quick-stat row — hidden in hub mode (metrics shown once in hero) */}
         {!hubMode && (

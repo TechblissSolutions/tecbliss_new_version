@@ -337,14 +337,14 @@ export function BlogPreview() {
       <div className="mx-auto max-w-7xl px-5">
         <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-3">
           <h2 id="home-blog-heading" className="font-heading text-[clamp(30px,4vw,48px)] font-bold leading-tight text-ink">From the TechBliss blog</h2>
-          <Link to="/blog" className="inline-flex min-h-11 items-center gap-2 font-semibold text-deep underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-deep">
+          <Link to="/blog" preload="intent" className="inline-flex min-h-11 items-center gap-2 font-semibold text-deep underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-deep">
             View all articles <ArrowRight size={16} aria-hidden="true" />
           </Link>
         </div>
         <ul className="grid gap-x-8 md:grid-cols-3">
           {featuredBlogPosts.map(({ slug, title }) => (
             <li key={slug} className="border-t border-border">
-              <Link to="/blog/$slug" params={{ slug }} className="group flex h-full min-h-16 items-start justify-between gap-4 py-5 font-heading text-xl font-semibold leading-snug text-ink hover:text-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep">
+              <Link to="/blog/$slug" params={{ slug }} preload="intent" className="group flex h-full min-h-16 items-start justify-between gap-4 py-5 font-heading text-xl font-semibold leading-snug text-ink hover:text-deep focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep">
                 <span>{title}</span>
                 <ArrowUpRight className="mt-1 shrink-0 text-deep" size={18} aria-hidden="true" />
               </Link>

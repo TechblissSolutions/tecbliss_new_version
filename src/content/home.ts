@@ -14,6 +14,14 @@ export const featuredBlogPosts = [
   },
 ] as const;
 
+export const homepageVideos = [
+  { id: "kmAK12t2CgI", topic: "Brand", title: "Your Gateway to AI, Cloud & Security" },
+  { id: "D1G9h9XGYNQ", topic: "Growth", title: "How CRM, ERP & AI Help Your Business Grow" },
+  { id: "NpZsnKMonPo", topic: "Migration", title: "Business Email Migration Made Easy" },
+  { id: "xBkxfc1UK8o", topic: "Support", title: "Technical Support for Your Business" },
+  { id: "IP_ctmxjfyU", topic: "Cloud", title: "Cloud Migration for Business: Google Cloud, Azure & AWS" },
+] as const;
+
 export const PHONE = "+91 9716813099";
 export const PHONE_HREF = "tel:+919716813099";
 export const WHATSAPP_HREF = "https://wa.me/919716813099";

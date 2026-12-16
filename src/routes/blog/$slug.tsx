@@ -5,11 +5,14 @@ import { Calendar, Clock, ArrowLeft, User, Tag } from "lucide-react";
 import { PageWrapper } from "@/components/page/PageWrapper";
 import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 import { openLead } from "@/content/home";
+import { blogPostQuery, blogPostsQuery } from "@/lib/wordpress";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
-import type { WPPost } from "./index";
 
 export const Route = createFileRoute("/blog/$slug")({
   component: BlogPostPage,
+  loader: ({ context, params }) => {
+    if (typeof window !== "undefined") void context.queryClient.prefetchQuery(blogPostQuery(params.slug));
+  },
   head: ({ params }) => ({
     meta: [
       { name: "robots", content: "index,follow" },
@@ -42,30 +45,6 @@ export const Route = createFileRoute("/blog/$slug")({
   }),
 });
 
-const WP_API = "https://techbliss.in/blog/wp-json/wp/v2";
-
-function fetchPost(slug: string, signal: AbortSignal): Promise<WPPost | null> {
-  return fetch(
-    `${WP_API}/posts?slug=${encodeURIComponent(slug)}&per_page=1&_embed=author,wp:featuredmedia,wp:term&_fields=id,slug,date,title,content,_embedded,_links`,
-    { signal: AbortSignal.any([signal, AbortSignal.timeout(20_000)]) }
-  )
-    .then((r) => {
-      if (!r.ok) throw new Error(`WP API ${r.status}`);
-      return r.json() as Promise<WPPost[]>;
-    })
-    .then((arr) => arr[0] ?? null);
-}
-
-function fetchRecent(signal: AbortSignal): Promise<WPPost[]> {
-  return fetch(
-    `${WP_API}/posts?per_page=4&_embed=wp:featuredmedia&_fields=id,slug,date,title,_embedded,_links`,
-    { signal: AbortSignal.any([signal, AbortSignal.timeout(20_000)]) }
-  ).then((r) => {
-    if (!r.ok) throw new Error(`WP API ${r.status}`);
-    return r.json();
-  });
-}
-
 function stripHtml(html: string) {
   return html.replace(/<[^>]*>/g, "").replace(/&[^;]+;/g, " ").trim();
 }
@@ -91,20 +70,13 @@ function BlogPostPage() {
     isLoading,
     isError,
     refetch,
-  } = useQuery({
-    queryKey: ["wp-post", slug],
-    queryFn: ({ signal }) => fetchPost(slug, signal),
-    staleTime: 5 * 60 * 1000,
-    retry: false,
-  });
+  } = useQuery(blogPostQuery(slug));
 
-  const { data: recent } = useQuery({
-    queryKey: ["wp-posts-recent"],
-    queryFn: ({ signal }) => fetchRecent(signal),
-    staleTime: 5 * 60 * 1000,
+  const { data: feed } = useQuery({
+    ...blogPostsQuery(),
     enabled: Boolean(post),
-    retry: false,
   });
+  const recent = feed?.posts.filter((entry) => entry.slug !== slug).slice(0, 3) ?? [];
 
   const img =
     post?._embedded?.["wp:featuredmedia"]?.[0]?.source_url;
@@ -270,16 +242,13 @@ function BlogPostPage() {
                   </div>
 
                   {/* Recent posts */}
-                  {recent && recent.filter((r) => r.slug !== slug).length > 0 && (
+                  {recent.length > 0 && (
                     <div className="bg-white rounded-2xl p-5 border border-slate-100 shadow-sm">
                       <h3 className="font-bold text-slate-900 mb-4 text-sm">
                         Recent Posts
                       </h3>
                       <div className="flex flex-col gap-4">
-                        {recent
-                          .filter((r) => r.slug !== slug)
-                          .slice(0, 3)
-                          .map((r) => {
+                        {recent.map((r) => {
                             const thumb =
                               r._embedded?.["wp:featuredmedia"]?.[0]
                                 ?.media_details?.sizes?.medium_large
@@ -291,6 +260,7 @@ function BlogPostPage() {
                                 key={r.id}
                                 to="/blog/$slug"
                                 params={{ slug: r.slug }}
+                                preload="intent"
                                 className="flex gap-3 group"
                               >
                                 {thumb && (
