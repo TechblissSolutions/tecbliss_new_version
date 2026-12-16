@@ -90,6 +90,8 @@ import { Route as AwsAwsResellerKolkataRouteImport } from './routes/aws/aws-rese
 import { Route as AwsAwsResellerMumbaiRouteImport } from './routes/aws/aws-reseller-mumbai'
 import { Route as AwsAwsResellerPuneRouteImport } from './routes/aws/aws-reseller-pune'
 import { Route as AwsAwsS3ServicesRouteImport } from './routes/aws/aws-s3-services'
+import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as GoogleWorkspaceIndexRouteImport } from './routes/google-workspace/index'
 import { Route as GoogleWorkspaceGoogleWorkspaceBestPriceRouteImport } from './routes/google-workspace/google-workspace-best-price'
 import { Route as GoogleWorkspaceGoogleWorkspaceBusinessPlusRouteImport } from './routes/google-workspace/google-workspace-business-plus'
@@ -822,6 +824,16 @@ const AwsAwsS3ServicesRoute = AwsAwsS3ServicesRouteImport.update({
   id: '/aws-s3-services',
   path: '/aws-s3-services',
   getParentRoute: () => AwsRoute,
+} as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const GoogleWorkspaceIndexRoute = GoogleWorkspaceIndexRouteImport.update({
   id: '/',
@@ -2791,6 +2803,7 @@ export interface FileRoutesByFullPath {
   '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
   '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
   '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -3106,6 +3119,7 @@ export interface FileRoutesByFullPath {
   '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/aws/': typeof AwsIndexRoute
+  '/blog/': typeof BlogIndexRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesByTo {
@@ -3187,6 +3201,7 @@ export interface FileRoutesByTo {
   '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
   '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
   '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -3502,6 +3517,7 @@ export interface FileRoutesByTo {
   '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/aws': typeof AwsIndexRoute
+  '/blog': typeof BlogIndexRoute
   '/google-workspace': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRoutesById {
@@ -3586,6 +3602,7 @@ export interface FileRoutesById {
   '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
   '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
   '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -3901,6 +3918,7 @@ export interface FileRoutesById {
   '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/aws/': typeof AwsIndexRoute
+  '/blog/': typeof BlogIndexRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
 }
 export interface FileRouteTypes {
@@ -3986,6 +4004,7 @@ export interface FileRouteTypes {
     | '/aws/aws-reseller-mumbai'
     | '/aws/aws-reseller-pune'
     | '/aws/aws-s3-services'
+    | '/blog/$slug'
     | '/google-workspace/google-workspace-best-price'
     | '/google-workspace/google-workspace-business-plus'
     | '/google-workspace/google-workspace-business-standard'
@@ -4301,6 +4320,7 @@ export interface FileRouteTypes {
     | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
     | '/aws/'
+    | '/blog/'
     | '/google-workspace/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -4382,6 +4402,7 @@ export interface FileRouteTypes {
     | '/aws/aws-reseller-mumbai'
     | '/aws/aws-reseller-pune'
     | '/aws/aws-s3-services'
+    | '/blog/$slug'
     | '/google-workspace/google-workspace-best-price'
     | '/google-workspace/google-workspace-business-plus'
     | '/google-workspace/google-workspace-business-standard'
@@ -4697,6 +4718,7 @@ export interface FileRouteTypes {
     | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
     | '/aws'
+    | '/blog'
     | '/google-workspace'
   id:
     | '__root__'
@@ -4780,6 +4802,7 @@ export interface FileRouteTypes {
     | '/aws/aws-reseller-mumbai'
     | '/aws/aws-reseller-pune'
     | '/aws/aws-s3-services'
+    | '/blog/$slug'
     | '/google-workspace/google-workspace-best-price'
     | '/google-workspace/google-workspace-business-plus'
     | '/google-workspace/google-workspace-business-standard'
@@ -5095,6 +5118,7 @@ export interface FileRouteTypes {
     | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
     | '/aws/'
+    | '/blog/'
     | '/google-workspace/'
   fileRoutesById: FileRoutesById
 }
@@ -5165,6 +5189,8 @@ export interface RootRouteChildren {
   UgcSocialMediaVideosRoute: typeof UgcSocialMediaVideosRoute
   WebsiteSolutionRoute: typeof WebsiteSolutionRoute
   ZohoMailRoute: typeof ZohoMailRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -5735,6 +5761,20 @@ declare module '@tanstack/react-router' {
       fullPath: '/aws/aws-s3-services'
       preLoaderRoute: typeof AwsAwsS3ServicesRouteImport
       parentRoute: typeof AwsRoute
+    }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/google-workspace/': {
       id: '/google-workspace/'
@@ -9011,6 +9051,8 @@ const rootRouteChildren: RootRouteChildren = {
   UgcSocialMediaVideosRoute: UgcSocialMediaVideosRoute,
   WebsiteSolutionRoute: WebsiteSolutionRoute,
   ZohoMailRoute: ZohoMailRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
