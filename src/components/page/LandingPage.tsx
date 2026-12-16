@@ -813,6 +813,8 @@ function FaqSection({ data }: { data: NonNullable<LandingPageData["faqs"]> }) {
 
 // ─── MID CTA ─────────────────────────────────────────────────────────────────
 function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["midCta"]>; ctaKey: string }) {
+  const cta = data.cta ?? data.primaryCta;
+  if (!cta) return null;
   return (
     <section className="relative overflow-hidden py-[clamp(72px,7vw,110px)] bg-primary">
       <MeshBg tone="blue" />
@@ -835,7 +837,7 @@ function MidCtaSection({ data, ctaKey }: { data: NonNullable<LandingPageData["mi
         <Reveal delay={0.16}>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
             <Magnetic variant="amber" onClick={() => openLead(`${ctaKey} - Mid CTA`)}>
-              {data.cta.text} <ArrowRight size={15} />
+              {cta.text} <ArrowRight size={15} />
             </Magnetic>
             <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-full border border-white/30 px-7 py-3.5 text-sm font-medium text-white hover:bg-white/10 transition-colors">
               <Phone size={14} /> {PHONE}

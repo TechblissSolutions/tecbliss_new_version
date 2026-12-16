@@ -9,7 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceZeroDowntimeMigrationAdsData: LandingPageData = {
   meta: {
     title: "Google Workspace Zero Downtime Migration | TechBliss",
-    canonical: "https://techbliss.in/ads-landing-page/google-workspace-zero-downtime-migration.html",
+    canonical: "https://techbliss.in/ads-landing-page/google-workspace-zero-downtime-migration",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Zero Downtime Migration",
     jsonLd: [
@@ -29,7 +29,7 @@ export const googleWorkspaceZeroDowntimeMigrationAdsData: LandingPageData = {
         "@context": "https://schema.org",
         "@type": "WebPage",
         name: "Google Workspace Zero Downtime Migration",
-        url: "https://techbliss.in/ads-landing-page/google-workspace-zero-downtime-migration.html",
+        url: "https://techbliss.in/ads-landing-page/google-workspace-zero-downtime-migration",
       },
       {
         "@context": "https://schema.org",

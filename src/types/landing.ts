@@ -184,7 +184,8 @@ export interface LrLocalCity {
 export interface LrMidCta {
   title: string
   text?: string
-  cta: LrCta
+  cta?: LrCta          // preferred field name
+  primaryCta?: LrCta   // alias used by migrated service content files
 }
 
 /**

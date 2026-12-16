@@ -9,7 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceCostSavingsAdsData: LandingPageData = {
   meta: {
     title: "Google Workspace Cost Savings | TechBliss",
-    canonical: "https://techbliss.in/ads-landing-page/google-workspace-cost-savings.html",
+    canonical: "https://techbliss.in/ads-landing-page/google-workspace-cost-savings",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Cost Savings",
     jsonLd: [
@@ -29,7 +29,7 @@ export const googleWorkspaceCostSavingsAdsData: LandingPageData = {
         "@context": "https://schema.org",
         "@type": "WebPage",
         name: "Google Workspace Cost Savings",
-        url: "https://techbliss.in/ads-landing-page/google-workspace-cost-savings.html",
+        url: "https://techbliss.in/ads-landing-page/google-workspace-cost-savings",
       },
       {
         "@context": "https://schema.org",

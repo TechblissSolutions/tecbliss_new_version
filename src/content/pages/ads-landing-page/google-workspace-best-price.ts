@@ -9,7 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceBestPriceAdsData: LandingPageData = {
   meta: {
     title: "Google Workspace Best Price | TechBliss",
-    canonical: "https://techbliss.in/ads-landing-page/google-workspace-best-price.html",
+    canonical: "https://techbliss.in/ads-landing-page/google-workspace-best-price",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Best Price",
     jsonLd: [
@@ -29,7 +29,7 @@ export const googleWorkspaceBestPriceAdsData: LandingPageData = {
         "@context": "https://schema.org",
         "@type": "WebPage",
         name: "Google Workspace Best Price",
-        url: "https://techbliss.in/ads-landing-page/google-workspace-best-price.html",
+        url: "https://techbliss.in/ads-landing-page/google-workspace-best-price",
       },
       {
         "@context": "https://schema.org",

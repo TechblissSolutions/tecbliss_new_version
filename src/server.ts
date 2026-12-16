@@ -73,6 +73,7 @@ const V1_PATH_MAP: Record<string, string> = {
   "/microsoft-365-enterprise-e5": "/microsoft-365/microsoft-365-enterprise-e5",
   "/microsoft-365-frontline-f1": "/microsoft-365/microsoft-365-frontline-f1",
   "/microsoft-365-frontline-f3": "/microsoft-365/microsoft-365-frontline-f3",
+  "/microsoft-365": "/microsoft-365/comparison",
   "/m365-pricing": "/microsoft-365/comparison",
   "/m365-comparison": "/microsoft-365/comparison",
   "/m365-education": "/microsoft-365/comparison",
