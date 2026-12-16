@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState, useRef } from "react";
 import { motion } from "framer-motion";
+import { useState } from "react";
 import {
   Rocket,
   TrendingUp,
@@ -12,7 +12,9 @@ import {
   Send,
 } from "lucide-react";
 import { PageWrapper } from "@/components/page/PageWrapper";
-import { PHONE, PHONE_HREF, openLead } from "@/content/home";
+import { Breadcrumbs } from "@/components/page/Breadcrumbs";
+import { useLeadSubmission } from "@/hooks/use-lead-submission";
+import { PHONE, PHONE_HREF } from "@/content/home";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
 
 export const Route = createFileRoute("/careers")({
@@ -120,67 +122,24 @@ const OPEN_ROLES = [
   },
 ];
 
-const GHL_URL = import.meta.env.VITE_GHL_WEBHOOK_URL as string | undefined;
-
 function CareersPage() {
-  const [sent, setSent] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
-  const nameRef = useRef<HTMLInputElement>(null);
-  const phoneRef = useRef<HTMLInputElement>(null);
-  const emailRef = useRef<HTMLInputElement>(null);
-  const roleRef = useRef<HTMLSelectElement>(null);
-  const msgRef = useRef<HTMLTextAreaElement>(null);
-
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    setSubmitting(true);
-    const fullName = nameRef.current?.value.trim() ?? "";
-    const spaceIdx = fullName.indexOf(" ");
-    const firstName = spaceIdx === -1 ? fullName : fullName.slice(0, spaceIdx);
-    const lastName = spaceIdx === -1 ? "" : fullName.slice(spaceIdx + 1);
-    const payload = {
-      firstName,
-      lastName,
-      phone: phoneRef.current?.value.trim() ?? "",
-      email: emailRef.current?.value.trim() ?? "",
-      message: `Role: ${roleRef.current?.value ?? ""}\n\n${msgRef.current?.value.trim() ?? ""}`,
-      source: "careers-page",
-    };
-    try {
-      if (GHL_URL) {
-        await fetch(GHL_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        });
-      }
-    } catch {
-      /* fail silently */
-    } finally {
-      setSubmitting(false);
-      setSent(true);
-    }
-  }
+  const { submit, sent, submitting, error } = useLeadSubmission("careers-page", true);
+  const [subject, setSubject] = useState("");
 
   return (
     <PageWrapper>
       {/* Hero */}
       <section className="pt-28 pb-16 bg-gradient-to-br from-[oklch(0.43_0.15_258)] to-[oklch(0.6_0.16_245)]">
         <div className="container mx-auto px-4 max-w-6xl">
-          <p className="text-sm text-blue-200 mb-2">
-            <a href="/" className="hover:text-white transition-colors">
-              Home
-            </a>{" "}
-            / <span className="text-white">Careers</span>
-          </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white">
+          <Breadcrumbs items={[{ label: "Careers" }]} className="mb-3 text-primary-foreground" />
+          <h1 className="font-heading text-4xl font-bold text-primary-foreground md:text-5xl">
             Careers at{" "}
             <span className="text-[oklch(0.77_0.17_66)]">TechBliss</span>
           </h1>
           <p className="mt-4 text-blue-100 max-w-2xl text-lg">
-            Join a team passionate about innovation, technology, and digital
-            transformation.
+            Explore roles in cloud, IT and digital marketing.
           </p>
+          <a href="#open-roles" className="mt-6 inline-flex min-h-11 items-center rounded-xl bg-background px-4 font-semibold text-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-background">View open roles</a>
         </div>
       </section>
 
@@ -200,6 +159,41 @@ function CareersPage() {
               allows us to create impactful solutions that drive business
               success.
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Open roles */}
+      <section id="open-roles" tabIndex={-1} className="scroll-mt-[var(--site-header-clearance)] bg-white py-20">
+        <div className="container mx-auto px-4 max-w-6xl">
+          <div className="mb-10">
+            <h2 className="text-3xl font-bold text-slate-900">Open Roles</h2>
+            <p className="text-slate-500 mt-2">
+              You can also send your resume for other roles.
+            </p>
+          </div>
+          <div className="flex flex-col gap-4">
+            {OPEN_ROLES.map((role) => (
+              <div
+                key={role.title}
+                className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 rounded-2xl border border-slate-200 hover:border-[oklch(0.6_0.16_245)] hover:shadow-sm transition-all"
+              >
+                <div>
+                  <h3 className="font-semibold text-slate-900">{role.title}</h3>
+                  <p className="text-sm text-slate-500 mt-0.5">
+                    {role.dept} · {role.location} · {role.type}
+                  </p>
+                </div>
+                <a
+                  href="#apply-form"
+                  onClick={() => setSubject(role.title)}
+                  aria-label={`Apply for ${role.title}`}
+                  className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl bg-primary px-5 text-sm font-semibold text-primary-foreground hover:bg-deep"
+                >
+                  Apply for this role
+                </a>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -239,41 +233,6 @@ function CareersPage() {
         </div>
       </section>
 
-      {/* Open roles */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4 max-w-6xl">
-          <div className="mb-10">
-            <h2 className="text-3xl font-bold text-slate-900">Open Roles</h2>
-            <p className="text-slate-500 mt-2">
-              Don't see the right fit? Send your resume — we hire on talent.
-            </p>
-          </div>
-          <div className="flex flex-col gap-4">
-            {OPEN_ROLES.map((role) => (
-              <div
-                key={role.title}
-                className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 rounded-2xl border border-slate-200 hover:border-[oklch(0.6_0.16_245)] hover:shadow-sm transition-all"
-              >
-                <div>
-                  <h3 className="font-semibold text-slate-900">{role.title}</h3>
-                  <p className="text-sm text-slate-500 mt-0.5">
-                    {role.dept} · {role.location} · {role.type}
-                  </p>
-                </div>
-                <button
-                  onClick={() =>
-                    openLead(`Careers - Apply: ${role.title}`)
-                  }
-                  className="shrink-0 bg-[oklch(0.6_0.16_245)] text-white text-sm font-semibold px-5 py-2 rounded-xl hover:bg-[oklch(0.43_0.15_258)] transition-colors"
-                >
-                  Apply Now
-                </button>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Application form */}
       <section className="py-20 bg-slate-50" id="apply">
         <div className="container mx-auto px-4 max-w-6xl">
@@ -283,9 +242,7 @@ function CareersPage() {
                 Have Any Questions?
               </h2>
               <p className="text-slate-600 mb-8">
-                At Techbliss Solution, we are here to help! Whether you need to
-                know about open roles, work culture, or anything else — reach
-                out and our HR team will respond same day.
+                Contact our HR team about open roles or what it’s like to work here.
               </p>
               <div className="flex flex-col gap-4">
                 <a
@@ -322,18 +279,15 @@ function CareersPage() {
             </div>
 
             {/* Form */}
-            <div className="bg-white rounded-2xl p-6 shadow-sm border border-slate-100">
+            <div id="apply-form" tabIndex={-1} className="scroll-mt-[var(--site-header-clearance)] rounded-2xl border border-border bg-background p-6 shadow-sm">
               {sent ? (
-                <div className="text-center py-8">
+                <div role="status" className="text-center py-8">
                   <div className="w-14 h-14 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <Send className="text-green-600" size={24} />
                   </div>
                   <h3 className="text-xl font-bold text-slate-900 mb-2">
                     Application Sent!
                   </h3>
-                  <p className="text-slate-500 text-sm mb-6">
-                    Our HR team will reach out within 24 hours.
-                  </p>
                   <a
                     href={PHONE_HREF}
                     className="inline-flex items-center gap-2 bg-[oklch(0.6_0.16_245)] text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-[oklch(0.43_0.15_258)] transition-colors"
@@ -342,67 +296,71 @@ function CareersPage() {
                   </a>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+                <form onSubmit={submit} className="flex flex-col gap-4">
                   <h3 className="font-bold text-slate-900 text-lg">
-                    Send Us a Message
+                    Apply to TechBliss
                   </h3>
                   <input
-                    ref={nameRef}
+
                     type="text"
                     name="name"
+                    aria-label="Your name"
                     placeholder="Your Name"
                     required
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[oklch(0.6_0.16_245)]"
                   />
                   <input
-                    ref={emailRef}
+
                     type="email"
                     name="email"
+                    aria-label="Email address"
                     placeholder="Email Address"
                     required
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[oklch(0.6_0.16_245)]"
                   />
                   <input
-                    ref={phoneRef}
+
                     type="tel"
                     name="phone"
+                    aria-label="Phone number"
                     placeholder="Phone Number"
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[oklch(0.6_0.16_245)]"
                   />
                   <select
-                    ref={roleRef}
+
                     name="subject"
+                    aria-label="Role or department"
+                    value={subject}
+                    onChange={(event) => setSubject(event.target.value)}
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm text-slate-500 focus:outline-none focus:border-[oklch(0.6_0.16_245)]"
                   >
-                    <option value="" disabled selected>
+                    <option value="" disabled>
                       Select Role / Department
                     </option>
+                    <optgroup label="Open roles">
+                      {OPEN_ROLES.map(({ title }) => <option key={title}>{title}</option>)}
+                    </optgroup>
                     <option value="Cloud / IT">Cloud / IT</option>
                     <option value="Digital Marketing">Digital Marketing</option>
                     <option value="Sales">Sales</option>
                     <option value="Other">Other</option>
                   </select>
                   <textarea
-                    ref={msgRef}
+
                     name="message"
+                    aria-label="Tell us about yourself"
                     placeholder="Tell us about yourself or your query…"
                     rows={3}
                     className="w-full border border-slate-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-[oklch(0.6_0.16_245)] resize-none"
                   />
-                  <div className="flex flex-col sm:flex-row gap-3">
+                  <div className="flex flex-col gap-3">
+                    {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
                     <button
                       type="submit"
                       disabled={submitting}
                       className="flex-1 bg-[oklch(0.6_0.16_245)] text-white font-semibold py-3 rounded-xl hover:bg-[oklch(0.43_0.15_258)] transition-colors disabled:opacity-60"
                     >
-                      {submitting ? "Sending…" : "Send Message"}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => openLead("Career Page - Quick Chat")}
-                      className="flex-1 border-2 border-[oklch(0.6_0.16_245)] text-[oklch(0.6_0.16_245)] font-semibold py-3 rounded-xl hover:bg-blue-50 transition-colors"
-                    >
-                      Or Quick Chat
+                      {submitting ? "Sending…" : "Send application"}
                     </button>
                   </div>
                 </form>

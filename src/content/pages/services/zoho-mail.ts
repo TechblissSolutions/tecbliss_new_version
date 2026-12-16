@@ -12,7 +12,7 @@ export const zohoMailData: LandingPageData = {
     description: "Secure your business communication with Zoho Mail. TechBliss offers domain setup, data migration, and email security for professional email.",
     canonical: "https://techbliss.in/zoho-mail",
     keywords: "Zoho Mail, Business Email, Zoho Mail Setup, Zoho Migration, Zoho Mail Security, Zoho Workplace, TechBliss Solutions, Corporate Email, Email Hosting, Zoho Mail Training",
-    ogImage: "assets/img/products/zoho-mail.jpeg",
+    ogImage: "/assets/img/gallery/zoho-mail.jpg",
     ogTitle: "Zoho Mail Solutions | Business Email Setup & Migration - TechBliss",
     jsonLd: [
       {
@@ -74,11 +74,22 @@ export const zohoMailData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Zoho Mail's biggest selling point isn't a feature list — it's what's missing: no ads scanning your inbox, no bundled apps you didn't ask for, and pricing that stays reasonable as you add mailboxes. We set up your custom domain, configure SPF/DKIM so your outgoing mail doesn't land in spam folders, and connect Zoho Mail to the rest of Zoho Workplace — Cliq for chat, Calendar for scheduling — so it isn't just an inbox sitting on its own. For businesses coming from a free email provider or an outgrown legacy host, migration includes moving existing mail, contacts, and folder structure across without asking staff to re-learn where everything lives.",
+    "additionalInfo": "Admin panel setup matters more than most businesses expect from an email switch — who can create new mailboxes, what the spam filter thresholds are, whether archiving is on by default. We configure that up front instead of leaving it on default settings, and stay reachable afterward for the account and delivery questions that come up once a team is actually using it daily.",
+    "keyFeatures": [
+      "Custom Domain Email Setup & Migration",
+      "Zoho Mail Admin Panel & Security Configuration",
+      "Integration with Zoho Workplace & Third-Party Apps",
+      "Advanced Spam Filtering & Email Archiving",
+      "24/7 Support & Zoho Mail Training"
+    ]
+  },
   hero: {
-    image: "assets/img/products/zoho-mail.jpeg",
+    image: "/assets/img/gallery/zoho-mail.jpg",
     imageAlt: "Zoho Mail - TechBliss",
     eyebrow: "Zoho Mail by TechBliss",
-    titleHtml: "Zoho Mail",
+    titleHtml: "Zoho Mail Solutions",
     subheading: "Secure your business communication with Zoho Mail. TechBliss offers domain setup, data migration, and email security for professional email.",
     trustBadges: [
       {
@@ -157,22 +168,22 @@ export const zohoMailData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Ad-Free Email",
-        body: "Ad-Free Email – Secure, encrypted, and professional email experience",
+        text: "Ad-Free Email – Secure, encrypted, and professional email experience",
       },
       {
         icon: "fas fa-cloud",
         title: "Seamless Collaboration",
-        body: "Seamless Collaboration – Integrated with Zoho Workplace apps for productivity",
+        text: "Seamless Collaboration – Integrated with Zoho Workplace apps for productivity",
       },
       {
         icon: "fas fa-sync",
         title: "Advanced Security",
-        body: "Advanced Security – Two-factor authentication, encryption, and anti-spam filters",
+        text: "Advanced Security – Two-factor authentication, encryption, and anti-spam filters",
       },
       {
         icon: "fas fa-users",
         title: "Mobile & Web Access",
-        body: "Mobile & Web Access – Work from any device with a cloud-based interface",
+        text: "Mobile & Web Access – Work from any device with a cloud-based interface",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const zohoMailData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

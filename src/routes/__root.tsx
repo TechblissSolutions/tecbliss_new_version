@@ -4,7 +4,8 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
-  HeadContent,
+  Asset,
+  useTags,
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
@@ -12,6 +13,10 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { v1CanonicalUrl } from "@/content/v1-canonicals";
+import { LeadModal } from "@/components/home/LeadModal";
+
+const leadConnectorWidgetId = "6985afb7e64c736555927eea";
 
 function NotFoundComponent() {
   return (
@@ -81,6 +86,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "TechBliss Solutions" },
       { name: "description", content: "Google Workspace & Microsoft 365 reseller, support and growth partner in Delhi NCR." },
       { name: "author", content: "TechBliss Solutions" },
+      { name: "robots", content: "index, follow" },
       { property: "og:title", content: "TechBliss Solutions" },
       { property: "og:description", content: "Google Workspace & Microsoft 365 reseller, support and growth partner in Delhi NCR." },
       { property: "og:type", content: "website" },
@@ -104,7 +110,7 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
       <head>
-        <HeadContent />
+        <SiteHead />
       </head>
       <body>
         {children}
@@ -114,13 +120,51 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function SiteHead() {
+  const tags = useTags();
+  const nonce = useRouter().options.ssr?.nonce;
+  const current = tags.find((tag) => tag.tag === "link" && tag.attrs?.["rel"] === "canonical")?.attrs?.["href"];
+  const canonical = typeof current === "string" ? v1CanonicalUrl(current) : undefined;
+
+  return tags.map((tag) => {
+    const isCanonical = tag.tag === "link" && tag.attrs?.["rel"] === "canonical";
+    if (canonical === null && isCanonical) return null;
+
+    if (canonical && canonical !== current) {
+      if (isCanonical) tag = { ...tag, attrs: { ...tag.attrs, href: canonical } };
+      if (tag.tag === "meta" && tag.attrs?.["property"] === "og:url") {
+        tag = { ...tag, attrs: { ...tag.attrs, content: canonical } };
+      }
+      if (tag.tag === "script" && tag.attrs?.["type"] === "application/ld+json" && typeof current === "string") {
+        // Keep the URL and fragment IDs of the canonical page aligned with its JSON-LD.
+        const children = tag.children?.replaceAll(JSON.stringify(current), JSON.stringify(canonical))
+          .replaceAll(`${JSON.stringify(current).slice(0, -1)}#`, `${JSON.stringify(canonical).slice(0, -1)}#`);
+        if (children) tag = { ...tag, children };
+      }
+    }
+    return <Asset {...tag} key={`tsr-meta-${JSON.stringify(tag)}`} {...(nonce && { nonce })} />;
+  });
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  useEffect(() => {
+    if (document.querySelector(`script[data-widget-id="${leadConnectorWidgetId}"]`)) return;
+
+    const script = document.createElement("script");
+    script.src = "https://widgets.leadconnectorhq.com/loader.js";
+    script.async = true;
+    script.setAttribute("data-resources-url", "https://widgets.leadconnectorhq.com/chat-widget/loader.js");
+    script.setAttribute("data-widget-id", leadConnectorWidgetId);
+    document.body.append(script);
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
+      <LeadModal />
     </QueryClientProvider>
   );
 }

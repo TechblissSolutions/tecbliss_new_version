@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const aiInfluencersSolutionData: LandingPageData = {
   meta: {
     title: "Ai Influencers Solution | TechBliss",
+    description: "TechBliss creates AI-powered influencers for songs, photos, and videos, using deep learning and automation for engaging digital content.",
     canonical: "https://techbliss.in/ai-influencers-solution",
-    ogImage: "assets/img/products/ai-influencers.jpeg",
+    ogImage: "/assets/img/gallery/ai-influencer.jpg",
     ogTitle: "Ai Influencers Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const aiInfluencersSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "This is about building a recurring virtual persona — a consistent AI character your brand uses across campaigns, not a one-off generated image or clip. We design the persona's visual identity and voice once, then produce ongoing content around it — photos, videos, even original music — so the same recognizable face represents your brand consistently over time, the way a human brand ambassador would, minus the scheduling and appearance-fee constraints of hiring one.",
+    "additionalInfo": "Consistency is the entire point of a persona — if the AI influencer looks noticeably different from one post to the next, it stops reading as a character and starts reading as disconnected generated images. We maintain a reference model for the persona's appearance across every piece of content produced, precisely to avoid that drift.",
+    "keyFeatures": [
+      "AI-Generated Music Composition for Branding & Advertising",
+      "Realistic AI Photos for Social Media & Marketing Campaigns",
+      "AI-Driven Video Production with Human-Like Expressions & Speech",
+      "Seamless Integration with Social Media, Ads, and Digital Campaigns",
+      "Performance Analytics & AI Optimization for Targeted Engagement"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ai-influencers.jpeg",
+    image: "/assets/img/gallery/ai-influencer.jpg",
     imageAlt: "AI Influencers (Songs, Photos, Videos) - TechBliss",
     eyebrow: "AI Influencers (Songs, Photos, Videos) by TechBliss",
     titleHtml: "AI Influencers (Songs, Photos, Videos)",
@@ -153,27 +165,27 @@ export const aiInfluencersSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "AI-Generated Songs",
-        body: "AI-Generated Songs – Create unique, brand-aligned music tracks with AI-powered composition.",
+        text: "AI-Generated Songs – Create unique, brand-aligned music tracks with AI-powered composition.",
       },
       {
         icon: "fas fa-cloud",
         title: "Lifelike AI Photos",
-        body: "Lifelike AI Photos – Generate stunning images of AI influencers for campaigns and branding.",
+        text: "Lifelike AI Photos – Generate stunning images of AI influencers for campaigns and branding.",
       },
       {
         icon: "fas fa-sync",
         title: "Automated Video Production",
-        body: "Automated Video Production – AI-driven influencers can produce high-quality videos with engaging storytelling.",
+        text: "Automated Video Production – AI-driven influencers can produce high-quality videos with engaging storytelling.",
       },
       {
         icon: "fas fa-users",
         title: "Cost-Effective Content Creation",
-        body: "Cost-Effective Content Creation – Reduce production costs while maintaining high creative quality.",
+        text: "Cost-Effective Content Creation – Reduce production costs while maintaining high creative quality.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Customizable AI Personalities",
-        body: "Customizable AI Personalities – Tailor AI influencers to fit your brand’s identity and style.",
+        text: "Customizable AI Personalities – Tailor AI influencers to fit your brand’s identity and style.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const aiInfluencersSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

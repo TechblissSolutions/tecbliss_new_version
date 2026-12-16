@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const highProductionCinematicData: LandingPageData = {
   meta: {
     title: "High Production Cinematic | TechBliss",
+    description: "TechBliss specializes in high-production cinematic content — brand films and cinematic ads that create immersive, captivating visual experiences.",
     canonical: "https://techbliss.in/high-production-cinematic",
-    ogImage: "assets/img/products/high-production-cinematic.jpeg",
+    ogImage: "/assets/img/gallery/high-production.jpg",
     ogTitle: "High Production Cinematic | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const highProductionCinematicData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "This is the tier for a brand film or flagship advertisement where the production value itself is part of the message — a luxury property, a major product launch, a company's signature piece of content meant to run for years, not a quarter. Drone cinematography, color grading, and sound design get the time and budget that a routine promotional video wouldn't justify, because the goal here is a specific emotional impression, not just information delivery.",
+    "additionalInfo": "This level of production isn't the right fit for every video need, and we'll say so directly — a routine product announcement doesn't need a cinematic brand film, and spending that budget there would be wasted. This service exists for the specific moments where the investment actually matches the stakes.",
+    "keyFeatures": [
+      "Cinematic Advertisements & Brand Films",
+      "4K/8K Video Production & Drone Cinematography",
+      "Advanced Motion Graphics & Visual Effects",
+      "Storyboarding, Scriptwriting & Concept Development",
+      "Post-Production Editing, Color Grading & Sound Design"
+    ]
+  },
   hero: {
-    image: "assets/img/products/high-production-cinematic.jpeg",
+    image: "/assets/img/gallery/high-production.jpg",
     imageAlt: "High-Production Cinematic Content - TechBliss",
     eyebrow: "High-Production Cinematic Content by TechBliss",
     titleHtml: "High-Production Cinematic Content",
@@ -153,27 +165,27 @@ export const highProductionCinematicData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Hollywood-Level Production",
-        body: "Hollywood-Level Production – Stunning visuals with professional-grade equipment and techniques.",
+        text: "Hollywood-Level Production – Stunning visuals with professional-grade equipment and techniques.",
       },
       {
         icon: "fas fa-cloud",
         title: "Compelling Storytelling",
-        body: "Compelling Storytelling – Emotion-driven narratives that create lasting brand impressions.",
+        text: "Compelling Storytelling – Emotion-driven narratives that create lasting brand impressions.",
       },
       {
         icon: "fas fa-sync",
         title: "Multi-Platform Optimization",
-        body: "Multi-Platform Optimization – Cinematic content tailored for web, social media, and broadcast.",
+        text: "Multi-Platform Optimization – Cinematic content tailored for web, social media, and broadcast.",
       },
       {
         icon: "fas fa-users",
         title: "Enhanced Brand Perception",
-        body: "Enhanced Brand Perception – Elevate your brand’s identity with premium visual aesthetics.",
+        text: "Enhanced Brand Perception – Elevate your brand’s identity with premium visual aesthetics.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "High Engagement & Conversion",
-        body: "High Engagement & Conversion – Visually striking content that drives audience interaction.",
+        text: "High Engagement & Conversion – Visually striking content that drives audience interaction.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const highProductionCinematicData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

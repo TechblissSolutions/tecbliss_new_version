@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const ugcSocialMediaVideosData: LandingPageData = {
   meta: {
     title: "Ugc Social Media Videos | TechBliss",
+    description: "Drive engagement with TechBliss's UGC & social media videos — authentic, viral-ready content for Instagram, TikTok, YouTube and Facebook.",
     canonical: "https://techbliss.in/ugc-social-media-videos",
-    ogImage: "assets/img/products/ugc-social-media-videos.jpeg",
+    ogImage: "/assets/img/gallery/social-media-ugc-1.jpg",
     ogTitle: "Ugc Social Media Videos | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const ugcSocialMediaVideosData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "This is deliberately not the polished, cinematic style of our Commercial Video or High-Production work — UGC-style content is meant to look like it came from a real customer or an authentic behind-the-scenes moment, because that rawness is exactly what makes it perform on Instagram Reels and TikTok. Overly polished ads tend to get scrolled past on these platforms; content that feels native to the feed gets watched. We produce testimonials, behind-the-scenes clips, and short-form videos with that specific aesthetic in mind.",
+    "additionalInfo": "The goal on these platforms is watch time and shares, not production value — a video shot on a phone with an authentic, relatable moment routinely outperforms an expensively produced ad in the same feed. We plan content around what actually holds attention in a fast-scrolling format, not what looks most impressive in a portfolio.",
+    "keyFeatures": [
+      "UGC Video Editing & Enhancement",
+      "Influencer-Driven Social Media Videos",
+      "Short-Form Video Production (Reels, Shorts, TikToks)",
+      "Testimonial & Review-Based Video Creation",
+      "AI-Powered Video Optimization for Engagement"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ugc-social-media-videos.jpeg",
+    image: "/assets/img/gallery/social-media-ugc-1.jpg",
     imageAlt: "UGC & Social Media Videos - TechBliss",
     eyebrow: "UGC & Social Media Videos by TechBliss",
     titleHtml: "UGC & Social Media Videos",
@@ -153,27 +165,27 @@ export const ugcSocialMediaVideosData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Boost Engagement",
-        body: "Boost Engagement – Authentic UGC increases trust and audience interaction.",
+        text: "Boost Engagement – Authentic UGC increases trust and audience interaction.",
       },
       {
         icon: "fas fa-cloud",
         title: "Viral Potential",
-        body: "Viral Potential – Create shareable content that expands brand visibility.",
+        text: "Viral Potential – Create shareable content that expands brand visibility.",
       },
       {
         icon: "fas fa-sync",
         title: "Optimized for Social Platforms",
-        body: "Optimized for Social Platforms – Videos designed for Instagram, TikTok, YouTube, and more.",
+        text: "Optimized for Social Platforms – Videos designed for Instagram, TikTok, YouTube, and more.",
       },
       {
         icon: "fas fa-users",
         title: "Cost-Effective Content Strategy",
-        body: "Cost-Effective Content Strategy – Leverage user-generated content to reduce production costs.",
+        text: "Cost-Effective Content Strategy – Leverage user-generated content to reduce production costs.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Seamless Branding",
-        body: "Seamless Branding – Custom videos aligned with your brand identity and marketing goals.",
+        text: "Seamless Branding – Custom videos aligned with your brand identity and marketing goals.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const ugcSocialMediaVideosData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

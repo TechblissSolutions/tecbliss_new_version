@@ -12,7 +12,7 @@ export const managedSupportData: LandingPageData = {
     description: "TechBliss offers managed support with 24/7 monitoring, security, cloud services, and network support for your IT operations.",
     canonical: "https://techbliss.in/managed-support",
     keywords: "managed support, IT support services, 24/7 monitoring, IT infrastructure optimization, cloud services, cybersecurity, network support, helpdesk solutions, proactive IT management, TechBliss IT support",
-    ogImage: "assets/img/products/managed-support.jpeg",
+    ogImage: "/assets/img/gallery/managed-support.jpg",
     ogTitle: "Managed Support | Seamless IT Operations with 24/7 Assistance",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const managedSupportData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Most small and mid-sized businesses don't need a full-time in-house IT department, they need someone to call when a laptop won't connect to the printer or an employee's account gets locked out — and ideally, someone who catches problems before they become a call at all. Managed Support is that ongoing relationship: a helpdesk for day-to-day issues, proactive monitoring to catch problems early, and a single point of contact instead of juggling separate vendors for hardware, software, and cloud platforms.",
+    "additionalInfo": "The value compounds the longer the relationship runs — a support team that already knows your systems, your staff, and your past issues resolves things faster than starting from scratch with a new provider every time something breaks. We aim to be that continuity, not a rotating cast of unfamiliar technicians.",
+    "keyFeatures": [
+      "24/7 IT Helpdesk & Remote Support",
+      "Cloud Infrastructure Management (AWS, Azure, Google Cloud)",
+      "Cybersecurity Monitoring & Threat Prevention",
+      "Data Backup & Disaster Recovery",
+      "Software Updates & Patch Management"
+    ]
+  },
   hero: {
-    image: "assets/img/products/managed-support.jpeg",
+    image: "/assets/img/gallery/managed-support.jpg",
     imageAlt: "Managed Support - TechBliss",
     eyebrow: "Managed Support by TechBliss",
     titleHtml: "Managed Support",
@@ -157,27 +168,27 @@ export const managedSupportData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "24/7 Proactive Monitoring",
-        body: "24/7 Proactive Monitoring – Minimize downtime with real-time system tracking.",
+        text: "24/7 Proactive Monitoring – Minimize downtime with real-time system tracking.",
       },
       {
         icon: "fas fa-cloud",
         title: "Enhanced Security",
-        body: "Enhanced Security – Advanced threat detection and risk mitigation strategies.",
+        text: "Enhanced Security – Advanced threat detection and risk mitigation strategies.",
       },
       {
         icon: "fas fa-sync",
         title: "Cost Efficiency",
-        body: "Cost Efficiency – Reduce operational costs with outsourced IT support.",
+        text: "Cost Efficiency – Reduce operational costs with outsourced IT support.",
       },
       {
         icon: "fas fa-users",
         title: "Scalability",
-        body: "Scalability – Flexible support solutions that grow with your business needs.",
+        text: "Scalability – Flexible support solutions that grow with your business needs.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Expert Assistance",
-        body: "Expert Assistance – Access to certified IT professionals and consultants.",
+        text: "Expert Assistance – Access to certified IT professionals and consultants.",
       },
     ],
   },
@@ -254,17 +265,17 @@ export const managedSupportData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },

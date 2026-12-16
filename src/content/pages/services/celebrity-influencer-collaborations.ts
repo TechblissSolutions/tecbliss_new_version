@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const celebrityInfluencerCollaborationsData: LandingPageData = {
   meta: {
     title: "Celebrity Influencer Collaborations | TechBliss",
+    description: "Boost brand reach with TechBliss's celebrity and influencer collaborations — tailored partnerships and sponsored campaigns that drive engagement.",
     canonical: "https://techbliss.in/celebrity-influencer-collaborations",
-    ogImage: "assets/img/products/celebrity-influencer.jpeg",
+    ogImage: "/assets/img/gallery/celebrity-endosment.webp",
     ogTitle: "Celebrity Influencer Collaborations | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const celebrityInfluencerCollaborationsData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Where our Social Media Marketing service builds your brand's own audience over time, this is about borrowing someone else's — a well-matched influencer or public figure lending their existing trust to your brand for a specific campaign. The match matters more than follower count: an influencer with a smaller but highly relevant audience usually converts better than a huge account with no real connection to your industry.",
+    "additionalInfo": "We vet fit before reach — an endorsement from someone whose audience doesn't actually overlap with your target customer looks impressive in a report but rarely drives real business results. Relevance to your specific audience is the filter we apply first.",
+    "keyFeatures": [
+      "Influencer & Celebrity Partnerships",
+      "Sponsored Social Media Campaigns",
+      "Live Streams, Webinars, & Product Launches",
+      "Brand Endorsements & Collaborations",
+      "Performance Tracking & ROI Analysis"
+    ]
+  },
   hero: {
-    image: "assets/img/products/celebrity-influencer.jpeg",
+    image: "/assets/img/gallery/celebrity-endosment.webp",
     imageAlt: "Celebrity & Influencer Collaborations - TechBliss",
     eyebrow: "Celebrity & Influencer Collaborations by TechBliss",
     titleHtml: "Celebrity & Influencer Collaborations",
@@ -153,27 +165,27 @@ export const celebrityInfluencerCollaborationsData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Massive Reach",
-        body: "Massive Reach – Tap into a celebrity's or influencer’s audience to expand brand visibility.",
+        text: "Massive Reach – Tap into a celebrity's or influencer’s audience to expand brand visibility.",
       },
       {
         icon: "fas fa-cloud",
         title: "Enhanced Credibility",
-        body: "Enhanced Credibility – Build trust with endorsements from trusted public figures.",
+        text: "Enhanced Credibility – Build trust with endorsements from trusted public figures.",
       },
       {
         icon: "fas fa-sync",
         title: "High Engagement",
-        body: "High Engagement – Drive audience interaction and conversions through influencer content.",
+        text: "High Engagement – Drive audience interaction and conversions through influencer content.",
       },
       {
         icon: "fas fa-users",
         title: "Multi-Platform Exposure",
-        body: "Multi-Platform Exposure – Leverage Instagram, YouTube, TikTok, and more.",
+        text: "Multi-Platform Exposure – Leverage Instagram, YouTube, TikTok, and more.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Targeted Campaigns",
-        body: "Targeted Campaigns – Connect with the right audience through relevant influencers.",
+        text: "Targeted Campaigns – Connect with the right audience through relevant influencers.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const celebrityInfluencerCollaborationsData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

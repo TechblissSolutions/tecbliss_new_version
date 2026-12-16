@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const commercialCorporateVideosData: LandingPageData = {
   meta: {
     title: "Commercial Corporate Videos | TechBliss",
+    description: "Elevate your brand with TechBliss's commercial & corporate video production — promotional ads, company profiles, and product-launch videos.",
     canonical: "https://techbliss.in/commercial-corporate-videos",
-    ogImage: "assets/img/products/commercial-corporate-videos.jpeg",
+    ogImage: "/assets/img/gallery/corporate-video.jpeg",
     ogTitle: "Commercial Corporate Videos | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const commercialCorporateVideosData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Not every video needs to be a viral social clip or a cinematic brand film — a company profile for a sales deck, an internal training video, or client testimonial footage all serve a specific business purpose that just needs to look professional and communicate clearly. We produce that category of video with the audience and goal in mind: an investor pitch video and an onboarding training video have different pacing and tone needs, even though both fall under corporate video.",
+    "additionalInfo": "Scriptwriting and structure matter more than visual flourish for this kind of video — a training video that's disorganized wastes the viewer's time regardless of how well it's shot. We plan the content structure before filming, not as an edit-stage afterthought.",
+    "keyFeatures": [
+      "Corporate Branding & Promotional Videos",
+      "Product Launch & Explainer Videos",
+      "Training & Internal Communication Videos",
+      "Testimonial & Case Study Videos",
+      "Cinematic Video Production & Editing"
+    ]
+  },
   hero: {
-    image: "assets/img/products/commercial-corporate-videos.jpeg",
+    image: "/assets/img/gallery/corporate-video.jpeg",
     imageAlt: "Commercial & Corporate Videos - TechBliss",
     eyebrow: "Commercial & Corporate Videos by TechBliss",
     titleHtml: "Commercial & Corporate Videos",
@@ -153,27 +165,27 @@ export const commercialCorporateVideosData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Professional Brand Image",
-        body: "Professional Brand Image – Elevate your brand with high-quality corporate storytelling.",
+        text: "Professional Brand Image – Elevate your brand with high-quality corporate storytelling.",
       },
       {
         icon: "fas fa-cloud",
         title: "Engaging & Impactful",
-        body: "Engaging & Impactful – Capture audience attention with dynamic video content.",
+        text: "Engaging & Impactful – Capture audience attention with dynamic video content.",
       },
       {
         icon: "fas fa-sync",
         title: "Versatile Use",
-        body: "Versatile Use – Perfect for marketing, training, recruitment, and corporate presentations.",
+        text: "Versatile Use – Perfect for marketing, training, recruitment, and corporate presentations.",
       },
       {
         icon: "fas fa-users",
         title: "Multi-Platform Optimization",
-        body: "Multi-Platform Optimization – Tailored videos for websites, social media, and business presentations.",
+        text: "Multi-Platform Optimization – Tailored videos for websites, social media, and business presentations.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "High Conversion Rates",
-        body: "High Conversion Rates – Videos drive higher engagement and customer trust.",
+        text: "High Conversion Rates – Videos drive higher engagement and customer trust.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const commercialCorporateVideosData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

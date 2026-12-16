@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceEnterprisePartnerData: LandingPageData = {
   meta: {
     title: "Google Workspace Enterprise Partner | TechBliss",
+    description: "Rolling out Google Workspace across a larger organization means IAM policies, device management, and eDiscovery need to be right the first time, not retrofitted after an audit finding. TechBliss works with IT and security teams to deploy Google Workspace with enterprise-grade governance and a dedicated account manager who already knows your setup.",
     canonical: "https://techbliss.in/google-workspace/google-workspace-enterprise-partner",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Enterprise Partner",
@@ -119,7 +120,7 @@ export const googleWorkspaceEnterprisePartnerData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -207,7 +208,6 @@ export const googleWorkspaceEnterprisePartnerData: LandingPageData = {
     ],
   },
 
-  pricing: undefined,
 
   achievements: {
     eyebrow: "Track Record",
@@ -423,10 +423,9 @@ export const googleWorkspaceEnterprisePartnerData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

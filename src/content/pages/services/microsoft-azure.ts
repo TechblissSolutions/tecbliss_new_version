@@ -12,7 +12,7 @@ export const microsoftAzureData: LandingPageData = {
     description: "Leverage Microsoft Azure with TechBliss — expert cloud migration, AI deployment, infrastructure setup, and security optimization.",
     canonical: "https://techbliss.in/microsoft-azure",
     keywords: "Microsoft Azure, Azure services, cloud migration, Azure infrastructure, AI on Azure, cloud security, Azure optimization, Azure partner, TechBliss cloud services",
-    ogImage: "assets/img/products/microsoft-azure.jpeg",
+    ogImage: "/assets/img/gallery/microsoft-azure.webp",
     ogTitle: "Microsoft Azure Cloud Services | TechBliss",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const microsoftAzureData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "For a business already running Microsoft 365, Azure is usually the path of least resistance for cloud infrastructure — the same Entra ID directory that manages Microsoft 365 logins can extend to control access to virtual machines and applications on Azure, instead of standing up a completely separate identity system. We handle virtual machine deployment, set up Azure AD/Entra ID integration so access policies stay consistent across both environments, and configure storage and database services (Blob Storage, Azure SQL) around actual workload needs rather than default tiers.",
+    "additionalInfo": "Migrating an on-premise server to Azure isn't a lift-and-shift most of the time — dependencies between applications, licensing considerations, and network configuration all need to be mapped first. We plan that groundwork before moving anything, so the migration doesn't surface a dependency nobody accounted for halfway through.",
+    "keyFeatures": [
+      "Azure Cloud Migration & Infrastructure Setup",
+      "Virtual Machines (VMs) & Kubernetes (AKS) Deployment",
+      "Azure Storage & Database Management (SQL, CosmosDB, Blob Storage)",
+      "Security & Compliance Management",
+      "24/7 Monitoring & Cloud Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/microsoft-azure.jpeg",
+    image: "/assets/img/gallery/microsoft-azure.webp",
     imageAlt: "Microsoft Azure - TechBliss",
     eyebrow: "Microsoft Azure by TechBliss",
     titleHtml: "Microsoft Azure",
@@ -157,22 +168,22 @@ export const microsoftAzureData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Scalability & Flexibility",
-        body: "Scalability & Flexibility – Easily scale computing resources based on business needs",
+        text: "Scalability & Flexibility – Easily scale computing resources based on business needs",
       },
       {
         icon: "fas fa-cloud",
         title: "Advanced Security",
-        body: "Advanced Security – Built-in security features, encryption, and compliance solutions",
+        text: "Advanced Security – Built-in security features, encryption, and compliance solutions",
       },
       {
         icon: "fas fa-sync",
         title: "AI & Data Analytics",
-        body: "AI & Data Analytics – Leverage Azure AI, Machine Learning, and Power BI for insights",
+        text: "AI & Data Analytics – Leverage Azure AI, Machine Learning, and Power BI for insights",
       },
       {
         icon: "fas fa-users",
         title: "Cost Optimization",
-        body: "Cost Optimization – Manage cloud costs efficiently with Azure cost-saving tools",
+        text: "Cost Optimization – Manage cloud costs efficiently with Azure cost-saving tools",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const microsoftAzureData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

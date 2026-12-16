@@ -156,6 +156,12 @@ export interface LrRelated {
   items: LrRelatedItem[]
 }
 
+export interface LrCityDirectory {
+  title: string
+  description?: string
+  items: Pick<LrRelatedItem, 'href' | 'text'>[]
+}
+
 // --- Hub / service-page format (p-s-m.js style) ---
 /** Single benefit card for the hub page (icon, title, description) */
 export interface PsmBenefit { icon: string; title: string; text: string }
@@ -201,17 +207,20 @@ export interface LandingPageData {
     canonical: string
     ogImage?: string
     keywords?: string
+    ogTitle?: string
     jsonLd?: Record<string, unknown>[]
   }
   breadcrumbs: { label: string; href?: string }[]
-  variant?: 'hub' | 'city'
+  variant?: 'hub' | 'city' | 'pricing' | 'comparison'
 
   // Landing format (from landing-render.js / JSON files in assets/data/landing/)
   hero?: LrHero
   trustBar?: LrTrustBar
   intro?: LrIntro
   services?: LrServices
-  pricing?: LrPricing
+  pricing?: LrPricing | undefined
+  pricingLink?: LrCta
+  cityDirectory?: LrCityDirectory
   achievements?: LrAchievements
   tools?: LrTools
   whyChoose?: LrWhyChoose
@@ -222,7 +231,15 @@ export interface LandingPageData {
   faqs?: LrFaqs
   midCta?: LrMidCta
   finalCta?: LrFinalCta
+  cta?: LrFinalCta
   related?: LrRelated
+  serviceDetails?: {
+    overview?: string
+    additionalInfo?: string
+    keyFeatures?: string[]
+    comparisonTable?: PsmComparisonTable
+    lastUpdated?: string
+  }
 
   // Hub / service-page format (p-s-m.js / assets/data/services/)
   serviceHub?: {
@@ -244,7 +261,8 @@ export interface LandingPageData {
     serviceVideo?: { url: string; posterUrl?: string; caption?: string }
     whyChoose?: LrWhyChoose
     process?: LrProcess
-    cityDirectory?: { title: string; description?: string; items: { text: string; href: string }[] }
+    cityDirectory?: LrCityDirectory
     testimonials?: LrTestimonials
+    proofLink?: LrCta
   }
 }

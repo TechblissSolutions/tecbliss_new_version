@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const socialMediaMarketingSolutionData: LandingPageData = {
   meta: {
     title: "Social Media Marketing Solution | TechBliss",
+    description: "Grow your brand with TechBliss SMM services — content creation, paid ads, management, and analytics across Facebook, Instagram, LinkedIn.",
     canonical: "https://techbliss.in/social-media-marketing-solution",
-    ogImage: "assets/img/products/social-media-marketing.jpeg",
+    ogImage: "/assets/img/gallery/social-media-marketing.jpg",
     ogTitle: "Social Media Marketing Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const socialMediaMarketingSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A business posting the same content across Instagram, LinkedIn, and Facebook usually gets mediocre results on all three, because each platform's audience expects something different — LinkedIn rewards industry insight, Instagram rewards visual storytelling, and treating them identically leaves both underperforming. We build a content approach specific to which platforms your actual audience uses, rather than spreading the same posts everywhere out of habit.",
+    "additionalInfo": "Consistency matters more than volume — a steady, well-planned posting rhythm outperforms a burst of content followed by weeks of silence. We work from a content calendar built around your business's actual events and offerings, not generic filler posts scheduled just to keep the account active.",
+    "keyFeatures": [
+      "Social Media Account Setup & Management",
+      "Content Creation (Posts, Graphics, Videos)",
+      "Paid Advertising (Facebook, Instagram, LinkedIn, Twitter)",
+      "Influencer & Community Engagement Strategies",
+      "24/7 Monitoring & Performance Analytics"
+    ]
+  },
   hero: {
-    image: "assets/img/products/social-media-marketing.jpeg",
+    image: "/assets/img/gallery/social-media-marketing.jpg",
     imageAlt: "Social Media Marketing (SMM) - TechBliss",
     eyebrow: "Social Media Marketing (SMM) by TechBliss",
     titleHtml: "Social Media Marketing (SMM)",
@@ -153,22 +165,22 @@ export const socialMediaMarketingSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Increased Brand Awareness",
-        body: "Increased Brand Awareness – Expand your reach on social media platforms",
+        text: "Increased Brand Awareness – Expand your reach on social media platforms",
       },
       {
         icon: "fas fa-cloud",
         title: "Higher Engagement",
-        body: "Higher Engagement – Build strong relationships with your target audience",
+        text: "Higher Engagement – Build strong relationships with your target audience",
       },
       {
         icon: "fas fa-sync",
         title: "Lead Generation",
-        body: "Lead Generation – Drive more sales and inquiries through targeted campaigns",
+        text: "Lead Generation – Drive more sales and inquiries through targeted campaigns",
       },
       {
         icon: "fas fa-users",
         title: "Analytics & Optimization",
-        body: "Analytics & Optimization – Track performance and improve results",
+        text: "Analytics & Optimization – Track performance and improve results",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const socialMediaMarketingSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

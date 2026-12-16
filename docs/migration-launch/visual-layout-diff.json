@@ -1,0 +1,1568 @@
+[
+  {
+    "route": "/google-workspace/google-workspace-reseller-bangalore",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 720,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 158,
+          "top": 761
+        },
+        {
+          "id": "local-city",
+          "height": 652,
+          "top": 919
+        },
+        {
+          "id": "pricing",
+          "height": 1044,
+          "top": 1571
+        },
+        {
+          "id": "services",
+          "height": 718,
+          "top": 2615
+        },
+        {
+          "id": "why-choose",
+          "height": 944,
+          "top": 3333
+        },
+        {
+          "id": "process",
+          "height": 735,
+          "top": 4278
+        },
+        {
+          "id": "testimonials",
+          "height": 880,
+          "top": 5013
+        },
+        {
+          "id": "faqs",
+          "height": 1247,
+          "top": 5893
+        },
+        {
+          "id": "final-cta",
+          "height": 816,
+          "top": 7141
+        },
+        {
+          "id": "related",
+          "height": 459,
+          "top": 7956
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "city",
+      "h1": "Google Workspace Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          true
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 720,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 158,
+          "top": 761
+        },
+        {
+          "id": "local-city",
+          "height": 652,
+          "top": 919
+        },
+        {
+          "id": "pricing",
+          "height": 1044,
+          "top": 1571
+        },
+        {
+          "id": "services",
+          "height": 718,
+          "top": 2615
+        },
+        {
+          "id": "why-choose",
+          "height": 944,
+          "top": 3333
+        },
+        {
+          "id": "process",
+          "height": 735,
+          "top": 4278
+        },
+        {
+          "id": "testimonials",
+          "height": 880,
+          "top": 5013
+        },
+        {
+          "id": "faqs",
+          "height": 1247,
+          "top": 5893
+        },
+        {
+          "id": "final-cta",
+          "height": 816,
+          "top": 7141
+        },
+        {
+          "id": "related",
+          "height": 459,
+          "top": 7956
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "city",
+      "h1": "Google Workspace Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          true
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-city-desktop.jpg"
+  },
+  {
+    "route": "/google-workspace",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 765,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 80,
+          "top": 806
+        },
+        {
+          "id": "plan-comparison",
+          "height": 653,
+          "top": 886
+        },
+        {
+          "id": "pricing-link",
+          "height": 89,
+          "top": 1539
+        },
+        {
+          "id": "benefits",
+          "height": 648,
+          "top": 1628
+        },
+        {
+          "id": "service-video",
+          "height": 752,
+          "top": 2276
+        },
+        {
+          "id": "why-choose",
+          "height": 513,
+          "top": 3028
+        },
+        {
+          "id": "process",
+          "height": 531,
+          "top": 3541
+        },
+        {
+          "id": "brand-video",
+          "height": 1138,
+          "top": 4072
+        },
+        {
+          "id": "city-directory",
+          "height": 370,
+          "top": 5210
+        },
+        {
+          "id": "testimonials",
+          "height": 562,
+          "top": 5580
+        },
+        {
+          "id": "faqs",
+          "height": 456,
+          "top": 6142
+        },
+        {
+          "id": "final-cta",
+          "height": 751,
+          "top": 6598
+        },
+        {
+          "id": "related",
+          "height": 253,
+          "top": 7349
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "hub",
+      "h1": "Google Workspace Reseller in Delhi NCR",
+      "tableWidths": [
+        1238
+      ],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          true
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 765,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 80,
+          "top": 806
+        },
+        {
+          "id": "plan-comparison",
+          "height": 653,
+          "top": 886
+        },
+        {
+          "id": "pricing-link",
+          "height": 89,
+          "top": 1539
+        },
+        {
+          "id": "benefits",
+          "height": 648,
+          "top": 1628
+        },
+        {
+          "id": "service-video",
+          "height": 752,
+          "top": 2276
+        },
+        {
+          "id": "why-choose",
+          "height": 513,
+          "top": 3028
+        },
+        {
+          "id": "process",
+          "height": 531,
+          "top": 3541
+        },
+        {
+          "id": "brand-video",
+          "height": 1138,
+          "top": 4072
+        },
+        {
+          "id": "city-directory",
+          "height": 370,
+          "top": 5210
+        },
+        {
+          "id": "testimonials",
+          "height": 562,
+          "top": 5580
+        },
+        {
+          "id": "faqs",
+          "height": 456,
+          "top": 6142
+        },
+        {
+          "id": "final-cta",
+          "height": 751,
+          "top": 6598
+        },
+        {
+          "id": "related",
+          "height": 253,
+          "top": 7349
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "hub",
+      "h1": "Google Workspace Reseller in Delhi NCR",
+      "tableWidths": [
+        1238
+      ],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          true
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-hub-desktop.jpg"
+  },
+  {
+    "route": "/google-workspace/pricing",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 492,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 989,
+          "top": 492
+        },
+        {
+          "id": "comparison",
+          "height": 1398,
+          "top": 1481
+        },
+        {
+          "id": "faqs",
+          "height": 1127,
+          "top": 2879
+        },
+        {
+          "id": "final-cta",
+          "height": 468,
+          "top": 4006
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing in India",
+      "tableWidths": [
+        1166
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 492,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 989,
+          "top": 492
+        },
+        {
+          "id": "comparison",
+          "height": 1398,
+          "top": 1481
+        },
+        {
+          "id": "faqs",
+          "height": 1127,
+          "top": 2879
+        },
+        {
+          "id": "final-cta",
+          "height": 468,
+          "top": 4006
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing in India",
+      "tableWidths": [
+        1166
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-pricing-desktop.jpg"
+  },
+  {
+    "route": "/google-workspace/google-workspace-pricing",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 577,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 1038,
+          "top": 577
+        },
+        {
+          "id": "comparison",
+          "height": 1536,
+          "top": 1615
+        },
+        {
+          "id": "faqs",
+          "height": 917,
+          "top": 3151
+        },
+        {
+          "id": "final-cta",
+          "height": 582,
+          "top": 4067
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing for Indian Businesses",
+      "tableWidths": [
+        1166
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 577,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 1038,
+          "top": 577
+        },
+        {
+          "id": "comparison",
+          "height": 1536,
+          "top": 1615
+        },
+        {
+          "id": "faqs",
+          "height": 917,
+          "top": 3151
+        },
+        {
+          "id": "final-cta",
+          "height": 582,
+          "top": 4067
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing for Indian Businesses",
+      "tableWidths": [
+        1166
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-legacy-pricing-desktop.jpg"
+  },
+  {
+    "route": "/microsoft-365",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 720,
+          "top": 41
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "hub",
+      "h1": "Microsoft 365 Partner in Delhi NCR",
+      "tableWidths": [
+        1112
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 720,
+          "top": 41
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "hub",
+      "h1": "Microsoft 365 Partner in Delhi NCR",
+      "tableWidths": [
+        1112
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "m365-hub-desktop.jpg"
+  },
+  {
+    "route": "/microsoft-365/pricing",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 492,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 989,
+          "top": 492
+        },
+        {
+          "id": "comparison",
+          "height": 1719,
+          "top": 1481
+        },
+        {
+          "id": "faqs",
+          "height": 1127,
+          "top": 3200
+        },
+        {
+          "id": "final-cta",
+          "height": 468,
+          "top": 4327
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "pricing",
+      "h1": "Pricing Plans",
+      "tableWidths": [
+        1206
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 492,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 989,
+          "top": 492
+        },
+        {
+          "id": "comparison",
+          "height": 1719,
+          "top": 1481
+        },
+        {
+          "id": "faqs",
+          "height": 1127,
+          "top": 3200
+        },
+        {
+          "id": "final-cta",
+          "height": 468,
+          "top": 4327
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "pricing",
+      "h1": "Pricing Plans",
+      "tableWidths": [
+        1206
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "m365-pricing-desktop.jpg"
+  },
+  {
+    "route": "/microsoft-365/microsoft-365-reseller-bangalore",
+    "label": "desktop",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 720,
+          "top": 41
+        },
+        {
+          "id": "What a Microsoft 365 Reseller Does for Bangalore Businesses",
+          "height": 1054,
+          "top": 761
+        },
+        {
+          "id": "pricing",
+          "height": 1064,
+          "top": 1815
+        },
+        {
+          "id": "Microsoft 365 Reseller Services We Provide",
+          "height": 840,
+          "top": 2878
+        },
+        {
+          "id": "why-choose",
+          "height": 944,
+          "top": 3719
+        },
+        {
+          "id": "Industries We Support as Your Bangalore Microsoft 365 Reseller",
+          "height": 576,
+          "top": 4663
+        },
+        {
+          "id": "process",
+          "height": 735,
+          "top": 5239
+        },
+        {
+          "id": "What Our Microsoft 365 Reseller Clients Have Achieved",
+          "height": 316,
+          "top": 5975
+        },
+        {
+          "id": "Microsoft 365 Apps You Get Through Your Reseller",
+          "height": 526,
+          "top": 6291
+        },
+        {
+          "id": "testimonials",
+          "height": 812,
+          "top": 6817
+        },
+        {
+          "id": "faqs",
+          "height": 1247,
+          "top": 7629
+        },
+        {
+          "id": "contact",
+          "height": 613,
+          "top": 8876
+        },
+        {
+          "id": "related",
+          "height": 253,
+          "top": 9489
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "city",
+      "h1": "Microsoft 365 Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 720,
+          "top": 41
+        },
+        {
+          "id": "What a Microsoft 365 Reseller Does for Bangalore Businesses",
+          "height": 1054,
+          "top": 761
+        },
+        {
+          "id": "pricing",
+          "height": 1064,
+          "top": 1815
+        },
+        {
+          "id": "Microsoft 365 Reseller Services We Provide",
+          "height": 840,
+          "top": 2878
+        },
+        {
+          "id": "why-choose",
+          "height": 944,
+          "top": 3719
+        },
+        {
+          "id": "Industries We Support as Your Bangalore Microsoft 365 Reseller",
+          "height": 576,
+          "top": 4663
+        },
+        {
+          "id": "process",
+          "height": 735,
+          "top": 5239
+        },
+        {
+          "id": "What Our Microsoft 365 Reseller Clients Have Achieved",
+          "height": 316,
+          "top": 5975
+        },
+        {
+          "id": "Microsoft 365 Apps You Get Through Your Reseller",
+          "height": 526,
+          "top": 6291
+        },
+        {
+          "id": "testimonials",
+          "height": 812,
+          "top": 6817
+        },
+        {
+          "id": "faqs",
+          "height": 1247,
+          "top": 7629
+        },
+        {
+          "id": "contact",
+          "height": 613,
+          "top": 8876
+        },
+        {
+          "id": "related",
+          "height": 253,
+          "top": 9489
+        }
+      ],
+      "contentWidth": 1366,
+      "viewport": 1366,
+      "template": "city",
+      "h1": "Microsoft 365 Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "m365-city-desktop.jpg"
+  },
+  {
+    "route": "/google-workspace",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 747,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 162,
+          "top": 788
+        },
+        {
+          "id": "plan-comparison",
+          "height": 923,
+          "top": 950
+        },
+        {
+          "id": "pricing-link",
+          "height": 143,
+          "top": 1873
+        },
+        {
+          "id": "benefits",
+          "height": 1268,
+          "top": 2016
+        },
+        {
+          "id": "service-video",
+          "height": 412,
+          "top": 3283
+        },
+        {
+          "id": "why-choose",
+          "height": 1049,
+          "top": 3696
+        },
+        {
+          "id": "process",
+          "height": 706,
+          "top": 4744
+        },
+        {
+          "id": "brand-video",
+          "height": 635,
+          "top": 5451
+        },
+        {
+          "id": "city-directory",
+          "height": 514,
+          "top": 6086
+        },
+        {
+          "id": "testimonials",
+          "height": 858,
+          "top": 6600
+        },
+        {
+          "id": "faqs",
+          "height": 450,
+          "top": 7458
+        },
+        {
+          "id": "final-cta",
+          "height": 734,
+          "top": 7908
+        },
+        {
+          "id": "related",
+          "height": 503,
+          "top": 8642
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "hub",
+      "h1": "Google Workspace Reseller in Delhi NCR",
+      "tableWidths": [
+        702
+      ],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          false
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 747,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 162,
+          "top": 788
+        },
+        {
+          "id": "plan-comparison",
+          "height": 923,
+          "top": 950
+        },
+        {
+          "id": "pricing-link",
+          "height": 143,
+          "top": 1873
+        },
+        {
+          "id": "benefits",
+          "height": 1268,
+          "top": 2016
+        },
+        {
+          "id": "service-video",
+          "height": 412,
+          "top": 3283
+        },
+        {
+          "id": "why-choose",
+          "height": 1049,
+          "top": 3696
+        },
+        {
+          "id": "process",
+          "height": 706,
+          "top": 4744
+        },
+        {
+          "id": "brand-video",
+          "height": 635,
+          "top": 5451
+        },
+        {
+          "id": "city-directory",
+          "height": 514,
+          "top": 6086
+        },
+        {
+          "id": "testimonials",
+          "height": 858,
+          "top": 6600
+        },
+        {
+          "id": "faqs",
+          "height": 450,
+          "top": 7458
+        },
+        {
+          "id": "final-cta",
+          "height": 734,
+          "top": 7908
+        },
+        {
+          "id": "related",
+          "height": 503,
+          "top": 8642
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "hub",
+      "h1": "Google Workspace Reseller in Delhi NCR",
+      "tableWidths": [
+        702
+      ],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          false
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-hub-mobile.jpg"
+  },
+  {
+    "route": "/google-workspace/google-workspace-reseller-bangalore",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 1349,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 314,
+          "top": 1390
+        },
+        {
+          "id": "local-city",
+          "height": 1102,
+          "top": 1704
+        },
+        {
+          "id": "pricing",
+          "height": 2247,
+          "top": 2806
+        },
+        {
+          "id": "services",
+          "height": 1098,
+          "top": 5053
+        },
+        {
+          "id": "why-choose",
+          "height": 1981,
+          "top": 6151
+        },
+        {
+          "id": "process",
+          "height": 952,
+          "top": 8132
+        },
+        {
+          "id": "testimonials",
+          "height": 1291,
+          "top": 9084
+        },
+        {
+          "id": "faqs",
+          "height": 1384,
+          "top": 10375
+        },
+        {
+          "id": "final-cta",
+          "height": 838,
+          "top": 11759
+        },
+        {
+          "id": "related",
+          "height": 587,
+          "top": 12597
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "city",
+      "h1": "Google Workspace Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          true
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 1349,
+          "top": 41
+        },
+        {
+          "id": "trust",
+          "height": 314,
+          "top": 1390
+        },
+        {
+          "id": "local-city",
+          "height": 1102,
+          "top": 1704
+        },
+        {
+          "id": "pricing",
+          "height": 2247,
+          "top": 2806
+        },
+        {
+          "id": "services",
+          "height": 1098,
+          "top": 5053
+        },
+        {
+          "id": "why-choose",
+          "height": 1981,
+          "top": 6151
+        },
+        {
+          "id": "process",
+          "height": 952,
+          "top": 8132
+        },
+        {
+          "id": "testimonials",
+          "height": 1291,
+          "top": 9084
+        },
+        {
+          "id": "faqs",
+          "height": 1384,
+          "top": 10375
+        },
+        {
+          "id": "final-cta",
+          "height": 838,
+          "top": 11759
+        },
+        {
+          "id": "related",
+          "height": 587,
+          "top": 12597
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "city",
+      "h1": "Google Workspace Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [
+        [
+          "/gws-hub-poster.jpg",
+          true
+        ]
+      ],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-city-mobile.jpg"
+  },
+  {
+    "route": "/google-workspace/pricing",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 508,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 2353,
+          "top": 508
+        },
+        {
+          "id": "comparison",
+          "height": 1383,
+          "top": 2861
+        },
+        {
+          "id": "faqs",
+          "height": 1274,
+          "top": 4243
+        },
+        {
+          "id": "final-cta",
+          "height": 430,
+          "top": 5517
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing in India",
+      "tableWidths": [
+        848
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 508,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 2353,
+          "top": 508
+        },
+        {
+          "id": "comparison",
+          "height": 1383,
+          "top": 2861
+        },
+        {
+          "id": "faqs",
+          "height": 1274,
+          "top": 4243
+        },
+        {
+          "id": "final-cta",
+          "height": 430,
+          "top": 5517
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing in India",
+      "tableWidths": [
+        848
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-pricing-mobile.jpg"
+  },
+  {
+    "route": "/google-workspace/google-workspace-pricing",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 560,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 2323,
+          "top": 560
+        },
+        {
+          "id": "comparison",
+          "height": 1566,
+          "top": 2883
+        },
+        {
+          "id": "faqs",
+          "height": 950,
+          "top": 4449
+        },
+        {
+          "id": "final-cta",
+          "height": 613,
+          "top": 5399
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing for Indian Businesses",
+      "tableWidths": [
+        848
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 560,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 2323,
+          "top": 560
+        },
+        {
+          "id": "comparison",
+          "height": 1566,
+          "top": 2883
+        },
+        {
+          "id": "faqs",
+          "height": 950,
+          "top": 4449
+        },
+        {
+          "id": "final-cta",
+          "height": 613,
+          "top": 5399
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "pricing",
+      "h1": "Google Workspace Pricing for Indian Businesses",
+      "tableWidths": [
+        848
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "workspace-legacy-pricing-mobile.jpg"
+  },
+  {
+    "route": "/microsoft-365",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 650,
+          "top": 41
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "hub",
+      "h1": "Microsoft 365 Partner in Delhi NCR",
+      "tableWidths": [
+        576
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 650,
+          "top": 41
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "hub",
+      "h1": "Microsoft 365 Partner in Delhi NCR",
+      "tableWidths": [
+        576
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "m365-hub-mobile.jpg"
+  },
+  {
+    "route": "/microsoft-365/pricing",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 475,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 2315,
+          "top": 475
+        },
+        {
+          "id": "comparison",
+          "height": 1776,
+          "top": 2790
+        },
+        {
+          "id": "faqs",
+          "height": 1258,
+          "top": 4566
+        },
+        {
+          "id": "final-cta",
+          "height": 430,
+          "top": 5824
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "pricing",
+      "h1": "Pricing Plans",
+      "tableWidths": [
+        700
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 475,
+          "top": 0
+        },
+        {
+          "id": "pricing",
+          "height": 2315,
+          "top": 475
+        },
+        {
+          "id": "comparison",
+          "height": 1776,
+          "top": 2790
+        },
+        {
+          "id": "faqs",
+          "height": 1258,
+          "top": 4566
+        },
+        {
+          "id": "final-cta",
+          "height": 430,
+          "top": 5824
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "pricing",
+      "h1": "Pricing Plans",
+      "tableWidths": [
+        700
+      ],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "m365-pricing-mobile.jpg"
+  },
+  {
+    "route": "/microsoft-365/microsoft-365-reseller-bangalore",
+    "label": "mobile",
+    "before": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 1050,
+          "top": 41
+        },
+        {
+          "id": "What a Microsoft 365 Reseller Does for Bangalore Businesses",
+          "height": 1891,
+          "top": 1091
+        },
+        {
+          "id": "pricing",
+          "height": 2179,
+          "top": 2982
+        },
+        {
+          "id": "Microsoft 365 Reseller Services We Provide",
+          "height": 1681,
+          "top": 5161
+        },
+        {
+          "id": "why-choose",
+          "height": 1955,
+          "top": 6842
+        },
+        {
+          "id": "Industries We Support as Your Bangalore Microsoft 365 Reseller",
+          "height": 833,
+          "top": 8797
+        },
+        {
+          "id": "process",
+          "height": 952,
+          "top": 9630
+        },
+        {
+          "id": "What Our Microsoft 365 Reseller Clients Have Achieved",
+          "height": 448,
+          "top": 10582
+        },
+        {
+          "id": "Microsoft 365 Apps You Get Through Your Reseller",
+          "height": 603,
+          "top": 11030
+        },
+        {
+          "id": "testimonials",
+          "height": 1226,
+          "top": 11634
+        },
+        {
+          "id": "faqs",
+          "height": 1404,
+          "top": 12860
+        },
+        {
+          "id": "contact",
+          "height": 986,
+          "top": 14264
+        },
+        {
+          "id": "related",
+          "height": 581,
+          "top": 15250
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "city",
+      "h1": "Microsoft 365 Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 0
+    },
+    "after": {
+      "sections": [
+        {
+          "id": "hero",
+          "height": 1050,
+          "top": 41
+        },
+        {
+          "id": "What a Microsoft 365 Reseller Does for Bangalore Businesses",
+          "height": 1891,
+          "top": 1091
+        },
+        {
+          "id": "pricing",
+          "height": 2179,
+          "top": 2982
+        },
+        {
+          "id": "Microsoft 365 Reseller Services We Provide",
+          "height": 1681,
+          "top": 5161
+        },
+        {
+          "id": "why-choose",
+          "height": 1955,
+          "top": 6842
+        },
+        {
+          "id": "Industries We Support as Your Bangalore Microsoft 365 Reseller",
+          "height": 833,
+          "top": 8797
+        },
+        {
+          "id": "process",
+          "height": 952,
+          "top": 9630
+        },
+        {
+          "id": "What Our Microsoft 365 Reseller Clients Have Achieved",
+          "height": 448,
+          "top": 10582
+        },
+        {
+          "id": "Microsoft 365 Apps You Get Through Your Reseller",
+          "height": 603,
+          "top": 11030
+        },
+        {
+          "id": "testimonials",
+          "height": 1226,
+          "top": 11634
+        },
+        {
+          "id": "faqs",
+          "height": 1404,
+          "top": 12860
+        },
+        {
+          "id": "contact",
+          "height": 986,
+          "top": 14264
+        },
+        {
+          "id": "related",
+          "height": 581,
+          "top": 15250
+        }
+      ],
+      "contentWidth": 375,
+      "viewport": 375,
+      "template": "city",
+      "h1": "Microsoft 365 Reseller in Bangalore",
+      "tableWidths": [],
+      "heroPoster": [],
+      "heroPlay": 0,
+      "launcher": 1
+    },
+    "screenshot": "m365-city-mobile.jpg"
+  }
+]

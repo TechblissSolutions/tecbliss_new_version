@@ -1,12 +1,17 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
-import { Calendar, Clock, ArrowRight, Rss } from "lucide-react";
+import { Calendar, ChevronLeft, ChevronRight } from "lucide-react";
+import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 import { PageWrapper } from "@/components/page/PageWrapper";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
 
 export const Route = createFileRoute("/blog/")({
   component: BlogIndexPage,
+  validateSearch: (search: Record<string, unknown>): { page?: number } => {
+    const page = Number(search["page"]);
+    return Number.isSafeInteger(page) && page > 1 ? { page } : {};
+  },
   head: () => ({
     meta: [
       {
@@ -68,14 +73,14 @@ export interface WPPost {
   };
 }
 
-function fetchPosts(page = 1): Promise<WPPost[]> {
-  return fetch(
-    `${WP_API}/posts?per_page=10&page=${page}&_embed&_fields=id,slug,date,title,excerpt,_embedded,_links`,
-    { signal: AbortSignal.timeout(8000) }
-  ).then((r) => {
-    if (!r.ok) throw new Error(`WP API ${r.status}`);
-    return r.json();
-  });
+async function fetchPosts(page: number, signal: AbortSignal): Promise<{ posts: WPPost[]; totalPages: number }> {
+  const response = await fetch(
+    `${WP_API}/posts?per_page=10&page=${page}&_embed=wp:featuredmedia,wp:term&_fields=id,slug,date,title,excerpt,_embedded,_links`,
+    { signal: AbortSignal.any([signal, AbortSignal.timeout(20_000)]) },
+  );
+  if (!response.ok) throw new Error(`WP API ${response.status}`);
+
+  return { posts: await response.json(), totalPages: Number(response.headers.get("x-wp-totalpages")) || page };
 }
 
 function stripHtml(html: string) {
@@ -88,11 +93,6 @@ function formatDate(iso: string) {
     month: "short",
     year: "numeric",
   });
-}
-
-function readMins(html: string) {
-  const words = stripHtml(html).split(/\s+/).length;
-  return Math.max(1, Math.round(words / 200));
 }
 
 function PostCard({ post, i }: { post: WPPost; i: number }) {
@@ -140,61 +140,38 @@ function PostCard({ post, i }: { post: WPPost; i: number }) {
         )}
         <Link to="/blog/$slug" params={{ slug: post.slug }}>
           <h2
-            className="font-bold text-slate-900 text-lg leading-snug mb-2 group-hover:text-[oklch(0.43_0.15_258)] transition-colors line-clamp-2"
+            className="mb-2 font-heading text-lg font-bold leading-snug text-ink [overflow-wrap:anywhere] group-hover:text-deep"
             dangerouslySetInnerHTML={{ __html: post.title.rendered }}
           />
         </Link>
         <p className="text-slate-500 text-sm line-clamp-3 flex-1">
           {stripHtml(post.excerpt.rendered).slice(0, 160)}…
         </p>
-        <div className="flex items-center justify-between mt-4 pt-4 border-t border-slate-100">
-          <div className="flex items-center gap-3 text-xs text-slate-400">
-            <span className="flex items-center gap-1">
-              <Calendar size={12} />
-              {formatDate(post.date)}
-            </span>
-            <span className="flex items-center gap-1">
-              <Clock size={12} />
-              {readMins(post.excerpt.rendered)} min read
-            </span>
-          </div>
-          <Link
-            to="/blog/$slug"
-            params={{ slug: post.slug }}
-            className="text-xs font-semibold text-[oklch(0.6_0.16_245)] flex items-center gap-1 hover:gap-2 transition-all"
-          >
-            Read <ArrowRight size={12} />
-          </Link>
-        </div>
+        <time dateTime={post.date} className="mt-4 flex items-center gap-1.5 border-t border-border pt-4 text-xs text-muted-foreground">
+          <Calendar aria-hidden="true" size={14} /> {formatDate(post.date)}
+        </time>
       </div>
     </motion.article>
   );
 }
 
 function BlogIndexPage() {
-  const { data: posts, isLoading, isError } = useQuery({
-    queryKey: ["wp-posts", 1],
-    queryFn: () => fetchPosts(1),
+  const page = Route.useSearch().page ?? 1;
+  const { data, isLoading, isError, refetch } = useQuery({
+    queryKey: ["wp-posts", page],
+    queryFn: ({ signal }) => fetchPosts(page, signal),
     staleTime: 5 * 60 * 1000,
+    retry: false,
   });
+  const posts = data?.posts;
 
   return (
     <PageWrapper>
       {/* Hero */}
       <section className="pt-28 pb-16 bg-gradient-to-br from-[oklch(0.43_0.15_258)] to-[oklch(0.6_0.16_245)]">
         <div className="container mx-auto px-4 max-w-6xl">
-          <p className="text-sm text-blue-200 mb-2">
-            <a href="/" className="hover:text-white transition-colors">
-              Home
-            </a>{" "}
-            / <span className="text-white">Blog</span>
-          </p>
-          <div className="flex items-center gap-3">
-            <Rss className="text-[oklch(0.77_0.17_66)]" size={32} />
-            <h1 className="text-4xl md:text-5xl font-bold text-white">
-              TechBliss Blog
-            </h1>
-          </div>
+          <Breadcrumbs items={[{ label: "Blog" }]} className="mb-3 text-primary-foreground" />
+          <h1 className="font-heading text-4xl font-bold text-primary-foreground md:text-5xl">TechBliss Blog</h1>
           <p className="mt-4 text-blue-100 max-w-2xl text-lg">
             Insights on cloud computing, Google Workspace, Microsoft 365,
             digital marketing, and IT automation for growing businesses.
@@ -203,10 +180,10 @@ function BlogIndexPage() {
       </section>
 
       {/* Posts grid */}
-      <section className="py-20 bg-slate-50">
+      <section className="bg-surface py-10 sm:py-16" aria-label="Blog posts" aria-busy={isLoading}>
         <div className="container mx-auto px-4 max-w-6xl">
           {isLoading && (
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div aria-hidden="true" className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {Array.from({ length: 6 }).map((_, i) => (
                 <div
                   key={i}
@@ -225,17 +202,17 @@ function BlogIndexPage() {
           )}
 
           {isError && (
-            <div className="text-center py-16">
-              <p className="text-slate-500 mb-4">
-                Could not load posts right now.
-              </p>
+            <div className="py-12 text-center">
+              <p role="alert" className="mb-4 text-muted-foreground">This page of posts could not be loaded.</p>
+              <button type="button" onClick={() => void refetch()} className="inline-flex min-h-11 items-center rounded-xl border border-border px-4 font-semibold text-deep hover:bg-background">Retry</button>
+              {page > 1 && <Link to="/blog" search={{}} className="ml-4 font-semibold text-deep underline">Back to page 1</Link>}
               <a
-                href="https://techbliss.in/blog"
+                href="https://techbliss.in/blog/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[oklch(0.6_0.16_245)] font-semibold hover:underline"
+                className="ml-4 font-semibold text-deep underline"
               >
-                Visit the blog directly →
+                Open the WordPress blog
               </a>
             </div>
           )}
@@ -253,16 +230,22 @@ function BlogIndexPage() {
                   <PostCard key={post.id} post={post} i={i} />
                 ))}
               </div>
-              <div className="mt-10 text-center">
-                <a
-                  href="https://techbliss.in/blog"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 border-2 border-[oklch(0.6_0.16_245)] text-[oklch(0.6_0.16_245)] font-semibold px-8 py-3 rounded-xl hover:bg-blue-50 transition-colors"
-                >
-                  View all posts on WordPress <ArrowRight size={16} />
-                </a>
-              </div>
+              {data && data.totalPages > 1 && (
+                <nav aria-label="Blog pagination" className="mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-5">
+                  {page > 1 && (
+                    <Link to="/blog" search={page === 2 ? {} : { page: page - 1 }} className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-border bg-background px-3 font-semibold text-deep hover:border-primary">
+                      <ChevronLeft aria-hidden="true" size={16} /> Previous
+                    </Link>
+                  )}
+                  <span className="text-sm text-muted-foreground">Page {page} of {data.totalPages}</span>
+                  {page < data.totalPages && (
+                    <Link to="/blog" search={{ page: page + 1 }} className="inline-flex min-h-11 items-center gap-1 rounded-xl border border-border bg-background px-3 font-semibold text-deep hover:border-primary">
+                      Next <ChevronRight aria-hidden="true" size={16} />
+                    </Link>
+                  )}
+                </nav>
+              )}
+              <p className="mt-6 text-center text-sm"><a href="https://techbliss.in/blog/" className="text-deep underline underline-offset-4">WordPress blog archive</a></p>
             </>
           )}
         </div>

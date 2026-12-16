@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdsLandingPageRouteImport } from './routes/ads-landing-page'
 import { Route as AiAgentsSolutionRouteImport } from './routes/ai-agents-solution'
 import { Route as AiAutomationAgencyRouteImport } from './routes/ai-automation-agency'
@@ -20,6 +21,7 @@ import { Route as AmazonWebServicesRouteImport } from './routes/amazon-web-servi
 import { Route as AwsRouteImport } from './routes/aws'
 import { Route as BackupArchivingRouteImport } from './routes/backup-archiving'
 import { Route as BrandingORMRouteImport } from './routes/branding-o-r-m'
+import { Route as CareersRouteImport } from './routes/careers'
 import { Route as CelebrityInfluencerCollaborationsRouteImport } from './routes/celebrity-influencer-collaborations'
 import { Route as ChatbotSolutionRouteImport } from './routes/chatbot-solution'
 import { Route as CloudBusinessAutomationRouteImport } from './routes/cloud-business-automation'
@@ -28,6 +30,7 @@ import { Route as CommercialCorporateVideosRouteImport } from './routes/commerci
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ConversionRateOptimizationRouteImport } from './routes/conversion-rate-optimization'
 import { Route as CrmRouteImport } from './routes/crm'
+import { Route as CustomersRouteImport } from './routes/customers'
 import { Route as CyberSecurityRouteImport } from './routes/cyber-security'
 import { Route as DataMigrationSolutionRouteImport } from './routes/data-migration-solution'
 import { Route as DataSecurityRouteImport } from './routes/data-security'
@@ -38,9 +41,12 @@ import { Route as EcommerceSolutionRouteImport } from './routes/ecommerce-soluti
 import { Route as EmployeeTrainingSolutionRouteImport } from './routes/employee-training-solution'
 import { Route as EndToEndSupportRouteImport } from './routes/end-to-end-support'
 import { Route as ErpSolutionRouteImport } from './routes/erp-solution'
+import { Route as ErrorRouteImport } from './routes/error'
 import { Route as EventMarketingRouteImport } from './routes/event-marketing'
 import { Route as ExhibitionMarketingRouteImport } from './routes/exhibition-marketing'
+import { Route as FaqRouteImport } from './routes/faq'
 import { Route as GSuiteTrainingSolutionRouteImport } from './routes/g-suite-training-solution'
+import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as GoogleCloudPlatformRouteImport } from './routes/google-cloud-platform'
 import { Route as GoogleWorkspaceRouteImport } from './routes/google-workspace'
 import { Route as GraphicsSolutionRouteImport } from './routes/graphics-solution'
@@ -49,6 +55,7 @@ import { Route as HybridCloudRouteImport } from './routes/hybrid-cloud'
 import { Route as HybridMailRouteImport } from './routes/hybrid-mail'
 import { Route as InboundContentMarketingRouteImport } from './routes/inbound-content-marketing'
 import { Route as InternetLeasedLineSolutionRouteImport } from './routes/internet-leased-line-solution'
+import { Route as IvrRouteImport } from './routes/ivr'
 import { Route as LeadGenerationCompanyRouteImport } from './routes/lead-generation-company'
 import { Route as LeadGenerationSolutionRouteImport } from './routes/lead-generation-solution'
 import { Route as LinkedinAutomationAgencyRouteImport } from './routes/linkedin-automation-agency'
@@ -60,6 +67,7 @@ import { Route as MobileAppSolutionRouteImport } from './routes/mobile-app-solut
 import { Route as MplsSolutionRouteImport } from './routes/mpls-solution'
 import { Route as NetworkSecurityRouteImport } from './routes/network-security'
 import { Route as OutreachCampaignRouteImport } from './routes/outreach-campaign'
+import { Route as PartnerRouteImport } from './routes/partner'
 import { Route as PerformanceMarketingAgencyRouteImport } from './routes/performance-marketing-agency'
 import { Route as PerformanceMarketingSolutionRouteImport } from './routes/performance-marketing-solution'
 import { Route as PrintMediaMarketingRouteImport } from './routes/print-media-marketing'
@@ -68,11 +76,15 @@ import { Route as SeoAeoAgencyRouteImport } from './routes/seo-aeo-agency'
 import { Route as SeoSolutionRouteImport } from './routes/seo-solution'
 import { Route as SetupImplementationSolutionRouteImport } from './routes/setup-implementation-solution'
 import { Route as SipTrunkSolutionRouteImport } from './routes/sip-trunk-solution'
+import { Route as SocialMediaRouteImport } from './routes/social-media'
 import { Route as SocialMediaManagementRouteImport } from './routes/social-media-management'
 import { Route as SocialMediaMarketingSolutionRouteImport } from './routes/social-media-marketing-solution'
+import { Route as TempRouteImport } from './routes/temp'
+import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as UgcSocialMediaVideosRouteImport } from './routes/ugc-social-media-videos'
 import { Route as WebsiteSolutionRouteImport } from './routes/website-solution'
 import { Route as ZohoMailRouteImport } from './routes/zoho-mail'
+import { Route as ZohoMailPricingRouteImport } from './routes/zoho-mail-pricing'
 import { Route as AdsLandingPageGoogleWorkspaceBestPriceRouteImport } from './routes/ads-landing-page/google-workspace-best-price'
 import { Route as AdsLandingPageGoogleWorkspaceCostSavingsRouteImport } from './routes/ads-landing-page/google-workspace-cost-savings'
 import { Route as AdsLandingPageGoogleWorkspaceEnterprisePartnerRouteImport } from './routes/ads-landing-page/google-workspace-enterprise-partner'
@@ -92,7 +104,11 @@ import { Route as AwsAwsResellerKolkataRouteImport } from './routes/aws/aws-rese
 import { Route as AwsAwsResellerMumbaiRouteImport } from './routes/aws/aws-reseller-mumbai'
 import { Route as AwsAwsResellerPuneRouteImport } from './routes/aws/aws-reseller-pune'
 import { Route as AwsAwsS3ServicesRouteImport } from './routes/aws/aws-s3-services'
+import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as BlogSlugRouteImport } from './routes/blog/$slug'
 import { Route as GoogleWorkspaceIndexRouteImport } from './routes/google-workspace/index'
+import { Route as GoogleWorkspaceComparisonRouteImport } from './routes/google-workspace/comparison'
+import { Route as GoogleWorkspaceEducationRouteImport } from './routes/google-workspace/education'
 import { Route as GoogleWorkspaceGoogleWorkspaceBestPriceRouteImport } from './routes/google-workspace/google-workspace-best-price'
 import { Route as GoogleWorkspaceGoogleWorkspaceBusinessPlusRouteImport } from './routes/google-workspace/google-workspace-business-plus'
 import { Route as GoogleWorkspaceGoogleWorkspaceBusinessStandardRouteImport } from './routes/google-workspace/google-workspace-business-standard'
@@ -383,7 +399,11 @@ import { Route as GoogleWorkspaceGoogleWorkspaceResellerWarangalRouteImport } fr
 import { Route as GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRouteImport } from './routes/google-workspace/google-workspace-reseller-yamunanagar'
 import { Route as GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRouteImport } from './routes/google-workspace/google-workspace-zero-downtime-migration'
 import { Route as GoogleWorkspacePricingRouteImport } from './routes/google-workspace/pricing'
+import { Route as GoogleWorkspaceRenewalRouteImport } from './routes/google-workspace/renewal'
+import { Route as GoogleWorkspaceResellerRouteImport } from './routes/google-workspace/reseller'
+import { Route as Microsoft365IndexRouteImport } from './routes/microsoft-365/index'
 import { Route as Microsoft365ComparisonRouteImport } from './routes/microsoft-365/comparison'
+import { Route as Microsoft365EducationRouteImport } from './routes/microsoft-365/education'
 import { Route as Microsoft365Microsoft365BusinessBasicRouteImport } from './routes/microsoft-365/microsoft-365-business-basic'
 import { Route as Microsoft365Microsoft365BusinessPremiumRouteImport } from './routes/microsoft-365/microsoft-365-business-premium'
 import { Route as Microsoft365Microsoft365BusinessStandardRouteImport } from './routes/microsoft-365/microsoft-365-business-standard'
@@ -407,10 +427,16 @@ import { Route as Microsoft365Microsoft365ResellerGurgaonRouteImport } from './r
 import { Route as Microsoft365Microsoft365ResellerMumbaiRouteImport } from './routes/microsoft-365/microsoft-365-reseller-mumbai'
 import { Route as Microsoft365Microsoft365ResellerNoidaRouteImport } from './routes/microsoft-365/microsoft-365-reseller-noida'
 import { Route as Microsoft365PricingRouteImport } from './routes/microsoft-365/pricing'
+import { Route as GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRouteImport } from './routes/google-workspace/india/google-workspace-reseller-india'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdsLandingPageRoute = AdsLandingPageRouteImport.update({
@@ -463,6 +489,11 @@ const BrandingORMRoute = BrandingORMRouteImport.update({
   path: '/branding-o-r-m',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CareersRoute = CareersRouteImport.update({
+  id: '/careers',
+  path: '/careers',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CelebrityInfluencerCollaborationsRoute =
   CelebrityInfluencerCollaborationsRouteImport.update({
     id: '/celebrity-influencer-collaborations',
@@ -504,6 +535,11 @@ const ConversionRateOptimizationRoute =
 const CrmRoute = CrmRouteImport.update({
   id: '/crm',
   path: '/crm',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CustomersRoute = CustomersRouteImport.update({
+  id: '/customers',
+  path: '/customers',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CyberSecurityRoute = CyberSecurityRouteImport.update({
@@ -558,6 +594,11 @@ const ErpSolutionRoute = ErpSolutionRouteImport.update({
   path: '/erp-solution',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ErrorRoute = ErrorRouteImport.update({
+  id: '/error',
+  path: '/error',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EventMarketingRoute = EventMarketingRouteImport.update({
   id: '/event-marketing',
   path: '/event-marketing',
@@ -568,9 +609,19 @@ const ExhibitionMarketingRoute = ExhibitionMarketingRouteImport.update({
   path: '/exhibition-marketing',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GSuiteTrainingSolutionRoute = GSuiteTrainingSolutionRouteImport.update({
   id: '/g-suite-training-solution',
   path: '/g-suite-training-solution',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GalleryRoute = GalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
   getParentRoute: () => rootRouteImport,
 } as any)
 const GoogleCloudPlatformRoute = GoogleCloudPlatformRouteImport.update({
@@ -614,6 +665,11 @@ const InternetLeasedLineSolutionRoute =
     path: '/internet-leased-line-solution',
     getParentRoute: () => rootRouteImport,
   } as any)
+const IvrRoute = IvrRouteImport.update({
+  id: '/ivr',
+  path: '/ivr',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LeadGenerationCompanyRoute = LeadGenerationCompanyRouteImport.update({
   id: '/lead-generation-company',
   path: '/lead-generation-company',
@@ -670,6 +726,11 @@ const OutreachCampaignRoute = OutreachCampaignRouteImport.update({
   path: '/outreach-campaign',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PartnerRoute = PartnerRouteImport.update({
+  id: '/partner',
+  path: '/partner',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PerformanceMarketingAgencyRoute =
   PerformanceMarketingAgencyRouteImport.update({
     id: '/performance-marketing-agency',
@@ -713,6 +774,11 @@ const SipTrunkSolutionRoute = SipTrunkSolutionRouteImport.update({
   path: '/sip-trunk-solution',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SocialMediaRoute = SocialMediaRouteImport.update({
+  id: '/social-media',
+  path: '/social-media',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SocialMediaManagementRoute = SocialMediaManagementRouteImport.update({
   id: '/social-media-management',
   path: '/social-media-management',
@@ -724,6 +790,16 @@ const SocialMediaMarketingSolutionRoute =
     path: '/social-media-marketing-solution',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TempRoute = TempRouteImport.update({
+  id: '/temp',
+  path: '/temp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
+  id: '/terms-and-conditions',
+  path: '/terms-and-conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const UgcSocialMediaVideosRoute = UgcSocialMediaVideosRouteImport.update({
   id: '/ugc-social-media-videos',
   path: '/ugc-social-media-videos',
@@ -737,6 +813,11 @@ const WebsiteSolutionRoute = WebsiteSolutionRouteImport.update({
 const ZohoMailRoute = ZohoMailRouteImport.update({
   id: '/zoho-mail',
   path: '/zoho-mail',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ZohoMailPricingRoute = ZohoMailPricingRouteImport.update({
+  id: '/zoho-mail-pricing',
+  path: '/zoho-mail-pricing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdsLandingPageGoogleWorkspaceBestPriceRoute =
@@ -839,11 +920,33 @@ const AwsAwsS3ServicesRoute = AwsAwsS3ServicesRouteImport.update({
   path: '/aws-s3-services',
   getParentRoute: () => AwsRoute,
 } as any)
+const BlogIndexRoute = BlogIndexRouteImport.update({
+  id: '/blog/',
+  path: '/blog/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const GoogleWorkspaceIndexRoute = GoogleWorkspaceIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => GoogleWorkspaceRoute,
 } as any)
+const GoogleWorkspaceComparisonRoute =
+  GoogleWorkspaceComparisonRouteImport.update({
+    id: '/comparison',
+    path: '/comparison',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
+const GoogleWorkspaceEducationRoute =
+  GoogleWorkspaceEducationRouteImport.update({
+    id: '/education',
+    path: '/education',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
 const GoogleWorkspaceGoogleWorkspaceBestPriceRoute =
   GoogleWorkspaceGoogleWorkspaceBestPriceRouteImport.update({
     id: '/google-workspace-best-price',
@@ -2583,9 +2686,29 @@ const GoogleWorkspacePricingRoute = GoogleWorkspacePricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => GoogleWorkspaceRoute,
 } as any)
+const GoogleWorkspaceRenewalRoute = GoogleWorkspaceRenewalRouteImport.update({
+  id: '/renewal',
+  path: '/renewal',
+  getParentRoute: () => GoogleWorkspaceRoute,
+} as any)
+const GoogleWorkspaceResellerRoute = GoogleWorkspaceResellerRouteImport.update({
+  id: '/reseller',
+  path: '/reseller',
+  getParentRoute: () => GoogleWorkspaceRoute,
+} as any)
+const Microsoft365IndexRoute = Microsoft365IndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => Microsoft365Route,
+} as any)
 const Microsoft365ComparisonRoute = Microsoft365ComparisonRouteImport.update({
   id: '/comparison',
   path: '/comparison',
+  getParentRoute: () => Microsoft365Route,
+} as any)
+const Microsoft365EducationRoute = Microsoft365EducationRouteImport.update({
+  id: '/education',
+  path: '/education',
   getParentRoute: () => Microsoft365Route,
 } as any)
 const Microsoft365Microsoft365BusinessBasicRoute =
@@ -2725,9 +2848,16 @@ const Microsoft365PricingRoute = Microsoft365PricingRouteImport.update({
   path: '/pricing',
   getParentRoute: () => Microsoft365Route,
 } as any)
+const GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute =
+  GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRouteImport.update({
+    id: '/india/google-workspace-reseller-india',
+    path: '/india/google-workspace-reseller-india',
+    getParentRoute: () => GoogleWorkspaceRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/ads-landing-page': typeof AdsLandingPageRouteWithChildren
   '/ai-agents-solution': typeof AiAgentsSolutionRoute
   '/ai-automation-agency': typeof AiAutomationAgencyRoute
@@ -2738,6 +2868,7 @@ export interface FileRoutesByFullPath {
   '/aws': typeof AwsRouteWithChildren
   '/backup-archiving': typeof BackupArchivingRoute
   '/branding-o-r-m': typeof BrandingORMRoute
+  '/careers': typeof CareersRoute
   '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
   '/chatbot-solution': typeof ChatbotSolutionRoute
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
@@ -2746,6 +2877,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
   '/crm': typeof CrmRoute
+  '/customers': typeof CustomersRoute
   '/cyber-security': typeof CyberSecurityRoute
   '/data-migration-solution': typeof DataMigrationSolutionRoute
   '/data-security': typeof DataSecurityRoute
@@ -2756,9 +2888,12 @@ export interface FileRoutesByFullPath {
   '/employee-training-solution': typeof EmployeeTrainingSolutionRoute
   '/end-to-end-support': typeof EndToEndSupportRoute
   '/erp-solution': typeof ErpSolutionRoute
+  '/error': typeof ErrorRoute
   '/event-marketing': typeof EventMarketingRoute
   '/exhibition-marketing': typeof ExhibitionMarketingRoute
+  '/faq': typeof FaqRoute
   '/g-suite-training-solution': typeof GSuiteTrainingSolutionRoute
+  '/gallery': typeof GalleryRoute
   '/google-cloud-platform': typeof GoogleCloudPlatformRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
   '/graphics-solution': typeof GraphicsSolutionRoute
@@ -2767,6 +2902,7 @@ export interface FileRoutesByFullPath {
   '/hybrid-mail': typeof HybridMailRoute
   '/inbound-content-marketing': typeof InboundContentMarketingRoute
   '/internet-leased-line-solution': typeof InternetLeasedLineSolutionRoute
+  '/ivr': typeof IvrRoute
   '/lead-generation-company': typeof LeadGenerationCompanyRoute
   '/lead-generation-solution': typeof LeadGenerationSolutionRoute
   '/linkedin-automation-agency': typeof LinkedinAutomationAgencyRoute
@@ -2778,6 +2914,7 @@ export interface FileRoutesByFullPath {
   '/mpls-solution': typeof MplsSolutionRoute
   '/network-security': typeof NetworkSecurityRoute
   '/outreach-campaign': typeof OutreachCampaignRoute
+  '/partner': typeof PartnerRoute
   '/performance-marketing-agency': typeof PerformanceMarketingAgencyRoute
   '/performance-marketing-solution': typeof PerformanceMarketingSolutionRoute
   '/print-media-marketing': typeof PrintMediaMarketingRoute
@@ -2786,11 +2923,15 @@ export interface FileRoutesByFullPath {
   '/seo-solution': typeof SeoSolutionRoute
   '/setup-implementation-solution': typeof SetupImplementationSolutionRoute
   '/sip-trunk-solution': typeof SipTrunkSolutionRoute
+  '/social-media': typeof SocialMediaRoute
   '/social-media-management': typeof SocialMediaManagementRoute
   '/social-media-marketing-solution': typeof SocialMediaMarketingSolutionRoute
+  '/temp': typeof TempRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
   '/website-solution': typeof WebsiteSolutionRoute
   '/zoho-mail': typeof ZohoMailRoute
+  '/zoho-mail-pricing': typeof ZohoMailPricingRoute
   '/ads-landing-page/google-workspace-best-price': typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
   '/ads-landing-page/google-workspace-cost-savings': typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
   '/ads-landing-page/google-workspace-enterprise-partner': typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
@@ -2809,6 +2950,9 @@ export interface FileRoutesByFullPath {
   '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
   '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
   '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/google-workspace/comparison': typeof GoogleWorkspaceComparisonRoute
+  '/google-workspace/education': typeof GoogleWorkspaceEducationRoute
   '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -3099,7 +3243,10 @@ export interface FileRoutesByFullPath {
   '/google-workspace/google-workspace-reseller-yamunanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
   '/google-workspace/google-workspace-zero-downtime-migration': typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
+  '/google-workspace/renewal': typeof GoogleWorkspaceRenewalRoute
+  '/google-workspace/reseller': typeof GoogleWorkspaceResellerRoute
   '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
+  '/microsoft-365/education': typeof Microsoft365EducationRoute
   '/microsoft-365/microsoft-365-business-basic': typeof Microsoft365Microsoft365BusinessBasicRoute
   '/microsoft-365/microsoft-365-business-premium': typeof Microsoft365Microsoft365BusinessPremiumRoute
   '/microsoft-365/microsoft-365-business-standard': typeof Microsoft365Microsoft365BusinessStandardRoute
@@ -3124,10 +3271,14 @@ export interface FileRoutesByFullPath {
   '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/aws/': typeof AwsIndexRoute
+  '/blog/': typeof BlogIndexRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
+  '/microsoft-365/': typeof Microsoft365IndexRoute
+  '/google-workspace/india/google-workspace-reseller-india': typeof GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/ads-landing-page': typeof AdsLandingPageRouteWithChildren
   '/ai-agents-solution': typeof AiAgentsSolutionRoute
   '/ai-automation-agency': typeof AiAutomationAgencyRoute
@@ -3137,6 +3288,7 @@ export interface FileRoutesByTo {
   '/amazon-web-services': typeof AmazonWebServicesRoute
   '/backup-archiving': typeof BackupArchivingRoute
   '/branding-o-r-m': typeof BrandingORMRoute
+  '/careers': typeof CareersRoute
   '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
   '/chatbot-solution': typeof ChatbotSolutionRoute
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
@@ -3145,6 +3297,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
   '/crm': typeof CrmRoute
+  '/customers': typeof CustomersRoute
   '/cyber-security': typeof CyberSecurityRoute
   '/data-migration-solution': typeof DataMigrationSolutionRoute
   '/data-security': typeof DataSecurityRoute
@@ -3155,9 +3308,12 @@ export interface FileRoutesByTo {
   '/employee-training-solution': typeof EmployeeTrainingSolutionRoute
   '/end-to-end-support': typeof EndToEndSupportRoute
   '/erp-solution': typeof ErpSolutionRoute
+  '/error': typeof ErrorRoute
   '/event-marketing': typeof EventMarketingRoute
   '/exhibition-marketing': typeof ExhibitionMarketingRoute
+  '/faq': typeof FaqRoute
   '/g-suite-training-solution': typeof GSuiteTrainingSolutionRoute
+  '/gallery': typeof GalleryRoute
   '/google-cloud-platform': typeof GoogleCloudPlatformRoute
   '/graphics-solution': typeof GraphicsSolutionRoute
   '/high-production-cinematic': typeof HighProductionCinematicRoute
@@ -3165,17 +3321,18 @@ export interface FileRoutesByTo {
   '/hybrid-mail': typeof HybridMailRoute
   '/inbound-content-marketing': typeof InboundContentMarketingRoute
   '/internet-leased-line-solution': typeof InternetLeasedLineSolutionRoute
+  '/ivr': typeof IvrRoute
   '/lead-generation-company': typeof LeadGenerationCompanyRoute
   '/lead-generation-solution': typeof LeadGenerationSolutionRoute
   '/linkedin-automation-agency': typeof LinkedinAutomationAgencyRoute
   '/managed-support': typeof ManagedSupportRoute
-  '/microsoft-365': typeof Microsoft365RouteWithChildren
   '/microsoft-azure': typeof MicrosoftAzureRoute
   '/microsoft365-services': typeof Microsoft365ServicesRoute
   '/mobile-app-solution': typeof MobileAppSolutionRoute
   '/mpls-solution': typeof MplsSolutionRoute
   '/network-security': typeof NetworkSecurityRoute
   '/outreach-campaign': typeof OutreachCampaignRoute
+  '/partner': typeof PartnerRoute
   '/performance-marketing-agency': typeof PerformanceMarketingAgencyRoute
   '/performance-marketing-solution': typeof PerformanceMarketingSolutionRoute
   '/print-media-marketing': typeof PrintMediaMarketingRoute
@@ -3184,11 +3341,15 @@ export interface FileRoutesByTo {
   '/seo-solution': typeof SeoSolutionRoute
   '/setup-implementation-solution': typeof SetupImplementationSolutionRoute
   '/sip-trunk-solution': typeof SipTrunkSolutionRoute
+  '/social-media': typeof SocialMediaRoute
   '/social-media-management': typeof SocialMediaManagementRoute
   '/social-media-marketing-solution': typeof SocialMediaMarketingSolutionRoute
+  '/temp': typeof TempRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
   '/website-solution': typeof WebsiteSolutionRoute
   '/zoho-mail': typeof ZohoMailRoute
+  '/zoho-mail-pricing': typeof ZohoMailPricingRoute
   '/ads-landing-page/google-workspace-best-price': typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
   '/ads-landing-page/google-workspace-cost-savings': typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
   '/ads-landing-page/google-workspace-enterprise-partner': typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
@@ -3207,6 +3368,9 @@ export interface FileRoutesByTo {
   '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
   '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
   '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/google-workspace/comparison': typeof GoogleWorkspaceComparisonRoute
+  '/google-workspace/education': typeof GoogleWorkspaceEducationRoute
   '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -3497,7 +3661,10 @@ export interface FileRoutesByTo {
   '/google-workspace/google-workspace-reseller-yamunanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
   '/google-workspace/google-workspace-zero-downtime-migration': typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
+  '/google-workspace/renewal': typeof GoogleWorkspaceRenewalRoute
+  '/google-workspace/reseller': typeof GoogleWorkspaceResellerRoute
   '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
+  '/microsoft-365/education': typeof Microsoft365EducationRoute
   '/microsoft-365/microsoft-365-business-basic': typeof Microsoft365Microsoft365BusinessBasicRoute
   '/microsoft-365/microsoft-365-business-premium': typeof Microsoft365Microsoft365BusinessPremiumRoute
   '/microsoft-365/microsoft-365-business-standard': typeof Microsoft365Microsoft365BusinessStandardRoute
@@ -3522,11 +3689,15 @@ export interface FileRoutesByTo {
   '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/aws': typeof AwsIndexRoute
+  '/blog': typeof BlogIndexRoute
   '/google-workspace': typeof GoogleWorkspaceIndexRoute
+  '/microsoft-365': typeof Microsoft365IndexRoute
+  '/google-workspace/india/google-workspace-reseller-india': typeof GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/ads-landing-page': typeof AdsLandingPageRouteWithChildren
   '/ai-agents-solution': typeof AiAgentsSolutionRoute
   '/ai-automation-agency': typeof AiAutomationAgencyRoute
@@ -3537,6 +3708,7 @@ export interface FileRoutesById {
   '/aws': typeof AwsRouteWithChildren
   '/backup-archiving': typeof BackupArchivingRoute
   '/branding-o-r-m': typeof BrandingORMRoute
+  '/careers': typeof CareersRoute
   '/celebrity-influencer-collaborations': typeof CelebrityInfluencerCollaborationsRoute
   '/chatbot-solution': typeof ChatbotSolutionRoute
   '/cloud-business-automation': typeof CloudBusinessAutomationRoute
@@ -3545,6 +3717,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/conversion-rate-optimization': typeof ConversionRateOptimizationRoute
   '/crm': typeof CrmRoute
+  '/customers': typeof CustomersRoute
   '/cyber-security': typeof CyberSecurityRoute
   '/data-migration-solution': typeof DataMigrationSolutionRoute
   '/data-security': typeof DataSecurityRoute
@@ -3555,9 +3728,12 @@ export interface FileRoutesById {
   '/employee-training-solution': typeof EmployeeTrainingSolutionRoute
   '/end-to-end-support': typeof EndToEndSupportRoute
   '/erp-solution': typeof ErpSolutionRoute
+  '/error': typeof ErrorRoute
   '/event-marketing': typeof EventMarketingRoute
   '/exhibition-marketing': typeof ExhibitionMarketingRoute
+  '/faq': typeof FaqRoute
   '/g-suite-training-solution': typeof GSuiteTrainingSolutionRoute
+  '/gallery': typeof GalleryRoute
   '/google-cloud-platform': typeof GoogleCloudPlatformRoute
   '/google-workspace': typeof GoogleWorkspaceRouteWithChildren
   '/graphics-solution': typeof GraphicsSolutionRoute
@@ -3566,6 +3742,7 @@ export interface FileRoutesById {
   '/hybrid-mail': typeof HybridMailRoute
   '/inbound-content-marketing': typeof InboundContentMarketingRoute
   '/internet-leased-line-solution': typeof InternetLeasedLineSolutionRoute
+  '/ivr': typeof IvrRoute
   '/lead-generation-company': typeof LeadGenerationCompanyRoute
   '/lead-generation-solution': typeof LeadGenerationSolutionRoute
   '/linkedin-automation-agency': typeof LinkedinAutomationAgencyRoute
@@ -3577,6 +3754,7 @@ export interface FileRoutesById {
   '/mpls-solution': typeof MplsSolutionRoute
   '/network-security': typeof NetworkSecurityRoute
   '/outreach-campaign': typeof OutreachCampaignRoute
+  '/partner': typeof PartnerRoute
   '/performance-marketing-agency': typeof PerformanceMarketingAgencyRoute
   '/performance-marketing-solution': typeof PerformanceMarketingSolutionRoute
   '/print-media-marketing': typeof PrintMediaMarketingRoute
@@ -3585,11 +3763,15 @@ export interface FileRoutesById {
   '/seo-solution': typeof SeoSolutionRoute
   '/setup-implementation-solution': typeof SetupImplementationSolutionRoute
   '/sip-trunk-solution': typeof SipTrunkSolutionRoute
+  '/social-media': typeof SocialMediaRoute
   '/social-media-management': typeof SocialMediaManagementRoute
   '/social-media-marketing-solution': typeof SocialMediaMarketingSolutionRoute
+  '/temp': typeof TempRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/ugc-social-media-videos': typeof UgcSocialMediaVideosRoute
   '/website-solution': typeof WebsiteSolutionRoute
   '/zoho-mail': typeof ZohoMailRoute
+  '/zoho-mail-pricing': typeof ZohoMailPricingRoute
   '/ads-landing-page/google-workspace-best-price': typeof AdsLandingPageGoogleWorkspaceBestPriceRoute
   '/ads-landing-page/google-workspace-cost-savings': typeof AdsLandingPageGoogleWorkspaceCostSavingsRoute
   '/ads-landing-page/google-workspace-enterprise-partner': typeof AdsLandingPageGoogleWorkspaceEnterprisePartnerRoute
@@ -3608,6 +3790,9 @@ export interface FileRoutesById {
   '/aws/aws-reseller-mumbai': typeof AwsAwsResellerMumbaiRoute
   '/aws/aws-reseller-pune': typeof AwsAwsResellerPuneRoute
   '/aws/aws-s3-services': typeof AwsAwsS3ServicesRoute
+  '/blog/$slug': typeof BlogSlugRoute
+  '/google-workspace/comparison': typeof GoogleWorkspaceComparisonRoute
+  '/google-workspace/education': typeof GoogleWorkspaceEducationRoute
   '/google-workspace/google-workspace-best-price': typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   '/google-workspace/google-workspace-business-plus': typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   '/google-workspace/google-workspace-business-standard': typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -3898,7 +4083,10 @@ export interface FileRoutesById {
   '/google-workspace/google-workspace-reseller-yamunanagar': typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
   '/google-workspace/google-workspace-zero-downtime-migration': typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   '/google-workspace/pricing': typeof GoogleWorkspacePricingRoute
+  '/google-workspace/renewal': typeof GoogleWorkspaceRenewalRoute
+  '/google-workspace/reseller': typeof GoogleWorkspaceResellerRoute
   '/microsoft-365/comparison': typeof Microsoft365ComparisonRoute
+  '/microsoft-365/education': typeof Microsoft365EducationRoute
   '/microsoft-365/microsoft-365-business-basic': typeof Microsoft365Microsoft365BusinessBasicRoute
   '/microsoft-365/microsoft-365-business-premium': typeof Microsoft365Microsoft365BusinessPremiumRoute
   '/microsoft-365/microsoft-365-business-standard': typeof Microsoft365Microsoft365BusinessStandardRoute
@@ -3923,12 +4111,16 @@ export interface FileRoutesById {
   '/microsoft-365/microsoft-365-reseller-noida': typeof Microsoft365Microsoft365ResellerNoidaRoute
   '/microsoft-365/pricing': typeof Microsoft365PricingRoute
   '/aws/': typeof AwsIndexRoute
+  '/blog/': typeof BlogIndexRoute
   '/google-workspace/': typeof GoogleWorkspaceIndexRoute
+  '/microsoft-365/': typeof Microsoft365IndexRoute
+  '/google-workspace/india/google-workspace-reseller-india': typeof GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/about'
     | '/ads-landing-page'
     | '/ai-agents-solution'
     | '/ai-automation-agency'
@@ -3939,6 +4131,7 @@ export interface FileRouteTypes {
     | '/aws'
     | '/backup-archiving'
     | '/branding-o-r-m'
+    | '/careers'
     | '/celebrity-influencer-collaborations'
     | '/chatbot-solution'
     | '/cloud-business-automation'
@@ -3947,6 +4140,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/conversion-rate-optimization'
     | '/crm'
+    | '/customers'
     | '/cyber-security'
     | '/data-migration-solution'
     | '/data-security'
@@ -3957,9 +4151,12 @@ export interface FileRouteTypes {
     | '/employee-training-solution'
     | '/end-to-end-support'
     | '/erp-solution'
+    | '/error'
     | '/event-marketing'
     | '/exhibition-marketing'
+    | '/faq'
     | '/g-suite-training-solution'
+    | '/gallery'
     | '/google-cloud-platform'
     | '/google-workspace'
     | '/graphics-solution'
@@ -3968,6 +4165,7 @@ export interface FileRouteTypes {
     | '/hybrid-mail'
     | '/inbound-content-marketing'
     | '/internet-leased-line-solution'
+    | '/ivr'
     | '/lead-generation-company'
     | '/lead-generation-solution'
     | '/linkedin-automation-agency'
@@ -3979,6 +4177,7 @@ export interface FileRouteTypes {
     | '/mpls-solution'
     | '/network-security'
     | '/outreach-campaign'
+    | '/partner'
     | '/performance-marketing-agency'
     | '/performance-marketing-solution'
     | '/print-media-marketing'
@@ -3987,11 +4186,15 @@ export interface FileRouteTypes {
     | '/seo-solution'
     | '/setup-implementation-solution'
     | '/sip-trunk-solution'
+    | '/social-media'
     | '/social-media-management'
     | '/social-media-marketing-solution'
+    | '/temp'
+    | '/terms-and-conditions'
     | '/ugc-social-media-videos'
     | '/website-solution'
     | '/zoho-mail'
+    | '/zoho-mail-pricing'
     | '/ads-landing-page/google-workspace-best-price'
     | '/ads-landing-page/google-workspace-cost-savings'
     | '/ads-landing-page/google-workspace-enterprise-partner'
@@ -4010,6 +4213,9 @@ export interface FileRouteTypes {
     | '/aws/aws-reseller-mumbai'
     | '/aws/aws-reseller-pune'
     | '/aws/aws-s3-services'
+    | '/blog/$slug'
+    | '/google-workspace/comparison'
+    | '/google-workspace/education'
     | '/google-workspace/google-workspace-best-price'
     | '/google-workspace/google-workspace-business-plus'
     | '/google-workspace/google-workspace-business-standard'
@@ -4300,7 +4506,10 @@ export interface FileRouteTypes {
     | '/google-workspace/google-workspace-reseller-yamunanagar'
     | '/google-workspace/google-workspace-zero-downtime-migration'
     | '/google-workspace/pricing'
+    | '/google-workspace/renewal'
+    | '/google-workspace/reseller'
     | '/microsoft-365/comparison'
+    | '/microsoft-365/education'
     | '/microsoft-365/microsoft-365-business-basic'
     | '/microsoft-365/microsoft-365-business-premium'
     | '/microsoft-365/microsoft-365-business-standard'
@@ -4325,10 +4534,14 @@ export interface FileRouteTypes {
     | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
     | '/aws/'
+    | '/blog/'
     | '/google-workspace/'
+    | '/microsoft-365/'
+    | '/google-workspace/india/google-workspace-reseller-india'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about'
     | '/ads-landing-page'
     | '/ai-agents-solution'
     | '/ai-automation-agency'
@@ -4338,6 +4551,7 @@ export interface FileRouteTypes {
     | '/amazon-web-services'
     | '/backup-archiving'
     | '/branding-o-r-m'
+    | '/careers'
     | '/celebrity-influencer-collaborations'
     | '/chatbot-solution'
     | '/cloud-business-automation'
@@ -4346,6 +4560,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/conversion-rate-optimization'
     | '/crm'
+    | '/customers'
     | '/cyber-security'
     | '/data-migration-solution'
     | '/data-security'
@@ -4356,9 +4571,12 @@ export interface FileRouteTypes {
     | '/employee-training-solution'
     | '/end-to-end-support'
     | '/erp-solution'
+    | '/error'
     | '/event-marketing'
     | '/exhibition-marketing'
+    | '/faq'
     | '/g-suite-training-solution'
+    | '/gallery'
     | '/google-cloud-platform'
     | '/graphics-solution'
     | '/high-production-cinematic'
@@ -4366,17 +4584,18 @@ export interface FileRouteTypes {
     | '/hybrid-mail'
     | '/inbound-content-marketing'
     | '/internet-leased-line-solution'
+    | '/ivr'
     | '/lead-generation-company'
     | '/lead-generation-solution'
     | '/linkedin-automation-agency'
     | '/managed-support'
-    | '/microsoft-365'
     | '/microsoft-azure'
     | '/microsoft365-services'
     | '/mobile-app-solution'
     | '/mpls-solution'
     | '/network-security'
     | '/outreach-campaign'
+    | '/partner'
     | '/performance-marketing-agency'
     | '/performance-marketing-solution'
     | '/print-media-marketing'
@@ -4385,11 +4604,15 @@ export interface FileRouteTypes {
     | '/seo-solution'
     | '/setup-implementation-solution'
     | '/sip-trunk-solution'
+    | '/social-media'
     | '/social-media-management'
     | '/social-media-marketing-solution'
+    | '/temp'
+    | '/terms-and-conditions'
     | '/ugc-social-media-videos'
     | '/website-solution'
     | '/zoho-mail'
+    | '/zoho-mail-pricing'
     | '/ads-landing-page/google-workspace-best-price'
     | '/ads-landing-page/google-workspace-cost-savings'
     | '/ads-landing-page/google-workspace-enterprise-partner'
@@ -4408,6 +4631,9 @@ export interface FileRouteTypes {
     | '/aws/aws-reseller-mumbai'
     | '/aws/aws-reseller-pune'
     | '/aws/aws-s3-services'
+    | '/blog/$slug'
+    | '/google-workspace/comparison'
+    | '/google-workspace/education'
     | '/google-workspace/google-workspace-best-price'
     | '/google-workspace/google-workspace-business-plus'
     | '/google-workspace/google-workspace-business-standard'
@@ -4698,7 +4924,10 @@ export interface FileRouteTypes {
     | '/google-workspace/google-workspace-reseller-yamunanagar'
     | '/google-workspace/google-workspace-zero-downtime-migration'
     | '/google-workspace/pricing'
+    | '/google-workspace/renewal'
+    | '/google-workspace/reseller'
     | '/microsoft-365/comparison'
+    | '/microsoft-365/education'
     | '/microsoft-365/microsoft-365-business-basic'
     | '/microsoft-365/microsoft-365-business-premium'
     | '/microsoft-365/microsoft-365-business-standard'
@@ -4723,10 +4952,14 @@ export interface FileRouteTypes {
     | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
     | '/aws'
+    | '/blog'
     | '/google-workspace'
+    | '/microsoft-365'
+    | '/google-workspace/india/google-workspace-reseller-india'
   id:
     | '__root__'
     | '/'
+    | '/about'
     | '/ads-landing-page'
     | '/ai-agents-solution'
     | '/ai-automation-agency'
@@ -4737,6 +4970,7 @@ export interface FileRouteTypes {
     | '/aws'
     | '/backup-archiving'
     | '/branding-o-r-m'
+    | '/careers'
     | '/celebrity-influencer-collaborations'
     | '/chatbot-solution'
     | '/cloud-business-automation'
@@ -4745,6 +4979,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/conversion-rate-optimization'
     | '/crm'
+    | '/customers'
     | '/cyber-security'
     | '/data-migration-solution'
     | '/data-security'
@@ -4755,9 +4990,12 @@ export interface FileRouteTypes {
     | '/employee-training-solution'
     | '/end-to-end-support'
     | '/erp-solution'
+    | '/error'
     | '/event-marketing'
     | '/exhibition-marketing'
+    | '/faq'
     | '/g-suite-training-solution'
+    | '/gallery'
     | '/google-cloud-platform'
     | '/google-workspace'
     | '/graphics-solution'
@@ -4766,6 +5004,7 @@ export interface FileRouteTypes {
     | '/hybrid-mail'
     | '/inbound-content-marketing'
     | '/internet-leased-line-solution'
+    | '/ivr'
     | '/lead-generation-company'
     | '/lead-generation-solution'
     | '/linkedin-automation-agency'
@@ -4777,6 +5016,7 @@ export interface FileRouteTypes {
     | '/mpls-solution'
     | '/network-security'
     | '/outreach-campaign'
+    | '/partner'
     | '/performance-marketing-agency'
     | '/performance-marketing-solution'
     | '/print-media-marketing'
@@ -4785,11 +5025,15 @@ export interface FileRouteTypes {
     | '/seo-solution'
     | '/setup-implementation-solution'
     | '/sip-trunk-solution'
+    | '/social-media'
     | '/social-media-management'
     | '/social-media-marketing-solution'
+    | '/temp'
+    | '/terms-and-conditions'
     | '/ugc-social-media-videos'
     | '/website-solution'
     | '/zoho-mail'
+    | '/zoho-mail-pricing'
     | '/ads-landing-page/google-workspace-best-price'
     | '/ads-landing-page/google-workspace-cost-savings'
     | '/ads-landing-page/google-workspace-enterprise-partner'
@@ -4808,6 +5052,9 @@ export interface FileRouteTypes {
     | '/aws/aws-reseller-mumbai'
     | '/aws/aws-reseller-pune'
     | '/aws/aws-s3-services'
+    | '/blog/$slug'
+    | '/google-workspace/comparison'
+    | '/google-workspace/education'
     | '/google-workspace/google-workspace-best-price'
     | '/google-workspace/google-workspace-business-plus'
     | '/google-workspace/google-workspace-business-standard'
@@ -5098,7 +5345,10 @@ export interface FileRouteTypes {
     | '/google-workspace/google-workspace-reseller-yamunanagar'
     | '/google-workspace/google-workspace-zero-downtime-migration'
     | '/google-workspace/pricing'
+    | '/google-workspace/renewal'
+    | '/google-workspace/reseller'
     | '/microsoft-365/comparison'
+    | '/microsoft-365/education'
     | '/microsoft-365/microsoft-365-business-basic'
     | '/microsoft-365/microsoft-365-business-premium'
     | '/microsoft-365/microsoft-365-business-standard'
@@ -5123,11 +5373,15 @@ export interface FileRouteTypes {
     | '/microsoft-365/microsoft-365-reseller-noida'
     | '/microsoft-365/pricing'
     | '/aws/'
+    | '/blog/'
     | '/google-workspace/'
+    | '/microsoft-365/'
+    | '/google-workspace/india/google-workspace-reseller-india'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
   AdsLandingPageRoute: typeof AdsLandingPageRouteWithChildren
   AiAgentsSolutionRoute: typeof AiAgentsSolutionRoute
   AiAutomationAgencyRoute: typeof AiAutomationAgencyRoute
@@ -5138,6 +5392,7 @@ export interface RootRouteChildren {
   AwsRoute: typeof AwsRouteWithChildren
   BackupArchivingRoute: typeof BackupArchivingRoute
   BrandingORMRoute: typeof BrandingORMRoute
+  CareersRoute: typeof CareersRoute
   CelebrityInfluencerCollaborationsRoute: typeof CelebrityInfluencerCollaborationsRoute
   ChatbotSolutionRoute: typeof ChatbotSolutionRoute
   CloudBusinessAutomationRoute: typeof CloudBusinessAutomationRoute
@@ -5146,6 +5401,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   ConversionRateOptimizationRoute: typeof ConversionRateOptimizationRoute
   CrmRoute: typeof CrmRoute
+  CustomersRoute: typeof CustomersRoute
   CyberSecurityRoute: typeof CyberSecurityRoute
   DataMigrationSolutionRoute: typeof DataMigrationSolutionRoute
   DataSecurityRoute: typeof DataSecurityRoute
@@ -5156,9 +5412,12 @@ export interface RootRouteChildren {
   EmployeeTrainingSolutionRoute: typeof EmployeeTrainingSolutionRoute
   EndToEndSupportRoute: typeof EndToEndSupportRoute
   ErpSolutionRoute: typeof ErpSolutionRoute
+  ErrorRoute: typeof ErrorRoute
   EventMarketingRoute: typeof EventMarketingRoute
   ExhibitionMarketingRoute: typeof ExhibitionMarketingRoute
+  FaqRoute: typeof FaqRoute
   GSuiteTrainingSolutionRoute: typeof GSuiteTrainingSolutionRoute
+  GalleryRoute: typeof GalleryRoute
   GoogleCloudPlatformRoute: typeof GoogleCloudPlatformRoute
   GoogleWorkspaceRoute: typeof GoogleWorkspaceRouteWithChildren
   GraphicsSolutionRoute: typeof GraphicsSolutionRoute
@@ -5167,6 +5426,7 @@ export interface RootRouteChildren {
   HybridMailRoute: typeof HybridMailRoute
   InboundContentMarketingRoute: typeof InboundContentMarketingRoute
   InternetLeasedLineSolutionRoute: typeof InternetLeasedLineSolutionRoute
+  IvrRoute: typeof IvrRoute
   LeadGenerationCompanyRoute: typeof LeadGenerationCompanyRoute
   LeadGenerationSolutionRoute: typeof LeadGenerationSolutionRoute
   LinkedinAutomationAgencyRoute: typeof LinkedinAutomationAgencyRoute
@@ -5178,6 +5438,7 @@ export interface RootRouteChildren {
   MplsSolutionRoute: typeof MplsSolutionRoute
   NetworkSecurityRoute: typeof NetworkSecurityRoute
   OutreachCampaignRoute: typeof OutreachCampaignRoute
+  PartnerRoute: typeof PartnerRoute
   PerformanceMarketingAgencyRoute: typeof PerformanceMarketingAgencyRoute
   PerformanceMarketingSolutionRoute: typeof PerformanceMarketingSolutionRoute
   PrintMediaMarketingRoute: typeof PrintMediaMarketingRoute
@@ -5186,11 +5447,17 @@ export interface RootRouteChildren {
   SeoSolutionRoute: typeof SeoSolutionRoute
   SetupImplementationSolutionRoute: typeof SetupImplementationSolutionRoute
   SipTrunkSolutionRoute: typeof SipTrunkSolutionRoute
+  SocialMediaRoute: typeof SocialMediaRoute
   SocialMediaManagementRoute: typeof SocialMediaManagementRoute
   SocialMediaMarketingSolutionRoute: typeof SocialMediaMarketingSolutionRoute
+  TempRoute: typeof TempRoute
+  TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   UgcSocialMediaVideosRoute: typeof UgcSocialMediaVideosRoute
   WebsiteSolutionRoute: typeof WebsiteSolutionRoute
   ZohoMailRoute: typeof ZohoMailRoute
+  ZohoMailPricingRoute: typeof ZohoMailPricingRoute
+  BlogSlugRoute: typeof BlogSlugRoute
+  BlogIndexRoute: typeof BlogIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -5200,6 +5467,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ads-landing-page': {
@@ -5272,6 +5546,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BrandingORMRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/careers': {
+      id: '/careers'
+      path: '/careers'
+      fullPath: '/careers'
+      preLoaderRoute: typeof CareersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/celebrity-influencer-collaborations': {
       id: '/celebrity-influencer-collaborations'
       path: '/celebrity-influencer-collaborations'
@@ -5326,6 +5607,13 @@ declare module '@tanstack/react-router' {
       path: '/crm'
       fullPath: '/crm'
       preLoaderRoute: typeof CrmRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/customers': {
+      id: '/customers'
+      path: '/customers'
+      fullPath: '/customers'
+      preLoaderRoute: typeof CustomersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cyber-security': {
@@ -5398,6 +5686,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ErpSolutionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/error': {
+      id: '/error'
+      path: '/error'
+      fullPath: '/error'
+      preLoaderRoute: typeof ErrorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/event-marketing': {
       id: '/event-marketing'
       path: '/event-marketing'
@@ -5412,11 +5707,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ExhibitionMarketingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/g-suite-training-solution': {
       id: '/g-suite-training-solution'
       path: '/g-suite-training-solution'
       fullPath: '/g-suite-training-solution'
       preLoaderRoute: typeof GSuiteTrainingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/gallery': {
+      id: '/gallery'
+      path: '/gallery'
+      fullPath: '/gallery'
+      preLoaderRoute: typeof GalleryRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/google-cloud-platform': {
@@ -5473,6 +5782,13 @@ declare module '@tanstack/react-router' {
       path: '/internet-leased-line-solution'
       fullPath: '/internet-leased-line-solution'
       preLoaderRoute: typeof InternetLeasedLineSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ivr': {
+      id: '/ivr'
+      path: '/ivr'
+      fullPath: '/ivr'
+      preLoaderRoute: typeof IvrRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/lead-generation-company': {
@@ -5552,6 +5868,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof OutreachCampaignRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/partner': {
+      id: '/partner'
+      path: '/partner'
+      fullPath: '/partner'
+      preLoaderRoute: typeof PartnerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/performance-marketing-agency': {
       id: '/performance-marketing-agency'
       path: '/performance-marketing-agency'
@@ -5608,6 +5931,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SipTrunkSolutionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/social-media': {
+      id: '/social-media'
+      path: '/social-media'
+      fullPath: '/social-media'
+      preLoaderRoute: typeof SocialMediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/social-media-management': {
       id: '/social-media-management'
       path: '/social-media-management'
@@ -5620,6 +5950,20 @@ declare module '@tanstack/react-router' {
       path: '/social-media-marketing-solution'
       fullPath: '/social-media-marketing-solution'
       preLoaderRoute: typeof SocialMediaMarketingSolutionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/temp': {
+      id: '/temp'
+      path: '/temp'
+      fullPath: '/temp'
+      preLoaderRoute: typeof TempRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms-and-conditions': {
+      id: '/terms-and-conditions'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof TermsAndConditionsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ugc-social-media-videos': {
@@ -5641,6 +5985,13 @@ declare module '@tanstack/react-router' {
       path: '/zoho-mail'
       fullPath: '/zoho-mail'
       preLoaderRoute: typeof ZohoMailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/zoho-mail-pricing': {
+      id: '/zoho-mail-pricing'
+      path: '/zoho-mail-pricing'
+      fullPath: '/zoho-mail-pricing'
+      preLoaderRoute: typeof ZohoMailPricingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/ads-landing-page/google-workspace-best-price': {
@@ -5776,11 +6127,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AwsAwsS3ServicesRouteImport
       parentRoute: typeof AwsRoute
     }
+    '/blog/': {
+      id: '/blog/'
+      path: '/blog'
+      fullPath: '/blog/'
+      preLoaderRoute: typeof BlogIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog/$slug': {
+      id: '/blog/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/google-workspace/': {
       id: '/google-workspace/'
       path: '/'
       fullPath: '/google-workspace/'
       preLoaderRoute: typeof GoogleWorkspaceIndexRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/comparison': {
+      id: '/google-workspace/comparison'
+      path: '/comparison'
+      fullPath: '/google-workspace/comparison'
+      preLoaderRoute: typeof GoogleWorkspaceComparisonRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/education': {
+      id: '/google-workspace/education'
+      path: '/education'
+      fullPath: '/google-workspace/education'
+      preLoaderRoute: typeof GoogleWorkspaceEducationRouteImport
       parentRoute: typeof GoogleWorkspaceRoute
     }
     '/google-workspace/google-workspace-best-price': {
@@ -7813,11 +8192,39 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GoogleWorkspacePricingRouteImport
       parentRoute: typeof GoogleWorkspaceRoute
     }
+    '/google-workspace/renewal': {
+      id: '/google-workspace/renewal'
+      path: '/renewal'
+      fullPath: '/google-workspace/renewal'
+      preLoaderRoute: typeof GoogleWorkspaceRenewalRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/google-workspace/reseller': {
+      id: '/google-workspace/reseller'
+      path: '/reseller'
+      fullPath: '/google-workspace/reseller'
+      preLoaderRoute: typeof GoogleWorkspaceResellerRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
+    '/microsoft-365/': {
+      id: '/microsoft-365/'
+      path: '/'
+      fullPath: '/microsoft-365/'
+      preLoaderRoute: typeof Microsoft365IndexRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
     '/microsoft-365/comparison': {
       id: '/microsoft-365/comparison'
       path: '/comparison'
       fullPath: '/microsoft-365/comparison'
       preLoaderRoute: typeof Microsoft365ComparisonRouteImport
+      parentRoute: typeof Microsoft365Route
+    }
+    '/microsoft-365/education': {
+      id: '/microsoft-365/education'
+      path: '/education'
+      fullPath: '/microsoft-365/education'
+      preLoaderRoute: typeof Microsoft365EducationRouteImport
       parentRoute: typeof Microsoft365Route
     }
     '/microsoft-365/microsoft-365-business-basic': {
@@ -7981,6 +8388,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Microsoft365PricingRouteImport
       parentRoute: typeof Microsoft365Route
     }
+    '/google-workspace/india/google-workspace-reseller-india': {
+      id: '/google-workspace/india/google-workspace-reseller-india'
+      path: '/india/google-workspace-reseller-india'
+      fullPath: '/google-workspace/india/google-workspace-reseller-india'
+      preLoaderRoute: typeof GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRouteImport
+      parentRoute: typeof GoogleWorkspaceRoute
+    }
   }
 }
 
@@ -8045,6 +8459,8 @@ const AwsRouteChildren: AwsRouteChildren = {
 const AwsRouteWithChildren = AwsRoute._addFileChildren(AwsRouteChildren)
 
 interface GoogleWorkspaceRouteChildren {
+  GoogleWorkspaceComparisonRoute: typeof GoogleWorkspaceComparisonRoute
+  GoogleWorkspaceEducationRoute: typeof GoogleWorkspaceEducationRoute
   GoogleWorkspaceGoogleWorkspaceBestPriceRoute: typeof GoogleWorkspaceGoogleWorkspaceBestPriceRoute
   GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute
   GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute: typeof GoogleWorkspaceGoogleWorkspaceBusinessStandardRoute
@@ -8335,10 +8751,15 @@ interface GoogleWorkspaceRouteChildren {
   GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute: typeof GoogleWorkspaceGoogleWorkspaceResellerYamunanagarRoute
   GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute: typeof GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute
   GoogleWorkspacePricingRoute: typeof GoogleWorkspacePricingRoute
+  GoogleWorkspaceRenewalRoute: typeof GoogleWorkspaceRenewalRoute
+  GoogleWorkspaceResellerRoute: typeof GoogleWorkspaceResellerRoute
   GoogleWorkspaceIndexRoute: typeof GoogleWorkspaceIndexRoute
+  GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute: typeof GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute
 }
 
 const GoogleWorkspaceRouteChildren: GoogleWorkspaceRouteChildren = {
+  GoogleWorkspaceComparisonRoute: GoogleWorkspaceComparisonRoute,
+  GoogleWorkspaceEducationRoute: GoogleWorkspaceEducationRoute,
   GoogleWorkspaceGoogleWorkspaceBestPriceRoute:
     GoogleWorkspaceGoogleWorkspaceBestPriceRoute,
   GoogleWorkspaceGoogleWorkspaceBusinessPlusRoute:
@@ -8918,7 +9339,11 @@ const GoogleWorkspaceRouteChildren: GoogleWorkspaceRouteChildren = {
   GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute:
     GoogleWorkspaceGoogleWorkspaceZeroDowntimeMigrationRoute,
   GoogleWorkspacePricingRoute: GoogleWorkspacePricingRoute,
+  GoogleWorkspaceRenewalRoute: GoogleWorkspaceRenewalRoute,
+  GoogleWorkspaceResellerRoute: GoogleWorkspaceResellerRoute,
   GoogleWorkspaceIndexRoute: GoogleWorkspaceIndexRoute,
+  GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute:
+    GoogleWorkspaceIndiaGoogleWorkspaceResellerIndiaRoute,
 }
 
 const GoogleWorkspaceRouteWithChildren = GoogleWorkspaceRoute._addFileChildren(
@@ -8927,6 +9352,7 @@ const GoogleWorkspaceRouteWithChildren = GoogleWorkspaceRoute._addFileChildren(
 
 interface Microsoft365RouteChildren {
   Microsoft365ComparisonRoute: typeof Microsoft365ComparisonRoute
+  Microsoft365EducationRoute: typeof Microsoft365EducationRoute
   Microsoft365Microsoft365BusinessBasicRoute: typeof Microsoft365Microsoft365BusinessBasicRoute
   Microsoft365Microsoft365BusinessPremiumRoute: typeof Microsoft365Microsoft365BusinessPremiumRoute
   Microsoft365Microsoft365BusinessStandardRoute: typeof Microsoft365Microsoft365BusinessStandardRoute
@@ -8950,10 +9376,12 @@ interface Microsoft365RouteChildren {
   Microsoft365Microsoft365ResellerMumbaiRoute: typeof Microsoft365Microsoft365ResellerMumbaiRoute
   Microsoft365Microsoft365ResellerNoidaRoute: typeof Microsoft365Microsoft365ResellerNoidaRoute
   Microsoft365PricingRoute: typeof Microsoft365PricingRoute
+  Microsoft365IndexRoute: typeof Microsoft365IndexRoute
 }
 
 const Microsoft365RouteChildren: Microsoft365RouteChildren = {
   Microsoft365ComparisonRoute: Microsoft365ComparisonRoute,
+  Microsoft365EducationRoute: Microsoft365EducationRoute,
   Microsoft365Microsoft365BusinessBasicRoute:
     Microsoft365Microsoft365BusinessBasicRoute,
   Microsoft365Microsoft365BusinessPremiumRoute:
@@ -8999,6 +9427,7 @@ const Microsoft365RouteChildren: Microsoft365RouteChildren = {
   Microsoft365Microsoft365ResellerNoidaRoute:
     Microsoft365Microsoft365ResellerNoidaRoute,
   Microsoft365PricingRoute: Microsoft365PricingRoute,
+  Microsoft365IndexRoute: Microsoft365IndexRoute,
 }
 
 const Microsoft365RouteWithChildren = Microsoft365Route._addFileChildren(
@@ -9007,6 +9436,7 @@ const Microsoft365RouteWithChildren = Microsoft365Route._addFileChildren(
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
   AdsLandingPageRoute: AdsLandingPageRouteWithChildren,
   AiAgentsSolutionRoute: AiAgentsSolutionRoute,
   AiAutomationAgencyRoute: AiAutomationAgencyRoute,
@@ -9017,6 +9447,7 @@ const rootRouteChildren: RootRouteChildren = {
   AwsRoute: AwsRouteWithChildren,
   BackupArchivingRoute: BackupArchivingRoute,
   BrandingORMRoute: BrandingORMRoute,
+  CareersRoute: CareersRoute,
   CelebrityInfluencerCollaborationsRoute:
     CelebrityInfluencerCollaborationsRoute,
   ChatbotSolutionRoute: ChatbotSolutionRoute,
@@ -9026,6 +9457,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   ConversionRateOptimizationRoute: ConversionRateOptimizationRoute,
   CrmRoute: CrmRoute,
+  CustomersRoute: CustomersRoute,
   CyberSecurityRoute: CyberSecurityRoute,
   DataMigrationSolutionRoute: DataMigrationSolutionRoute,
   DataSecurityRoute: DataSecurityRoute,
@@ -9036,9 +9468,12 @@ const rootRouteChildren: RootRouteChildren = {
   EmployeeTrainingSolutionRoute: EmployeeTrainingSolutionRoute,
   EndToEndSupportRoute: EndToEndSupportRoute,
   ErpSolutionRoute: ErpSolutionRoute,
+  ErrorRoute: ErrorRoute,
   EventMarketingRoute: EventMarketingRoute,
   ExhibitionMarketingRoute: ExhibitionMarketingRoute,
+  FaqRoute: FaqRoute,
   GSuiteTrainingSolutionRoute: GSuiteTrainingSolutionRoute,
+  GalleryRoute: GalleryRoute,
   GoogleCloudPlatformRoute: GoogleCloudPlatformRoute,
   GoogleWorkspaceRoute: GoogleWorkspaceRouteWithChildren,
   GraphicsSolutionRoute: GraphicsSolutionRoute,
@@ -9047,6 +9482,7 @@ const rootRouteChildren: RootRouteChildren = {
   HybridMailRoute: HybridMailRoute,
   InboundContentMarketingRoute: InboundContentMarketingRoute,
   InternetLeasedLineSolutionRoute: InternetLeasedLineSolutionRoute,
+  IvrRoute: IvrRoute,
   LeadGenerationCompanyRoute: LeadGenerationCompanyRoute,
   LeadGenerationSolutionRoute: LeadGenerationSolutionRoute,
   LinkedinAutomationAgencyRoute: LinkedinAutomationAgencyRoute,
@@ -9058,6 +9494,7 @@ const rootRouteChildren: RootRouteChildren = {
   MplsSolutionRoute: MplsSolutionRoute,
   NetworkSecurityRoute: NetworkSecurityRoute,
   OutreachCampaignRoute: OutreachCampaignRoute,
+  PartnerRoute: PartnerRoute,
   PerformanceMarketingAgencyRoute: PerformanceMarketingAgencyRoute,
   PerformanceMarketingSolutionRoute: PerformanceMarketingSolutionRoute,
   PrintMediaMarketingRoute: PrintMediaMarketingRoute,
@@ -9066,11 +9503,17 @@ const rootRouteChildren: RootRouteChildren = {
   SeoSolutionRoute: SeoSolutionRoute,
   SetupImplementationSolutionRoute: SetupImplementationSolutionRoute,
   SipTrunkSolutionRoute: SipTrunkSolutionRoute,
+  SocialMediaRoute: SocialMediaRoute,
   SocialMediaManagementRoute: SocialMediaManagementRoute,
   SocialMediaMarketingSolutionRoute: SocialMediaMarketingSolutionRoute,
+  TempRoute: TempRoute,
+  TermsAndConditionsRoute: TermsAndConditionsRoute,
   UgcSocialMediaVideosRoute: UgcSocialMediaVideosRoute,
   WebsiteSolutionRoute: WebsiteSolutionRoute,
   ZohoMailRoute: ZohoMailRoute,
+  ZohoMailPricingRoute: ZohoMailPricingRoute,
+  BlogSlugRoute: BlogSlugRoute,
+  BlogIndexRoute: BlogIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -103,7 +103,7 @@
 
 ## Page contract (all pages must satisfy)
 
-1. **Wrap in `<PageWrapper>`** — includes Header, Footer, LeadModal
+1. **Wrap in `<PageWrapper>`** — includes Header and Footer. The root owns the shared LeadModal.
 2. **All enquiry CTAs call `openLead(key)`** from `src/content/home.ts` — no custom modal implementations
 3. **Colours via CSS vars only** — no literal hex/oklch/rgb in components
 4. **`font-heading` on headings, `font-sans` on body** — no inline `font-family`
@@ -135,6 +135,6 @@ Use utilities in `src/utils/json-ld.ts`.
 
 | Variable | Purpose |
 |----------|---------|
-| `VITE_GHL_WEBHOOK_URL` | GoHighLevel Lead Connector webhook — all lead form submissions POST here |
+| `GHL_WEBHOOK_URL` | Server runtime secret for the GoHighLevel inbound workflow webhook. Browser forms POST to `/api/enquiry`. |
 
-Set in `.env` (local) and in your hosting provider's environment settings before going live.
+Set privately in the local server environment or in the hosting provider's runtime secrets before going live. See `.env.example`.

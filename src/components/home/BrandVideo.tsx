@@ -108,7 +108,7 @@ function GlowCard({ children }: { children: React.ReactNode }) {
 
 export function BrandVideo({ hubMode = false }: { hubMode?: boolean }) {
   return (
-    <section className="relative overflow-hidden bg-surface py-[clamp(80px,9vw,120px)]">
+    <section data-page-section={hubMode ? "brand-video" : undefined} className="relative overflow-hidden bg-surface py-[clamp(80px,9vw,120px)]">
       {!hubMode && <Aurora />}
       <div className="relative mx-auto max-w-6xl px-5">
         {/* header */}

@@ -12,7 +12,7 @@ export const eventMarketingData: LandingPageData = {
     description: "Create unforgettable brand experiences with TechBliss's Event Marketing — strategic planning, branding, and live engagement for conferences and launches.",
     canonical: "https://techbliss.in/event-marketing",
     keywords: "event marketing, corporate events, product launches, event branding, digital event promotion, live audience engagement, influencer collaborations, TechBliss events",
-    ogImage: "assets/img/products/event-marketing.jpeg",
+    ogImage: "/assets/img/gallery/event-marketing.png",
     ogTitle: "Event Marketing Services | TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const eventMarketingData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A product launch or corporate conference lives or dies on details that are easy to overlook until they go wrong — the registration flow, the run-of-show timing, whether the promotion actually reaches the audience you want in the room. We plan the full event from concept through execution: audience targeting and promotion beforehand, on-the-ground coordination during, and follow-up outreach to attendees after, rather than treating the event day itself as the entire scope.",
+    "additionalInfo": "The value of an event compounds after it ends if the follow-up is handled properly — attendee contact information and engagement data are worth little sitting unused, so we build a post-event retargeting and outreach plan into the event strategy from the start, not as an afterthought once it's over.",
+    "keyFeatures": [
+      "Event Planning & Strategy",
+      "Brand Activation & Live Experiences",
+      "Social Media & Influencer Marketing",
+      "Real-Time Audience Engagement",
+      "Post-Event Analysis & Retargeting"
+    ]
+  },
   hero: {
-    image: "assets/img/products/event-marketing.jpeg",
+    image: "/assets/img/gallery/event-marketing.png",
     imageAlt: "Event Marketing - TechBliss",
     eyebrow: "Event Marketing by TechBliss",
     titleHtml: "Event Marketing",
@@ -157,27 +168,27 @@ export const eventMarketingData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Increased Brand Awareness",
-        body: "Increased Brand Awareness – Boost visibility through dynamic event marketing strategies.",
+        text: "Increased Brand Awareness – Boost visibility through dynamic event marketing strategies.",
       },
       {
         icon: "fas fa-cloud",
         title: "Audience Engagement",
-        body: "Audience Engagement – Captivate and interact with attendees effectively.",
+        text: "Audience Engagement – Captivate and interact with attendees effectively.",
       },
       {
         icon: "fas fa-sync",
         title: "Data-Driven Approach",
-        body: "Data-Driven Approach – Utilize analytics to measure event success and ROI.",
+        text: "Data-Driven Approach – Utilize analytics to measure event success and ROI.",
       },
       {
         icon: "fas fa-users",
         title: "Seamless Execution",
-        body: "Seamless Execution – End-to-end event marketing solutions tailored to your goals.",
+        text: "Seamless Execution – End-to-end event marketing solutions tailored to your goals.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Innovative Promotion Techniques",
-        body: "Innovative Promotion Techniques – Leverage social media, email campaigns, and influencer marketing.",
+        text: "Innovative Promotion Techniques – Leverage social media, email campaigns, and influencer marketing.",
       },
     ],
   },
@@ -254,22 +265,22 @@ export const eventMarketingData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

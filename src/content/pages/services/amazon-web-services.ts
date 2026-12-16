@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const amazonWebServicesData: LandingPageData = {
   meta: {
     title: "Amazon Web Services | TechBliss",
+    description: "TechBliss delivers end-to-end Amazon Web Services (AWS) — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     canonical: "https://techbliss.in/amazon-web-services",
     ogImage: "assets/img/products/amazon-web-services.jpeg",
     ogTitle: "Amazon Web Services | TechBliss",
@@ -70,6 +71,17 @@ export const amazonWebServicesData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "AWS has the widest service catalog of the major cloud providers, which is exactly why it also has the widest range of ways to misconfigure something — an over-permissioned IAM role, an S3 bucket left publicly accessible by mistake, an auto-scaling group sized for traffic that never materializes. We deploy on EC2 and Lambda based on actual workload patterns (steady traffic versus spiky, event-driven jobs), lock down IAM policies to the specific permissions each service needs, and set up CloudTrail logging so there's an audit trail if something does go wrong.",
+    "additionalInfo": "AWS billing is usage-based down to granular detail, which rewards careful architecture and punishes default settings left unreviewed. We monitor resource usage against actual need and adjust — reserved instances where usage is predictable, auto-scaling where it isn't — rather than leaving everything on-demand by default.",
+    "keyFeatures": [
+      "AWS Cloud Migration & Infrastructure Deployment",
+      "Elastic Compute Cloud (EC2) & Lambda Serverless Computing",
+      "AWS S3 Storage & Database Management (RDS, DynamoDB, Redshift)",
+      "Security & Compliance Implementation (IAM, WAF, CloudTrail)",
+      "24/7 AWS Monitoring & Support"
+    ]
+  },
   hero: {
     image: "assets/img/products/amazon-web-services.jpeg",
     imageAlt: "Amazon Web Services (AWS) - TechBliss",
@@ -153,22 +165,22 @@ export const amazonWebServicesData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Scalable & High-Performance",
-        body: "Scalable & High-Performance – Auto-scaling and reliable cloud infrastructure",
+        text: "Scalable & High-Performance – Auto-scaling and reliable cloud infrastructure",
       },
       {
         icon: "fas fa-cloud",
         title: "Enterprise-Grade Security",
-        body: "Enterprise-Grade Security – Advanced encryption, IAM policies, and compliance",
+        text: "Enterprise-Grade Security – Advanced encryption, IAM policies, and compliance",
       },
       {
         icon: "fas fa-sync",
         title: "AI & Machine Learning",
-        body: "AI & Machine Learning – Leverage AWS AI tools like SageMaker for business insights",
+        text: "AI & Machine Learning – Leverage AWS AI tools like SageMaker for business insights",
       },
       {
         icon: "fas fa-users",
         title: "Cost Optimization",
-        body: "Cost Optimization – Reduce operational costs with AWS cost management solutions",
+        text: "Cost Optimization – Reduce operational costs with AWS cost management solutions",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const amazonWebServicesData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

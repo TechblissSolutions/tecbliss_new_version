@@ -2,10 +2,14 @@ import "./lib/error-capture";
 
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
+import { rewriteLegacyPath } from "./lib/legacy-paths";
+import { submitLead } from "./lib/lead-webhook.server";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
 };
+
+type LeadBindings = { GHL_WEBHOOK_URL?: string };
 
 let serverEntryPromise: Promise<ServerEntry> | undefined;
 
@@ -44,103 +48,18 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
-// V1 flat-URL → V2 path rewrites (applied after .html stripping).
-const V1_PATH_MAP: Record<string, string> = {
-  "/aws-cloud-services": "/aws/aws-cloud-services",
-  "/aws-cloud-migration-services": "/aws/aws-cloud-migration-services",
-  "/aws-database-services": "/aws/aws-database-services",
-  "/aws-ec2-services": "/aws/aws-ec2-services",
-  "/aws-hosting-services": "/aws/aws-hosting-services",
-  "/aws-s3-services": "/aws/aws-s3-services",
-  "/google-workspace-business-starter": "/google-workspace/google-workspace-business-starter",
-  "/google-workspace-business-standard": "/google-workspace/google-workspace-business-standard",
-  "/google-workspace-business-plus": "/google-workspace/google-workspace-business-plus",
-  "/google-workspace-enterprise-standard": "/google-workspace/google-workspace-enterprise-standard",
-  "/google-workspace-enterprise-plus": "/google-workspace/google-workspace-enterprise-plus",
-  "/google-workspace-essentials": "/google-workspace/google-workspace-essentials",
-  "/google-workspace-frontline-starter": "/google-workspace/google-workspace-frontline-starter",
-  "/google-workspace-frontline-standard": "/google-workspace/google-workspace-frontline-standard",
-  "/google-workspace-pricing": "/google-workspace/google-workspace-pricing",
-  "/google-workspace-renewal": "/google-workspace/google-workspace-renewal-bangalore",
-  "/google-workspace-reseller": "/google-workspace",
-  "/google-workspace-comparison": "/google-workspace/google-workspace-pricing",
-  "/google-workspace-education": "/google-workspace/google-workspace-pricing",
-  "/microsoft-365-business-basic": "/microsoft-365/microsoft-365-business-basic",
-  "/microsoft-365-business-standard": "/microsoft-365/microsoft-365-business-standard",
-  "/microsoft-365-business-premium": "/microsoft-365/microsoft-365-business-premium",
-  "/microsoft-365-enterprise-e1": "/microsoft-365/microsoft-365-enterprise-e1",
-  "/microsoft-365-enterprise-e3": "/microsoft-365/microsoft-365-enterprise-e3",
-  "/microsoft-365-enterprise-e5": "/microsoft-365/microsoft-365-enterprise-e5",
-  "/microsoft-365-frontline-f1": "/microsoft-365/microsoft-365-frontline-f1",
-  "/microsoft-365-frontline-f3": "/microsoft-365/microsoft-365-frontline-f3",
-  "/microsoft-365": "/microsoft-365/comparison",
-  "/m365-pricing": "/microsoft-365/comparison",
-  "/m365-comparison": "/microsoft-365/comparison",
-  "/m365-education": "/microsoft-365/comparison",
-  "/google-workspace/india/google-workspace-reseller-india": "/google-workspace/google-workspace-reseller-delhi",
-  "/ai-agents": "/ai-agents-solution",
-  "/ai-influencers": "/ai-influencers-solution",
-  "/branding": "/branding-o-r-m",
-  "/celebrity-endorsements": "/celebrity-influencer-collaborations",
-  "/chatbot": "/chatbot-solution",
-  "/cloud-telephony": "/cloud-telephony-solution",
-  "/commercial-corporate": "/commercial-corporate-videos",
-  "/cro": "/conversion-rate-optimization",
-  "/custom-development": "/ecommerce-solution",
-  "/data-migration": "/data-migration-solution",
-  "/ecommerce-marketing": "/ecommerce-marketing-solution",
-  "/ecommerce-website": "/ecommerce-solution",
-  "/employee-training": "/employee-training-solution",
-  "/endtoend-support": "/end-to-end-support",
-  "/g-suit-training": "/g-suite-training-solution",
-  "/graphics": "/graphics-solution",
-  "/high-production": "/high-production-cinematic",
-  "/home-cyber-security": "/cyber-security",
-  "/hybrid": "/hybrid-cloud",
-  "/inbound-content": "/inbound-content-marketing",
-  "/internet-lease-line": "/internet-leased-line-solution",
-  "/ivr": "/cloud-telephony-solution",
-  "/lead-generation": "/lead-generation-solution",
-  "/mobile-app": "/mobile-app-solution",
-  "/mpsl": "/mpls-solution",
-  "/performance-marketing": "/performance-marketing-solution",
-  "/seo": "/seo-solution",
-  "/setup-implementation": "/setup-implementation-solution",
-  "/sip-trunk": "/sip-trunk-solution",
-  "/social-media-marketing": "/social-media-marketing-solution",
-  "/social-media": "/social-media-management",
-  "/ugcsocial-media": "/ugc-social-media-videos",
-  "/website": "/website-solution",
-  "/zoho-mail-pricing": "/zoho-mail",
-  "/ad-campaign": "/outreach-campaign",
-  "/about": "/",
-  "/career": "/",
-  "/customers": "/",
-  "/error": "/",
-  "/faq": "/",
-  "/gallery": "/",
-  "/partner": "/",
-  "/temp": "/",
-  "/terms-and-conditions": "/",
-};
-
-// Strip .html and rewrite V1 paths to V2 equivalents (no HTTP redirect — internal rewrite only).
-function rewriteV1Path(request: Request): Request {
-  const url = new URL(request.url);
-  if (url.pathname.endsWith(".html")) {
-    url.pathname = url.pathname.slice(0, -5);
-  }
-  const mapped = V1_PATH_MAP[url.pathname];
-  if (mapped) url.pathname = mapped;
-  if (url.toString() === request.url) return request;
-  return new Request(url.toString(), request);
-}
-
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      if (new URL(request.url).pathname === "/api/enquiry") {
+        const runtime = (request as Request & { runtime?: { cloudflare?: { env?: LeadBindings } } }).runtime;
+        const bindings = runtime?.cloudflare?.env ?? (env as LeadBindings | undefined);
+        return await submitLead(request, bindings?.GHL_WEBHOOK_URL ?? process.env["GHL_WEBHOOK_URL"]);
+      }
       const handler = await getServerEntry();
-      const response = await handler.fetch(rewriteV1Path(request), env, ctx);
+      // Normalize the request before Start enforces its public route URL.
+      const destination = rewriteLegacyPath({ url: new URL(request.url) });
+      const response = await handler.fetch(destination ? new Request(destination, request) : request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);
     } catch (error) {
       console.error(error);

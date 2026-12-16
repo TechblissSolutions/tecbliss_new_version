@@ -12,7 +12,7 @@ export const googleWorkspaceData: LandingPageData = {
     description: "TechBliss offers Google Workspace setup, migration, training & support — Gmail, Drive, Meet, Calendar and 60+ training modules.",
     canonical: "https://techbliss.in/google-workspace",
     keywords: "Google Workspace, G Suite, Gmail for Business, Drive, Docs, Sheets, Google Workspace Setup, Google Workspace Training, TechBliss Solutions, Corporate Email, Cloud Collaboration",
-    ogImage: "assets/img/products/google-workspace.jpeg",
+    ogImage: "/assets/img/gallery/google-workspace-solutions.jpg",
     ogTitle: "Google Workspace Services | Setup & Support | TechBliss",
     jsonLd: [
       {
@@ -74,8 +74,53 @@ export const googleWorkspaceData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Gmail, Docs, Sheets, and Meet are already how most teams work day to day — the hard part of Google Workspace isn't the tools, it's the switch. We handle the migration from your current provider, whether that's Outlook, Zoho, or an on-premise Exchange server: moving mailboxes and calendars, setting up the domain's MX, SPF, and DKIM records correctly the first time, and configuring the admin console so your IT contact isn't fielding password-reset tickets the week after go-live. Once the mail is flowing, we set up shared drives with proper storage governance so files stay with the team instead of disappearing when someone leaves.",
+    "additionalInfo": "Licenses are the easy part — getting a sales team to actually use a shared Drive folder instead of emailing attachments back and forth is the harder one. Every rollout we run includes hands-on training across more than 60 modules, from Gmail filters to approval workflows in Sheets, and support doesn't stop at go-live: if an admin console setting looks wrong late on a Friday, someone on our side is reachable to fix it. We're based in East Delhi and set up and support Google Workspace for businesses across Delhi NCR, Ghaziabad, and Noida.",
+    "keyFeatures": [
+      "Domain Email Migration from Outlook, Zoho, or On-Premise Exchange",
+      "Shared Drive Setup & Storage Governance",
+      "Admin Console Configuration & Two-Factor Enforcement",
+      "60+ Module Google Workspace Training Program",
+      "Post-Migration & Ongoing Support"
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Plan",
+        "Storage per user",
+        "Google Meet",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "Business Starter",
+          "30 GB",
+          "Up to 100 participants",
+          "Solo founders and small teams just starting out"
+        ],
+        [
+          "Business Standard",
+          "2 TB",
+          "Up to 150 participants, recording included",
+          "Growing teams that have outgrown basic storage"
+        ],
+        [
+          "Business Plus",
+          "5 TB",
+          "Up to 500 participants, recording and attendance tracking",
+          "Teams that need enhanced security and eDiscovery"
+        ],
+        [
+          "Enterprise",
+          "As much as needed",
+          "Up to 1,000 participants, noise cancellation",
+          "Larger organizations needing advanced security, DLP, and admin controls"
+        ]
+      ]
+    }
+  },
   hero: {
-    image: "assets/img/products/google-workspace.jpeg",
+    image: "/assets/img/gallery/google-workspace-solutions.jpg",
     imageAlt: "Google Workspace - TechBliss",
     eyebrow: "Google Workspace by TechBliss",
     titleHtml: "Google Workspace",
@@ -157,22 +202,22 @@ export const googleWorkspaceData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Real-Time Collaboration",
-        body: "Real-Time Collaboration – Multiple people editing the same Doc, Sheet, or Slide deck without version-conflict emails",
+        text: "Real-Time Collaboration – Multiple people editing the same Doc, Sheet, or Slide deck without version-conflict emails",
       },
       {
         icon: "fas fa-cloud",
         title: "Shared Cloud Storage",
-        body: "Shared Cloud Storage – Team-owned Drive folders that stay with the business, not with whoever created them",
+        text: "Shared Cloud Storage – Team-owned Drive folders that stay with the business, not with whoever created them",
       },
       {
         icon: "fas fa-sync",
         title: "Enterprise-Grade Security",
-        body: "Enterprise-Grade Security – Two-factor authentication, Vault for e-discovery, and admin-level control over device access",
+        text: "Enterprise-Grade Security – Two-factor authentication, Vault for e-discovery, and admin-level control over device access",
       },
       {
         icon: "fas fa-users",
         title: "Work From Anywhere",
-        body: "Work From Anywhere – Full functionality on desktop, mobile, and offline mode in Docs and Sheets",
+        text: "Work From Anywhere – Full functionality on desktop, mobile, and offline mode in Docs and Sheets",
       },
     ],
   },
@@ -249,17 +294,17 @@ export const googleWorkspaceData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

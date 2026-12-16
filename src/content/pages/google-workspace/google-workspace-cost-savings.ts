@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceCostSavingsData: LandingPageData = {
   meta: {
     title: "Google Workspace Cost Savings | TechBliss",
+    description: "Most businesses we audit are paying for at least one license tier higher than they need, or carrying unused seats from employees who left months ago. TechBliss runs a free Google Workspace cost audit and shows you exactly where the savings are — before you commit to anything.",
     canonical: "https://techbliss.in/google-workspace/google-workspace-cost-savings",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Cost Savings",
@@ -119,7 +120,7 @@ export const googleWorkspaceCostSavingsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -207,7 +208,6 @@ export const googleWorkspaceCostSavingsData: LandingPageData = {
     ],
   },
 
-  pricing: undefined,
 
   achievements: {
     eyebrow: "Track Record",
@@ -423,10 +423,9 @@ export const googleWorkspaceCostSavingsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

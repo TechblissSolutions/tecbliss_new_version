@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const endToEndSupportData: LandingPageData = {
   meta: {
     title: "End To End Support | TechBliss",
+    description: "Experience seamless IT operations with TechBliss's end-to-end support — 24/7 technical support from setup through ongoing maintenance.",
     canonical: "https://techbliss.in/end-to-end-support",
-    ogImage: "assets/img/products/end-to-end-support.jpeg",
+    ogImage: "/assets/img/gallery/end-to-end.jpg",
     ogTitle: "End To End Support | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const endToEndSupportData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "This is different from our ongoing Managed Support relationship — End-to-End Support covers a specific project from first conversation through to completion and stabilization, whether that's a platform migration, a new system rollout, or an infrastructure overhaul. One team stays with the project the whole way through, rather than handing it between different specialists at each phase with context lost at every handoff.",
+    "additionalInfo": "Continuity across a project's phases is the actual value here — the person who scoped the requirements is still involved when something needs adjusting during implementation, not a different contact who has to be brought up to speed from scratch.",
+    "keyFeatures": [
+      "IT Helpdesk & Remote Troubleshooting",
+      "Cloud Infrastructure Support (Google Cloud, Azure, AWS)",
+      "Cybersecurity Monitoring & Threat Management",
+      "Software Installation & Maintenance",
+      "Backup, Recovery & Disaster Management"
+    ]
+  },
   hero: {
-    image: "assets/img/products/end-to-end-support.jpeg",
+    image: "/assets/img/gallery/end-to-end.jpg",
     imageAlt: "End-to-End Support - TechBliss",
     eyebrow: "End-to-End Support by TechBliss",
     titleHtml: "End-to-End Support",
@@ -153,27 +165,27 @@ export const endToEndSupportData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "24/7 Dedicated Assistance",
-        body: "24/7 Dedicated Assistance – Immediate resolution of technical issues anytime.",
+        text: "24/7 Dedicated Assistance – Immediate resolution of technical issues anytime.",
       },
       {
         icon: "fas fa-cloud",
         title: "Seamless IT Management",
-        body: "Seamless IT Management – End-to-end support for hardware, software, and cloud solutions.",
+        text: "Seamless IT Management – End-to-end support for hardware, software, and cloud solutions.",
       },
       {
         icon: "fas fa-sync",
         title: "Enhanced Security",
-        body: "Enhanced Security – Proactive monitoring and threat prevention to safeguard data.",
+        text: "Enhanced Security – Proactive monitoring and threat prevention to safeguard data.",
       },
       {
         icon: "fas fa-users",
         title: "Optimized Business Operations",
-        body: "Optimized Business Operations – Ensuring minimal downtime and smooth workflows.",
+        text: "Optimized Business Operations – Ensuring minimal downtime and smooth workflows.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Scalable Support",
-        body: "Scalable Support – Flexible solutions to match your business growth and needs.",
+        text: "Scalable Support – Flexible solutions to match your business growth and needs.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const endToEndSupportData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

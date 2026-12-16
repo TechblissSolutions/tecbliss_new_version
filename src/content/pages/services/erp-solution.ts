@@ -12,7 +12,7 @@ export const erpSolutionData: LandingPageData = {
     description: "Streamline your business with ERP solutions from TechBliss — implementation, customization, and integration for finance and HR.",
     canonical: "https://techbliss.in/erp-solution",
     keywords: "ERP, Enterprise Resource Planning, ERP solutions, business automation, ERP implementation, ERP customization, data migration, ERP integration, TechBliss ERP services",
-    ogImage: "assets/img/products/erp-solution.jpeg",
+    ogImage: "/assets/img/gallery/erp-solution.jpeg",
     ogTitle: "ERP Solutions | Enterprise Resource Planning by TechBliss",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const erpSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "The usual sign a business is ready for ERP isn't growth alone — it's when finance is working off one spreadsheet, inventory is tracked in another, and nobody's numbers quite agree by month end. ERP implementation is really a data-consolidation project as much as a software one: we map how finance, inventory, and HR data currently live in separate systems, and bring them into one platform so a single number for stock-on-hand or monthly spend actually means the same thing across departments.",
+    "additionalInfo": "The implementation risk with ERP is usually scope, not the software itself — trying to migrate every process on day one instead of getting the core financial and inventory data right first. We stage the rollout so the business isn't running blind partway through a switch, and provide support past go-live while staff adjust from spreadsheets to a shared system.",
+    "keyFeatures": [
+      "ERP Implementation & Customization",
+      "Finance & Accounting Management",
+      "Inventory & Supply Chain Management",
+      "HR & Payroll Automation",
+      "24/7 ERP Support & Maintenance"
+    ]
+  },
   hero: {
-    image: "assets/img/products/erp-solution.jpeg",
+    image: "/assets/img/gallery/erp-solution.jpeg",
     imageAlt: "ERP Solution - TechBliss",
     eyebrow: "ERP Solution by TechBliss",
     titleHtml: "ERP Solution",
@@ -157,22 +168,22 @@ export const erpSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Centralized Business Management",
-        body: "Centralized Business Management – Integrate all key operations into a single platform",
+        text: "Centralized Business Management – Integrate all key operations into a single platform",
       },
       {
         icon: "fas fa-cloud",
         title: "Improved Efficiency",
-        body: "Improved Efficiency – Automate workflows and reduce manual errors",
+        text: "Improved Efficiency – Automate workflows and reduce manual errors",
       },
       {
         icon: "fas fa-sync",
         title: "Scalability",
-        body: "Scalability – Easily expand and adapt ERP solutions as your business grows",
+        text: "Scalability – Easily expand and adapt ERP solutions as your business grows",
       },
       {
         icon: "fas fa-users",
         title: "Data-Driven Decision Making",
-        body: "Data-Driven Decision Making – Real-time analytics for strategic planning",
+        text: "Data-Driven Decision Making – Real-time analytics for strategic planning",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const erpSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

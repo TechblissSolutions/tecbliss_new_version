@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const brandingORMData: LandingPageData = {
   meta: {
     title: "Branding O R M | TechBliss",
+    description: "Establish a strong brand identity with TechBliss — logo design, brand strategy, visual identity, and complete branding solutions.",
     canonical: "https://techbliss.in/branding-o-r-m",
-    ogImage: "assets/img/products/branding-orm.jpeg",
+    ogImage: "/assets/img/gallery/work.png",
     ogTitle: "Branding O R M | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const brandingORMData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Branding is what you build proactively; reputation management is what protects it when something goes wrong — a bad review left unanswered, a customer complaint that goes viral, a competitor spreading misinformation. We handle both sides: developing a coherent brand identity from the start, and monitoring mentions and reviews afterward so a problem gets a response within hours, not discovered weeks later when it's already done damage.",
+    "additionalInfo": "Responding to a negative review well often does more for trust than the review itself does harm — a thoughtful, professional reply signals a business that takes feedback seriously, which prospective customers reading reviews notice as much as the complaint itself.",
+    "keyFeatures": [
+      "Brand Strategy & Positioning",
+      "Logo Design & Brand Identity Development",
+      "Social Media Reputation Management",
+      "Online Review & Feedback Monitoring",
+      "Crisis Management & Damage Control"
+    ]
+  },
   hero: {
-    image: "assets/img/products/branding-orm.jpeg",
+    image: "/assets/img/gallery/work.png",
     imageAlt: "Branding & Online Reputation Management (ORM) - TechBliss",
     eyebrow: "Branding & Online Reputation Management (ORM) by TechBliss",
-    titleHtml: "Branding & Online Reputation Management (ORM)",
+    titleHtml: "Build Your Brand Shine Bright",
     subheading: "TechBliss delivers end-to-end Branding & Online Reputation Management (ORM) — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,27 +165,27 @@ export const brandingORMData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Strong Brand Identity",
-        body: "Strong Brand Identity – Develop a recognizable and impactful brand presence.",
+        text: "Strong Brand Identity – Develop a recognizable and impactful brand presence.",
       },
       {
         icon: "fas fa-cloud",
         title: "Reputation Protection",
-        body: "Reputation Protection – Proactively manage online reviews and feedback.",
+        text: "Reputation Protection – Proactively manage online reviews and feedback.",
       },
       {
         icon: "fas fa-sync",
         title: "Crisis Management",
-        body: "Crisis Management – Address negative publicity and protect brand image.",
+        text: "Crisis Management – Address negative publicity and protect brand image.",
       },
       {
         icon: "fas fa-users",
         title: "Increased Customer Trust",
-        body: "Increased Customer Trust – Build credibility with a positive online reputation.",
+        text: "Increased Customer Trust – Build credibility with a positive online reputation.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Multi-Platform Monitoring",
-        body: "Multi-Platform Monitoring – Track brand mentions across social media and search engines.",
+        text: "Multi-Platform Monitoring – Track brand mentions across social media and search engines.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const brandingORMData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

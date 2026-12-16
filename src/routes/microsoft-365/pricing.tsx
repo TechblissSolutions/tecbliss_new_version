@@ -4,9 +4,11 @@ import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { Check, ArrowRight, MessageCircle, ChevronDown } from "lucide-react";
 import { M365ComparisonTable } from "@/components/m365/ComparisonTable";
 import { PageWrapper } from "@/components/page/PageWrapper";
+import { v1SchemaScripts } from "@/content/legacy-schema";
 import { Reveal, Eyebrow, Magnetic, MeshBg, EASE } from "@/components/home/ui";
 import { openLead } from "@/content/home";
 import { WHATSAPP_HREF } from "@/content/home";
+import { buildFaqLd } from "@/utils/json-ld";
 
 export const Route = createFileRoute("/microsoft-365/pricing")({
   head: () => ({
@@ -25,6 +27,10 @@ export const Route = createFileRoute("/microsoft-365/pricing")({
       { property: "og:type", content: "website" },
     ],
     links: [{ rel: "canonical", href: "https://techbliss.in/microsoft-365/pricing" }],
+    scripts: [
+      ...v1SchemaScripts("/microsoft-365/pricing"),
+      { type: "application/ld+json", children: JSON.stringify(buildFaqLd(FAQS.map(({ q, a }) => ({ question: q, answer: a })))) },
+    ],
   }),
   component: M365PricingPage,
 });
@@ -339,9 +345,9 @@ function M365PricingPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   return (
-    <PageWrapper>
+    <PageWrapper template="pricing">
       {/* ── Hero ── */}
-      <section className="relative overflow-hidden bg-surface py-[clamp(72px,8vw,120px)]">
+      <section data-page-section="hero" className="relative overflow-hidden bg-surface py-[clamp(72px,8vw,120px)]">
         <MeshBg tone="mix" />
         <div className="relative z-10 mx-auto max-w-4xl px-5 text-center">
           <Reveal>
@@ -351,7 +357,7 @@ function M365PricingPage() {
           </Reveal>
           <Reveal delay={0.06}>
             <h1 className="font-heading text-[clamp(30px,4.5vw,54px)] font-extrabold text-ink leading-[1.1] tracking-tight">
-              Microsoft 365 Pricing in India
+              Pricing Plans
             </h1>
           </Reveal>
           <Reveal delay={0.12}>
@@ -377,7 +383,7 @@ function M365PricingPage() {
       </section>
 
       {/* ── Billing toggle + User calculator + Pricing cards ── */}
-      <section className="py-[clamp(64px,8vw,112px)]">
+      <section data-page-section="pricing" className="py-[clamp(64px,8vw,112px)]">
         <div className="mx-auto max-w-7xl px-5">
           <Reveal>
             <Eyebrow>Current Plans</Eyebrow>
@@ -551,6 +557,7 @@ function M365PricingPage() {
       {/* ── Feature comparison table ── */}
       <section
         id="comparison"
+        data-page-section="comparison"
         className="relative overflow-hidden py-[clamp(64px,8vw,112px)] bg-surface"
       >
         <div className="mx-auto max-w-7xl px-5">
@@ -572,7 +579,7 @@ function M365PricingPage() {
       </section>
 
       {/* ── FAQs ── */}
-      <section className="py-[clamp(64px,8vw,112px)]">
+      <section data-page-section="faqs" className="py-[clamp(64px,8vw,112px)]">
         <div className="mx-auto max-w-3xl px-5">
           <Reveal>
             <Eyebrow>FAQ</Eyebrow>
@@ -592,6 +599,7 @@ function M365PricingPage() {
                     onClick={() => setOpenFaq(openFaq === i ? null : i)}
                     className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left font-heading text-sm font-semibold text-ink hover:bg-surface/50 transition-colors"
                     aria-expanded={openFaq === i}
+                    aria-controls={`m365-pricing-faq-${i}`}
                   >
                     <span>{faq.q}</span>
                     <ChevronDown
@@ -601,21 +609,16 @@ function M365PricingPage() {
                       }`}
                     />
                   </button>
-                  <AnimatePresence initial={false}>
-                    {openFaq === i && (
-                      <motion.div
-                        key="answer"
-                        initial={{ height: 0, opacity: 0 }}
-                        animate={{ height: "auto", opacity: 1 }}
-                        exit={{ height: 0, opacity: 0 }}
-                        transition={{ duration: 0.3, ease: EASE }}
-                      >
-                        <p className="border-t px-6 pb-5 pt-4 text-sm text-muted-foreground leading-relaxed">
-                          {faq.a}
-                        </p>
-                      </motion.div>
-                    )}
-                  </AnimatePresence>
+                  <motion.div
+                    id={`m365-pricing-faq-${i}`}
+                    aria-hidden={openFaq !== i}
+                    initial={false}
+                    animate={{ height: openFaq === i ? "auto" : 0, opacity: openFaq === i ? 1 : 0 }}
+                    transition={{ duration: 0.3, ease: EASE }}
+                    className="overflow-hidden"
+                  >
+                    <p className="border-t px-6 pb-5 pt-4 text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+                  </motion.div>
                 </div>
               </Reveal>
             ))}
@@ -624,7 +627,7 @@ function M365PricingPage() {
       </section>
 
       {/* ── Final CTA ── */}
-      <section className="relative overflow-hidden py-[clamp(64px,8vw,100px)] bg-surface">
+      <section data-page-section="final-cta" className="relative overflow-hidden py-[clamp(64px,8vw,100px)] bg-surface">
         <MeshBg tone="mix" />
         <div className="relative z-10 mx-auto max-w-3xl px-5 text-center">
           <Reveal>

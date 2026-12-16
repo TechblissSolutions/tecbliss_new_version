@@ -99,7 +99,7 @@ export const googleWorkspaceHubData: LandingPageData = {
   variant: 'hub',
 
   serviceHub: {
-    h1: "Google Workspace Setup, Migration & 24/7 Support for Indian Businesses",
+    h1: "Google Workspace Reseller in Delhi NCR",
     overviewShort:
       "Authorised Google Workspace reseller for Indian businesses: we handle migration from Outlook, Zoho, or on-premise Exchange, configure MX/SPF/DKIM the first time, and provide 24/7 post-go-live support.",
     image: "/gws-hub-poster.jpg",
@@ -112,17 +112,17 @@ export const googleWorkspaceHubData: LandingPageData = {
     comparisonTable: {
       headers: ["Plan", "Price (annual billing)", "Storage per user", "Google Meet", "Best for"],
       rows: [
-        ["Business Starter", "₹136/user/mo", "30 GB pooled", "100 participants", "Small teams starting out"],
-        ["Business Standard", "₹736/user/mo", "2 TB pooled", "150 participants + recording", "Growing teams — most popular"],
-        ["Business Plus", "₹1,380/user/mo", "5 TB pooled", "500 participants + attendance tracking", "Teams needing compliance & eDiscovery"],
-        ["Enterprise", "Contact us", "Unlimited pooled", "1,000 participants + live stream", "Large orgs with advanced security needs"],
+        ["Business Starter", "₹136/user/mo", "30 GB pooled", "Up to 100 participants", "Solo founders and small teams just starting out"],
+        ["Business Standard", "₹736/user/mo", "2 TB pooled", "Up to 150 participants, recording included", "Growing teams that have outgrown basic storage"],
+        ["Business Plus", "₹1,380/user/mo", "5 TB pooled", "Up to 500 participants, recording and attendance tracking", "Teams that need enhanced security and eDiscovery"],
+        ["Enterprise", "Contact us", "Pooled storage varies by edition", "Up to 1,000 participants on Enterprise Plus", "Larger organizations needing advanced security, DLP, and admin controls"],
       ],
     },
     keyBenefits: [
-      "Multiple people edit the same Doc, Sheet, or Slide deck simultaneously, with no version-conflict emails afterward",
-      "Drive folders are owned by the business, not the individual — files stay when someone leaves",
-      "Two-factor authentication, Vault for e-discovery, and admin-controlled device access across the domain",
-      "Full functionality on desktop and mobile, with offline mode in Docs and Sheets",
+      "Real-Time Collaboration – Multiple people editing the same Doc, Sheet, or Slide deck without version-conflict emails",
+      "Shared Cloud Storage – Team-owned Drive folders that stay with the business, not with whoever created them",
+      "Enterprise-Grade Security – Two-factor authentication, Vault for e-discovery, and admin-level control over device access",
+      "Work From Anywhere – Full functionality on desktop, mobile, and offline mode in Docs and Sheets",
     ],
     keyFeatures: [
       "Domain Email Migration from Outlook, Zoho, or On-Premise Exchange",
@@ -131,23 +131,11 @@ export const googleWorkspaceHubData: LandingPageData = {
       "60+ Module Google Workspace Training Program",
       "Post-Migration & Ongoing Support",
     ],
-    benefitsWithProduct: [
-      {
-        icon: "assets/img/icon/service_feature_1.svg",
-        title: "Flexible Solutions",
-        text: "From a five-person startup to a 500-seat enterprise, we scope the exact mix of storage, admin controls, and Meet licenses your team actually needs — nothing bundled in that you'll never use.",
-      },
-      {
-        icon: "assets/img/icon/service_feature_2.svg",
-        title: "24/7 Unlimited Support",
-        text: "A locked admin console or a bounced client email doesn't wait for business hours. Our team is reachable around the clock, so a Sunday-night issue gets a Sunday-night fix.",
-      },
-    ],
     faqs: [
       {
         question: "How can Google Workspace benefit my business?",
         answer:
-          "Google Workspace replaces the need for a separate email server, file-storage subscription, and video-conferencing tool with one platform — most businesses moving from a patchwork of separate services consolidate to a single monthly subscription per user.",
+          "Google Workspace replaces the need for a separate email server, file-storage subscription, and video-conferencing tool with one platform — most businesses moving from a patchwork of separate services consolidate down to a single monthly subscription per user.",
       },
       {
         question: "Can you migrate our existing emails to Google Workspace?",
@@ -170,7 +158,7 @@ export const googleWorkspaceHubData: LandingPageData = {
     },
     serviceVideo: {
       url: "https://www.youtube.com/embed/tTZysx4kJJM",
-      posterUrl: "/gws-service-video-poster.jpg",
+      posterUrl: "/assets/img/gallery/gws-banner.png",
       caption: "See how TechBliss sets up and migrates Google Workspace for your team",
     },
     whyChoose: {
@@ -178,22 +166,18 @@ export const googleWorkspaceHubData: LandingPageData = {
       title: "The Partner, Not Just the Reseller",
       text: "Thousands of resellers sell Google Workspace licenses. We set it up, migrate your data, train your team, and stay on call when something goes wrong.",
       items: [
-        // TODO: Fill with 4–6 real differentiators verified with the team; do NOT invent stats
-        { icon: "award",       title: "TODO: Differentiator 1",  text: "TODO: Supporting detail — real, verifiable fact" },
-        { icon: "shield",      title: "TODO: Differentiator 2",  text: "TODO: Supporting detail — real, verifiable fact" },
-        { icon: "users",       title: "TODO: Differentiator 3",  text: "TODO: Supporting detail — real, verifiable fact" },
-        { icon: "clock",       title: "TODO: Differentiator 4",  text: "TODO: Supporting detail — real, verifiable fact" },
+        { icon: "award", title: "Flexible Solutions", text: "From a five-person startup to a 500-seat enterprise, we scope the exact mix of storage, admin controls, and Meet licenses your team actually needs — nothing bundled in that you'll never use." },
+        { icon: "clock", title: "24/7 Support", text: "A locked admin console or a bounced client email doesn't wait for business hours. Our team is reachable around the clock for admin and email issues." },
       ],
     },
     process: {
       eyebrow: "How It Works",
-      title: "From Quote to Go-Live in Days, Not Weeks",
+      title: "From Quote to Go-Live",
       steps: [
-        // TODO: Fill with actual onboarding steps verified with the team; do NOT invent timelines
-        { title: "TODO: Step 1 title", text: "TODO: Step 1 description" },
-        { title: "TODO: Step 2 title", text: "TODO: Step 2 description" },
-        { title: "TODO: Step 3 title", text: "TODO: Step 3 description" },
-        { title: "TODO: Step 4 title", text: "TODO: Step 4 description" },
+        { title: "License & Tier Assessment", text: "We review your team size, storage needs, and security requirements to recommend the right Workspace tier." },
+        { title: "Domain & DNS Setup", text: "MX, SPF, DKIM, and DMARC records configured and verified before any mailbox goes live." },
+        { title: "Migration & Go-Live", text: "Historical mail, calendars, and files migrated with a rollback plan in place in case anything needs to pause." },
+        { title: "Training & Ongoing Support", text: "Staff training sessions delivered, followed by 24/7 support for admin console and account issues." },
       ],
     },
     cityDirectory: {
@@ -207,16 +191,7 @@ export const googleWorkspaceHubData: LandingPageData = {
         { text: "Google Workspace Reseller in Mumbai",    href: "/google-workspace/google-workspace-reseller-mumbai" },
       ],
     },
-    testimonials: {
-      eyebrow: "What Our Clients Say",
-      title: "Trusted by Teams Across India",
-      items: [
-        // TODO: Replace with real, verified client testimonials; do NOT fabricate quotes or names
-        { quote: "TODO: Real client quote", name: "TODO: Client Name", role: "TODO: Role", company: "TODO: Company", city: "TODO: City", stars: 5 },
-        { quote: "TODO: Real client quote", name: "TODO: Client Name", role: "TODO: Role", company: "TODO: Company", city: "TODO: City", stars: 5 },
-        { quote: "TODO: Real client quote", name: "TODO: Client Name", role: "TODO: Role", company: "TODO: Company", city: "TODO: City", stars: 5 },
-      ],
-    },
+    proofLink: { text: "Read the customer stories", href: "/customers" },
   },
 
   finalCta: {

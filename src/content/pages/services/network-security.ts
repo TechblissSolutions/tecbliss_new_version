@@ -12,7 +12,7 @@ export const networkSecurityData: LandingPageData = {
     description: "TechBliss offers enterprise-grade network security — firewall setup, intrusion prevention, VPN, endpoint security, and real-time monitoring.",
     canonical: "https://techbliss.in/network-security",
     keywords: "Network Security, Firewall, VPN, Endpoint Security, Intrusion Detection, DDoS Protection, Cyber Threat Prevention, Business IT Security, TechBliss Solutions",
-    ogImage: "assets/img/products/network-security.jpeg",
+    ogImage: "/assets/img/gallery/network-sequrity.png",
     ogTitle: "Network Security Solutions | TechBliss",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const networkSecurityData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "This is the layer most businesses never look at until something goes wrong with it — the firewall rules, the office Wi-Fi that hasn't been re-configured since it was installed, the VPN that half the remote team can't reliably connect through. We configure firewalls and network segmentation so a compromised device in one part of the network can't freely reach everything else, set up intrusion detection to flag unusual traffic, and build VPN access that's actually reliable for remote and hybrid staff instead of the flaky connection most teams learn to work around.",
+    "additionalInfo": "Network configurations drift — a firewall rule gets added for a one-off project and never removed, a guest Wi-Fi network ends up on the same segment as internal systems. Periodic review catches that drift before it becomes the gap an attacker finds first.",
+    "keyFeatures": [
+      "Firewall Deployment & Network Segmentation",
+      "Intrusion Detection & Prevention Systems (IDS/IPS)",
+      "Virtual Private Network (VPN) & Remote Access Security",
+      "Endpoint Security & Secure Wi-Fi Configuration",
+      "24/7 Network Monitoring & Threat Intelligence"
+    ]
+  },
   hero: {
-    image: "assets/img/products/network-security.jpeg",
+    image: "/assets/img/gallery/network-sequrity.png",
     imageAlt: "Network Security - TechBliss",
     eyebrow: "Network Security by TechBliss",
     titleHtml: "Network Security",
@@ -157,22 +168,22 @@ export const networkSecurityData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Advanced Threat Protection",
-        body: "Advanced Threat Protection – Detect and prevent cyber threats in real-time",
+        text: "Advanced Threat Protection – Detect and prevent cyber threats in real-time",
       },
       {
         icon: "fas fa-cloud",
         title: "Secure Remote Access",
-        body: "Secure Remote Access – Implement VPNs and access controls for remote workforce security",
+        text: "Secure Remote Access – Implement VPNs and access controls for remote workforce security",
       },
       {
         icon: "fas fa-sync",
         title: "Firewall & Intrusion Prevention",
-        body: "Firewall & Intrusion Prevention – Block unauthorized access and malicious attacks",
+        text: "Firewall & Intrusion Prevention – Block unauthorized access and malicious attacks",
       },
       {
         icon: "fas fa-users",
         title: "Continuous Monitoring",
-        body: "Continuous Monitoring – 24/7 network surveillance to prevent data breaches",
+        text: "Continuous Monitoring – 24/7 network surveillance to prevent data breaches",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const networkSecurityData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

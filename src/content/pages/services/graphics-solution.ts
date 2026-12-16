@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const graphicsSolutionData: LandingPageData = {
   meta: {
     title: "Graphics Solution | TechBliss",
+    description: "Elevate your brand with TechBliss's graphic design services — creative, professional designs that help your business stand out.",
     canonical: "https://techbliss.in/graphics-solution",
-    ogImage: "assets/img/products/graphics-solution.jpeg",
+    ogImage: "/assets/img/gallery/project_2_1.jpg",
     ogTitle: "Graphics Solution | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const graphicsSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A business with five different logo variations floating around, inconsistent colors between its website and its social posts, and a pitch deck that looks like it belongs to a different company — that inconsistency is what makes a brand forgettable, not any single weak design. We build a coherent visual identity once (logo, color palette, typography) and apply it consistently across everything after — social graphics, presentations, print materials — so every touchpoint reinforces the same brand instead of looking like separate projects.",
+    "additionalInfo": "Design work holds up over time when there's a clear system behind it, not just a one-off file handed over with no guidance. We document the brand guidelines alongside the deliverables, so future materials — whether we produce them or someone else does — stay consistent with what's already been built.",
+    "keyFeatures": [
+      "Logo & Brand Identity Design",
+      "Social Media & Marketing Graphics",
+      "UI/UX Design for Websites & Apps",
+      "Corporate Presentations & Infographics",
+      "24/7 Graphic Design Support & Revisions"
+    ]
+  },
   hero: {
-    image: "assets/img/products/graphics-solution.jpeg",
+    image: "/assets/img/gallery/project_2_1.jpg",
     imageAlt: "Graphics Solution - TechBliss",
     eyebrow: "Graphics Solution by TechBliss",
-    titleHtml: "Graphics Solution",
+    titleHtml: "Make The Easiest Solution For You",
     subheading: "TechBliss delivers end-to-end Graphics Solution — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,22 +165,22 @@ export const graphicsSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Brand Identity",
-        body: "Brand Identity – Create a unique and recognizable brand presence",
+        text: "Brand Identity – Create a unique and recognizable brand presence",
       },
       {
         icon: "fas fa-cloud",
         title: "Engaging Visuals",
-        body: "Engaging Visuals – High-quality graphics that capture audience attention",
+        text: "Engaging Visuals – High-quality graphics that capture audience attention",
       },
       {
         icon: "fas fa-sync",
         title: "Marketing Impact",
-        body: "Marketing Impact – Enhance social media, ads, and print materials",
+        text: "Marketing Impact – Enhance social media, ads, and print materials",
       },
       {
         icon: "fas fa-users",
         title: "Custom Designs",
-        body: "Custom Designs – Tailored graphics that fit your business needs",
+        text: "Custom Designs – Tailored graphics that fit your business needs",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const graphicsSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { LandingPage } from "@/components/page/LandingPage";
+import { WorkspacePricingPage } from "@/components/gws/WorkspacePricingPage";
 import { googleWorkspacePricingData } from "@/content/pages/google-workspace/google-workspace-pricing";
 
 export const Route = createFileRoute("/google-workspace/google-workspace-pricing")({
@@ -30,5 +30,5 @@ export const Route = createFileRoute("/google-workspace/google-workspace-pricing
 });
 
 function GoogleWorkspacePricingPage() {
-  return <LandingPage data={googleWorkspacePricingData} ctaKey="Google Workspace Pricing" />;
+  return <WorkspacePricingPage legacyPage={googleWorkspacePricingData} />;
 }

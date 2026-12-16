@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const setupImplementationSolutionData: LandingPageData = {
   meta: {
     title: "Setup Implementation Solution | TechBliss",
+    description: "TechBliss offers end-to-end IT setup and implementation — cloud platforms, software deployment, integration, and security configuration.",
     canonical: "https://techbliss.in/setup-implementation-solution",
-    ogImage: "assets/img/products/setup-implementation.jpeg",
+    ogImage: "/assets/img/gallery/setup.webp",
     ogTitle: "Setup Implementation Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const setupImplementationSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Rolling out any new system — whether it's a cloud platform, new software, or a piece of infrastructure — tends to go wrong in the same place: nobody tested it with real users before flipping the switch for everyone. We run implementation as a staged process: plan the configuration around how the business actually operates, test it with a small group first, and only expand to the full team once the rough edges are found and fixed, rather than discovering them during a company-wide go-live.",
+    "additionalInfo": "The difference between a smooth rollout and a chaotic one usually comes down to training timing — teaching people to use a new system before it goes live, not after they're already stuck trying to work in it. We build training into the implementation timeline itself, not as a follow-up afterthought.",
+    "keyFeatures": [
+      "Cloud & Software Setup (Google Workspace, Microsoft 365, Zoho, etc.)",
+      "Enterprise IT Infrastructure Deployment",
+      "System Integration & Custom Configuration",
+      "Security & Compliance Implementation",
+      "24/7 Support & Troubleshooting"
+    ]
+  },
   hero: {
-    image: "assets/img/products/setup-implementation.jpeg",
+    image: "/assets/img/gallery/setup.webp",
     imageAlt: "Setup & Implementation - TechBliss",
     eyebrow: "Setup & Implementation by TechBliss",
     titleHtml: "Setup & Implementation",
@@ -153,22 +165,22 @@ export const setupImplementationSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Seamless Deployment",
-        body: "Seamless Deployment – Quick and efficient setup with minimal downtime",
+        text: "Seamless Deployment – Quick and efficient setup with minimal downtime",
       },
       {
         icon: "fas fa-cloud",
         title: "Optimized Performance",
-        body: "Optimized Performance – Configured for maximum efficiency and security",
+        text: "Optimized Performance – Configured for maximum efficiency and security",
       },
       {
         icon: "fas fa-sync",
         title: "Expert Guidance",
-        body: "Expert Guidance – Dedicated professionals for smooth implementation",
+        text: "Expert Guidance – Dedicated professionals for smooth implementation",
       },
       {
         icon: "fas fa-users",
         title: "Scalability",
-        body: "Scalability – Future-proof solutions tailored to business growth",
+        text: "Scalability – Future-proof solutions tailored to business growth",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const setupImplementationSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

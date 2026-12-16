@@ -12,7 +12,7 @@ export const dataSecurityData: LandingPageData = {
     description: "Protect your business from data breaches with TechBliss — encryption, access control, cloud security, and compliance management.",
     canonical: "https://techbliss.in/data-security",
     keywords: "Data Security, Business Data Protection, Cybersecurity, Cloud Security, Encryption, Compliance, Backup, TechBliss Solutions, Threat Prevention, Access Control",
-    ogImage: "assets/img/products/data-security.jpeg",
+    ogImage: "/assets/img/gallery/datasequrity.webp",
     ogTitle: "Data Security Solutions | TechBliss Solutions",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const dataSecurityData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Data security is less about firewalls and more about a simple question: who can actually open this file, and should they be able to? We start by mapping where sensitive data lives — customer records, financial files, contracts — and setting up role-based access so people only reach what their job requires, not the whole shared drive by default. Encryption gets applied both at rest and in transit, and for businesses handling regulated data, retention and access policies are set up to match the compliance standard that actually applies to them rather than a generic template.",
+    "additionalInfo": "Access control decays over time if nobody maintains it — a contractor's account stays active after the project ends, a shared password never gets rotated. Reviews are built into the ongoing relationship, not treated as a one-time setup task, so permissions stay matched to who's actually still with the business.",
+    "keyFeatures": [
+      "Data Encryption & Secure Storage",
+      "Multi-Factor Authentication & Access Management",
+      "Cloud Security for Google Workspace, Microsoft 365 & Zoho",
+      "Data Loss Prevention (DLP) & Compliance Management",
+      "24/7 Monitoring & Incident Response"
+    ]
+  },
   hero: {
-    image: "assets/img/products/data-security.jpeg",
+    image: "/assets/img/gallery/datasequrity.webp",
     imageAlt: "Data Security - TechBliss",
     eyebrow: "Data Security by TechBliss",
     titleHtml: "Data Security",
@@ -157,22 +168,22 @@ export const dataSecurityData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "End-to-End Encryption",
-        body: "End-to-End Encryption – Secure sensitive business data with advanced encryption techniques",
+        text: "End-to-End Encryption – Secure sensitive business data with advanced encryption techniques",
       },
       {
         icon: "fas fa-cloud",
         title: "Access Control & Identity Management",
-        body: "Access Control & Identity Management – Implement role-based permissions and multi-factor authentication",
+        text: "Access Control & Identity Management – Implement role-based permissions and multi-factor authentication",
       },
       {
         icon: "fas fa-sync",
         title: "Cloud & Email Security",
-        body: "Cloud & Email Security – Safeguard corporate data on Google Workspace, Microsoft 365, and Zoho",
+        text: "Cloud & Email Security – Safeguard corporate data on Google Workspace, Microsoft 365, and Zoho",
       },
       {
         icon: "fas fa-users",
         title: "Backup & Disaster Recovery",
-        body: "Backup & Disaster Recovery – Ensure business continuity with secure data backup solutions",
+        text: "Backup & Disaster Recovery – Ensure business continuity with secure data backup solutions",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const dataSecurityData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

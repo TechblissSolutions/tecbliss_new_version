@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const aiAgentsSolutionData: LandingPageData = {
   meta: {
     title: "Ai Agents Solution | TechBliss",
+    description: "Automate business tasks with AI agents from TechBliss.",
     canonical: "https://techbliss.in/ai-agents-solution",
-    ogImage: "assets/img/products/ai-agents.jpeg",
+    ogImage: "/assets/img/gallery/ai-solutions-automation.png",
     ogTitle: "Ai Agents Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const aiAgentsSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A chatbot answers questions; an AI agent actually does something — looks up an order status in your system, schedules a follow-up, pulls data from a CRM and acts on it, without a person manually completing each step. We build agents scoped to specific multi-step tasks your business repeats often, connected directly to the tools you already run (CRM, ERP, communication platforms) so the agent isn't just talking about the task, it's completing it.",
+    "additionalInfo": "The failure mode with agentic AI is giving it too much autonomy too soon — an agent that can take real actions needs guardrails and monitoring, especially early on. We start with human review on key actions and expand autonomy as the agent's track record earns it, rather than handing over full control on day one.",
+    "keyFeatures": [
+      "AI & Machine Learning-Based Virtual Assistants",
+      "Automated Customer Support & Sales Assistance",
+      "AI-Driven Data Analysis & Insights",
+      "Integration with Business Software & Cloud Platforms",
+      "24/7 Performance Monitoring & Optimization"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ai-agents.jpeg",
+    image: "/assets/img/gallery/ai-solutions-automation.png",
     imageAlt: "AI Agents - TechBliss",
     eyebrow: "AI Agents by TechBliss",
     titleHtml: "AI Agents",
@@ -153,22 +165,22 @@ export const aiAgentsSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "24/7 Automation",
-        body: "24/7 Automation – AI agents work round the clock to handle tasks efficiently",
+        text: "24/7 Automation – AI agents work round the clock to handle tasks efficiently",
       },
       {
         icon: "fas fa-cloud",
         title: "Smart Decision-Making",
-        body: "Smart Decision-Making – AI-driven insights for improved business operations",
+        text: "Smart Decision-Making – AI-driven insights for improved business operations",
       },
       {
         icon: "fas fa-sync",
         title: "Seamless Integration",
-        body: "Seamless Integration – Connect AI agents with CRMs, ERPs, and communication platforms",
+        text: "Seamless Integration – Connect AI agents with CRMs, ERPs, and communication platforms",
       },
       {
         icon: "fas fa-users",
         title: "Personalized Customer Interactions",
-        body: "Personalized Customer Interactions – AI adapts to user behavior and preferences",
+        text: "Personalized Customer Interactions – AI adapts to user behavior and preferences",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const aiAgentsSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

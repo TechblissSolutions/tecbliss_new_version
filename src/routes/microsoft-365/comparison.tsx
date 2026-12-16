@@ -2,6 +2,9 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 import { Check, Minus, Clock, ChevronDown, MessageCircle } from "lucide-react";
 import { PageWrapper } from "@/components/page/PageWrapper";
+import { RestoredContent } from "@/components/page/RestoredPage";
+import { v1SchemaScripts } from "@/content/legacy-schema";
+import { microsoft365V1Comparison } from "@/content/microsoft-365-v1-comparison";
 import { Reveal, Eyebrow, Magnetic, MeshBg } from "@/components/home/ui";
 import { openLead } from "@/content/home";
 
@@ -19,6 +22,7 @@ export const Route = createFileRoute("/microsoft-365/comparison")({
       { property: "og:type", content: "website" },
     ],
     links: [{ rel: "canonical", href: "https://techbliss.in/microsoft-365/comparison" }],
+    scripts: v1SchemaScripts("/microsoft-365/comparison"),
   }),
   component: M365ComparisonPage,
 });
@@ -238,18 +242,18 @@ function M365ComparisonPage() {
   const tableMinWidth = featureColWidth + visiblePlans.length * colWidth;
 
   return (
-    <PageWrapper>
+    <PageWrapper template="comparison">
       <MeshBg />
 
       {/* ── hero ── */}
-      <section className="relative pt-32 pb-10 text-center px-4">
+      <section data-page-section="hero" className="relative pt-32 pb-10 text-center px-4">
         <Reveal>
           <div className="flex justify-center mb-4">
             <M365Icon size={40} />
           </div>
           <Eyebrow>Microsoft 365 Plan Comparison</Eyebrow>
           <h1 className="mt-3 font-heading text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
-            Compare every plan,<br className="hidden sm:block" /> feature by feature
+            Find the right Microsoft 365 plan for your business in minutes
           </h1>
           <p className="mt-4 mx-auto max-w-xl text-base text-ink/60 leading-relaxed">
             Business, Enterprise, Frontline and Education plans — all 76 features across 10 categories.
@@ -259,7 +263,7 @@ function M365ComparisonPage() {
       </section>
 
       {/* ── segment filter ── */}
-      <div className="flex flex-wrap justify-center gap-2 pb-8 px-4">
+      <div data-page-section="segment-filter" className="flex flex-wrap justify-center gap-2 pb-8 px-4">
         {SEGMENTS.map((s) => (
           <button
             key={s}
@@ -276,7 +280,7 @@ function M365ComparisonPage() {
       </div>
 
       {/* ── comparison table ── */}
-      <div className="max-w-[1400px] mx-auto px-4 pb-10">
+      <div data-page-section="comparison" className="max-w-[1400px] mx-auto px-4 pb-10">
         <div
           className="overflow-x-auto rounded-2xl border border-slate-200 shadow-sm bg-white"
           style={{ WebkitOverflowScrolling: "touch" }}
@@ -444,10 +448,14 @@ function M365ComparisonPage() {
             Add-on / Varies
           </span>
         </div>
+        <details className="mx-auto mt-10 max-w-6xl rounded-2xl border bg-background px-5 py-4">
+          <summary className="cursor-pointer font-heading text-lg font-semibold text-ink focus-visible:outline-primary">Full Microsoft 365 feature matrix</summary>
+          <RestoredContent html={microsoft365V1Comparison} />
+        </details>
       </div>
 
       {/* ── bottom CTA ── */}
-      <section className="py-20 px-4 text-center">
+      <section data-page-section="final-cta" className="py-20 px-4 text-center">
         <Reveal>
           <M365Icon size={32} />
           <h2 className="mt-4 font-heading text-3xl font-extrabold text-ink sm:text-4xl">
@@ -457,13 +465,8 @@ function M365ComparisonPage() {
             Our team will map your team size, workflows and security needs to the right plan — and get you live the same week.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Magnetic>
-              <button
-                onClick={() => openLead("Comparison CTA - Get Recommendation")}
-                className="btn-primary rounded-full px-8 py-3.5 font-heading font-bold text-sm"
-              >
-                Get a plan recommendation
-              </button>
+            <Magnetic onClick={() => openLead("Comparison CTA - Get Recommendation")}>
+              Get a plan recommendation
             </Magnetic>
             <a
               href="/microsoft-365/pricing"

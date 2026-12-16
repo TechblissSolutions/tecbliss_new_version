@@ -8,6 +8,7 @@ import heroTeam from "@/assets/hero-team.jpg";
 import { partners, whatWeDo, steps, suites, growthNodes, stats, faqs, footerCols, openLead, GROWTH_URL, PHONE, PHONE_HREF, WHATSAPP_HREF, EMAIL } from "@/content/home";
 import { Counter, EASE, Magnetic, MeshBg, Reveal, SplitHeading, Tile, spotMove, type TILES } from "./ui";
 import { VideoCard } from "./VideoCard";
+import type { LrFinalCta, LrMidCta } from "@/types/landing";
 
 const SECTION = "relative overflow-hidden py-[clamp(88px,10vw,140px)]";
 
@@ -342,17 +343,20 @@ export function Faq() {
         <div className="space-y-3">
           {faqs.map((f, i) => (
             <div key={f.q} className="glass overflow-hidden rounded-2xl">
-              <button onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i} className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-lg font-semibold text-ink">
+              <button onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i} aria-controls={`home-faq-${i}`} className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left font-heading text-lg font-semibold text-ink">
                 {f.q}
                 <motion.span animate={{ rotate: open === i ? 45 : 0 }}><Plus className="text-primary" /></motion.span>
               </button>
-              <AnimatePresence initial={false}>
-                {open === i && (
-                  <motion.div initial={{ height: 0 }} animate={{ height: "auto" }} exit={{ height: 0 }} transition={{ duration: 0.45, ease: EASE }}>
-                    <p className="px-6 pb-6 text-muted-foreground">{f.a}</p>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <motion.div
+                id={`home-faq-${i}`}
+                aria-hidden={open !== i}
+                initial={false}
+                animate={{ height: open === i ? "auto" : 0 }}
+                transition={{ duration: 0.45, ease: EASE }}
+                className="overflow-hidden"
+              >
+                <p className="px-6 pb-6 text-muted-foreground">{f.a}</p>
+              </motion.div>
             </div>
           ))}
         </div>
@@ -362,10 +366,11 @@ export function Faq() {
 }
 
 /* S9 */
-export function FinalCta() {
+export function FinalCta({ copy, offer, source = "Final CTA - Get My Free Quote" }: { copy?: LrFinalCta | undefined; offer?: LrMidCta | undefined; source?: string } = {}) {
   const ring: (keyof typeof TILES)[] = ["gmail", "outlook", "drive", "teams", "meet", "ads", "meta", "whatsapp"];
+  const offerAction = offer?.cta ?? offer?.primaryCta;
   return (
-    <section id="contact" className="relative px-4 py-10">
+    <section id="contact" data-page-section="final-cta" className="relative scroll-mt-24 px-4 py-10">
       <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[40px] bg-panel px-6 py-[clamp(88px,10vw,140px)] text-center text-primary-foreground grain">
         {ring.map((k, i) => {
           const a = (i / ring.length) * Math.PI * 2;
@@ -376,14 +381,26 @@ export function FinalCta() {
           );
         })}
         <div className="relative mx-auto max-w-2xl">
-          <h2 className="text-[clamp(36px,4.5vw,64px)] font-bold leading-[1.05]"><span className="text-amber-grad">Tell us what you need.</span><br />We'll reply today.</h2>
-          <div className="mt-10"><Magnetic variant="amber" onClick={() => openLead("Final CTA - Get My Free Quote")} className="px-9 py-4 text-lg">Get My Free Quote <ArrowRight /></Magnetic></div>
+          <h2 className="text-[clamp(36px,4.5vw,64px)] font-bold leading-[1.05]">
+            {copy?.title ?? <span className="text-amber-grad">Tell us what you need</span>}
+          </h2>
+          {copy?.text && <p className="mx-auto mt-5 max-w-xl text-base text-primary-foreground/85">{copy.text}</p>}
+          <div className="mt-10"><Magnetic variant="amber" onClick={() => openLead(source)} className="px-9 py-4 text-lg">{copy?.primaryCta.text ?? "Request a quote"} <ArrowRight /></Magnetic></div>
           <div className="mt-8 flex flex-wrap justify-center gap-6 text-primary-foreground/85">
             <a href={PHONE_HREF} className="inline-flex items-center gap-2"><Phone size={16} />{PHONE}</a>
             <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2"><MessageCircle size={16} />WhatsApp</a>
             <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-2"><Mail size={16} />{EMAIL}</a>
           </div>
-          <a href="contact.html" className="mt-6 inline-block text-sm text-primary-foreground/70 underline underline-offset-4">Prefer a form page? Go to Contact</a>
+          <a href={copy?.secondaryCta?.href ?? "/contact"} className="mt-6 inline-block text-sm text-primary-foreground/70 underline underline-offset-4">{copy?.secondaryCta?.text ?? "Send a message"}</a>
+          {offer && offerAction && (
+            <div className="mt-8 border-t border-primary-foreground/20 pt-6">
+              <h3 className="font-heading text-xl font-semibold">{offer.title}</h3>
+              {offer.text && <p className="mt-2 text-sm text-primary-foreground/85">{offer.text}</p>}
+              <button type="button" className="mt-3 min-h-11 cursor-pointer text-sm font-semibold underline underline-offset-4" onClick={() => openLead(`${source} - ${offerAction.text}`)}>
+                {offerAction.text}
+              </button>
+            </div>
+          )}
         </div>
       </div>
     </section>
@@ -396,13 +413,13 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-5 md:grid-cols-6">
         <div className="md:col-span-2">
           <img src="/logo/logo.png" alt="TechBliss" width={180} height={43} className="h-10 w-auto" loading="lazy" />
-          <p className="mt-4 max-w-[34ch] text-sm text-muted-foreground">Your cloud workspace, supported. Your growth, engineered. East Delhi, serving Delhi NCR and India.</p>
+          <p className="mt-4 max-w-[34ch] text-sm text-muted-foreground">Google Workspace and Microsoft 365 setup and support. Based in East Delhi, serving Delhi NCR and India.</p>
           <a href={PHONE_HREF} className="mt-4 inline-block font-heading font-semibold text-deep">{PHONE}</a>
         </div>
         {footerCols.map((c) => (
           <div key={c.h}>
             <p className="font-heading font-semibold text-ink">{c.h}</p>
-            <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">{c.l.map((l) => <li key={l}><a href="#" className="hover:text-primary">{l}</a></li>)}</ul>
+            <ul className="mt-4 space-y-2.5 text-sm text-muted-foreground">{c.l.map(([label, href]) => <li key={label}><a href={href} className="hover:text-primary">{label}</a></li>)}</ul>
           </div>
         ))}
       </div>

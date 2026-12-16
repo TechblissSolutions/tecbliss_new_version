@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const microsoft365Data: LandingPageData = {
   meta: {
     title: "Microsoft365 | TechBliss",
+    description: "TechBliss delivers end-to-end Microsoft 365 — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     canonical: "https://techbliss.in/microsoft365",
     ogImage: "assets/img/products/microsoft-365.jpeg",
     ogTitle: "Microsoft365 | TechBliss",
@@ -70,8 +71,54 @@ export const microsoft365Data: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    lastUpdated: "16 July 2026",
+    "overview": "Moving to Microsoft 365 usually means untangling two things at once: getting mail flowing through Exchange Online without dropped messages during the DNS cutover, and deciding who actually needs access to which SharePoint site before permissions get copied over wholesale from the old file server. We handle both — mailbox and calendar migration from your current host, SharePoint and OneDrive structured around how your teams actually share files (not a flat dump of every old folder), and Teams rolled out with channels that match your departments instead of one unstructured chat for the whole company. Licensing gets scoped per person too: a Business Basic seat for someone who only needs email and Teams costs the business a lot less than defaulting everyone to Business Premium.",
+    "additionalInfo": "The tools are only as useful as the permissions behind them, which is why security configuration isn't an afterthought — multi-factor authentication, Intune device enrollment, and Entra ID conditional access get set up alongside the migration, not bolted on months later once something's already gone wrong. Support continues after go-live for the questions that only come up once people start actually using SharePoint and Teams day to day. We're based in East Delhi and run Microsoft 365 migrations and support for businesses across Delhi NCR, Ghaziabad, and Noida.",
+    "keyFeatures": [
+      "Exchange Online Mailbox & Calendar Migration",
+      "SharePoint Site Structure & Permission Design",
+      "Microsoft Teams Rollout by Department",
+      "Intune Device Enrollment & Entra ID Security Configuration",
+      "Post-Migration Support & License Management"
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Plan",
+        "Desktop Office Apps",
+        "Teams & Email",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "Business Basic",
+          "Web and mobile only",
+          "Included",
+          "Teams that only need email and browser-based Office apps"
+        ],
+        [
+          "Business Standard",
+          "Included",
+          "Included",
+          "Teams that need fully installed Word, Excel, and PowerPoint"
+        ],
+        [
+          "Business Premium",
+          "Included",
+          "Included, plus Intune and Defender for Business",
+          "Security-conscious SMBs needing device management"
+        ],
+        [
+          "Enterprise E3/E5",
+          "Included",
+          "Included, plus advanced compliance and identity tools",
+          "Larger organizations with unlimited user scale"
+        ]
+      ]
+    }
+  },
   hero: {
-    image: "assets/img/products/microsoft-365.jpeg",
+    image: "/assets/img/gallery/microsoft-365-solutions.png",
     imageAlt: "Microsoft 365 - TechBliss",
     eyebrow: "Microsoft 365 by TechBliss",
     titleHtml: "Microsoft 365",
@@ -153,22 +200,22 @@ export const microsoft365Data: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Real-Time Co-Authoring",
-        body: "Real-Time Co-Authoring – Word, Excel, and PowerPoint files edited simultaneously without emailing versions back and forth",
+        text: "Real-Time Co-Authoring – Word, Excel, and PowerPoint files edited simultaneously without emailing versions back and forth",
       },
       {
         icon: "fas fa-cloud",
         title: "Structured File Sharing",
-        body: "Structured File Sharing – OneDrive for personal files, SharePoint sites scoped to the teams that need them",
+        text: "Structured File Sharing – OneDrive for personal files, SharePoint sites scoped to the teams that need them",
       },
       {
         icon: "fas fa-sync",
         title: "Layered Security",
-        body: "Layered Security – MFA, Intune device policies, and Entra ID conditional access configured from day one",
+        text: "Layered Security – MFA, Intune device policies, and Entra ID conditional access configured from day one",
       },
       {
         icon: "fas fa-users",
         title: "Right-Sized Licensing",
-        body: "Right-Sized Licensing – Business Basic, Standard, or Premium assigned per role instead of one plan for everyone",
+        text: "Right-Sized Licensing – Business Basic, Standard, or Premium assigned per role instead of one plan for everyone",
       },
     ],
   },
@@ -245,22 +292,22 @@ export const microsoft365Data: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

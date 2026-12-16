@@ -12,7 +12,7 @@ export const exhibitionMarketingData: LandingPageData = {
     description: "Stand out at trade shows with TechBliss's Exhibition Marketing — booth design, branding, digital promos, and interactive experiences that drive leads.",
     canonical: "https://techbliss.in/exhibition-marketing",
     keywords: "exhibition marketing, trade show marketing, expo booth design, booth branding, exhibition promotions, interactive booth experiences, lead generation, TechBliss exhibition services",
-    ogImage: "assets/img/products/exhibition-marketing.jpeg",
+    ogImage: "/assets/img/gallery/exhibition_marketing.jpg",
     ogTitle: "Exhibition Marketing Services | TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const exhibitionMarketingData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A trade show booth has about three seconds to make someone stop walking — that's the actual design constraint, more than any general branding principle. We design booths and pre-show promotion around getting the right visitors to stop, not just look, and staff them with a plan for capturing contact details on the spot rather than relying on people remembering to follow up after the show ends.",
+    "additionalInfo": "The value of an exhibition is decided mostly by what happens after it closes — a booth that generated fifty conversations means little if none of those contacts get a timely follow-up. Lead capture and post-show outreach are built into the plan from the start, not treated as a separate task for someone else to handle later.",
+    "keyFeatures": [
+      "Custom Exhibition Booth Design",
+      "Promotional Campaigns & Branding",
+      "Interactive Demos & Engagement Activities",
+      "Social Media & Digital Promotions",
+      "Post-Event Follow-Ups & Lead Nurturing"
+    ]
+  },
   hero: {
-    image: "assets/img/products/exhibition-marketing.jpeg",
+    image: "/assets/img/gallery/exhibition_marketing.jpg",
     imageAlt: "Exhibition Marketing - TechBliss",
     eyebrow: "Exhibition Marketing by TechBliss",
     titleHtml: "Exhibition Marketing",
@@ -157,27 +168,27 @@ export const exhibitionMarketingData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "High Visibility",
-        body: "High Visibility – Get noticed with an impactful exhibition presence.",
+        text: "High Visibility – Get noticed with an impactful exhibition presence.",
       },
       {
         icon: "fas fa-cloud",
         title: "Lead Generation",
-        body: "Lead Generation – Capture potential clients through strategic booth marketing.",
+        text: "Lead Generation – Capture potential clients through strategic booth marketing.",
       },
       {
         icon: "fas fa-sync",
         title: "Immersive Experience",
-        body: "Immersive Experience – Engage attendees with interactive displays and demos.",
+        text: "Immersive Experience – Engage attendees with interactive displays and demos.",
       },
       {
         icon: "fas fa-users",
         title: "End-to-End Management",
-        body: "End-to-End Management – From setup to post-event follow-ups, we handle it all.",
+        text: "End-to-End Management – From setup to post-event follow-ups, we handle it all.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Data-Driven Insights",
-        body: "Data-Driven Insights – Optimize your exhibition marketing with performance tracking.",
+        text: "Data-Driven Insights – Optimize your exhibition marketing with performance tracking.",
       },
     ],
   },
@@ -254,22 +265,22 @@ export const exhibitionMarketingData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

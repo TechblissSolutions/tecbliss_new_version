@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const chatbotSolutionData: LandingPageData = {
   meta: {
     title: "Chatbot Solution | TechBliss",
+    description: "TechBliss builds AI-powered chatbots that automate responses and improve engagement, integrating with your website and messaging platforms.",
     canonical: "https://techbliss.in/chatbot-solution",
-    ogImage: "assets/img/products/chatbot.jpeg",
+    ogImage: "/assets/img/gallery/chatbot.jpg",
     ogTitle: "Chatbot Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const chatbotSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A support team answering the same handful of questions dozens of times a day — order status, business hours, how to book an appointment — is spending time on repetition instead of the conversations that actually need a person. We build chatbots trained specifically on your business's common questions, deployed on your website, WhatsApp, or Facebook, with a clear handoff to a human the moment a question goes beyond what the bot can confidently answer.",
+    "additionalInfo": "A chatbot that pretends to understand everything and gives wrong answers does more damage to customer trust than no chatbot at all. We'd rather build one that knows its limits and escalates cleanly, since a bad automated answer costs more goodwill than a slightly slower human one.",
+    "keyFeatures": [
+      "AI & NLP-Based Chatbot Development",
+      "Website, WhatsApp, and Social Media Integration",
+      "Lead Generation & Customer Support Automation",
+      "Multi-Language Support & Custom Responses",
+      "24/7 Monitoring & Optimization"
+    ]
+  },
   hero: {
-    image: "assets/img/products/chatbot.jpeg",
+    image: "/assets/img/gallery/chatbot.jpg",
     imageAlt: "Chatbot - TechBliss",
     eyebrow: "Chatbot by TechBliss",
     titleHtml: "Chatbot",
@@ -153,22 +165,22 @@ export const chatbotSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "24/7 Customer Engagement",
-        body: "24/7 Customer Engagement – Provide instant responses anytime",
+        text: "24/7 Customer Engagement – Provide instant responses anytime",
       },
       {
         icon: "fas fa-cloud",
         title: "Automation & Efficiency",
-        body: "Automation & Efficiency – Reduce manual workload with AI-driven support",
+        text: "Automation & Efficiency – Reduce manual workload with AI-driven support",
       },
       {
         icon: "fas fa-sync",
         title: "Multi-Platform Integration",
-        body: "Multi-Platform Integration – Deploy chatbots on websites, WhatsApp, Facebook, and more",
+        text: "Multi-Platform Integration – Deploy chatbots on websites, WhatsApp, Facebook, and more",
       },
       {
         icon: "fas fa-users",
         title: "Personalized Interactions",
-        body: "Personalized Interactions – AI-powered chatbots that adapt to user behavior",
+        text: "Personalized Interactions – AI-powered chatbots that adapt to user behavior",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const chatbotSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

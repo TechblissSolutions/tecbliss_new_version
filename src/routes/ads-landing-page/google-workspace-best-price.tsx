@@ -10,7 +10,7 @@ export const Route = createFileRoute("/ads-landing-page/google-workspace-best-pr
         { title: meta.title },
         { name: "description", content: meta.description },
         { name: "keywords", content: meta.keywords },
-        { name: "robots", content: "noindex, nofollow" },
+        { name: "robots", content: "noindex, follow" },
         { property: "og:title", content: meta.ogTitle || meta.title },
         { property: "og:description", content: meta.description },
         { property: "og:type", content: "website" },

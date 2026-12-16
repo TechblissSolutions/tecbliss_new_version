@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const dataMigrationSolutionData: LandingPageData = {
   meta: {
     title: "Data Migration Solution | TechBliss",
+    description: "TechBliss Solution provides seamless data migration services including email, cloud, and database transfers with zero data loss and minimal downtime.",
     canonical: "https://techbliss.in/data-migration-solution",
-    ogImage: "assets/img/products/data-migration.jpeg",
+    ogImage: "/assets/img/gallery/data-migration.jpg",
     ogTitle: "Data Migration Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const dataMigrationSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "The risk in any data migration isn't the transfer itself, it's what doesn't get checked afterward — a database migration that completes without errors but silently drops a few thousand records, or a file transfer that changes folder permissions along the way. We run a validation pass after every migration, comparing record counts and spot-checking data integrity against the source, before calling a migration complete rather than just confirming the job finished.",
+    "additionalInfo": "We always have a rollback plan documented before starting, not just for the migration itself but for the systems that depend on the data being moved. If something surfaces after the fact, there's a defined path back rather than a scramble to reconstruct what changed.",
+    "keyFeatures": [
+      "Cloud & On-Premise Data Migration",
+      "Email Migration (Google Workspace, Microsoft 365, Zoho Mail, etc.)",
+      "Database & Server Migration",
+      "Data Integrity & Security Assurance",
+      "24/7 Monitoring & Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/data-migration.jpeg",
+    image: "/assets/img/gallery/data-migration.jpg",
     imageAlt: "Data Migration - TechBliss",
     eyebrow: "Data Migration by TechBliss",
     titleHtml: "Data Migration",
@@ -153,22 +165,22 @@ export const dataMigrationSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Seamless & Secure Transfer",
-        body: "Seamless & Secure Transfer – Migrate data with minimal risk and zero data loss",
+        text: "Seamless & Secure Transfer – Migrate data with minimal risk and zero data loss",
       },
       {
         icon: "fas fa-cloud",
         title: "Minimal Downtime",
-        body: "Minimal Downtime – Ensure business continuity during migration",
+        text: "Minimal Downtime – Ensure business continuity during migration",
       },
       {
         icon: "fas fa-sync",
         title: "Cross-Platform Compatibility",
-        body: "Cross-Platform Compatibility – Move data across various cloud and on-premise systems",
+        text: "Cross-Platform Compatibility – Move data across various cloud and on-premise systems",
       },
       {
         icon: "fas fa-users",
         title: "Post-Migration Support",
-        body: "Post-Migration Support – 24/7 assistance for smooth transitions",
+        text: "Post-Migration Support – 24/7 assistance for smooth transitions",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const dataMigrationSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

@@ -1,0 +1,57 @@
+{
+  "route": "/google-workspace",
+  "version": "13.4.0",
+  "mode": "mobile",
+  "throttling": "provided",
+  "ran": "2026-12-16T10:34:09.522Z",
+  "errors": null,
+  "scores": {
+    "performance": 99,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 1407.476,
+      "display": "1.4 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0,
+      "display": "0"
+    },
+    "first-contentful-paint": {
+      "value": 191.463,
+      "display": "0.2 s"
+    },
+    "total-blocking-time": {
+      "value": 26.417999999999978,
+      "display": "30 ms"
+    },
+    "speed-index": {
+      "value": 3602,
+      "display": "3.6 s"
+    }
+  },
+  "leadConnector": {
+    "requests": 20,
+    "loaderStatus": 200,
+    "configStatus": 200,
+    "moduleStatus": 200
+  },
+  "failures": {
+    "performance": [
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "displayValue": "3.6 s",
+        "score": 0.87,
+        "samples": []
+      }
+    ],
+    "accessibility": [],
+    "best-practices": [],
+    "seo": []
+  },
+  "gatherWarnings": []
+}

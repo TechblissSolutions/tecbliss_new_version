@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const mobileAppSolutionData: LandingPageData = {
   meta: {
     title: "Mobile App Solution | TechBliss",
+    description: "Unlock the potential of mobile app development with TechBliss — efficient, innovative solutions that drive engagement and growth.",
     canonical: "https://techbliss.in/mobile-app-solution",
-    ogImage: "assets/img/products/mobile-app-solution.jpeg",
+    ogImage: "/assets/img/gallery/SOFTWARE-DEVELOPMENT-1920-X-1080.png",
     ogTitle: "Mobile App Solution | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const mobileAppSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Not every business idea that sounds like an app actually needs to be one — a lot of use cases are served just as well by a fast, mobile-optimized website, at a fraction of the cost and without the App Store approval cycle. Where a native or cross-platform app genuinely is the right call — offline functionality, push notifications, device features a browser can't access — we build for Android and iOS with that specific need driving the technical decisions, rather than defaulting to 'build an app' because that's what got asked for.",
+    "additionalInfo": "App development doesn't end at launch — app store review changes, OS updates break things that worked fine last month, and users expect bug fixes fast. We stay involved past deployment for exactly that reason, since an abandoned app quietly stops working within a year or two as the platforms underneath it change.",
+    "keyFeatures": [
+      "Custom Android & iOS App Development",
+      "UI/UX Design & Prototyping",
+      "API & Third-Party Integrations",
+      "App Security & Performance Optimization",
+      "24/7 App Maintenance & Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/mobile-app-solution.jpeg",
+    image: "/assets/img/gallery/SOFTWARE-DEVELOPMENT-1920-X-1080.png",
     imageAlt: "Mobile App Solution - TechBliss",
     eyebrow: "Mobile App Solution by TechBliss",
-    titleHtml: "Mobile App Solution",
+    titleHtml: "Where Efficiency Meets Innovation",
     subheading: "TechBliss delivers end-to-end Mobile App Solution — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,22 +165,22 @@ export const mobileAppSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Cross-Platform Compatibility",
-        body: "Cross-Platform Compatibility – Develop apps for Android, iOS, or both",
+        text: "Cross-Platform Compatibility – Develop apps for Android, iOS, or both",
       },
       {
         icon: "fas fa-cloud",
         title: "User-Centric UI/UX",
-        body: "User-Centric UI/UX – Intuitive designs for better user engagement",
+        text: "User-Centric UI/UX – Intuitive designs for better user engagement",
       },
       {
         icon: "fas fa-sync",
         title: "Scalability",
-        body: "Scalability – Apps built to grow with your business needs",
+        text: "Scalability – Apps built to grow with your business needs",
       },
       {
         icon: "fas fa-users",
         title: "Seamless Integration",
-        body: "Seamless Integration – API and third-party service integration",
+        text: "Seamless Integration – API and third-party service integration",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const mobileAppSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

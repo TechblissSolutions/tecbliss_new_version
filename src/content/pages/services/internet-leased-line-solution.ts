@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const internetLeasedLineSolutionData: LandingPageData = {
   meta: {
     title: "Internet Leased Line Solution | TechBliss",
+    description: "TechBliss offers reliable, high-speed Internet Lease Line (ILL) services with uninterrupted connectivity and secure data transfer.",
     canonical: "https://techbliss.in/internet-leased-line-solution",
-    ogImage: "assets/img/products/internet-leased-line.jpeg",
+    ogImage: "/assets/img/gallery/internate-lese-line.webp",
     ogTitle: "Internet Leased Line Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const internetLeasedLineSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Regular broadband is shared with every other subscriber on the same line, which is why speeds dip during peak hours — a leased line is bandwidth dedicated entirely to your business, with symmetric upload and download speeds instead of the download-heavy asymmetry consumer plans are built around. It's the right call for businesses where an internet outage or slowdown directly costs money: video conferencing, cloud-hosted applications, or VoIP calls that can't tolerate lag.",
+    "additionalInfo": "The SLA is the part worth reading carefully, not just the headline speed number — what uptime is actually guaranteed, and what happens if it's not met. We help businesses understand what they're actually signing up for rather than just comparing advertised speeds.",
+    "keyFeatures": [
+      "High-Speed Dedicated Internet with Symmetric Bandwidth",
+      "Low-Latency Connectivity for Business Applications",
+      "24/7 Network Monitoring & Technical Support",
+      "Secure Encrypted Connections for Data Protection",
+      "Scalable Bandwidth Plans for Growing Businesses"
+    ]
+  },
   hero: {
-    image: "assets/img/products/internet-leased-line.jpeg",
+    image: "/assets/img/gallery/internate-lese-line.webp",
     imageAlt: "Internet Leased Line - TechBliss",
     eyebrow: "Internet Leased Line by TechBliss",
     titleHtml: "Internet Leased Line",
@@ -153,27 +165,27 @@ export const internetLeasedLineSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Dedicated Bandwidth",
-        body: "Dedicated Bandwidth – No sharing, ensuring consistent speed and performance.",
+        text: "Dedicated Bandwidth – No sharing, ensuring consistent speed and performance.",
       },
       {
         icon: "fas fa-cloud",
         title: "99.9% Uptime",
-        body: "99.9% Uptime – Reliable connectivity with SLA-backed service agreements.",
+        text: "99.9% Uptime – Reliable connectivity with SLA-backed service agreements.",
       },
       {
         icon: "fas fa-sync",
         title: "Symmetric Speeds",
-        body: "Symmetric Speeds – Equal upload and download speeds for efficient operations.",
+        text: "Symmetric Speeds – Equal upload and download speeds for efficient operations.",
       },
       {
         icon: "fas fa-users",
         title: "Low Latency",
-        body: "Low Latency – Ideal for VoIP, video conferencing, and cloud applications.",
+        text: "Low Latency – Ideal for VoIP, video conferencing, and cloud applications.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Secure & Scalable",
-        body: "Secure & Scalable – Encrypted connections with the ability to scale as needed.",
+        text: "Secure & Scalable – Encrypted connections with the ability to scale as needed.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const internetLeasedLineSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

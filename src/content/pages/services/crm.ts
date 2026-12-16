@@ -12,7 +12,7 @@ export const crmData: LandingPageData = {
     description: "Streamline customer relationships and sales with CRM solutions from TechBliss — setup, automation, and integration with Google, Microsoft, and Zoho.",
     canonical: "https://techbliss.in/crm",
     keywords: "CRM, Customer Relationship Management, CRM solutions, CRM integration, sales automation, CRM setup, Zoho CRM, Microsoft CRM, Google CRM, TechBliss CRM services",
-    ogImage: "assets/img/products/crm.jpeg",
+    ogImage: "/assets/img/gallery/crm.webp",
     ogTitle: "CRM Solutions | TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,44 @@ export const crmData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    lastUpdated: "16 July 2026",
+    "overview": "Most CRM rollouts fail for the same reason: the system gets configured around how software vendors think sales should work, not how your team actually sells. We start by mapping your real sales process — how a lead first comes in, what disqualifies one, who owns follow-up — and configure the CRM (Zoho, Microsoft, or another platform) to match that, instead of forcing your team to adapt to a generic pipeline. Existing contact and deal data gets migrated over cleanly rather than left behind in spreadsheets nobody updates anymore.",
+    "additionalInfo": "A CRM only stays useful if people actually log activity in it, which is a habit problem as much as a software one. Training focuses on making data entry fast enough that it doesn't feel like a tax on selling time, and we stay involved after launch to adjust the pipeline stages once the team has used it long enough to know what's actually missing. We're based in East Delhi and set up CRM systems for businesses across Delhi NCR, Ghaziabad, and Noida.",
+    "keyFeatures": [
+      "CRM Setup & Customization",
+      "Lead & Contact Management",
+      "Sales Pipeline & Workflow Automation",
+      "Integration with Google Workspace & Microsoft 365",
+      "24/7 CRM Support & Training"
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Platform",
+        "Strongest for",
+        "Notes"
+      ],
+      "rows": [
+        [
+          "Zoho CRM",
+          "Businesses already using Zoho Mail or Zoho Workplace",
+          "Deep native integration across the Zoho suite"
+        ],
+        [
+          "Microsoft Dynamics",
+          "Businesses standardized on Microsoft 365",
+          "Integrates directly with Outlook, Teams, and SharePoint"
+        ],
+        [
+          "GoHighLevel",
+          "Marketing-led teams running funnels and lead campaigns",
+          "Combines CRM with built-in marketing automation"
+        ]
+      ]
+    }
+  },
   hero: {
-    image: "assets/img/products/crm.jpeg",
+    image: "/assets/img/gallery/crm.webp",
     imageAlt: "Customer Relationship Management (CRM) - TechBliss",
     eyebrow: "Customer Relationship Management (CRM) by TechBliss",
     titleHtml: "Customer Relationship Management (CRM)",
@@ -157,22 +193,22 @@ export const crmData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Streamlined Sales Process",
-        body: "Streamlined Sales Process – Automate lead management and sales tracking",
+        text: "Streamlined Sales Process – Automate lead management and sales tracking",
       },
       {
         icon: "fas fa-cloud",
         title: "Improved Customer Engagement",
-        body: "Improved Customer Engagement – Centralized customer data for personalized interactions",
+        text: "Improved Customer Engagement – Centralized customer data for personalized interactions",
       },
       {
         icon: "fas fa-sync",
         title: "Enhanced Productivity",
-        body: "Enhanced Productivity – Task automation and workflow optimization",
+        text: "Enhanced Productivity – Task automation and workflow optimization",
       },
       {
         icon: "fas fa-users",
         title: "Data-Driven Insights",
-        body: "Data-Driven Insights – Advanced analytics and reporting for better decision-making",
+        text: "Data-Driven Insights – Advanced analytics and reporting for better decision-making",
       },
     ],
   },
@@ -249,22 +285,22 @@ export const crmData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

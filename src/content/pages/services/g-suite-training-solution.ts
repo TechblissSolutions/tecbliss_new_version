@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const gSuiteTrainingSolutionData: LandingPageData = {
   meta: {
     title: "G Suite Training Solution | TechBliss",
+    description: "TechBliss Solution provides expert Google Workspace setup, web development, digital promotion, and training services to boost your business growth.",
     canonical: "https://techbliss.in/g-suite-training-solution",
-    ogImage: "assets/img/products/g-suite-training.jpeg",
+    ogImage: "/assets/img/gallery/google-workspace-solutions.jpg",
     ogTitle: "G Suite Training Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const gSuiteTrainingSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "General onboarding gets people using Gmail and Docs at a basic level; this training goes further into the features most employees never discover on their own — Sheets formulas and pivot tables, Docs version history and approval workflows, Meet's breakout rooms and recording options. It's built specifically for teams that already have Google Workspace running and want people actually using its full capability, not a repeat of the general software orientation.",
+    "additionalInfo": "Sessions are organized by role rather than by app — what a finance team needs from Sheets is different from what a marketing team needs from Slides, so training time goes toward what's actually relevant to each group instead of a one-size walkthrough of every feature.",
+    "keyFeatures": [
+      "Comprehensive Google Workspace Training – 60+ Modules",
+      "Gmail, Google Drive, Docs, Sheets, and Meet Training",
+      "Security & Compliance Best Practices",
+      "Customized Learning Paths for Different Roles",
+      "24/7 Support & Assistance for Users"
+    ]
+  },
   hero: {
-    image: "assets/img/products/g-suite-training.jpeg",
+    image: "/assets/img/gallery/google-workspace-solutions.jpg",
     imageAlt: "G-Suite Training - TechBliss",
     eyebrow: "G-Suite Training by TechBliss",
     titleHtml: "G-Suite Training",
@@ -153,27 +165,27 @@ export const gSuiteTrainingSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Boost Productivity",
-        body: "Boost Productivity – Train employees to maximize Google Workspace tools.",
+        text: "Boost Productivity – Train employees to maximize Google Workspace tools.",
       },
       {
         icon: "fas fa-cloud",
         title: "Customized Training",
-        body: "Customized Training – Tailored sessions to fit your business needs.",
+        text: "Customized Training – Tailored sessions to fit your business needs.",
       },
       {
         icon: "fas fa-sync",
         title: "Enhanced Collaboration",
-        body: "Enhanced Collaboration – Learn how to efficiently use Docs, Sheets, and Meet.",
+        text: "Enhanced Collaboration – Learn how to efficiently use Docs, Sheets, and Meet.",
       },
       {
         icon: "fas fa-users",
         title: "Improved Security",
-        body: "Improved Security – Train teams on Google Workspace security best practices.",
+        text: "Improved Security – Train teams on Google Workspace security best practices.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Flexible Learning",
-        body: "Flexible Learning – Online, on-premise, and hybrid training options available.",
+        text: "Flexible Learning – Online, on-premise, and hybrid training options available.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const gSuiteTrainingSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

@@ -1,0 +1,71 @@
+{
+  "route": "/",
+  "version": "13.4.0",
+  "mode": "mobile",
+  "throttling": "provided",
+  "ran": "2026-12-16T10:33:41.361Z",
+  "errors": null,
+  "scores": {
+    "performance": 87,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 1548.575,
+      "display": "1.5 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0.2165906079524288,
+      "display": "0.217"
+    },
+    "first-contentful-paint": {
+      "value": 303.89,
+      "display": "0.3 s"
+    },
+    "total-blocking-time": {
+      "value": 7.011000000000024,
+      "display": "10 ms"
+    },
+    "speed-index": {
+      "value": 4369,
+      "display": "4.4 s"
+    }
+  },
+  "leadConnector": {
+    "requests": 20,
+    "loaderStatus": 200,
+    "configStatus": 200,
+    "moduleStatus": 200
+  },
+  "failures": {
+    "performance": [
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "displayValue": "1.5 s",
+        "score": 0.99,
+        "samples": []
+      },
+      {
+        "id": "cumulative-layout-shift",
+        "title": "Cumulative Layout Shift",
+        "displayValue": "0.217",
+        "score": 0.57,
+        "samples": []
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "displayValue": "4.4 s",
+        "score": 0.75,
+        "samples": []
+      }
+    ],
+    "accessibility": [],
+    "best-practices": [],
+    "seo": []
+  },
+  "gatherWarnings": []
+}

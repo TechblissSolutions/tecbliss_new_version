@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceEnterprisePartnerAdsData: LandingPageData = {
   meta: {
     title: "Google Workspace Enterprise Partner | TechBliss",
+    description: "Enterprise-grade Google Workspace deployment with security-first configuration, compliance-ready setup, and a dedicated account manager. Authorized Google Workspace partner.",
     canonical: "https://techbliss.in/ads-landing-page/google-workspace-enterprise-partner",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Enterprise Partner",
@@ -119,7 +120,7 @@ export const googleWorkspaceEnterprisePartnerAdsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -207,7 +208,6 @@ export const googleWorkspaceEnterprisePartnerAdsData: LandingPageData = {
     ],
   },
 
-  pricing: undefined,
 
   achievements: {
     eyebrow: "Track Record",
@@ -423,10 +423,9 @@ export const googleWorkspaceEnterprisePartnerAdsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

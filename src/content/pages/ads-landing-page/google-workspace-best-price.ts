@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceBestPriceAdsData: LandingPageData = {
   meta: {
     title: "Google Workspace Best Price | TechBliss",
+    description: "Buy Google Workspace in India at transparent, published pricing — free migration and free training included, no hidden fees. Authorized Google Workspace partner.",
     canonical: "https://techbliss.in/ads-landing-page/google-workspace-best-price",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Best Price",
@@ -92,7 +93,7 @@ export const googleWorkspaceBestPriceAdsData: LandingPageData = {
     bgImage: "/assets/img/gallery/gws-banner.png",
     badgeIcon: "fab fa-google",
     eyebrow: "Authorized Google Workspace Partner",
-    titleHtml: "Google Workspace at <span class=\"landing-accent-text\">Transparent, No-Surprise Pricing</span>",
+    titleHtml: "Google Workspace tools your business can depend on",
     subheading: "Every Google Workspace plan you see below is the actual price you pay — no hidden setup fees, no surprise renewal markups. Free migration and free staff training come bundled with every plan, handled by an authorized Google Workspace partner instead of a reseller who disappears after the sale.",
     trustBadges: [
       {
@@ -119,7 +120,7 @@ export const googleWorkspaceBestPriceAdsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -494,10 +495,9 @@ export const googleWorkspaceBestPriceAdsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

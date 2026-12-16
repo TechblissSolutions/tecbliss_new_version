@@ -12,7 +12,7 @@ export const saasSolutionData: LandingPageData = {
     description: "Enhance business efficiency with SaaS solutions from TechBliss — cloud-based CRM, ERP and collaboration apps with secure deployment and 24/7 support.",
     canonical: "https://techbliss.in/saas-solution",
     keywords: "SaaS, Software as a Service, cloud solutions, SaaS deployment, cloud applications, CRM SaaS, ERP SaaS, SaaS integration, SaaS security, TechBliss SaaS services",
-    ogImage: "assets/img/products/saas-solution.jpeg",
+    ogImage: "/assets/img/gallery/saas.jpg",
     ogTitle: "SaaS Solutions | Software as a Service by TechBliss",
     jsonLd: [
       {
@@ -74,11 +74,22 @@ export const saasSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Most businesses don't have a SaaS problem, they have a SaaS sprawl problem — a project management tool one team picked, a separate invoicing tool another team subscribed to, none of it talking to each other or centrally managed by IT. We help evaluate and deploy SaaS applications with actual integration in mind, connecting them to your existing identity system so access is managed centrally instead of each app having its own separate login nobody's tracking.",
+    "additionalInfo": "The ongoing risk with SaaS tools is less about the software itself and more about visibility — a former employee's account that never got deactivated, a subscription still being paid for after the team stopped using it. Access reviews and license audits are part of ongoing support, not just the initial rollout.",
+    "keyFeatures": [
+      "SaaS Application Deployment & Integration",
+      "Cloud Security & Compliance Management",
+      "Custom SaaS Solutions & API Integrations",
+      "User Access Management & Role-Based Permissions",
+      "24/7 SaaS Support & Maintenance"
+    ]
+  },
   hero: {
-    image: "assets/img/products/saas-solution.jpeg",
+    image: "/assets/img/gallery/saas.jpg",
     imageAlt: "SaaS Solution - TechBliss",
     eyebrow: "SaaS Solution by TechBliss",
-    titleHtml: "SaaS Solution",
+    titleHtml: "SaaS Solutions",
     subheading: "Enhance business efficiency with SaaS solutions from TechBliss — cloud-based CRM, ERP and collaboration apps with secure deployment and 24/7 support.",
     trustBadges: [
       {
@@ -157,22 +168,22 @@ export const saasSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Cost-Efficiency",
-        body: "Cost-Efficiency – No hardware costs, pay-as-you-go pricing models",
+        text: "Cost-Efficiency – No hardware costs, pay-as-you-go pricing models",
       },
       {
         icon: "fas fa-cloud",
         title: "Scalability",
-        body: "Scalability – Easily scale software usage based on business needs",
+        text: "Scalability – Easily scale software usage based on business needs",
       },
       {
         icon: "fas fa-sync",
         title: "Automatic Updates",
-        body: "Automatic Updates – Stay updated with the latest features and security patches",
+        text: "Automatic Updates – Stay updated with the latest features and security patches",
       },
       {
         icon: "fas fa-users",
         title: "Anywhere Access",
-        body: "Anywhere Access – Work from any device with an internet connection",
+        text: "Anywhere Access – Work from any device with an internet connection",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const saasSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

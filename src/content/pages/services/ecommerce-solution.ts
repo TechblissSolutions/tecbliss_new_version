@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const ecommerceSolutionData: LandingPageData = {
   meta: {
     title: "Ecommerce Solution | TechBliss",
+    description: "Build your online store with TechBliss's e-commerce website services — efficient, scalable, and user-friendly solutions for your business.",
     canonical: "https://techbliss.in/ecommerce-solution",
-    ogImage: "assets/img/products/ecommerce-solution.jpeg",
+    ogImage: "/assets/img/gallery/E-Commerce-Marketing.jpg",
     ogTitle: "Ecommerce Solution | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const ecommerceSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Most lost sales in e-commerce don't happen because of the product — they happen at checkout, when a shopper hits an extra form field, a payment method they don't use, or a shipping cost that only appears at the last step. We build stores (on Shopify, WooCommerce, or a custom platform, depending on what actually fits the catalog size and budget) with checkout friction treated as the priority it is, alongside clean product pages and inventory that stays accurate instead of overselling out-of-stock items.",
+    "additionalInfo": "Platform choice matters more than most businesses realize upfront — Shopify suits a straightforward catalog that needs to launch fast, while a custom build makes sense once the business has requirements a template genuinely can't accommodate. We recommend based on the actual catalog and growth plans, not a one-size answer.",
+    "keyFeatures": [
+      "Custom e-Commerce Website & App Development",
+      "Shopping Cart & Checkout Optimization",
+      "Payment Gateway & Logistics Integration",
+      "Inventory & Order Management System",
+      "24/7 e-Commerce Support & Maintenance"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ecommerce-solution.jpeg",
+    image: "/assets/img/gallery/E-Commerce-Marketing.jpg",
     imageAlt: "e-Commerce Solution - TechBliss",
     eyebrow: "e-Commerce Solution by TechBliss",
-    titleHtml: "e-Commerce Solution",
+    titleHtml: "Make The Easiest Solution For You",
     subheading: "TechBliss delivers end-to-end e-Commerce Solution — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,22 +165,22 @@ export const ecommerceSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Custom e-Commerce Platforms",
-        body: "Custom e-Commerce Platforms – Tailored solutions for B2B & B2C businesses",
+        text: "Custom e-Commerce Platforms – Tailored solutions for B2B & B2C businesses",
       },
       {
         icon: "fas fa-cloud",
         title: "Secure Payment Integration",
-        body: "Secure Payment Integration – Multiple gateways with encryption & fraud protection",
+        text: "Secure Payment Integration – Multiple gateways with encryption & fraud protection",
       },
       {
         icon: "fas fa-sync",
         title: "SEO & Marketing Optimization",
-        body: "SEO & Marketing Optimization – Improve online visibility and sales",
+        text: "SEO & Marketing Optimization – Improve online visibility and sales",
       },
       {
         icon: "fas fa-users",
         title: "Mobile-Responsive Design",
-        body: "Mobile-Responsive Design – Seamless shopping experience across devices",
+        text: "Mobile-Responsive Design – Seamless shopping experience across devices",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const ecommerceSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

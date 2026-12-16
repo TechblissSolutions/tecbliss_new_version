@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceZeroDowntimeMigrationAdsData: LandingPageData = {
   meta: {
     title: "Google Workspace Zero Downtime Migration | TechBliss",
+    description: "Migrate to Google Workspace without losing a single email. Phased migration with a validated rollback plan, handled by an authorized Google Workspace partner.",
     canonical: "https://techbliss.in/ads-landing-page/google-workspace-zero-downtime-migration",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Zero Downtime Migration",
@@ -119,7 +120,7 @@ export const googleWorkspaceZeroDowntimeMigrationAdsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -207,7 +208,6 @@ export const googleWorkspaceZeroDowntimeMigrationAdsData: LandingPageData = {
     ],
   },
 
-  pricing: undefined,
 
   achievements: {
     eyebrow: "Track Record",
@@ -423,10 +423,9 @@ export const googleWorkspaceZeroDowntimeMigrationAdsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

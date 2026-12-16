@@ -12,7 +12,7 @@ export const googleCloudPlatformData: LandingPageData = {
     description: "Unlock Google Cloud with TechBliss — cloud migration, infrastructure setup, cost optimization, and security for seamless GCP operations.",
     canonical: "https://techbliss.in/google-cloud-platform",
     keywords: "Google Cloud Platform, GCP services, cloud migration, cloud infrastructure, cloud security, cloud optimization, GCP partner, TechBliss cloud services",
-    ogImage: "assets/img/products/google-cloud-platform.jpeg",
+    ogImage: "/assets/img/gallery/google-cloud-platform.png",
     ogTitle: "Google Cloud Platform (GCP) Services | TechBliss",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const googleCloudPlatformData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "GCP tends to make the most sense for businesses already leaning on data and analytics — BigQuery for querying large datasets without managing a warehouse, or GKE for running containerized applications that need to scale up and down without manual intervention. We handle the migration of existing workloads onto GCP, set up IAM roles so access follows the principle of least privilege from day one, and configure billing alerts early, since GCP's granular pricing can surprise a team that's used to flat-rate hosting.",
+    "additionalInfo": "Cost control on GCP is an ongoing task, not a one-time setup — unused compute instances and forgotten storage buckets are the most common source of a cloud bill that creeps upward for no clear reason. We review resource usage periodically and right-size instances rather than leaving that to happen by accident.",
+    "keyFeatures": [
+      "Cloud Migration & Infrastructure Setup",
+      "Google Kubernetes Engine (GKE) & Serverless Solutions",
+      "Cloud Storage & Database Management (BigQuery, Firestore, Cloud SQL)",
+      "Security & Compliance Management",
+      "24/7 Cloud Support & Monitoring"
+    ]
+  },
   hero: {
-    image: "assets/img/products/google-cloud-platform.jpeg",
+    image: "/assets/img/gallery/google-cloud-platform.png",
     imageAlt: "Google Cloud Platform (GCP) - TechBliss",
     eyebrow: "Google Cloud Platform (GCP) by TechBliss",
     titleHtml: "Google Cloud Platform (GCP)",
@@ -157,22 +168,22 @@ export const googleCloudPlatformData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Scalability & Performance",
-        body: "Scalability & Performance – Easily scale infrastructure with high-performance cloud computing",
+        text: "Scalability & Performance – Easily scale infrastructure with high-performance cloud computing",
       },
       {
         icon: "fas fa-cloud",
         title: "Secure Cloud Environment",
-        body: "Secure Cloud Environment – Advanced security features, encryption, and compliance solutions",
+        text: "Secure Cloud Environment – Advanced security features, encryption, and compliance solutions",
       },
       {
         icon: "fas fa-sync",
         title: "AI & Machine Learning",
-        body: "AI & Machine Learning – Harness AI-driven insights with GCP’s advanced ML tools",
+        text: "AI & Machine Learning – Harness AI-driven insights with GCP’s advanced ML tools",
       },
       {
         icon: "fas fa-users",
         title: "Cost Optimization",
-        body: "Cost Optimization – Efficient cloud resource management to reduce operational costs",
+        text: "Cost Optimization – Efficient cloud resource management to reduce operational costs",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const googleCloudPlatformData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

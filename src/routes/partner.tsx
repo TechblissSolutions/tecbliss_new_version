@@ -4,6 +4,7 @@ import { CheckCircle2, Phone, Building2, Handshake, TrendingUp, Award } from "lu
 import { PageWrapper } from "@/components/page/PageWrapper";
 import { PHONE, PHONE_HREF, openLead } from "@/content/home";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
+import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 
 export const Route = createFileRoute("/partner")({
   component: PartnerPage,
@@ -30,13 +31,13 @@ export const Route = createFileRoute("/partner")({
         content:
           "See how TechBliss Solution collaborates with top global technology brands to deliver scalable cloud, security, and automation services.",
       },
-      { property: "og:url", content: "https://techbliss.in/our-partners" },
+      { property: "og:url", content: "https://techbliss.in/partner" },
       {
         property: "og:image",
         content: "https://techbliss.in/assets/images/partners-og.jpg",
       },
     ],
-    links: [{ rel: "canonical", href: "https://techbliss.in/our-partners" }],
+    links: [{ rel: "canonical", href: "https://techbliss.in/partner" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -126,17 +127,17 @@ function PartnerPage() {
       {/* Hero */}
       <section className="pt-28 pb-16 bg-gradient-to-br from-[oklch(0.43_0.15_258)] to-[oklch(0.6_0.16_245)]">
         <div className="container mx-auto px-4 max-w-6xl">
-          <p className="text-sm text-blue-200 mb-2">
-            <a href="/" className="hover:text-white transition-colors">Home</a>
-            {" / "}
-            <span className="text-white">Partners</span>
-          </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white">
+          <Breadcrumbs items={[{ label: "Partners" }]} className="mb-3 text-primary-foreground" />
+          <h1 className="font-heading text-4xl font-bold text-primary-foreground md:text-5xl">
             Our Technology <span className="text-[oklch(0.77_0.17_66)]">Partners</span>
           </h1>
           <p className="mt-4 text-blue-100 max-w-2xl text-lg">
-            Strategic alliances with the world's leading cloud, security, and automation brands — enabling TechBliss to deliver more for every client.
+            Meet the cloud, security and automation providers we work with.
           </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a href="#technology-partners" className="inline-flex min-h-11 items-center rounded-xl bg-background px-4 font-semibold text-deep focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-background">View technology partners</a>
+            <a href="#reseller-programme" className="inline-flex min-h-11 items-center rounded-xl border border-primary-foreground/60 px-4 font-semibold text-primary-foreground focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-background">Reseller programme</a>
+          </div>
         </div>
       </section>
 
@@ -146,18 +147,17 @@ function PartnerPage() {
           <div className="max-w-3xl">
             <h2 className="text-3xl font-bold text-slate-900 mb-4">TechBliss Solutions</h2>
             <p className="text-slate-600 text-lg">
-              At TechBliss Solutions, we believe that strong partnerships drive innovation and success. As a leading technology solutions provider, we collaborate with top global technology brands to deliver cutting-edge solutions in cloud computing, digital transformation, IT services, and cybersecurity. Our strategic alliances allow us to offer seamless automation, enterprise-level security, and scalable cloud solutions that help businesses stay ahead in a rapidly evolving digital landscape.
+              We work with technology partners on cloud computing, digital transformation, IT services and cybersecurity. These partnerships support the automation, security and cloud services we provide to businesses.
             </p>
           </div>
         </div>
       </section>
 
       {/* Vendor showcase */}
-      <section className="py-20 bg-slate-50">
+      <section id="technology-partners" tabIndex={-1} className="scroll-mt-[var(--site-header-clearance)] bg-slate-50 py-20">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold text-slate-900">Our Trusted Partners</h2>
-            <p className="text-slate-500 mt-2">The global brands that power TechBliss's client delivery</p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {VENDOR_PARTNERS.map((p, i) => (
@@ -179,7 +179,7 @@ function PartnerPage() {
       </section>
 
       {/* Reseller programme */}
-      <section className="py-20 bg-white">
+      <section id="reseller-programme" tabIndex={-1} className="scroll-mt-[var(--site-header-clearance)] bg-white py-20">
         <div className="container mx-auto px-4 max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
@@ -243,7 +243,7 @@ function PartnerPage() {
               onClick={() => openLead("Partner Page - Contact")}
               className="bg-[oklch(0.6_0.16_245)] text-white font-semibold px-8 py-3 rounded-xl hover:bg-[oklch(0.43_0.15_258)] transition-colors"
             >
-              Get in Touch
+              Ask about partnerships
             </button>
             <a
               href={PHONE_HREF}

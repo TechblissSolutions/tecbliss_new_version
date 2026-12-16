@@ -12,7 +12,7 @@ export const printMediaMarketingData: LandingPageData = {
     description: "Boost brand visibility with TechBliss's print media marketing — newspaper ads, brochures, flyers, and catalogs designed and distributed for impact.",
     canonical: "https://techbliss.in/print-media-marketing",
     keywords: "print media marketing, print advertising, brochures, flyers, catalogs, newspaper ads, magazine ads, direct mail, business collateral, TechBliss print services",
-    ogImage: "assets/img/products/print-media-marketing.jpeg",
+    ogImage: "/assets/img/gallery/print-media.jpg",
     ogTitle: "Print Media Marketing Services | TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const printMediaMarketingData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A physical brochure or a well-placed local newspaper ad still carries a kind of trust digital ads don't quite replicate — it can't be scrolled past in half a second, and for certain audiences (local, older demographics, or industries where a printed catalog signals established credibility) it outperforms an equivalent digital spend. We design and produce brochures, flyers, and print ads specifically for the businesses and audiences where this channel still earns its cost, rather than pushing it as a default for every client.",
+    "additionalInfo": "Print works best paired with a digital presence, not instead of one — a flyer with a QR code linking to a landing page bridges both, letting print do what it does well (physical, local reach) while still capturing measurable engagement online.",
+    "keyFeatures": [
+      "Newspaper & Magazine Advertisements",
+      "Brochures, Flyers & Business Cards Design",
+      "Product Catalogs & Corporate Branding Materials",
+      "Direct Mail Marketing & Bulk Printing",
+      "Billboards, Posters & Outdoor Advertising"
+    ]
+  },
   hero: {
-    image: "assets/img/products/print-media-marketing.jpeg",
+    image: "/assets/img/gallery/print-media.jpg",
     imageAlt: "Print Media Marketing - TechBliss",
     eyebrow: "Print Media Marketing by TechBliss",
     titleHtml: "Print Media Marketing",
@@ -157,27 +168,27 @@ export const printMediaMarketingData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "High Brand Credibility",
-        body: "High Brand Credibility – Print media builds trust and lasting brand recognition.",
+        text: "High Brand Credibility – Print media builds trust and lasting brand recognition.",
       },
       {
         icon: "fas fa-cloud",
         title: "Targeted Marketing",
-        body: "Targeted Marketing – Reach specific demographics through strategic placements.",
+        text: "Targeted Marketing – Reach specific demographics through strategic placements.",
       },
       {
         icon: "fas fa-sync",
         title: "Tangible & Engaging",
-        body: "Tangible & Engaging – Physical marketing materials leave a stronger impression.",
+        text: "Tangible & Engaging – Physical marketing materials leave a stronger impression.",
       },
       {
         icon: "fas fa-users",
         title: "Custom Designs",
-        body: "Custom Designs – Professionally designed brochures, flyers, and catalogs.",
+        text: "Custom Designs – Professionally designed brochures, flyers, and catalogs.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Seamless Integration",
-        body: "Seamless Integration – Combine print campaigns with digital marketing for higher ROI.",
+        text: "Seamless Integration – Combine print campaigns with digital marketing for higher ROI.",
       },
     ],
   },
@@ -254,22 +265,22 @@ export const printMediaMarketingData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

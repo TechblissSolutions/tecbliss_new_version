@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceBestPriceData: LandingPageData = {
   meta: {
     title: "Google Workspace Best Price | TechBliss",
+    description: "Every Google Workspace plan you see below is the actual price you pay — no hidden setup fees, no surprise renewal markups. Free migration and free staff training come bundled with every plan, handled by an authorized Google Workspace partner instead of a reseller who disappears after the sale.",
     canonical: "https://techbliss.in/google-workspace/google-workspace-best-price",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Best Price",
@@ -119,7 +120,7 @@ export const googleWorkspaceBestPriceData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -494,10 +495,9 @@ export const googleWorkspaceBestPriceData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

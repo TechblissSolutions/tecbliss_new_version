@@ -5,8 +5,6 @@ export const WHATSAPP_HREF = "https://wa.me/919716813099";
 export const EMAIL = "info@techbliss.in"; // [VERIFY]
 export const GROWTH_URL = "https://growth.6oam.com/?utm_source=techbliss&utm_medium=home&utm_campaign=hero";
 
-export const nav = ["Company", "Product", "Services", "More", "Resources"];
-
 export const hero = {
   eyebrow: "Google Workspace & Microsoft 365 Partner",
   h1Amber: "Google Workspace & Microsoft 365",
@@ -76,11 +74,11 @@ export const faqs = [
 ];
 
 export const footerCols = [
-  { h: "Google Workspace", l: ["Overview", "Plans & Pricing", "Migration", "Reseller in Delhi"] },
-  { h: "Microsoft 365", l: ["Overview", "Compare plans", "Migration", "Teams setup"] },
-  { h: "Services", l: ["Google Ads", "Meta Ads", "SEO", "AI Calling & CRM"] },
-  { h: "Company", l: ["About", "Blog", "Careers", "Contact"] },
-];
+  { h: "Google Workspace", l: [["Overview", "/google-workspace"], ["Plans & Pricing", "/google-workspace/google-workspace-pricing"], ["Migration", "/data-migration-solution"], ["Reseller in Delhi", "/google-workspace/google-workspace-reseller-delhi"]] },
+  { h: "Microsoft 365", l: [["Overview", "/microsoft-365"], ["Compare plans", "/microsoft-365/comparison"], ["Migration", "/data-migration-solution"], ["Teams setup", "/setup-implementation-solution"]] },
+  { h: "Services", l: [["Google Ads", "/outreach-campaign"], ["Meta Ads", "/outreach-campaign"], ["SEO", "/seo-solution"], ["AI Calling & CRM", "/crm"]] },
+  { h: "Company", l: [["About", "/about"], ["Blog", "/blog"], ["Careers", "/careers"], ["Contact", "/contact"], ["Terms and Conditions", "/terms-and-conditions"]] },
+] as const;
 
 /** Single enquiry entry point. Replace with the real lead modal on the static site. */
 export function openLead(key: string) {

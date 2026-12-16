@@ -70,7 +70,7 @@ export function HeroV1() {
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }}>
             <Eyebrow>{hero.eyebrow}</Eyebrow>
           </motion.div>
-          <h1 className="mt-6 font-heading text-[clamp(40px,5.4vw,76px)] font-bold leading-[1.02] text-ink">
+          <h2 className="mt-6 font-heading text-[clamp(40px,5.4vw,76px)] font-bold leading-[1.02] text-ink">
             {h1Words.map(([w, a], i) => (
               <span key={i} className="inline-block overflow-hidden pb-1 align-bottom">
                 <motion.span className={`inline-block ${a ? "text-amber-grad" : ""}`} initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ duration: 0.9, ease: EASE, delay: 0.15 + i * 0.05 }}>
@@ -78,7 +78,7 @@ export function HeroV1() {
                 </motion.span>
               </span>
             ))}
-          </h1>
+          </h2>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.9, duration: 0.8 }} className="mt-6 max-w-[56ch] text-lg leading-relaxed text-muted-foreground">
             {hero.sub}
           </motion.p>

@@ -16,13 +16,13 @@ function useZoomOut(ref: React.RefObject<HTMLElement | null>) {
   };
 }
 
-function H1({ before, amber, after }: { before?: string; amber: string; after?: string }) {
+function HeroHeading({ before, amber, after }: { before?: string; amber: string; after?: string }) {
   return (
-    <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, ease: EASE, delay: 0.1 }} className="mt-6 font-heading text-[clamp(36px,4.8vw,66px)] font-bold leading-[1.04] text-ink">
+    <motion.h2 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, ease: EASE, delay: 0.1 }} className="mt-6 font-heading text-[clamp(36px,4.8vw,66px)] font-bold leading-[1.04] text-ink">
       {before && <>{before} </>}
       <span className="text-amber-grad">{amber}</span>
       {after && <> {after}</>}
-    </motion.h1>
+    </motion.h2>
   );
 }
 
@@ -49,12 +49,12 @@ function Copy({ eyebrow, h1, sub, cta, ctaKey, extra }: { eyebrow: string; h1: R
   );
 }
 
-function Shell({ children, innerRef, zoom = true }: { children: ReactNode; innerRef: React.RefObject<HTMLElement | null>; zoom?: boolean }) {
+function Shell({ children, innerRef, zoom = true, id }: { children: ReactNode; innerRef: React.RefObject<HTMLElement | null>; zoom?: boolean; id?: string }) {
   const z = useZoomOut(innerRef);
   // Zoom-out scroll effect looks jarring on mobile touch scroll — disable below lg
   const isMobile = typeof window !== "undefined" && window.matchMedia("(max-width: 1023px)").matches;
   return (
-    <section ref={innerRef} className="relative min-h-[100svh] overflow-hidden bg-surface pt-[120px]">
+    <section ref={innerRef} id={id} className="relative min-h-[100svh] overflow-hidden bg-surface pt-[120px]">
       <MeshBg tone="mix" />
       <motion.div style={zoom && !isMobile ? z : {}} className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 pb-32 lg:grid-cols-[1fr_1fr]">{children}</motion.div>
       <a href="#what-we-do" aria-label="Scroll down" className="absolute bottom-28 left-1/2 hidden -translate-x-1/2 animate-bounce text-deep lg:block"><ChevronDown /></a>
@@ -92,7 +92,7 @@ export function HeroV2({ form, onFormChange }: { form: QuoteFormState; onFormCha
 
   return (
     <Shell innerRef={ref}>
-      <Copy eyebrow={hero2.eyebrow} h1={<H1 before={hero2.h1Before} amber={hero2.h1Amber} after={hero2.h1After} />} sub={hero2.sub} cta="Get Today's Best Quote" ctaKey="Hero 2 - Get Today's Best Quote" />
+      <Copy eyebrow={hero2.eyebrow} h1={<HeroHeading before={hero2.h1Before} amber={hero2.h1Amber} after={hero2.h1After} />} sub={hero2.sub} cta="Get Today's Best Quote" ctaKey="Hero 2 - Get Today's Best Quote" />
       <div className="relative mx-auto w-full max-w-[500px]">
         {[...gTiles.map((t) => ["gws", t] as const), ...mTiles.map((t) => ["m365", t] as const)].map(([s, t], i) => (
           <motion.div key={t} aria-hidden animate={{ opacity: s === suite ? 1 : 0.15, scale: s === suite ? 1 : 0.8 }} transition={{ duration: 0.5, ease: EASE }} className={`absolute z-0 hidden lg:block ${pos[i % 4]}`} style={{ filter: s === suite ? "drop-shadow(0 10px 25px hsl(var(--primary) / .3))" : undefined }}>
@@ -162,10 +162,10 @@ export function HeroV3() {
   }, []);
 
   return (
-    <Shell innerRef={ref}>
+    <Shell innerRef={ref} id="growth">
       <Copy
         eyebrow={hero3.eyebrow}
-        h1={<H1 before={hero3.h1Before} amber={hero3.h1Amber} after={hero3.h1After} />}
+        h1={<HeroHeading before={hero3.h1Before} amber={hero3.h1Amber} after={hero3.h1After} />}
         sub={hero3.sub}
         cta="See AI in Action"
         ctaKey="Hero 3 - See AI in Action"
@@ -275,7 +275,7 @@ function V4Inner({ refEl, active, setActive }: { refEl: React.RefObject<HTMLElem
     <motion.div style={isMobile ? {} : z} className="relative mx-auto max-w-7xl px-5 pb-32">
       <div className="mx-auto max-w-4xl text-center">
         <Eyebrow>{hero4.eyebrow}</Eyebrow>
-        <H1 before={hero4.h1Before} amber={hero4.h1Amber} />
+        <HeroHeading before={hero4.h1Before} amber={hero4.h1Amber} />
         <p className="mx-auto mt-6 max-w-[60ch] text-lg text-muted-foreground">{hero4.sub}</p>
         <div className="mt-6 flex justify-center">
           <a href={PHONE_HREF} className="glass inline-flex items-center gap-2 rounded-full px-6 py-3 font-heading font-semibold text-deep"><Phone size={16} /> Call {PHONE}</a>
@@ -389,25 +389,32 @@ function SceneBody({ i }: { i: number }) {
   );
 }
 
-export function HeroV5({ onSequenceComplete }: { onSequenceComplete?: () => void }) {
+export function HeroV5({ active, onSequenceComplete }: { active: boolean; onSequenceComplete?: () => void }) {
   const ref = useRef<HTMLElement>(null);
   const [scene, setScene] = useState(0);
   const total = hero5.scenes.length;
 
   const finishScene = useCallback(() => {
+    if (!active) return;
     if (scene === total - 1) onSequenceComplete?.();
     setScene((scene + 1) % total);
-  }, [onSequenceComplete, scene, total]);
+  }, [active, onSequenceComplete, scene, total]);
 
-  const advanceMobile = useCallback(() => setScene((s) => (s + 1) % total), [total]);
-
-  // Mobile-only auto-advance (desktop is driven by SceneCard.onAnimationComplete)
   useEffect(() => {
+    if (!active) return;
     const mql = window.matchMedia("(max-width: 1023px)");
-    if (!mql.matches) return;
-    const id = window.setInterval(advanceMobile, 3200);
-    return () => window.clearInterval(id);
-  }, [advanceMobile]);
+    let timer: number | undefined;
+    const schedule = () => {
+      window.clearTimeout(timer);
+      if (mql.matches) timer = window.setTimeout(finishScene, 3200);
+    };
+    schedule();
+    mql.addEventListener("change", schedule);
+    return () => {
+      window.clearTimeout(timer);
+      mql.removeEventListener("change", schedule);
+    };
+  }, [active, finishScene]);
 
   return (
     <section ref={ref} className="relative min-h-[100svh] overflow-hidden bg-surface pt-[120px]">
@@ -415,7 +422,7 @@ export function HeroV5({ onSequenceComplete }: { onSequenceComplete?: () => void
       <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 pb-32 lg:gap-14 lg:grid-cols-2">
         <div>
           <Eyebrow>{hero5.eyebrow}</Eyebrow>
-          <H1 before={hero5.h1Before} amber={hero5.h1Amber} after={hero5.h1After} />
+          <HeroHeading before={hero5.h1Before} amber={hero5.h1Amber} after={hero5.h1After} />
           <p className="mt-6 max-w-[56ch] text-lg text-muted-foreground">{hero5.sub}</p>
           <AnimatePresence mode="wait">
             <motion.p key={scene} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} className="mt-6 hidden font-heading text-xl font-semibold text-primary lg:block">
@@ -434,7 +441,9 @@ export function HeroV5({ onSequenceComplete }: { onSequenceComplete?: () => void
         {/* Desktop: each card advances only after its entrance + hold animation completes */}
         <div className="relative hidden h-[420px] lg:block">
           <AnimatePresence mode="wait">
-            <SceneCard key={scene} i={scene} onComplete={finishScene} />
+            <SceneCard key={scene} i={scene} onComplete={() => {
+              if (!window.matchMedia("(max-width: 1023px)").matches) finishScene();
+            }} />
           </AnimatePresence>
           <div className="absolute -right-8 top-1/2 flex -translate-y-1/2 flex-col gap-2">
             {hero5.scenes.map((label, i) => <span key={label} className={`w-1.5 rounded-full transition-all ${scene === i ? "h-6 bg-primary" : "h-1.5 bg-muted-foreground/30"}`} />)}
@@ -477,7 +486,7 @@ export function HeroV5({ onSequenceComplete }: { onSequenceComplete?: () => void
                 animate={{ y: 0, opacity: 1, scale: 1 }}
                 exit={{ y: -44, opacity: 0, scale: 0.94, transition: { duration: 0.26, ease: EASE } }}
                 transition={{ duration: 0.36, ease: EASE }}
-                onClick={advanceMobile}
+                onClick={finishScene}
                 className="absolute inset-0 cursor-pointer"
                 style={{ zIndex: 10 }}
               >

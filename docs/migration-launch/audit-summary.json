@@ -1,0 +1,393 @@
+{
+  "regression": {
+    "total": 405,
+    "exactCanonicals": 404,
+    "thinPass": 269,
+    "links": 437,
+    "images": 60,
+    "failures": [],
+    "badLinks": [],
+    "badImages": [],
+    "fragments": [],
+    "changedSchema": [
+      "/google-workspace.html",
+      "/m365-pricing.html"
+    ],
+    "ssrHeaders": {
+      "strict-transport-security": null,
+      "content-security-policy": null,
+      "content-security-policy-report-only": null,
+      "x-content-type-options": null,
+      "x-frame-options": null,
+      "referrer-policy": null,
+      "permissions-policy": null,
+      "cache-control": null
+    },
+    "leaks": []
+  },
+  "widget": [
+    {
+      "label": "desktop",
+      "initial": 1,
+      "navigated": 1,
+      "reloaded": 1,
+      "vendorConfig": true,
+      "openClose": true,
+      "modalHidesChat": true,
+      "whatsAppLink": true,
+      "overlaps": [],
+      "pageErrors": []
+    },
+    {
+      "label": "mobile",
+      "initial": 1,
+      "navigated": 1,
+      "reloaded": 1,
+      "vendorConfig": true,
+      "openClose": true,
+      "modalHidesChat": true,
+      "whatsAppLink": true,
+      "overlaps": [],
+      "pageErrors": []
+    }
+  ],
+  "forms": [
+    {
+      "task": "Manual quote popup",
+      "statuses": [
+        502,
+        502,
+        204
+      ]
+    },
+    {
+      "task": "Contact",
+      "statuses": [
+        502,
+        502,
+        204
+      ]
+    },
+    {
+      "task": "Careers",
+      "statuses": [
+        502,
+        502,
+        204
+      ]
+    },
+    {
+      "task": "Timed popup mock",
+      "statuses": [
+        502,
+        502,
+        204
+      ]
+    },
+    {
+      "task": "Timed popup 1366",
+      "elapsedMs": 4933,
+      "oncePerSession": true,
+      "keyboardFocus": true
+    },
+    {
+      "task": "Timed popup 375",
+      "elapsedMs": 4919,
+      "oncePerSession": true,
+      "keyboardFocus": true
+    },
+    {
+      "task": "Server without owner env",
+      "status": 503
+    }
+  ],
+  "sampledSchema": [
+    {
+      "route": "/",
+      "status": 200,
+      "h1": "Google Workspace & Microsoft 365 Reseller & AI Automation Partner in Delhi NCR",
+      "canonical": "https://techbliss.in/",
+      "types": [
+        "Organization",
+        "ContactPoint",
+        "WebSite",
+        "LocalBusiness",
+        "PostalAddress",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 7,
+      "recognizedFaq": 0,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/google-workspace.html",
+      "status": 200,
+      "h1": "Google Workspace Reseller in Delhi NCR",
+      "canonical": "https://techbliss.in/google-workspace.html",
+      "types": [
+        "Service",
+        "Organization",
+        "BreadcrumbList",
+        "ListItem",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 3,
+      "recognizedFaq": 3,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "136",
+        "736",
+        "1,380"
+      ],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 31
+    },
+    {
+      "route": "/google-workspace/google-workspace-reseller-bangalore.html",
+      "status": 200,
+      "h1": "Google Workspace Reseller in Bangalore",
+      "canonical": "https://techbliss.in/google-workspace/google-workspace-reseller-bangalore.html",
+      "types": [
+        "Service",
+        "Organization",
+        "WebPage",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 11,
+      "recognizedFaq": 11,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/google-workspace-pricing.html",
+      "status": 200,
+      "h1": "Google Workspace Pricing for Indian Businesses",
+      "canonical": "https://techbliss.in/google-workspace-pricing.html",
+      "types": [
+        "Service",
+        "Organization",
+        "WebPage",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 8,
+      "recognizedFaq": 8,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "144",
+        "720",
+        "738",
+        "3,690",
+        "1,380",
+        "6,900"
+      ],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/google-workspace/pricing",
+      "status": 200,
+      "h1": "Google Workspace Pricing in India",
+      "canonical": "https://techbliss.in/google-workspace/pricing",
+      "types": [
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 12,
+      "recognizedFaq": 0,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "136",
+        "680",
+        "736",
+        "3,680",
+        "1,380",
+        "6,900",
+        "170",
+        "920",
+        "1,730"
+      ],
+      "assetChecks": [],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/microsoft-365.html",
+      "status": 200,
+      "h1": "Microsoft 365 Partner in Delhi NCR",
+      "canonical": "https://techbliss.in/microsoft-365.html",
+      "types": [
+        "Service",
+        "Organization",
+        "Country"
+      ],
+      "faqCount": 0,
+      "recognizedFaq": 0,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/microsoft-365/microsoft-365-reseller-bangalore.html",
+      "status": 200,
+      "h1": "Microsoft 365 Reseller in Bangalore",
+      "canonical": "https://techbliss.in/microsoft-365/microsoft-365-reseller-bangalore.html",
+      "types": [
+        "Service",
+        "Organization",
+        "WebPage",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 11,
+      "recognizedFaq": 11,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "167",
+        "843"
+      ],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/m365-pricing.html",
+      "status": 200,
+      "h1": "Pricing Plans",
+      "canonical": "https://techbliss.in/m365-pricing.html",
+      "types": [
+        "Organization",
+        "ContactPoint",
+        "Service",
+        "Country",
+        "FAQPage",
+        "Question",
+        "Answer"
+      ],
+      "faqCount": 12,
+      "recognizedFaq": 0,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "167",
+        "835",
+        "843",
+        "4,215",
+        "1,793",
+        "210",
+        "1,055"
+      ],
+      "assetChecks": [
+        [
+          "/assets/images/2.png",
+          200
+        ]
+      ],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/m365-comparison.html",
+      "status": 200,
+      "h1": "Find the right Microsoft 365 plan for your business in minutes",
+      "canonical": "https://techbliss.in/m365-comparison.html",
+      "types": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "faqCount": 0,
+      "recognizedFaq": 0,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "167",
+        "843",
+        "1,793"
+      ],
+      "assetChecks": [],
+      "visiblePlaceholderCount": 0
+    },
+    {
+      "route": "/google-workspace-comparison.html",
+      "status": 200,
+      "h1": "Find the right Google Workspace plan for your business in minutes",
+      "canonical": "https://techbliss.in/google-workspace-comparison.html",
+      "types": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "faqCount": 0,
+      "recognizedFaq": 0,
+      "missingFAQ": [],
+      "offers": [],
+      "rates": [
+        "144",
+        "738",
+        "1,380"
+      ],
+      "assetChecks": [],
+      "visiblePlaceholderCount": 0
+    }
+  ],
+  "chatPopupInteraction": [
+    {
+      "width": 1366,
+      "activeChatSuppressesTimedEnquiry": true,
+      "chatActionFound": 0
+    },
+    {
+      "width": 375,
+      "activeChatSuppressesTimedEnquiry": true,
+      "chatActionFound": 0
+    }
+  ]
+}

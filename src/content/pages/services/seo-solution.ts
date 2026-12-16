@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const seoSolutionData: LandingPageData = {
   meta: {
     title: "Seo Solution | TechBliss",
+    description: "Boost your visibility with TechBliss's SEO services — keyword research, on-page & off-page optimization, and content marketing for organic growth.",
     canonical: "https://techbliss.in/seo-solution",
-    ogImage: "assets/img/products/seo-solution.jpeg",
+    ogImage: "/assets/img/gallery/seo.png",
     ogTitle: "Seo Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,44 @@ export const seoSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    lastUpdated: "16 July 2026",
+    "overview": "SEO is the marketing channel that keeps paying off after you stop actively spending on it, which is exactly why it's worth doing properly instead of as an afterthought. We start with keyword research grounded in what your actual customers search for (not just high-volume terms with no buying intent behind them), fix the technical issues that quietly cap a site's ranking potential — slow load times, missing structured data, broken internal linking — and build content around topics your business can genuinely speak to with authority.",
+    "additionalInfo": "Rankings move slowly and unevenly, which is worth setting expectations around honestly rather than promising fast results a search algorithm doesn't actually deliver. We report on real movement — ranking positions, organic traffic, and which pages are actually earning clicks — instead of vanity metrics that look good but don't reflect anything happening in search results. We're based in East Delhi and run SEO for businesses across Delhi NCR, Ghaziabad, and Noida.",
+    "keyFeatures": [
+      "Keyword Research & Competitor Analysis",
+      "On-Page & Off-Page SEO Optimization",
+      "Technical SEO & Website Speed Optimization",
+      "Local SEO & Google My Business Management",
+      "24/7 SEO Performance Tracking & Support"
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Discipline",
+        "What it targets",
+        "Typical format that wins"
+      ],
+      "rows": [
+        [
+          "SEO",
+          "Classic Google search rankings",
+          "Technically clean pages with clear on-page structure"
+        ],
+        [
+          "AEO (Answer Engine Optimization)",
+          "Featured snippets and voice/AI answers",
+          "Direct, self-contained answers and FAQ blocks"
+        ],
+        [
+          "GEO (Generative Engine Optimization)",
+          "Being cited inside ChatGPT, Gemini, and Perplexity",
+          "Original data points and balanced, factual comparisons"
+        ]
+      ]
+    }
+  },
   hero: {
-    image: "assets/img/products/seo-solution.jpeg",
+    image: "/assets/img/gallery/seo.png",
     imageAlt: "Search Engine Optimization (SEO) - TechBliss",
     eyebrow: "Search Engine Optimization (SEO) by TechBliss",
     titleHtml: "Search Engine Optimization (SEO)",
@@ -153,22 +190,22 @@ export const seoSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Higher Search Rankings",
-        body: "Higher Search Rankings – Improve visibility on Google, Bing, and other search engines",
+        text: "Higher Search Rankings – Improve visibility on Google, Bing, and other search engines",
       },
       {
         icon: "fas fa-cloud",
         title: "Increased Organic Traffic",
-        body: "Increased Organic Traffic – Drive targeted visitors to your website",
+        text: "Increased Organic Traffic – Drive targeted visitors to your website",
       },
       {
         icon: "fas fa-sync",
         title: "Better User Experience",
-        body: "Better User Experience – Optimize website performance and usability",
+        text: "Better User Experience – Optimize website performance and usability",
       },
       {
         icon: "fas fa-users",
         title: "Sustainable Growth",
-        body: "Sustainable Growth – Long-term digital success with white-hat SEO strategies",
+        text: "Sustainable Growth – Long-term digital success with white-hat SEO strategies",
       },
     ],
   },
@@ -245,22 +282,22 @@ export const seoSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

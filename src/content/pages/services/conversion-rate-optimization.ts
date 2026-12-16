@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const conversionRateOptimizationData: LandingPageData = {
   meta: {
     title: "Conversion Rate Optimization | TechBliss",
+    description: "TechBliss specializes in Conversion Rate Optimization (CRO) to maximize website performance and lead conversions through data-driven A/B testing.",
     canonical: "https://techbliss.in/conversion-rate-optimization",
-    ogImage: "assets/img/products/conversion-rate-optimization.jpeg",
+    ogImage: "/assets/img/gallery/cro.png",
     ogTitle: "Conversion Rate Optimization | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const conversionRateOptimizationData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Every other marketing service is about getting more people to your site; CRO is about what happens once they're already there and leave without doing anything. We watch how visitors actually behave — where they drop off in a form, which sections of a landing page get ignored via heatmap data — and test specific changes against that evidence, rather than redesigning a whole page based on a hunch about what might convert better.",
+    "additionalInfo": "A/B testing only produces reliable answers with enough traffic to reach statistical significance — running a test on a page that gets ten visitors a day and calling the result meaningful is a common mistake. We scope tests to what the actual traffic volume can support.",
+    "keyFeatures": [
+      "Landing Page Design & Optimization",
+      "A/B Testing & Split Testing Strategies",
+      "Heatmap Analysis & User Behavior Tracking",
+      "Sales Funnel Optimization & Lead Flow Analysis",
+      "AI-Powered Analytics & Performance Monitoring"
+    ]
+  },
   hero: {
-    image: "assets/img/products/conversion-rate-optimization.jpeg",
+    image: "/assets/img/gallery/cro.png",
     imageAlt: "Conversion Rate Optimization (CRO) - TechBliss",
     eyebrow: "Conversion Rate Optimization (CRO) by TechBliss",
     titleHtml: "Conversion Rate Optimization (CRO)",
@@ -153,27 +165,27 @@ export const conversionRateOptimizationData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Higher Conversion Rates",
-        body: "Higher Conversion Rates – Optimize user journeys for better engagement and conversions.",
+        text: "Higher Conversion Rates – Optimize user journeys for better engagement and conversions.",
       },
       {
         icon: "fas fa-cloud",
         title: "A/B Testing & Experimentation",
-        body: "A/B Testing & Experimentation – Test variations to improve performance and maximize ROI.",
+        text: "A/B Testing & Experimentation – Test variations to improve performance and maximize ROI.",
       },
       {
         icon: "fas fa-sync",
         title: "Landing Page Optimization",
-        body: "Landing Page Optimization – Improve design, content, and CTAs for better results.",
+        text: "Landing Page Optimization – Improve design, content, and CTAs for better results.",
       },
       {
         icon: "fas fa-users",
         title: "Data-Driven Decision Making",
-        body: "Data-Driven Decision Making – Leverage analytics and AI-driven insights.",
+        text: "Data-Driven Decision Making – Leverage analytics and AI-driven insights.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Funnel Optimization",
-        body: "Funnel Optimization – Refine each stage of the sales funnel for higher efficiency.",
+        text: "Funnel Optimization – Refine each stage of the sales funnel for higher efficiency.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const conversionRateOptimizationData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

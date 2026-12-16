@@ -1,0 +1,109 @@
+{
+  "route": "/",
+  "version": "13.4.0",
+  "mode": "mobile",
+  "throttling": "devtools",
+  "ran": "2026-12-16T10:30:58.803Z",
+  "errors": null,
+  "scores": {
+    "performance": 65,
+    "accessibility": 96,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": {
+      "value": 5073.016,
+      "display": "5.1 s"
+    },
+    "cumulative-layout-shift": {
+      "value": 0.06441537838010114,
+      "display": "0.064"
+    },
+    "first-contentful-paint": {
+      "value": 5073.016,
+      "display": "5.1 s"
+    },
+    "total-blocking-time": {
+      "value": 151.58899999999903,
+      "display": "150 ms"
+    },
+    "speed-index": {
+      "value": 5503,
+      "display": "5.5 s"
+    }
+  },
+  "leadConnector": {
+    "requests": 0,
+    "loaderStatus": null,
+    "configStatus": null,
+    "moduleStatus": null
+  },
+  "failures": {
+    "performance": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "displayValue": "5.1 s",
+        "score": 0.09,
+        "samples": []
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "displayValue": "5.1 s",
+        "score": 0.25,
+        "samples": []
+      },
+      {
+        "id": "total-blocking-time",
+        "title": "Total Blocking Time",
+        "displayValue": "150 ms",
+        "score": 0.94,
+        "samples": []
+      },
+      {
+        "id": "cumulative-layout-shift",
+        "title": "Cumulative Layout Shift",
+        "displayValue": "0.064",
+        "score": 0.97,
+        "samples": []
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "displayValue": "5.5 s",
+        "score": 0.54,
+        "samples": []
+      }
+    ],
+    "accessibility": [
+      {
+        "id": "aria-hidden-focus",
+        "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+        "score": 0,
+        "samples": [
+          "body > main.overflow-x-clip > div.relative > div.absolute",
+          "body > main.overflow-x-clip > div.relative > div.absolute"
+        ]
+      },
+      {
+        "id": "svg-img-alt",
+        "title": "SVG elements with an `img` role do not have an accessible text alternative",
+        "score": 0,
+        "samples": [
+          "div.mt-5 > div.glass > span > svg",
+          "div.mt-5 > div.glass > span > svg",
+          "span.flex > div.glass > span > svg",
+          "span.flex > div.glass > span > svg",
+          "span.flex > div.glass > span > svg"
+        ]
+      }
+    ],
+    "best-practices": [],
+    "seo": []
+  },
+  "gatherWarnings": [
+    "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+  ]
+}

@@ -15,8 +15,9 @@ describe("hero slider", () => {
     expect(HERO_AUTOPLAY_MS).toBe(3000);
   });
 
-  it("has four dots and excludes the standalone Hero 3 section", () => {
-    expect(HERO_SLIDES.map((slide) => slide.id)).toEqual([1, 2, 4, 5]);
+  it("has three dots and excludes the standalone Hero 3 and hidden Hero 4", () => {
+    expect(HERO_SLIDES.map((slide) => slide.id)).toEqual([1, 2, 5]);
+    expect(heroSliderReducer(initialHeroSliderState, { type: "advance" }).active).toBe(5);
   });
 
   it("stays paused on interaction and does not resume when its dot is reselected", () => {
@@ -27,9 +28,9 @@ describe("hero slider", () => {
 
   it("resumes only when a different slide is selected with a dot", () => {
     const paused: HeroSliderState = { active: 2, paused: true, sequenceComplete: true };
-    const selected = heroSliderReducer(paused, { type: "select", id: 4 });
-    expect(selected).toEqual({ active: 4, paused: false, sequenceComplete: true });
-    expect(heroSliderReducer(selected, { type: "advance" }).active).toBe(5);
+    const selected = heroSliderReducer(paused, { type: "select", id: 1 });
+    expect(selected).toEqual({ active: 1, paused: false, sequenceComplete: true });
+    expect(heroSliderReducer(selected, { type: "advance" }).active).toBe(2);
   });
 
   it("holds Hero 5 until its full card sequence completes, then loops the slider", () => {

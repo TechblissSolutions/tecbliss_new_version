@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const ecommerceMarketingSolutionData: LandingPageData = {
   meta: {
     title: "Ecommerce Marketing Solution | TechBliss",
+    description: "Boost your online store with TechBliss's e-commerce marketing — SEO, paid ads, social media, and email campaigns to increase sales and traffic.",
     canonical: "https://techbliss.in/ecommerce-marketing-solution",
-    ogImage: "assets/img/products/ecommerce-marketing.jpeg",
+    ogImage: "/assets/img/gallery/ecommerce-marketing.jpg",
     ogTitle: "Ecommerce Marketing Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const ecommerceMarketingSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Online stores have a marketing problem most other businesses don't: the majority of shopping carts get abandoned before checkout, and a huge share of a store's product catalog probably isn't showing up correctly in Google Shopping feeds at all. We set up product feed optimization so listings actually surface in shopping results, and build abandoned-cart recovery sequences (email and SMS) that bring a meaningful share of those lost carts back to complete the purchase.",
+    "additionalInfo": "Retention costs less than new-customer acquisition, and it's the piece store owners chasing growth tend to under-invest in — repeat-purchase email flows and post-purchase follow-up keep existing customers coming back instead of treating every sale as a one-time transaction.",
+    "keyFeatures": [
+      "Google Shopping & Paid Ads Management",
+      "SEO & Product Listing Optimization",
+      "Social Media Advertising & Influencer Marketing",
+      "Email & SMS Marketing Campaigns",
+      "24/7 Analytics Tracking & Performance Optimization"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ecommerce-marketing.jpeg",
+    image: "/assets/img/gallery/ecommerce-marketing.jpg",
     imageAlt: "E-Commerce Marketing - TechBliss",
     eyebrow: "E-Commerce Marketing by TechBliss",
     titleHtml: "E-Commerce Marketing",
@@ -153,22 +165,22 @@ export const ecommerceMarketingSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Increased Online Sales",
-        body: "Increased Online Sales – Drive conversions through strategic marketing",
+        text: "Increased Online Sales – Drive conversions through strategic marketing",
       },
       {
         icon: "fas fa-cloud",
         title: "Targeted Advertising",
-        body: "Targeted Advertising – Reach potential customers with data-driven ads",
+        text: "Targeted Advertising – Reach potential customers with data-driven ads",
       },
       {
         icon: "fas fa-sync",
         title: "SEO Optimization",
-        body: "SEO Optimization – Improve product visibility on search engines",
+        text: "SEO Optimization – Improve product visibility on search engines",
       },
       {
         icon: "fas fa-users",
         title: "Customer Retention",
-        body: "Customer Retention – Build long-term relationships with personalized campaigns",
+        text: "Customer Retention – Build long-term relationships with personalized campaigns",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const ecommerceMarketingSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const employeeTrainingSolutionData: LandingPageData = {
   meta: {
     title: "Employee Training Solution | TechBliss",
+    description: "TechBliss offers employee training to boost productivity, covering IT tools, cybersecurity, cloud computing, and Microsoft 365.",
     canonical: "https://techbliss.in/employee-training-solution",
-    ogImage: "assets/img/products/employee-training.jpeg",
+    ogImage: "/assets/img/gallery/Employee_Training.webp",
     ogTitle: "Employee Training Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const employeeTrainingSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Buying software licenses without training the people using them is the most common way a technology investment underdelivers — a team given Microsoft 365 or a new CRM without proper onboarding will use maybe a third of what they're paying for. We run structured training across cloud tools, cybersecurity awareness, and whatever platform-specific software the business runs, scoped to actual job roles rather than one generic session for the whole company regardless of what each person's day-to-day work involves.",
+    "additionalInfo": "New hires and long-tenured staff need different training entirely — an onboarding crash course for someone new versus closing specific gaps for a team that's used a tool for years but never learned its more advanced features. We adjust the format (online, in-person, or hybrid) and depth to match which of those two situations we're actually addressing.",
+    "keyFeatures": [
+      "Google Workspace & Microsoft 365 Training – 60+ Modules",
+      "Cybersecurity Awareness & IT Best Practices",
+      "Cloud Computing & Digital Transformation Training",
+      "Customized Training Programs for Businesses",
+      "24/7 Support & Training Assistance"
+    ]
+  },
   hero: {
-    image: "assets/img/products/employee-training.jpeg",
+    image: "/assets/img/gallery/Employee_Training.webp",
     imageAlt: "Employee Training - TechBliss",
     eyebrow: "Employee Training by TechBliss",
     titleHtml: "Employee Training",
@@ -153,27 +165,27 @@ export const employeeTrainingSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Enhanced Productivity",
-        body: "Enhanced Productivity – Equip employees with the latest digital skills and tools.",
+        text: "Enhanced Productivity – Equip employees with the latest digital skills and tools.",
       },
       {
         icon: "fas fa-cloud",
         title: "Customized Training Modules",
-        body: "Customized Training Modules – Tailored courses based on your business needs.",
+        text: "Customized Training Modules – Tailored courses based on your business needs.",
       },
       {
         icon: "fas fa-sync",
         title: "Cybersecurity Awareness",
-        body: "Cybersecurity Awareness – Train employees to protect data and prevent cyber threats.",
+        text: "Cybersecurity Awareness – Train employees to protect data and prevent cyber threats.",
       },
       {
         icon: "fas fa-users",
         title: "Cloud & IT Training",
-        body: "Cloud & IT Training – Improve adoption of cloud solutions like Google Workspace and Microsoft 365.",
+        text: "Cloud & IT Training – Improve adoption of cloud solutions like Google Workspace and Microsoft 365.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Flexible Learning",
-        body: "Flexible Learning – Online, on-premise, and hybrid training options available.",
+        text: "Flexible Learning – Online, on-premise, and hybrid training options available.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const employeeTrainingSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

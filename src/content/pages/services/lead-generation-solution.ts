@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const leadGenerationSolutionData: LandingPageData = {
   meta: {
     title: "Lead Generation Solution | TechBliss",
+    description: "TechBliss offers AI-powered lead generation using SEO, paid ads, social media, and email campaigns to drive high-quality leads and business growth.",
     canonical: "https://techbliss.in/lead-generation-solution",
-    ogImage: "assets/img/products/lead-generation.jpeg",
+    ogImage: "/assets/img/gallery/lead-gen.jpg",
     ogTitle: "Lead Generation Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const leadGenerationSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Generating leads is easy if quality doesn't matter — the harder problem is building a pipeline of people who actually fit your business and are worth a salesperson's time to follow up with. We build the full path: landing pages designed to qualify visitors as they convert, lead scoring so sales knows which contacts to prioritize, and automated follow-up sequences that keep a lead warm until they're ready to talk to a person, rather than treating volume alone as the goal.",
+    "additionalInfo": "The handoff between marketing and sales is where a lot of lead generation effort gets wasted — a qualified lead sitting in a CRM for a week before anyone follows up. We connect the lead flow directly into your CRM with scoring and alerts, so a hot lead gets attention while they're still actively interested.",
+    "keyFeatures": [
+      "AI-Powered Lead Scoring & Segmentation",
+      "Google Ads & Social Media Lead Campaigns",
+      "Landing Page Optimization for Higher Conversions",
+      "Email & WhatsApp Marketing for Personalized Outreach",
+      "CRM Integration & Automated Follow-Ups"
+    ]
+  },
   hero: {
-    image: "assets/img/products/lead-generation.jpeg",
+    image: "/assets/img/gallery/lead-gen.jpg",
     imageAlt: "Lead Generation - TechBliss",
     eyebrow: "Lead Generation by TechBliss",
     titleHtml: "Lead Generation",
@@ -153,27 +165,27 @@ export const leadGenerationSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "AI-Driven Lead Targeting",
-        body: "AI-Driven Lead Targeting – Identify and engage potential customers with precision.",
+        text: "AI-Driven Lead Targeting – Identify and engage potential customers with precision.",
       },
       {
         icon: "fas fa-cloud",
         title: "Multi-Channel Lead Generation",
-        body: "Multi-Channel Lead Generation – Capture leads through SEO, PPC, social media, and email marketing.",
+        text: "Multi-Channel Lead Generation – Capture leads through SEO, PPC, social media, and email marketing.",
       },
       {
         icon: "fas fa-sync",
         title: "Automated Lead Nurturing",
-        body: "Automated Lead Nurturing – Convert prospects into customers with AI-powered workflows.",
+        text: "Automated Lead Nurturing – Convert prospects into customers with AI-powered workflows.",
       },
       {
         icon: "fas fa-users",
         title: "High-Quality Lead Acquisition",
-        body: "High-Quality Lead Acquisition – Focus on highly engaged leads that boost conversion rates.",
+        text: "High-Quality Lead Acquisition – Focus on highly engaged leads that boost conversion rates.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Data-Backed Strategies",
-        body: "Data-Backed Strategies – Optimize campaigns with real-time analytics and performance tracking.",
+        text: "Data-Backed Strategies – Optimize campaigns with real-time analytics and performance tracking.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const leadGenerationSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

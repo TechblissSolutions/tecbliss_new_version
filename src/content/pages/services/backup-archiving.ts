@@ -12,7 +12,7 @@ export const backupArchivingData: LandingPageData = {
     description: "Protect business-critical data with TechBliss's automated cloud backup, secure archiving, and disaster recovery for Google Workspace and Microsoft 365.",
     canonical: "https://techbliss.in/backup-archiving",
     keywords: "data backup, data archiving, cloud backup, disaster recovery, secure storage, Google Workspace backup, Microsoft 365 archiving, Zoho data protection, TechBliss backup services",
-    ogImage: "assets/img/products/backup-archiving.jpeg",
+    ogImage: "/assets/img/gallery/backup-archiving.webp",
     ogTitle: "Backup & Archiving Services | TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const backupArchivingData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Most businesses find out their backup wasn't actually working the day they need it — a job that silently stopped running months ago, or a restore that only covers half the data anyone expected. We set up automated backup for Google Workspace, Microsoft 365, or Zoho mail and files, and just as importantly, we test the restore process rather than assuming a backup job completing successfully means the data is actually recoverable. Deleted-item recovery, accidental overwrite, ransomware — each of those needs a slightly different retention approach, and we set retention windows based on which risks matter most for a given business rather than one default across the board.",
+    "additionalInfo": "Archiving is a different problem from backup, even though people often use the words interchangeably — backup is for restoring after loss, archiving is for retaining records long-term for compliance or reference. We set up both distinctly, with retention periods that match whatever regulatory requirement actually applies rather than guessing at a safe-sounding number.",
+    "keyFeatures": [
+      "Automated Backup for Google Workspace, Microsoft 365 & Zoho",
+      "Secure Cloud & On-Premise Archiving",
+      "Data Encryption & Ransomware Protection",
+      "Disaster Recovery & Business Continuity Planning",
+      "24/7 Monitoring & Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/backup-archiving.jpeg",
+    image: "/assets/img/gallery/backup-archiving.webp",
     imageAlt: "Backup & Archiving - TechBliss",
     eyebrow: "Backup & Archiving by TechBliss",
     titleHtml: "Backup & Archiving",
@@ -157,22 +168,22 @@ export const backupArchivingData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Automated Cloud Backup",
-        body: "Automated Cloud Backup – Ensure real-time, scheduled, and encrypted backups",
+        text: "Automated Cloud Backup – Ensure real-time, scheduled, and encrypted backups",
       },
       {
         icon: "fas fa-cloud",
         title: "Secure Data Archiving",
-        body: "Secure Data Archiving – Long-term storage solutions with easy retrieval options",
+        text: "Secure Data Archiving – Long-term storage solutions with easy retrieval options",
       },
       {
         icon: "fas fa-sync",
         title: "Disaster Recovery Planning",
-        body: "Disaster Recovery Planning – Minimize downtime with quick data restoration",
+        text: "Disaster Recovery Planning – Minimize downtime with quick data restoration",
       },
       {
         icon: "fas fa-users",
         title: "Regulatory Compliance",
-        body: "Regulatory Compliance – Meet industry standards for data retention & security",
+        text: "Regulatory Compliance – Meet industry standards for data retention & security",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const backupArchivingData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

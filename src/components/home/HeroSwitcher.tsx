@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useCallback, useEffect, useReducer, useRef, useState } from "react";
 import { SHOW_HERO_SWITCHER } from "@/content/home";
 import { HeroV1 } from "./Hero";
-import { DEFAULT_QUOTE_FORM_STATE, HeroV2, HeroV4, HeroV5, type QuoteFormState } from "./HeroVariants";
+import { DEFAULT_QUOTE_FORM_STATE, HeroV2, HeroV5, type QuoteFormState } from "./HeroVariants";
 import {
   DEFAULT_HERO_SLIDE,
   HERO_AUTOPLAY_MS,
@@ -81,8 +81,7 @@ export function Hero() {
           >
             {id === 1 && <HeroV1 />}
             {id === 2 && <HeroV2 form={quoteForm} onFormChange={setQuoteForm} />}
-            {id === 4 && <HeroV4 />}
-            {id === 5 && <HeroV5 onSequenceComplete={completeSequence} />}
+            {id === 5 && <HeroV5 key={isActive ? "active" : "inactive"} active={isActive} onSequenceComplete={completeSequence} />}
           </motion.div>
         );
       })}

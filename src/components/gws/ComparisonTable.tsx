@@ -124,7 +124,7 @@ function CellIcon({ v, color }: { v: FeatureValue; color: string }) {
 
 // ── component ─────────────────────────────────────────────────────────────────
 
-export function GWSComparisonTable() {
+export function GWSComparisonTable({ planPrices }: { planPrices?: Readonly<Record<string, string>> } = {}) {
   const [openGroups, setOpenGroups] = useState<Set<number>>(new Set([0]));
 
   const toggleGroup = (i: number) => {
@@ -179,7 +179,7 @@ export function GWSComparisonTable() {
                     <span className="text-sm font-bold text-slate-800 leading-tight">{plan.full}</span>
                     <div className="mt-0.5">
                       <span className="text-xl font-black" style={{ color: plan.color }}>
-                        {plan.price}
+                        {planPrices?.[plan.full] ?? plan.price}
                       </span>
                       {plan.period && (
                         <span className="block text-[10px] text-slate-400 leading-tight">{plan.period}</span>

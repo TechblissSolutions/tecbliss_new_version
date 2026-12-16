@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion } from "framer-motion";
 import { Calendar, Clock, ArrowLeft, User, Tag } from "lucide-react";
 import { PageWrapper } from "@/components/page/PageWrapper";
+import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 import { openLead } from "@/content/home";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
 import type { WPPost } from "./index";
@@ -43,10 +44,10 @@ export const Route = createFileRoute("/blog/$slug")({
 
 const WP_API = "https://techbliss.in/blog/wp-json/wp/v2";
 
-function fetchPost(slug: string): Promise<WPPost | null> {
+function fetchPost(slug: string, signal: AbortSignal): Promise<WPPost | null> {
   return fetch(
-    `${WP_API}/posts?slug=${encodeURIComponent(slug)}&_embed&per_page=1`,
-    { signal: AbortSignal.timeout(8000) }
+    `${WP_API}/posts?slug=${encodeURIComponent(slug)}&per_page=1&_embed=author,wp:featuredmedia,wp:term&_fields=id,slug,date,title,content,_embedded,_links`,
+    { signal: AbortSignal.any([signal, AbortSignal.timeout(20_000)]) }
   )
     .then((r) => {
       if (!r.ok) throw new Error(`WP API ${r.status}`);
@@ -55,11 +56,14 @@ function fetchPost(slug: string): Promise<WPPost | null> {
     .then((arr) => arr[0] ?? null);
 }
 
-function fetchRecent(): Promise<WPPost[]> {
+function fetchRecent(signal: AbortSignal): Promise<WPPost[]> {
   return fetch(
-    `${WP_API}/posts?per_page=4&_embed&_fields=id,slug,date,title,_embedded,_links`,
-    { signal: AbortSignal.timeout(8000) }
-  ).then((r) => r.json());
+    `${WP_API}/posts?per_page=4&_embed=wp:featuredmedia&_fields=id,slug,date,title,_embedded,_links`,
+    { signal: AbortSignal.any([signal, AbortSignal.timeout(20_000)]) }
+  ).then((r) => {
+    if (!r.ok) throw new Error(`WP API ${r.status}`);
+    return r.json();
+  });
 }
 
 function stripHtml(html: string) {
@@ -86,16 +90,20 @@ function BlogPostPage() {
     data: post,
     isLoading,
     isError,
+    refetch,
   } = useQuery({
     queryKey: ["wp-post", slug],
-    queryFn: () => fetchPost(slug),
+    queryFn: ({ signal }) => fetchPost(slug, signal),
     staleTime: 5 * 60 * 1000,
+    retry: false,
   });
 
   const { data: recent } = useQuery({
     queryKey: ["wp-posts-recent"],
-    queryFn: fetchRecent,
+    queryFn: ({ signal }) => fetchRecent(signal),
     staleTime: 5 * 60 * 1000,
+    enabled: Boolean(post),
+    retry: false,
   });
 
   const img =
@@ -108,7 +116,7 @@ function BlogPostPage() {
   return (
     <PageWrapper>
       {isLoading && (
-        <div className="pt-32 pb-20 container mx-auto px-4 max-w-3xl animate-pulse space-y-4">
+        <div aria-label="Loading article" aria-busy="true" className="container mx-auto max-w-3xl space-y-4 px-4 pb-20 pt-32 motion-safe:animate-pulse">
           <div className="h-6 bg-slate-200 rounded w-1/4" />
           <div className="h-10 bg-slate-200 rounded w-5/6" />
           <div className="h-4 bg-slate-200 rounded w-1/3" />
@@ -123,7 +131,8 @@ function BlogPostPage() {
 
       {isError && (
         <div className="pt-32 pb-20 container mx-auto px-4 max-w-3xl text-center">
-          <p className="text-slate-500 mb-4">Could not load this post.</p>
+          <p role="alert" className="mb-4 text-muted-foreground">This article could not be loaded.</p>
+          <button type="button" onClick={() => void refetch()} className="mr-4 inline-flex min-h-11 items-center rounded-xl border border-border px-4 font-semibold text-deep hover:bg-surface">Retry</button>
           <Link
             to="/blog"
             className="text-[oklch(0.6_0.16_245)] font-semibold hover:underline"
@@ -152,16 +161,7 @@ function BlogPostPage() {
           {/* Hero */}
           <section className="pt-28 pb-10 bg-gradient-to-br from-[oklch(0.43_0.15_258)] to-[oklch(0.6_0.16_245)]">
             <div className="container mx-auto px-4 max-w-4xl">
-              <p className="text-sm text-blue-200 mb-3">
-                <a href="/" className="hover:text-white transition-colors">
-                  Home
-                </a>{" "}
-                /{" "}
-                <Link to="/blog" className="hover:text-white transition-colors">
-                  Blog
-                </Link>{" "}
-                / <span className="text-white line-clamp-1">{stripHtml(post.title.rendered)}</span>
-              </p>
+              <Breadcrumbs items={[{ label: "Blog", href: "/blog" }, { label: stripHtml(post.title.rendered) }]} className="mb-4 text-primary-foreground" />
 
               {categories.length > 0 && (
                 <div className="flex flex-wrap gap-2 mb-4">
@@ -177,7 +177,7 @@ function BlogPostPage() {
               )}
 
               <h1
-                className="text-3xl md:text-4xl font-bold text-white leading-tight"
+                className="min-w-0 font-heading text-3xl font-bold leading-tight text-primary-foreground [overflow-wrap:anywhere] md:text-4xl"
                 dangerouslySetInnerHTML={{ __html: post.title.rendered }}
               />
 
@@ -211,22 +211,16 @@ function BlogPostPage() {
           {/* Content + sidebar */}
           <section className="py-16 bg-slate-50">
             <div className="container mx-auto px-4 max-w-6xl">
-              <div className="grid lg:grid-cols-[1fr_320px] gap-10 items-start">
+              <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)]">
                 {/* Article body */}
                 <motion.article
                   initial={{ opacity: 0, y: 12 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.4 }}
-                  className="bg-white rounded-2xl p-8 shadow-sm border border-slate-100"
+                  className="min-w-0 rounded-2xl border border-border bg-background p-4 shadow-sm sm:p-8"
                 >
                   <div
-                    className="prose prose-slate max-w-none
-                      prose-headings:font-bold prose-headings:text-slate-900
-                      prose-p:text-slate-600 prose-p:leading-relaxed
-                      prose-a:text-[oklch(0.6_0.16_245)] prose-a:no-underline hover:prose-a:underline
-                      prose-img:rounded-xl prose-img:shadow-sm
-                      prose-code:text-[oklch(0.43_0.15_258)] prose-code:bg-blue-50 prose-code:px-1 prose-code:rounded
-                      prose-blockquote:border-l-[oklch(0.6_0.16_245)] prose-blockquote:text-slate-500"
+                    className="wordpress-article min-w-0 overflow-x-auto"
                     dangerouslySetInnerHTML={{ __html: post.content.rendered }}
                   />
 
@@ -257,21 +251,21 @@ function BlogPostPage() {
                 </motion.article>
 
                 {/* Sidebar */}
-                <aside className="flex flex-col gap-6 sticky top-28">
+                <aside className="flex min-w-0 flex-col gap-6 lg:sticky lg:top-28">
                   {/* CTA card */}
                   <div className="bg-gradient-to-br from-[oklch(0.43_0.15_258)] to-[oklch(0.6_0.16_245)] rounded-2xl p-6 text-white">
                     <h3 className="font-bold text-lg mb-2">
-                      Need Help with Cloud or IT?
+                      Cloud and IT support
                     </h3>
                     <p className="text-blue-100 text-sm mb-5">
                       Our experts help you implement Google Workspace,
-                      Microsoft 365, and cloud automation — fast.
+                      Microsoft 365 and cloud automation.
                     </p>
                     <button
                       onClick={() => openLead("Blog Post - Talk to Expert")}
                       className="w-full bg-white text-[oklch(0.43_0.15_258)] font-semibold py-2.5 rounded-xl hover:bg-blue-50 transition-colors text-sm"
                     >
-                      Talk to an Expert
+                      Ask about cloud support
                     </button>
                   </div>
 

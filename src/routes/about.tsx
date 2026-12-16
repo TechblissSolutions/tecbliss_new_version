@@ -5,6 +5,7 @@ import { PageWrapper } from "@/components/page/PageWrapper";
 import { FACTS } from "@/content/facts";
 import { PHONE, PHONE_HREF, openLead } from "@/content/home";
 import { buildLocalBusinessLd, buildBreadcrumbLd } from "@/utils/json-ld";
+import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 
 export const Route = createFileRoute("/about")({
   component: AboutPage,
@@ -28,14 +29,14 @@ export const Route = createFileRoute("/about")({
         content:
           "TechBliss Solution delivers cloud, security, and digital transformation services that empower businesses to thrive. Learn more about our mission and expertise.",
       },
-      { property: "og:url", content: "https://techbliss.in/about-techbliss" },
+      { property: "og:url", content: "https://techbliss.in/about" },
       {
         property: "og:image",
         content: "https://techbliss.in/assets/images/about-techbliss-og.jpg",
       },
     ],
     links: [
-      { rel: "canonical", href: "https://techbliss.in/about-techbliss" },
+      { rel: "canonical", href: "https://techbliss.in/about" },
     ],
     scripts: [
       {
@@ -95,16 +96,12 @@ function AboutPage() {
       {/* Hero / breadcrumb */}
       <section className="pt-28 pb-16 bg-gradient-to-br from-[oklch(0.43_0.15_258)] to-[oklch(0.6_0.16_245)]">
         <div className="container mx-auto px-4 max-w-6xl">
-          <p className="text-sm text-blue-200 mb-2">
-            <a href="/" className="hover:text-white transition-colors">Home</a>
-            {" / "}
-            <span className="text-white">About Us</span>
-          </p>
-          <h1 className="text-4xl md:text-5xl font-bold text-white">
-            About <span className="text-[oklch(0.77_0.17_66)]">TechBliss</span>
+          <Breadcrumbs items={[{ label: "About Us" }]} className="mb-3 text-primary-foreground" />
+          <h1 className="font-heading text-4xl font-bold text-primary-foreground md:text-5xl">
+            About <span className="text-[oklch(0.77_0.17_66)]">Us</span>
           </h1>
           <p className="mt-4 text-blue-100 max-w-2xl text-lg">
-            Your trusted IT &amp; cloud solutions partner since {FACTS.foundedYear}.
+            IT and cloud solutions since {FACTS.foundedYear}.
           </p>
         </div>
       </section>
@@ -149,7 +146,7 @@ function AboutPage() {
             >
               <span className="text-sm font-semibold uppercase tracking-wide text-[oklch(0.77_0.17_66)]">About Us</span>
               <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2 mb-6">
-                About Us — <span className="text-[oklch(0.6_0.16_245)]">Techbliss Solutions</span>
+                TechBliss Solutions
               </h2>
               <p className="text-slate-600 text-lg mb-6">
                 At Techbliss Solutions, we revolutionize business operations with cutting-edge digital solutions tailored to your needs. Our expertise covers cloud computing, digital transformation, IT services, and cybersecurity.

@@ -1,85 +1,81 @@
-import { AnimatePresence, motion } from "framer-motion";
+import * as Dialog from "@radix-ui/react-dialog";
 import { useEffect, useRef, useState } from "react";
 import { X, Phone } from "lucide-react";
 import { PHONE, PHONE_HREF } from "@/content/home";
-import { EASE } from "./ui";
+import { useLeadSubmission } from "@/hooks/use-lead-submission";
 
-const GHL_URL = import.meta.env.VITE_GHL_WEBHOOK_URL as string | undefined;
+const popupSessionKey = "techbliss-enquiry-shown";
 
 export function LeadModal() {
-  const [key, setKey] = useState<string | null>(null);
-  const [sent, setSent] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
-  const nameRef = useRef<HTMLInputElement>(null);
-  const phoneRef = useRef<HTMLInputElement>(null);
-  const emailRef = useRef<HTMLInputElement>(null);
-  const msgRef = useRef<HTMLTextAreaElement>(null);
+  const [session, setSession] = useState<{ source: string; id: number } | null>(null);
+  const nextId = useRef(0);
+  const returnFocus = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
-    const h = (e: Event) => { setSent(false); setKey((e as CustomEvent<string>).detail); };
-    const esc = (e: KeyboardEvent) => e.key === "Escape" && setKey(null);
-    window.addEventListener("open-lead", h);
-    window.addEventListener("keydown", esc);
-    return () => { window.removeEventListener("open-lead", h); window.removeEventListener("keydown", esc); };
+    function show(source: string) {
+      returnFocus.current = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+      setSession({ source, id: ++nextId.current });
+      try { sessionStorage.setItem(popupSessionKey, "1"); } catch { /* The manual enquiry remains available. */ }
+    }
+
+    const manual = (event: Event) => show((event as CustomEvent<string>).detail);
+    window.addEventListener("open-lead", manual);
+    const timeout = window.setTimeout(() => {
+      try {
+        if (sessionStorage.getItem(popupSessionKey)) return;
+      } catch {
+        return;
+      }
+      const chat = (window as Window & { leadConnector?: { chatWidget?: { isActive?: () => boolean } } }).leadConnector?.chatWidget;
+      if (document.visibilityState !== "visible" || document.querySelector('[aria-modal="true"]') || chat?.isActive?.()) return;
+      if (document.activeElement?.matches("input, textarea, select, [contenteditable]")) return;
+      show("Automatic quote popup");
+    }, 5_000);
+
+    return () => {
+      window.removeEventListener("open-lead", manual);
+      window.clearTimeout(timeout);
+    };
   }, []);
 
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
-    e.preventDefault();
-    setSubmitting(true);
-    const fullName = nameRef.current?.value.trim() ?? "";
-    const spaceIdx = fullName.indexOf(" ");
-    const firstName = spaceIdx === -1 ? fullName : fullName.slice(0, spaceIdx);
-    const lastName = spaceIdx === -1 ? "" : fullName.slice(spaceIdx + 1);
-    const payload = {
-      firstName,
-      lastName,
-      phone: phoneRef.current?.value.trim() ?? "",
-      email: emailRef.current?.value.trim() ?? "",
-      message: msgRef.current?.value.trim() ?? "",
-      source: key ?? "lead-modal",
-    };
-    try {
-      if (GHL_URL) {
-        await fetch(GHL_URL, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        });
-      }
-    } catch {
-      // fail silently — lead is still recorded in state
-    } finally {
-      setSubmitting(false);
-      setSent(true);
-    }
-  }
-
   return (
-    <AnimatePresence>
-      {key && (
-        <motion.div className="fixed inset-0 z-[70] flex items-center justify-center bg-ink/40 p-4 backdrop-blur-sm" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setKey(null)}>
-          <motion.div role="dialog" aria-modal className="glass relative w-full max-w-md rounded-[28px] bg-background p-8" initial={{ y: 30, scale: 0.96 }} animate={{ y: 0, scale: 1 }} exit={{ y: 20, opacity: 0 }} transition={{ ease: EASE, duration: 0.5 }} onClick={(e) => e.stopPropagation()}>
-            <button aria-label="Close" onClick={() => setKey(null)} className="absolute right-5 top-5 text-muted-foreground"><X /></button>
-            {sent ? (
-              <div className="py-8 text-center"><p className="font-heading text-2xl font-bold text-ink">Thank you!</p><p className="mt-2 text-muted-foreground">We'll get back to you today.</p></div>
-            ) : (
-              <form onSubmit={handleSubmit} className="space-y-3">
-                <p className="font-heading text-2xl font-bold text-ink">Get today's best quote</p>
-                <p className="text-sm text-muted-foreground">A real person replies the same day.</p>
-                <input type="hidden" name="source" value={key ?? ""} />
-                <input ref={nameRef} name="name" required placeholder="Your name" className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
-                <input ref={phoneRef} name="phone" required type="tel" placeholder="Phone" className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
-                <input ref={emailRef} name="email" required type="email" placeholder="Work email" className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
-                <textarea ref={msgRef} name="message" placeholder="What do you need?" rows={3} className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
-                <button disabled={submitting} className="btn-primary w-full rounded-full py-3.5 font-heading font-semibold disabled:opacity-60">
-                  {submitting ? "Sending…" : "Send enquiry"}
-                </button>
-                <a href={PHONE_HREF} className="flex items-center justify-center gap-2 pt-1 text-sm text-deep"><Phone size={14} />Or call {PHONE}</a>
-              </form>
-            )}
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+    <Dialog.Root open={session !== null} onOpenChange={(open) => { if (!open) setSession(null); }}>
+      <Dialog.Portal>
+        <Dialog.Overlay className="fixed inset-0 z-[70] bg-ink/40 backdrop-blur-sm motion-safe:data-[state=open]:animate-in motion-safe:data-[state=open]:fade-in" />
+        <Dialog.Content
+          aria-modal="true"
+          aria-describedby={undefined}
+          onCloseAutoFocus={(event) => {
+            event.preventDefault();
+            if (returnFocus.current?.isConnected) returnFocus.current.focus();
+          }}
+          className="glass fixed inset-0 z-[70] m-auto h-fit max-h-[calc(100dvh-2rem)] w-[calc(100%-2rem)] max-w-md overflow-y-auto rounded-[28px] bg-background p-8 motion-safe:data-[state=open]:animate-in motion-safe:data-[state=open]:fade-in"
+        >
+          <Dialog.Title className="mb-4 pr-8 font-heading text-2xl font-bold text-ink">Get a quote</Dialog.Title>
+          <Dialog.Close aria-label="Close" className="absolute right-3 top-3 inline-flex size-11 items-center justify-center rounded-full text-muted-foreground focus-visible:outline-2 focus-visible:outline-primary"><X /></Dialog.Close>
+          {session && <LeadForm key={session.id} source={session.source} />}
+        </Dialog.Content>
+      </Dialog.Portal>
+    </Dialog.Root>
+  );
+}
+
+function LeadForm({ source }: { source: string }) {
+  const { submit, sent, submitting, error } = useLeadSubmission(source);
+  if (sent) {
+    return <div role="status" className="py-8 text-center"><p className="font-heading text-xl font-semibold text-ink">Enquiry sent</p></div>;
+  }
+  return (
+    <form onSubmit={submit} className="space-y-3">
+      <input name="name" required aria-label="Your name" placeholder="Your name" className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
+      <input name="phone" required type="tel" aria-label="Phone" placeholder="Phone" className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
+      <input name="email" required type="email" aria-label="Work email" placeholder="Work email" className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
+      <textarea name="message" aria-label="What do you need?" placeholder="What do you need?" rows={3} className="w-full rounded-xl border bg-background px-4 py-3 outline-none focus:border-primary" />
+      {error && <p role="alert" className="text-sm text-destructive">{error}</p>}
+      <button type="submit" disabled={submitting} className="btn-primary w-full rounded-full py-3.5 font-heading font-semibold disabled:opacity-60">
+        {submitting ? "Sending…" : "Send enquiry"}
+      </button>
+      <a href={PHONE_HREF} className="flex items-center justify-center gap-2 pt-1 text-sm text-deep"><Phone size={14} />Or call {PHONE}</a>
+    </form>
   );
 }

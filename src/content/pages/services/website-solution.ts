@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const websiteSolutionData: LandingPageData = {
   meta: {
     title: "Website Solution | TechBliss",
+    description: "Professional Website Design Services by TechBliss Solution. Custom, responsive, and SEO-friendly websites tailored to your business needs.",
     canonical: "https://techbliss.in/website-solution",
-    ogImage: "assets/img/products/website-solution.jpeg",
+    ogImage: "/assets/img/gallery/SOFTWARE-DEVELOPMENT-1920-X-1080.png",
     ogTitle: "Website Solution | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const websiteSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A website that looks good but takes six seconds to load on mobile is losing visitors before they read a single word — design and performance aren't separate concerns, they're the same project. We build sites around both: a layout that represents the business properly, and the technical groundwork underneath it (image optimization, clean code, sensible hosting) so it actually loads fast and holds up under real traffic, not just in a demo.",
+    "additionalInfo": "Ownership matters more than businesses often realize until they try to switch providers later and find their site is locked into someone else's proprietary platform. We build on standard, portable foundations, so the business owns its own site outright — domain, hosting, and code all under your control, not ours.",
+    "keyFeatures": [
+      "Custom Website & E-Commerce Development",
+      "SEO & Digital Marketing Integration",
+      "Domain Registration & Hosting Services",
+      "Website Security & SSL Implementation",
+      "24/7 Website Maintenance & Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/website-solution.jpeg",
+    image: "/assets/img/gallery/SOFTWARE-DEVELOPMENT-1920-X-1080.png",
     imageAlt: "Website Solution - TechBliss",
     eyebrow: "Website Solution by TechBliss",
-    titleHtml: "Website Solution",
+    titleHtml: "Make The Easiest Solution For You",
     subheading: "TechBliss delivers end-to-end Website Solution — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,22 +165,22 @@ export const websiteSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Custom Website Design",
-        body: "Custom Website Design – Tailored websites that reflect your brand identity",
+        text: "Custom Website Design – Tailored websites that reflect your brand identity",
       },
       {
         icon: "fas fa-cloud",
         title: "SEO & Performance Optimization",
-        body: "SEO & Performance Optimization – Enhanced visibility and faster loading times",
+        text: "SEO & Performance Optimization – Enhanced visibility and faster loading times",
       },
       {
         icon: "fas fa-sync",
         title: "Mobile Responsiveness",
-        body: "Mobile Responsiveness – Fully optimized for all devices",
+        text: "Mobile Responsiveness – Fully optimized for all devices",
       },
       {
         icon: "fas fa-users",
         title: "E-Commerce Integration",
-        body: "E-Commerce Integration – Secure online shopping solutions for businesses",
+        text: "E-Commerce Integration – Secure online shopping solutions for businesses",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const websiteSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

@@ -1,10 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LandingPage } from "@/components/page/LandingPage";
 import { googleWorkspaceHubData } from "@/content/pages/google-workspace";
+import { buildFaqLd } from "@/utils/json-ld";
 
 export const Route = createFileRoute("/google-workspace/")({
   head: () => {
-    const { meta } = googleWorkspaceHubData;
+    const { meta, serviceHub } = googleWorkspaceHubData;
+    const schema = [...(meta.jsonLd ?? [])];
+    if (serviceHub?.faqs?.length) schema.push(buildFaqLd(serviceHub.faqs));
     return {
       meta: [
         { title: meta.title },
@@ -21,7 +24,7 @@ export const Route = createFileRoute("/google-workspace/")({
         { name: "twitter:description", content: meta.description },
       ],
       links: [{ rel: "canonical", href: meta.canonical }],
-      scripts: (meta.jsonLd ?? []).map((ld) => ({
+      scripts: schema.map((ld) => ({
         type: "application/ld+json",
         children: JSON.stringify(ld),
       })),

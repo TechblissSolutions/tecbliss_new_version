@@ -110,6 +110,8 @@ export const awsData: LandingPageData = {
 
   hero: {
     bgImage: "/assets/img/gallery/aws.png",
+    image: "/assets/img/gallery/aws.png",
+    imageAlt: "Amazon Web Services",
     badgeIcon: "fab fa-aws",
     eyebrow: "AWS Services & Cloud Solutions for Businesses",
     titleHtml: "AWS Cloud <span class=\"landing-accent-text\">Solutions</span> for Businesses in India",
@@ -139,7 +141,7 @@ export const awsData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -481,12 +483,12 @@ export const awsData: LandingPageData = {
     text: "Planning an AWS migration, building a new cloud environment, or looking for help managing your existing AWS infrastructure? Whether your business is based in Noida, Delhi NCR, or elsewhere in India, our AWS consulting, migration, managed services, cloud management, DevOps, security, cost optimization, and backup & disaster recovery services can be structured around your infrastructure and business requirements.",
     primaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     secondaryCta: {
       text: "Email ansh@techbliss.in",
-      href: "/mailto:ansh@techbliss.in",
+      href: "mailto:ansh@techbliss.in",
       icon: "fas fa-envelope",
     },
   },

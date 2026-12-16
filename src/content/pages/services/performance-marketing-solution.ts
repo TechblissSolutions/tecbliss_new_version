@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const performanceMarketingSolutionData: LandingPageData = {
   meta: {
     title: "Performance Marketing Solution | TechBliss",
+    description: "Maximize ROI with TechBliss's performance marketing — PPC advertising, conversion rate optimization, remarketing, and analytics to boost sales.",
     canonical: "https://techbliss.in/performance-marketing-solution",
-    ogImage: "assets/img/products/performance-marketing.jpeg",
+    ogImage: "/assets/img/gallery/performance_marketing.webp",
     ogTitle: "Performance Marketing Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const performanceMarketingSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Performance marketing is the side of digital advertising that lives or dies by the numbers — cost per lead, return on ad spend, conversion rate — not impressions or reach. We run and continuously adjust paid campaigns across Google Ads, Meta, and LinkedIn based on what the data actually shows, reallocating budget away from underperforming ad sets rather than letting a campaign run on autopilot once it's live.",
+    "additionalInfo": "Retargeting tends to be the highest-return piece most businesses underuse — someone who visited your site and left without converting is a warmer prospect than a cold audience, and remarketing campaigns are built to reach exactly that group before they forget about you.",
+    "keyFeatures": [
+      "Pay-Per-Click (PPC) Advertising",
+      "Google Ads & Social Media Ad Campaigns",
+      "Conversion Rate Optimization (CRO)",
+      "Remarketing & Retargeting Strategies",
+      "24/7 Campaign Monitoring & Optimization"
+    ]
+  },
   hero: {
-    image: "assets/img/products/performance-marketing.jpeg",
+    image: "/assets/img/gallery/performance_marketing.webp",
     imageAlt: "Performance Marketing - TechBliss",
     eyebrow: "Performance Marketing by TechBliss",
     titleHtml: "Performance Marketing",
@@ -153,22 +165,22 @@ export const performanceMarketingSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Data-Driven Approach",
-        body: "Data-Driven Approach – Optimize campaigns based on real-time insights",
+        text: "Data-Driven Approach – Optimize campaigns based on real-time insights",
       },
       {
         icon: "fas fa-cloud",
         title: "Higher ROI",
-        body: "Higher ROI – Maximize returns with conversion-focused strategies",
+        text: "Higher ROI – Maximize returns with conversion-focused strategies",
       },
       {
         icon: "fas fa-sync",
         title: "Targeted Advertising",
-        body: "Targeted Advertising – Reach the right audience at the right time",
+        text: "Targeted Advertising – Reach the right audience at the right time",
       },
       {
         icon: "fas fa-users",
         title: "Scalable Growth",
-        body: "Scalable Growth – Adjust budgets and strategies based on performance",
+        text: "Scalable Growth – Adjust budgets and strategies based on performance",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const performanceMarketingSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

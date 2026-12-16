@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const cloudTelephonySolutionData: LandingPageData = {
   meta: {
     title: "Cloud Telephony Solution | TechBliss",
+    description: "Enhance customer communication with TechBliss's cloud telephony and IVR systems — automated call routing and scalable voice solutions.",
     canonical: "https://techbliss.in/cloud-telephony-solution",
-    ogImage: "assets/img/products/cloud-telephony.jpeg",
+    ogImage: "/assets/img/gallery/cloud-telephony.jpg",
     ogTitle: "Cloud Telephony Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const cloudTelephonySolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A physical PBX box in a server room is exactly the kind of infrastructure that becomes a liability the moment a team goes remote or hybrid — cloud telephony replaces it with a virtual phone system that works the same whether someone's in the office or on their phone at home. We set up virtual numbers, IVR call routing, and call recording, connected to your CRM so incoming calls automatically pull up the right customer record instead of an agent starting from scratch on every call.",
+    "additionalInfo": "Call analytics matter more than most businesses initially realize — knowing which calls are getting missed, how long customers wait on hold, and which agents handle the highest volume turns phone support from a black box into something you can actually manage and improve.",
+    "keyFeatures": [
+      "Virtual Number & IVR Solutions",
+      "VoIP & SIP Trunking for Business Calls",
+      "Call Forwarding, Recording & Analytics",
+      "AI-Powered Call Insights & Monitoring",
+      "CRM & Helpdesk Integration"
+    ]
+  },
   hero: {
-    image: "assets/img/products/cloud-telephony.jpeg",
+    image: "/assets/img/gallery/cloud-telephony.jpg",
     imageAlt: "Cloud Telephony - TechBliss",
     eyebrow: "Cloud Telephony by TechBliss",
     titleHtml: "Cloud Telephony",
@@ -153,27 +165,27 @@ export const cloudTelephonySolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Cost-Effective",
-        body: "Cost-Effective – Reduce infrastructure costs with cloud-based communication.",
+        text: "Cost-Effective – Reduce infrastructure costs with cloud-based communication.",
       },
       {
         icon: "fas fa-cloud",
         title: "Scalability",
-        body: "Scalability – Easily scale up or down based on business needs.",
+        text: "Scalability – Easily scale up or down based on business needs.",
       },
       {
         icon: "fas fa-sync",
         title: "AI-Powered Call Analytics",
-        body: "AI-Powered Call Analytics – Gain insights for improved call performance.",
+        text: "AI-Powered Call Analytics – Gain insights for improved call performance.",
       },
       {
         icon: "fas fa-users",
         title: "Seamless CRM Integration",
-        body: "Seamless CRM Integration – Connect with CRM for enhanced customer interactions.",
+        text: "Seamless CRM Integration – Connect with CRM for enhanced customer interactions.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Anywhere Access",
-        body: "Anywhere Access – Make and receive calls from any location via the cloud.",
+        text: "Anywhere Access – Make and receive calls from any location via the cloud.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const cloudTelephonySolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

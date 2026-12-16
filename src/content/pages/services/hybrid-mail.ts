@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const hybridMailData: LandingPageData = {
   meta: {
     title: "Hybrid Mail | TechBliss",
+    description: "TechBliss offers Hybrid Mail solutions combining cloud flexibility with on-premise security — custom setup and secure email routing.",
     canonical: "https://techbliss.in/hybrid-mail",
-    ogImage: "assets/img/products/hybrid-mail.jpeg",
+    ogImage: "/assets/img/gallery/hybrid-mail.webp",
     ogTitle: "Hybrid Mail | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const hybridMailData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Some businesses can't move every mailbox to the cloud outright — a finance team bound by data-residency rules, or an ops department that needs mail routed through an on-premise server for compliance reasons. Hybrid Mail is built for exactly that split: certain mailboxes stay on local infrastructure while the rest of the company runs on Google Workspace, Microsoft 365, or Zoho Mail, with routing rules configured so mail moves correctly between the two without anyone needing to know which environment a given inbox lives in.",
+    "additionalInfo": "Getting the split wrong is the usual failure mode — routing rules that misfire, or security policies that apply to the cloud side but not the on-premise one. We configure both environments to the same standard and test mail flow in both directions before calling the setup finished, then stay available if a routing rule needs adjusting as the business changes.",
+    "keyFeatures": [
+      "Hybrid Email Setup & Configuration",
+      "Seamless Cloud & On-Premise Email Integration",
+      "Advanced Security & Compliance Management",
+      "Custom Email Routing & Load Balancing",
+      "24/7 Support & Hybrid Mail Training"
+    ]
+  },
   hero: {
-    image: "assets/img/products/hybrid-mail.jpeg",
+    image: "/assets/img/gallery/hybrid-mail.webp",
     imageAlt: "Hybrid Mail - TechBliss",
     eyebrow: "Hybrid Mail by TechBliss",
-    titleHtml: "Hybrid Mail",
+    titleHtml: "Hybrid Mail Solutions",
     subheading: "TechBliss delivers end-to-end Hybrid Mail — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,22 +165,22 @@ export const hybridMailData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Flexible Email Infrastructure",
-        body: "Flexible Email Infrastructure – Combine on-premise and cloud email for optimized performance",
+        text: "Flexible Email Infrastructure – Combine on-premise and cloud email for optimized performance",
       },
       {
         icon: "fas fa-cloud",
         title: "Enhanced Security",
-        body: "Enhanced Security – Keep sensitive data on local servers while benefiting from cloud features",
+        text: "Enhanced Security – Keep sensitive data on local servers while benefiting from cloud features",
       },
       {
         icon: "fas fa-sync",
         title: "Scalable & Cost-Effective",
-        body: "Scalable & Cost-Effective – Adjust resources as per business needs",
+        text: "Scalable & Cost-Effective – Adjust resources as per business needs",
       },
       {
         icon: "fas fa-users",
         title: "Seamless Integration",
-        body: "Seamless Integration – Connect with Google Workspace, Microsoft 365, or Zoho Mail",
+        text: "Seamless Integration – Connect with Google Workspace, Microsoft 365, or Zoho Mail",
       },
     ],
   },
@@ -245,22 +257,22 @@ export const hybridMailData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

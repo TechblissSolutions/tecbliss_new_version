@@ -1,19 +1,20 @@
 import type { ReactNode } from "react";
 import { Header } from "@/components/home/Header";
 import { Footer } from "@/components/home/Sections";
-import { LeadModal } from "@/components/home/LeadModal";
 
 interface PageWrapperProps {
   children: ReactNode;
+  template?: "hub" | "city" | "pricing" | "comparison";
 }
 
-export function PageWrapper({ children }: PageWrapperProps) {
+export function PageWrapper({ children, template }: PageWrapperProps) {
   return (
-    <main className="overflow-x-clip">
+    <>
       <Header />
-      {children}
+      <main className="overflow-x-clip" data-page-template={template}>
+        {children}
+      </main>
       <Footer />
-      <LeadModal />
-    </main>
+    </>
   );
 }

@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const inboundContentMarketingData: LandingPageData = {
   meta: {
     title: "Inbound Content Marketing | TechBliss",
+    description: "TechBliss specializes in inbound content marketing that attracts, engages, and converts your audience with high-quality, value-driven content.",
     canonical: "https://techbliss.in/inbound-content-marketing",
-    ogImage: "assets/img/products/inbound-content-marketing.jpeg",
+    ogImage: "/assets/img/gallery/Inbound-marketing.png",
     ogTitle: "Inbound Content Marketing | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const inboundContentMarketingData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Where our SEO service handles the technical side of ranking — site structure, page speed, metadata — this is about the substance that actually earns those rankings: blog posts, guides, and whitepapers that genuinely answer questions your prospective customers are searching for. Content built to demonstrate real expertise tends to outperform content built purely to hit a word count, both with readers and with search engines evaluating whether a page is actually useful.",
+    "additionalInfo": "The compounding value here is real but slow — a well-written guide can keep bringing in traffic and leads years after it's published, which is the opposite of paid advertising's stop-the-moment-you-stop-paying dynamic. We plan content around topics with lasting relevance to your business, not short-lived trends.",
+    "keyFeatures": [
+      "SEO-Optimized Blog Writing & Article Creation",
+      "Video Content Production for Engagement & Awareness",
+      "eBooks, Whitepapers & Lead Magnet Content Creation",
+      "Email & Social Media Content Strategy for Lead Nurturing",
+      "AI-Powered Content Analysis & Performance Tracking"
+    ]
+  },
   hero: {
-    image: "assets/img/products/inbound-content-marketing.jpeg",
+    image: "/assets/img/gallery/Inbound-marketing.png",
     imageAlt: "Inbound Content Marketing - TechBliss",
     eyebrow: "Inbound Content Marketing by TechBliss",
     titleHtml: "Inbound Content Marketing",
@@ -153,27 +165,27 @@ export const inboundContentMarketingData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Increased Organic Traffic",
-        body: "Increased Organic Traffic – SEO-optimized content that ranks higher in search engines.",
+        text: "Increased Organic Traffic – SEO-optimized content that ranks higher in search engines.",
       },
       {
         icon: "fas fa-cloud",
         title: "Enhanced Brand Authority",
-        body: "Enhanced Brand Authority – Position your brand as a thought leader in your industry.",
+        text: "Enhanced Brand Authority – Position your brand as a thought leader in your industry.",
       },
       {
         icon: "fas fa-sync",
         title: "Lead Nurturing & Engagement",
-        body: "Lead Nurturing & Engagement – Convert visitors into loyal customers with valuable content.",
+        text: "Lead Nurturing & Engagement – Convert visitors into loyal customers with valuable content.",
       },
       {
         icon: "fas fa-users",
         title: "Multi-Platform Reach",
-        body: "Multi-Platform Reach – Distribute content across blogs, social media, email, and more.",
+        text: "Multi-Platform Reach – Distribute content across blogs, social media, email, and more.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Data-Driven Optimization",
-        body: "Data-Driven Optimization – Improve content strategy with performance analytics and insights.",
+        text: "Data-Driven Optimization – Improve content strategy with performance analytics and insights.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const inboundContentMarketingData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

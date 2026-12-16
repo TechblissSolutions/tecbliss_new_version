@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const mplsSolutionData: LandingPageData = {
   meta: {
     title: "Mpls Solution | TechBliss",
+    description: "TechBliss offers high-performance MPLS solutions to enhance network efficiency, security, and reliability with optimized traffic management.",
     canonical: "https://techbliss.in/mpls-solution",
-    ogImage: "assets/img/products/mpls.jpeg",
+    ogImage: "/assets/img/gallery/mpsl.jpg",
     ogTitle: "Mpls Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const mplsSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Where a leased line gives one location dedicated bandwidth, MPLS is for businesses that need multiple branch offices connected to each other privately — a retail chain, a bank with several branches, any business where locations need to share internal systems as if they were on the same network. Traffic gets prioritized by type (QoS), so a video call doesn't stutter because someone in another branch is transferring a large file at the same time.",
+    "additionalInfo": "MPLS makes the most sense once a business has enough branch locations that a mesh of individual VPN connections between them becomes unwieldy to manage — at that point, a single private network architecture is both more reliable and less operationally complex.",
+    "keyFeatures": [
+      "Private & Secure MPLS Network Architecture",
+      "Quality of Service (QoS) for Traffic Prioritization",
+      "Seamless Multi-Branch Office Connectivity",
+      "Low-Latency & High-Speed Data Transfer",
+      "24/7 Network Monitoring & Technical Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/mpls.jpeg",
+    image: "/assets/img/gallery/mpsl.jpg",
     imageAlt: "MPLS (Multiprotocol Label Switching) - TechBliss",
     eyebrow: "MPLS (Multiprotocol Label Switching) by TechBliss",
     titleHtml: "MPLS (Multiprotocol Label Switching)",
@@ -153,27 +165,27 @@ export const mplsSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "High-Speed & Low Latency",
-        body: "High-Speed & Low Latency – Ensure fast and uninterrupted connectivity.",
+        text: "High-Speed & Low Latency – Ensure fast and uninterrupted connectivity.",
       },
       {
         icon: "fas fa-cloud",
         title: "Enhanced Security",
-        body: "Enhanced Security – Private network architecture for secure data transfer.",
+        text: "Enhanced Security – Private network architecture for secure data transfer.",
       },
       {
         icon: "fas fa-sync",
         title: "Seamless Multi-Site Connectivity",
-        body: "Seamless Multi-Site Connectivity – Connect branch offices with a reliable WAN.",
+        text: "Seamless Multi-Site Connectivity – Connect branch offices with a reliable WAN.",
       },
       {
         icon: "fas fa-users",
         title: "Optimized Traffic Routing",
-        body: "Optimized Traffic Routing – Prioritize critical applications like VoIP and cloud services.",
+        text: "Optimized Traffic Routing – Prioritize critical applications like VoIP and cloud services.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Scalability",
-        body: "Scalability – Expand network infrastructure as your business grows.",
+        text: "Scalability – Expand network infrastructure as your business grows.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const mplsSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

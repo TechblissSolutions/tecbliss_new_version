@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const aiGeneratedContentData: LandingPageData = {
   meta: {
     title: "Ai Generated Content | TechBliss",
+    description: "TechBliss offers custom AI-generated songs, photos, and videos for businesses, influencers, and content creators seeking unique brand media.",
     canonical: "https://techbliss.in/ai-generated-content",
-    ogImage: "assets/img/products/ai-generated-content.jpeg",
+    ogImage: "/assets/img/gallery/SOFTWARE-DEVELOPMENT-1920-X-1080.png",
     ogTitle: "Ai Generated Content | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const aiGeneratedContentData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Not every content need justifies building a full recurring persona — sometimes a business just needs a one-off background score for an ad, a set of AI-enhanced product photos, or a short animated clip for a single campaign. This service covers that ad-hoc, project-based AI content generation: a specific deliverable for a specific need, without the ongoing character-consistency work a persona-based project requires.",
+    "additionalInfo": "Turnaround is faster than a persona project for exactly that reason — there's no reference model to build and maintain first, just the direct output you need. Style and tone are still matched to your brand, but scoped to the single piece of content being produced.",
+    "keyFeatures": [
+      "AI-Composed Music & Background Scores",
+      "AI-Enhanced Photo Editing & Custom Artwork",
+      "AI-Powered Video Generation & Animation",
+      "Style & Tone Customization for Branding",
+      "Multi-Platform Optimization (Social Media, Ads, Marketing)"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ai-generated-content.jpeg",
+    image: "/assets/img/gallery/SOFTWARE-DEVELOPMENT-1920-X-1080.png",
     imageAlt: "Custom AI-Generated Content (Songs, Photos, Videos) - TechBliss",
     eyebrow: "Custom AI-Generated Content (Songs, Photos, Videos) by TechBliss",
     titleHtml: "Custom AI-Generated Content (Songs, Photos, Videos)",
@@ -153,27 +165,27 @@ export const aiGeneratedContentData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Fast & Scalable Content Creation",
-        body: "Fast & Scalable Content Creation – Generate media content in minutes with AI.",
+        text: "Fast & Scalable Content Creation – Generate media content in minutes with AI.",
       },
       {
         icon: "fas fa-cloud",
         title: "Unique & Customizable",
-        body: "Unique & Customizable – Tailored songs, images, and videos that match brand identity.",
+        text: "Unique & Customizable – Tailored songs, images, and videos that match brand identity.",
       },
       {
         icon: "fas fa-sync",
         title: "Cost-Effective",
-        body: "Cost-Effective – Reduce production costs while maintaining high-quality outputs.",
+        text: "Cost-Effective – Reduce production costs while maintaining high-quality outputs.",
       },
       {
         icon: "fas fa-users",
         title: "AI-Powered Creativity",
-        body: "AI-Powered Creativity – Advanced algorithms generate engaging, trend-driven content.",
+        text: "AI-Powered Creativity – Advanced algorithms generate engaging, trend-driven content.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Seamless Integration",
-        body: "Seamless Integration – Content optimized for social media, websites, and digital ads.",
+        text: "Seamless Integration – Content optimized for social media, websites, and digital ads.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const aiGeneratedContentData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

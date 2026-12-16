@@ -9,6 +9,7 @@ import type { LandingPageData } from "@/types/landing";
 export const googleWorkspaceZeroDowntimeMigrationData: LandingPageData = {
   meta: {
     title: "Google Workspace Zero Downtime Migration | TechBliss",
+    description: "A poorly planned migration is the single biggest reason businesses delay moving to Google Workspace. TechBliss migrates historical mail, calendars, and contacts with a validated rollback plan kept in place until mail flow is fully confirmed — so your team doesn’t lose a day of productivity, let alone a single email.",
     canonical: "https://techbliss.in/google-workspace/google-workspace-zero-downtime-migration",
     ogImage: "https://techbliss.in/assets/images/techbliss-og.jpg",
     ogTitle: "Google Workspace Zero Downtime Migration",
@@ -119,7 +120,7 @@ export const googleWorkspaceZeroDowntimeMigrationData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
     stats: [
@@ -207,7 +208,6 @@ export const googleWorkspaceZeroDowntimeMigrationData: LandingPageData = {
     ],
   },
 
-  pricing: undefined,
 
   achievements: {
     eyebrow: "Track Record",
@@ -423,10 +423,9 @@ export const googleWorkspaceZeroDowntimeMigrationData: LandingPageData = {
     },
     secondaryCta: {
       text: "Call +91 9716813099",
-      href: "/tel:+919716813099",
+      href: "tel:+919716813099",
       icon: "fas fa-phone",
     },
   },
 
-  related: undefined,
 };

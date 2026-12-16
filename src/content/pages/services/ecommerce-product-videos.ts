@@ -12,7 +12,7 @@ export const ecommerceProductVideosData: LandingPageData = {
     description: "TechBliss specializes in high-quality e-commerce and product videos — explainer videos and 360-degree showcases that drive conversions.",
     canonical: "https://techbliss.in/ecommerce-product-videos",
     keywords: "e-commerce videos, product videos, product explainer videos, demo videos, 360-degree product showcases, promotional videos, video marketing, Amazon videos, Shopify videos, Flipkart videos, e-commerce marketing",
-    ogImage: "assets/img/products/ecommerce-product-videos.jpeg",
+    ogImage: "/assets/img/gallery/e-commerce-product-videos.jpg",
     ogTitle: "E-Commerce & Product Videos | TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const ecommerceProductVideosData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "A product photo shows what something looks like; a product video answers the questions a photo can't — how big is it actually, how does the zipper work, what does it sound like when it turns on. These videos are built to close that information gap on a listing page, formatted to each platform's specific requirements (Amazon, Flipkart, Shopify all have different aspect ratio and length constraints), since a video that gets rejected for the wrong format helps nobody.",
+    "additionalInfo": "The goal is reducing purchase hesitation, not winning a design award — a clear, well-lit demo that answers the obvious questions about size, function, and quality usually converts better than an artistically shot video that looks impressive but doesn't actually show what a buyer needs to see before clicking purchase.",
+    "keyFeatures": [
+      "Product Showcase & Explainer Videos",
+      "360° Product Views & Demo Videos",
+      "Amazon, Flipkart & Shopify Optimized Content",
+      "Social Media & Video Ads Production",
+      "High-Definition Cinematic Editing & Motion Graphics"
+    ]
+  },
   hero: {
-    image: "assets/img/products/ecommerce-product-videos.jpeg",
+    image: "/assets/img/gallery/e-commerce-product-videos.jpg",
     imageAlt: "E-Commerce & Product Videos - TechBliss",
     eyebrow: "E-Commerce & Product Videos by TechBliss",
     titleHtml: "E-Commerce & Product Videos",
@@ -157,27 +168,27 @@ export const ecommerceProductVideosData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Boost Sales",
-        body: "Boost Sales – High-quality videos increase purchase confidence and conversions.",
+        text: "Boost Sales – High-quality videos increase purchase confidence and conversions.",
       },
       {
         icon: "fas fa-cloud",
         title: "Professional Presentation",
-        body: "Professional Presentation – Showcase product features with engaging visuals.",
+        text: "Professional Presentation – Showcase product features with engaging visuals.",
       },
       {
         icon: "fas fa-sync",
         title: "Multi-Platform Optimization",
-        body: "Multi-Platform Optimization – Designed for e-commerce sites, social media, and ads.",
+        text: "Multi-Platform Optimization – Designed for e-commerce sites, social media, and ads.",
       },
       {
         icon: "fas fa-users",
         title: "Engaging & Informative",
-        body: "Engaging & Informative – Help customers make informed buying decisions.",
+        text: "Engaging & Informative – Help customers make informed buying decisions.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "SEO & Engagement Boost",
-        body: "SEO & Engagement Boost – Optimized videos improve search rankings and reach.",
+        text: "SEO & Engagement Boost – Optimized videos improve search rankings and reach.",
       },
     ],
   },
@@ -254,22 +265,22 @@ export const ecommerceProductVideosData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

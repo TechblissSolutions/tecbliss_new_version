@@ -12,7 +12,7 @@ export const aiSolutionData: LandingPageData = {
     description: "Transform your business with AI services by TechBliss — machine learning, NLP, automation, and predictive analytics for smarter decisions.",
     canonical: "https://techbliss.in/ai-solution",
     keywords: "AI services, machine learning, NLP, AI automation, predictive analytics, chatbot development, AI integration, TechBliss AI solutions",
-    ogImage: "assets/img/products/ai-solution.jpeg",
+    ogImage: "/assets/img/gallery/ai-solution.png",
     ogTitle: "AI Solutions | Artificial Intelligence Services by TechBliss Solution",
     jsonLd: [
       {
@@ -74,8 +74,49 @@ export const aiSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    lastUpdated: "16 July 2026",
+    "overview": "The useful AI projects are rarely the flashy ones — they're a support inbox that auto-drafts replies to the ten questions that come up every week, or a report that used to take someone half a day to compile now generated in minutes. We start by identifying which repetitive tasks in your business are actually worth automating (not every process is), then build that specific automation, chatbot, or predictive model rather than deploying generic AI tooling and hoping it finds a use.",
+    "additionalInfo": "AI implementations that stall usually do so because the underlying data was never structured for it — a chatbot trained on inconsistent or outdated information isn't going to perform well no matter how good the model is. We address data quality as part of the project, not as someone else's problem discovered after launch. We're based in East Delhi and build AI automation for businesses across Delhi NCR, Ghaziabad, and Noida.",
+    "keyFeatures": [
+      "AI-Powered Chatbots & Virtual Assistants",
+      "Machine Learning & Predictive Analytics",
+      "Natural Language Processing (NLP) & Speech Recognition",
+      "AI Integration with CRM, ERP & SaaS Solutions",
+      "24/7 AI Monitoring & Support"
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Automation type",
+        "What it replaces",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "AI Chatbot",
+          "Repeating the same answers to common customer questions manually",
+          "Support teams fielding high volumes of similar queries"
+        ],
+        [
+          "Predictive Analytics",
+          "Manual spreadsheet analysis and gut-feel forecasting",
+          "Businesses that want data-driven demand or churn forecasting"
+        ],
+        [
+          "Workflow Automation",
+          "Repetitive manual data entry between systems",
+          "Teams re-typing the same information into multiple tools"
+        ],
+        [
+          "AI Agents",
+          "Multi-step manual tasks like lookups and follow-ups",
+          "Businesses with a recurring task that spans several systems"
+        ]
+      ]
+    }
+  },
   hero: {
-    image: "assets/img/products/ai-solution.jpeg",
+    image: "/assets/img/gallery/ai-solution.png",
     imageAlt: "AI Solution - TechBliss",
     eyebrow: "AI Solution by TechBliss",
     titleHtml: "AI Solution",
@@ -157,22 +198,22 @@ export const aiSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Intelligent Automation",
-        body: "Intelligent Automation – Automate repetitive tasks and streamline workflows",
+        text: "Intelligent Automation – Automate repetitive tasks and streamline workflows",
       },
       {
         icon: "fas fa-cloud",
         title: "Predictive Analytics",
-        body: "Predictive Analytics – Gain business insights through AI-powered data analysis",
+        text: "Predictive Analytics – Gain business insights through AI-powered data analysis",
       },
       {
         icon: "fas fa-sync",
         title: "Enhanced Customer Experience",
-        body: "Enhanced Customer Experience – Implement AI chatbots and virtual assistants",
+        text: "Enhanced Customer Experience – Implement AI chatbots and virtual assistants",
       },
       {
         icon: "fas fa-users",
         title: "Scalable AI Models",
-        body: "Scalable AI Models – Tailored AI solutions that grow with your business",
+        text: "Scalable AI Models – Tailored AI solutions that grow with your business",
       },
     ],
   },
@@ -249,22 +290,22 @@ export const aiSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

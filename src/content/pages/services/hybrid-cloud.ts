@@ -12,7 +12,7 @@ export const hybridCloudData: LandingPageData = {
     description: "Maximize flexibility with Hybrid Cloud solutions from TechBliss — cloud integration, workload management, and secure synchronization.",
     canonical: "https://techbliss.in/hybrid-cloud",
     keywords: "Hybrid Cloud, hybrid cloud solutions, cloud integration, workload management, hybrid cloud security, on-premises and cloud, TechBliss hybrid services, hybrid IT infrastructure",
-    ogImage: "assets/img/products/hybrid-cloud.jpeg",
+    ogImage: "/assets/img/gallery/hybrid-cloud.jpg",
     ogTitle: "Hybrid Cloud Solutions | TechBliss",
     jsonLd: [
       {
@@ -74,8 +74,19 @@ export const hybridCloudData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "Not every workload belongs in the public cloud — a legacy application that's expensive to re-platform, or a database subject to data-residency rules, often makes more sense staying on private infrastructure while newer, more elastic workloads run on GCP, Azure, or AWS. Hybrid cloud is about deciding that split deliberately: which applications actually benefit from public-cloud elasticity, which need to stay put, and how the two sides stay connected without creating a security gap between them.",
+    "additionalInfo": "The technical challenge isn't usually the connection itself — it's keeping data synchronized correctly between environments and making sure security policy doesn't quietly weaken at the boundary between private and public infrastructure. We design the split and the sync process together, rather than treating them as separate problems.",
+    "keyFeatures": [
+      "Hybrid Cloud Infrastructure Setup & Integration",
+      "Workload Management & Cloud Optimization",
+      "Secure Data Synchronization & Compliance",
+      "Multi-Cloud Strategy & Vendor Management",
+      "24/7 Monitoring & Cloud Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/hybrid-cloud.jpeg",
+    image: "/assets/img/gallery/hybrid-cloud.jpg",
     imageAlt: "Hybrid Cloud - TechBliss",
     eyebrow: "Hybrid Cloud by TechBliss",
     titleHtml: "Hybrid Cloud",
@@ -157,22 +168,22 @@ export const hybridCloudData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Scalability & Flexibility",
-        body: "Scalability & Flexibility – Balance workloads between public and private clouds",
+        text: "Scalability & Flexibility – Balance workloads between public and private clouds",
       },
       {
         icon: "fas fa-cloud",
         title: "Enhanced Security",
-        body: "Enhanced Security – Keep sensitive data in private clouds while leveraging public cloud capabilities",
+        text: "Enhanced Security – Keep sensitive data in private clouds while leveraging public cloud capabilities",
       },
       {
         icon: "fas fa-sync",
         title: "Cost Optimization",
-        body: "Cost Optimization – Optimize infrastructure costs with a tailored hybrid strategy",
+        text: "Cost Optimization – Optimize infrastructure costs with a tailored hybrid strategy",
       },
       {
         icon: "fas fa-users",
         title: "Seamless Integration",
-        body: "Seamless Integration – Connect on-premise systems with cloud environments",
+        text: "Seamless Integration – Connect on-premise systems with cloud environments",
       },
     ],
   },
@@ -249,22 +260,22 @@ export const hybridCloudData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

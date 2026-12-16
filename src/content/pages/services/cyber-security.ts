@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const cyberSecurityData: LandingPageData = {
   meta: {
     title: "Cyber Security | TechBliss",
+    description: "Protect your business with TechBliss's cyber security services — threat detection, encryption, firewall setup, and 24/7 monitoring.",
     canonical: "https://techbliss.in/cyber-security",
-    ogImage: "assets/img/products/cyber-security.jpeg",
+    ogImage: "/assets/img/gallery/cyber-security.jpg",
     ogTitle: "Cyber Security | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,49 @@ export const cyberSecurityData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    lastUpdated: "16 July 2026",
+    "overview": "Most breaches don't start with a sophisticated exploit — they start with a convincing phishing email that one tired employee clicks on a Monday morning. Our cyber security work starts by assessing where a business is actually exposed: unpatched endpoints, weak email filtering, admin accounts without MFA, and staff who've never seen what a phishing attempt looks like. From there we put layered protection in place across email, endpoints, and cloud accounts, and run an incident response plan so if something does get through, there's already a process instead of a scramble.",
+    "additionalInfo": "A one-time security setup goes stale — new threats, new staff, new devices. That's why this includes ongoing monitoring and periodic reassessment rather than a single install-and-forget project, plus phishing-simulation exercises so staff recognize a real attempt instead of learning the hard way. We're based in East Delhi and run cyber security assessments for businesses across Delhi NCR, Ghaziabad, and Noida.",
+    "keyFeatures": [
+      "Cyber Threat Detection & Response",
+      "Firewall & Endpoint Security Management",
+      "Cloud Security for Google Workspace & Microsoft 365",
+      "Data Encryption & Compliance Solutions",
+      "24/7 Incident Response & Security Audits"
+    ],
+    "comparisonTable": {
+      "headers": [
+        "Layer",
+        "Common risk",
+        "What we set up"
+      ],
+      "rows": [
+        [
+          "Email",
+          "Phishing and business email compromise",
+          "Anti-phishing filters, MFA, and staff simulation training"
+        ],
+        [
+          "Endpoints",
+          "Unpatched devices and malware",
+          "Endpoint protection and patch management"
+        ],
+        [
+          "Cloud accounts",
+          "Account takeover on Google Workspace / Microsoft 365",
+          "Conditional access and admin-level monitoring"
+        ],
+        [
+          "Incident response",
+          "No plan when something does get through",
+          "A documented response process instead of a scramble"
+        ]
+      ]
+    }
+  },
   hero: {
-    image: "assets/img/products/cyber-security.jpeg",
+    image: "/assets/img/gallery/cyber-security.jpg",
     imageAlt: "Cyber Security - TechBliss",
     eyebrow: "Cyber Security by TechBliss",
     titleHtml: "Cyber Security",
@@ -153,22 +195,22 @@ export const cyberSecurityData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Advanced Threat Protection",
-        body: "Advanced Threat Protection – AI-driven security solutions to detect and mitigate risks",
+        text: "Advanced Threat Protection – AI-driven security solutions to detect and mitigate risks",
       },
       {
         icon: "fas fa-cloud",
         title: "Data Encryption & Compliance",
-        body: "Data Encryption & Compliance – Secure sensitive business data and meet industry standards",
+        text: "Data Encryption & Compliance – Secure sensitive business data and meet industry standards",
       },
       {
         icon: "fas fa-sync",
         title: "Email & Network Security",
-        body: "Email & Network Security – Protect corporate email and IT networks from phishing & malware",
+        text: "Email & Network Security – Protect corporate email and IT networks from phishing & malware",
       },
       {
         icon: "fas fa-users",
         title: "24/7 Monitoring",
-        body: "24/7 Monitoring – Continuous security monitoring to prevent cyber attacks",
+        text: "24/7 Monitoring – Continuous security monitoring to prevent cyber attacks",
       },
     ],
   },
@@ -245,22 +287,22 @@ export const cyberSecurityData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

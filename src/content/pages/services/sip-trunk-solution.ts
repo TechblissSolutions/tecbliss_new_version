@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const sipTrunkSolutionData: LandingPageData = {
   meta: {
     title: "Sip Trunk Solution | TechBliss",
+    description: "Empower your business with TechBliss's SIP Trunking — high-quality VoIP, seamless PBX integration, and lower telephony costs.",
     canonical: "https://techbliss.in/sip-trunk-solution",
-    ogImage: "assets/img/products/sip-trunk.jpeg",
+    ogImage: "/assets/img/gallery/sip-trunk.webp",
     ogTitle: "Sip Trunk Solution | TechBliss",
     jsonLd: [
       {
@@ -70,8 +71,19 @@ export const sipTrunkSolutionData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "If your business already has a PBX system in place and just needs to stop paying for physical phone lines, SIP Trunking is the more targeted fix compared to replacing the whole phone system — it connects your existing PBX to the internet for calling, keeping the hardware and phone numbers you already have while cutting the ongoing line costs. It's the right call when the PBX itself still works fine and only the underlying connection needs modernizing.",
+    "additionalInfo": "Channel capacity is scaled to actual concurrent call volume rather than sold as one fixed package — a business with occasional call spikes needs a different setup than one with steady, high call volume throughout the day, and pricing should reflect that difference.",
+    "keyFeatures": [
+      "Cloud-Based SIP Trunking with VoIP Support",
+      "Seamless Integration with PBX & Unified Communications",
+      "Call Routing, Load Balancing & Failover Support",
+      "Secure & Encrypted Communications",
+      "24/7 Monitoring & Technical Support"
+    ]
+  },
   hero: {
-    image: "assets/img/products/sip-trunk.jpeg",
+    image: "/assets/img/gallery/sip-trunk.webp",
     imageAlt: "SIP Trunk - TechBliss",
     eyebrow: "SIP Trunk by TechBliss",
     titleHtml: "SIP Trunk",
@@ -153,27 +165,27 @@ export const sipTrunkSolutionData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Cost Savings",
-        body: "Cost Savings – Reduce telecom costs with cloud-based SIP Trunking.",
+        text: "Cost Savings – Reduce telecom costs with cloud-based SIP Trunking.",
       },
       {
         icon: "fas fa-cloud",
         title: "Scalability",
-        body: "Scalability – Add or remove channels as per your business needs.",
+        text: "Scalability – Add or remove channels as per your business needs.",
       },
       {
         icon: "fas fa-sync",
         title: "HD Voice Quality",
-        body: "HD Voice Quality – Crystal-clear audio with VoIP-based calling.",
+        text: "HD Voice Quality – Crystal-clear audio with VoIP-based calling.",
       },
       {
         icon: "fas fa-users",
         title: "PBX & CRM Integration",
-        body: "PBX & CRM Integration – Seamlessly connect with your business tools.",
+        text: "PBX & CRM Integration – Seamlessly connect with your business tools.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "Global Connectivity",
-        body: "Global Connectivity – Make and receive calls from anywhere worldwide.",
+        text: "Global Connectivity – Make and receive calls from anywhere worldwide.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const sipTrunkSolutionData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },

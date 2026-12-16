@@ -9,8 +9,9 @@ import type { LandingPageData } from "@/types/landing";
 export const outreachCampaignData: LandingPageData = {
   meta: {
     title: "Outreach Campaign | TechBliss",
+    description: "Boost your brand with TechBliss Ad Campaign Services — high-converting Google, Meta, and LinkedIn ads with expert targeting.",
     canonical: "https://techbliss.in/outreach-campaign",
-    ogImage: "assets/img/products/outreach-campaign.jpeg",
+    ogImage: "/assets/img/gallery/hero_18_2.jpg",
     ogTitle: "Outreach Campaign | TechBliss",
     jsonLd: [
       {
@@ -70,11 +71,22 @@ export const outreachCampaignData: LandingPageData = {
     },
   ],
   variant: 'hub',
+  serviceDetails: {
+    "overview": "This is the proactive counterpart to lead generation — instead of waiting for people to find you through a landing page, we reach out directly to a defined target list via email and LinkedIn. It only works if the messaging is genuinely personalized to the recipient, which is why campaigns are built around specific segments and relevant hooks rather than one generic message blasted to a purchased list.",
+    "additionalInfo": "Response rates on cold outreach live and die on the follow-up sequence, not just the first message — most replies come from the second or third touch, not the initial email. Campaigns are structured with that in mind rather than treating outreach as a single send-and-hope effort.",
+    "keyFeatures": [
+      "Personalized Email & LinkedIn Outreach",
+      "Influencer & Partnership Collaborations",
+      "AI-Powered Lead Scoring & Targeting",
+      "Automated Follow-Ups & Drip Campaigns",
+      "Performance Analytics & Campaign Optimization"
+    ]
+  },
   hero: {
-    image: "assets/img/products/outreach-campaign.jpeg",
+    image: "/assets/img/gallery/hero_18_2.jpg",
     imageAlt: "Outreach Campaign - TechBliss",
     eyebrow: "Outreach Campaign by TechBliss",
-    titleHtml: "Outreach Campaign",
+    titleHtml: "Grow Your Business with Ad Campaign",
     subheading: "TechBliss delivers end-to-end Outreach Campaign — from initial setup to ongoing support — so your team can focus on results, not infrastructure.",
     trustBadges: [
       {
@@ -153,27 +165,27 @@ export const outreachCampaignData: LandingPageData = {
       {
         icon: "fas fa-shield-alt",
         title: "Targeted Engagement",
-        body: "Targeted Engagement – Reach the right audience with personalized communication.",
+        text: "Targeted Engagement – Reach the right audience with personalized communication.",
       },
       {
         icon: "fas fa-cloud",
         title: "Multi-Channel Strategy",
-        body: "Multi-Channel Strategy – Use email, social media, and influencer marketing effectively.",
+        text: "Multi-Channel Strategy – Use email, social media, and influencer marketing effectively.",
       },
       {
         icon: "fas fa-sync",
         title: "Increased Lead Conversion",
-        body: "Increased Lead Conversion – Generate high-quality leads with optimized outreach.",
+        text: "Increased Lead Conversion – Generate high-quality leads with optimized outreach.",
       },
       {
         icon: "fas fa-users",
         title: "Brand Awareness Growth",
-        body: "Brand Awareness Growth – Enhance visibility through strategic campaigns.",
+        text: "Brand Awareness Growth – Enhance visibility through strategic campaigns.",
       },
       {
         icon: "fas fa-chart-bar",
         title: "AI-Driven Insights",
-        body: "AI-Driven Insights – Improve results with analytics and performance tracking.",
+        text: "AI-Driven Insights – Improve results with analytics and performance tracking.",
       },
     ],
   },
@@ -250,22 +262,22 @@ export const outreachCampaignData: LandingPageData = {
     title: "Related Services",
     items: [
       {
-        title: "Google Workspace",
+        text: "Google Workspace",
         href: "/google-workspace",
         icon: "fas fa-th",
       },
       {
-        title: "Microsoft 365",
+        text: "Microsoft 365",
         href: "/microsoft-365",
         icon: "fab fa-microsoft",
       },
       {
-        title: "AWS Cloud",
+        text: "AWS Cloud",
         href: "/aws",
         icon: "fab fa-aws",
       },
       {
-        title: "Managed Support",
+        text: "Managed Support",
         href: "/managed-support",
         icon: "fas fa-headset",
       },
