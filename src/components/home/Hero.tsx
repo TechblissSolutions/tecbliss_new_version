@@ -47,9 +47,6 @@ export function HeroV1() {
   const mx = useSpring(mxRaw, { stiffness: 120, damping: 18 });
   const my = useSpring(myRaw, { stiffness: 120, damping: 18 });
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.92]);
-  const ty = useTransform(scrollYProgress, [0, 1], [0, 40]);
-  const op = useTransform(scrollYProgress, [0, 1], [1, 0.5]);
   const imgY = useTransform(scrollYProgress, [0, 1], [0, 80]);
 
   const h1Words = [...hero.h1Amber.split(" ").map((w) => [w, true] as const), ...hero.h1Rest.split(" ").map((w) => [w, false] as const)];
@@ -62,10 +59,10 @@ export function HeroV1() {
         mxRaw.set(e.clientX / window.innerWidth - 0.5);
         myRaw.set(e.clientY / window.innerHeight - 0.5);
       }}
-      className="relative min-h-[100svh] overflow-hidden bg-surface pt-[120px]"
+      className="home-hero-shell relative overflow-hidden bg-surface"
     >
       <MeshBg tone="mix" />
-      <motion.div style={{ scale, y: ty, opacity: op }} className="relative mx-auto grid max-w-7xl items-center gap-16 px-5 pb-32 lg:grid-cols-[1.05fr_1fr]">
+      <div className="home-hero-content relative mx-auto w-full max-w-7xl px-5">
         <div>
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease: EASE }}>
             <Eyebrow>{hero.eyebrow}</Eyebrow>
@@ -100,9 +97,9 @@ export function HeroV1() {
           <p className="mt-6 text-sm text-muted-foreground">{hero.trust}</p>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[520px] [perspective:1200px]">
-          <motion.div initial={{ clipPath: "inset(12% 12% 12% 12% round 40px)", opacity: 0 }} animate={{ clipPath: "inset(0% 0% 0% 0% round 32px)", opacity: 1 }} transition={{ duration: 1.3, ease: EASE, delay: 0.3 }} className="relative overflow-hidden rounded-[32px] shadow-soft">
-            <motion.img style={{ y: imgY }} src={heroImg} alt="TechBliss consultants helping a client set up their workspace" width={1024} height={1152} className="animate-kenburns aspect-[8/9] w-full scale-110 object-cover" />
+        <div className="home-hero-panel relative [perspective:1200px]">
+          <motion.div initial={{ clipPath: "inset(12% 12% 12% 12% round 40px)", opacity: 0 }} animate={{ clipPath: "inset(0% 0% 0% 0% round 32px)", opacity: 1 }} transition={{ duration: 1.3, ease: EASE, delay: 0.3 }} className="absolute inset-0 overflow-hidden rounded-[28px] shadow-soft">
+            <motion.img style={{ y: imgY }} src={heroImg} alt="TechBliss consultants helping a client set up their workspace" width={1024} height={1152} className="animate-kenburns h-full w-full scale-110 object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-deep/30 via-transparent to-transparent" />
           </motion.div>
           <div className="hidden lg:block">{tiles.map((t, i) => <Floater key={t.k} t={t} mx={mx} my={my} i={i} />)}</div>
@@ -118,7 +115,7 @@ export function HeroV1() {
             </motion.div>
           ))}
         </div>
-      </motion.div>
+      </div>
       <a href="#what-we-do" aria-label="Scroll down" className="absolute bottom-28 left-1/2 hidden -translate-x-1/2 animate-bounce text-deep lg:block"><ChevronDown /></a>
     </section>
   );

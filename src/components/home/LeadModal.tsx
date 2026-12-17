@@ -27,7 +27,7 @@ export function LeadModal() {
         return;
       }
       const chat = (window as Window & { leadConnector?: { chatWidget?: { isActive?: () => boolean } } }).leadConnector?.chatWidget;
-      if (document.visibilityState !== "visible" || document.querySelector('[aria-modal="true"]') || chat?.isActive?.()) return;
+      if (document.visibilityState !== "visible" || document.querySelector('[aria-modal="true"], iframe[data-video-player="manual"]') || chat?.isActive?.()) return;
       if (document.activeElement?.matches("input, textarea, select, [contenteditable]")) return;
       show("Automatic quote popup");
     }, 5_000);

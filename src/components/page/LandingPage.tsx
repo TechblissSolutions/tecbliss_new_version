@@ -21,9 +21,11 @@ import { Breadcrumbs } from "@/components/page/Breadcrumbs";
 import { PHONE, PHONE_HREF, WHATSAPP_HREF } from "@/content/home";
 import { FACTS } from "@/content/facts";
 import { workspaceResellerDirectory, workspaceResellerPaths, workspaceResellerPricing } from "@/content/workspace-reseller-copy";
+import { workspaceOverviewVideo } from "@/content/pages/google-workspace";
 import { gwResellerBangaloreData } from "@/content/pages/google-workspace/reseller-bangalore";
 import { BrandVideo } from "@/components/home/BrandVideo";
 import { FinalCta } from "@/components/home/Sections";
+import { YouTubeVideo } from "@/components/home/YouTubeVideo";
 
 // ─── constants ───────────────────────────────────────────────────────────────
 const SECTION = "relative overflow-hidden py-[clamp(88px,10vw,140px)]";
@@ -971,41 +973,19 @@ const HUB_PRODUCTS: Array<{ k: TileKey; label: string }> = [
   { k: "sheets",   label: "Sheets" },
 ];
 
-function HubVideoSection({ data }: { data: { url: string; posterUrl?: string; caption?: string } }) {
-  const [playing, setPlaying] = useState(false);
-  const videoUrl = data.url.trim();
+function ServiceVideoSection({ data, cityMode = false }: { data: { id: string; posterUrl?: string; caption?: string }; cityMode?: boolean }) {
   return (
-    <section id="hub-video" data-page-section="service-video" className={HUB_SECTION_ALT}>
+    <section id={cityMode ? undefined : "hub-video"} data-page-section="service-video" className={cityMode ? SECTION_ALT : HUB_SECTION_ALT}>
       <div className="mx-auto max-w-4xl px-5">
         <h2 className="font-heading text-[clamp(24px,3vw,36px)] font-bold text-ink mb-6 text-center">See How It Works</h2>
-        <div className="relative overflow-hidden rounded-2xl border bg-surface aspect-video shadow-soft">
-          {playing && videoUrl ? (
-            <iframe
-              src={`${videoUrl}${videoUrl.includes("?") ? "&" : "?"}autoplay=1`}
-              allow="autoplay; fullscreen; picture-in-picture"
-              allowFullScreen
-              className="absolute inset-0 h-full w-full"
-              title="Service overview video"
-            />
-          ) : (
-            <>
-              {data.posterUrl && (
-                <img src={data.posterUrl} alt="" className="absolute inset-0 h-full w-full object-cover" />
-              )}
-              {videoUrl && (
-                <button
-                  onClick={() => setPlaying(true)}
-                  className="absolute inset-0 flex items-center justify-center group"
-                  aria-label="Play service overview video"
-                >
-                  <span className="flex h-16 w-16 items-center justify-center rounded-full bg-deep/90 text-white shadow-lg group-hover:scale-105 transition-transform">
-                    <Play size={22} className="ml-1" />
-                  </span>
-                </button>
-              )}
-            </>
-          )}
-        </div>
+        <YouTubeVideo
+          id={data.id}
+          title="Google Workspace overview"
+          poster={data.posterUrl}
+          loop
+          previewOnHover={false}
+          className="border shadow-soft"
+        />
         {data.caption && (
           <p className="mt-3 text-center text-sm text-muted-foreground">{data.caption}</p>
         )}
@@ -1101,7 +1081,7 @@ function WorkspaceHubHero({ data, ctaKey }: { data: NonNullable<LandingPageData[
                   <a href={WHATSAPP_HREF} className="inline-flex items-center gap-2 rounded-xl border border-[#25D366]/30 bg-[#25D366]/[0.06] px-5 py-3 text-sm font-medium text-[#1a9e4a] hover:bg-[#25D366]/[0.12] transition-colors">
                     <MessageCircle size={15} /> WhatsApp
                   </a>
-                  {data.serviceVideo && !data.serviceVideo.url.includes("TODO") && (
+                  {data.serviceVideo?.id && (
                     <a href="#hub-video" className="inline-flex items-center gap-2 rounded-xl border border-border px-5 py-3 text-sm font-medium text-muted-foreground hover:text-ink transition-colors">
                       <Play size={14} /> Watch how it works
                     </a>
@@ -1323,10 +1303,10 @@ function ServiceHubSection({ data, ctaKey, pricingContent, children }: {
           {industries && <IndustriesSection data={industries} hubMode />}
         </section>
       ) : null}
-      {video?.url.trim() && !video.url.includes("TODO") && video.posterUrl && <HubVideoSection data={video} />}
+      {video?.id && <ServiceVideoSection data={video} />}
       {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} hubMode />}
       {process && <ProcessSection data={process} hubMode />}
-      {serviceHub && <BrandVideo hubMode />}
+      {serviceHub && <BrandVideo />}
       {cityDirectory && <HubCityDirectory data={cityDirectory} />}
       {testimonials && <TestimonialsSection data={testimonials} hubMode />}
       {serviceHub?.proofLink && (
@@ -1408,6 +1388,7 @@ function WorkspaceResellerCity({ data, hero, ctaKey, canonicalPath }: {
           )}
         </ServicesSection>
       )}
+      <ServiceVideoSection data={workspaceOverviewVideo} cityMode />
       {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
       {process && <ProcessSection data={process} />}
       {testimonials && <TestimonialsSection data={testimonials} />}
@@ -1492,6 +1473,7 @@ export function LandingPage({ data, ctaKey, pricingContent, children }: {
             )}
           </ServicesSection>}
           {!services && tools && <ToolsSection data={tools} />}
+          {canonicalPath.startsWith("/google-workspace/") && <ServiceVideoSection data={workspaceOverviewVideo} cityMode />}
           {whyChoose && <WhyChooseSection data={whyChoose} ctaKey={ctaKey} />}
           {process && <ProcessSection data={process} />}
           {testimonials && <TestimonialsSection data={testimonials} />}

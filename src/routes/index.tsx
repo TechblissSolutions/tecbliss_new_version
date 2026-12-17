@@ -2,8 +2,8 @@
 import { PageWrapper } from "@/components/page/PageWrapper";
 import { Hero } from "@/components/home/HeroSwitcher";
 import { HeroV3 } from "@/components/home/HeroVariants";
-import { TrustMarquee, WhatWeDo, HowItWorks, ChooseSuite, Proof, BlogPreview, Faq, FinalCta } from "@/components/home/Sections";
 import { BrandVideo } from "@/components/home/BrandVideo";
+import { TrustMarquee, WhatWeDo, HowItWorks, ChooseSuite, Proof, BlogPreview, Faq, FinalCta } from "@/components/home/Sections";
 import { v1SchemaScripts } from "@/content/legacy-schema";
 import { faqs } from "@/content/home";
 import { buildFaqLd } from "@/utils/json-ld";
@@ -40,7 +40,7 @@ function Index() {
       <HeroV3 />
       <WhatWeDo />
       <HowItWorks />
-      <BrandVideo />
+      <BrandVideo homepage />
       <Proof />
       <BlogPreview />
       <Faq />

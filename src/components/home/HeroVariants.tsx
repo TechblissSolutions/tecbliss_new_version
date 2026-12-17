@@ -49,14 +49,19 @@ function Copy({ eyebrow, h1, sub, cta, ctaKey, extra }: { eyebrow: string; h1: R
   );
 }
 
-function Shell({ children, innerRef, zoom = true, id }: { children: ReactNode; innerRef: React.RefObject<HTMLElement | null>; zoom?: boolean; id?: string }) {
+function Shell({ children, innerRef, zoom = true, id, carousel = false }: { children: ReactNode; innerRef: React.RefObject<HTMLElement | null>; zoom?: boolean; id?: string; carousel?: boolean }) {
   const z = useZoomOut(innerRef);
   // Zoom-out scroll effect looks jarring on mobile touch scroll — disable below lg
   const isMobile = typeof window !== "undefined" && window.matchMedia("(max-width: 1023px)").matches;
   return (
-    <section ref={innerRef} id={id} className="relative min-h-[100svh] overflow-hidden bg-surface pt-[120px]">
+    <section ref={innerRef} id={id} className={`relative overflow-hidden bg-surface ${carousel ? "home-hero-shell" : "min-h-[100svh] pt-[120px]"}`}>
       <MeshBg tone="mix" />
-      <motion.div style={zoom && !isMobile ? z : {}} className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 pb-32 lg:grid-cols-[1fr_1fr]">{children}</motion.div>
+      <motion.div
+        style={zoom && !isMobile && !carousel ? z : {}}
+        className={`relative mx-auto max-w-7xl px-5 ${carousel ? "home-hero-content w-full" : "grid items-center gap-14 pb-32 lg:grid-cols-[1fr_1fr]"}`}
+      >
+        {children}
+      </motion.div>
       <a href="#what-we-do" aria-label="Scroll down" className="absolute bottom-28 left-1/2 hidden -translate-x-1/2 animate-bounce text-deep lg:block"><ChevronDown /></a>
     </section>
   );
@@ -91,17 +96,17 @@ export function HeroV2({ form, onFormChange }: { form: QuoteFormState; onFormCha
   const pos = ["-left-8 top-6", "-right-8 top-16", "-left-10 bottom-20", "-right-6 bottom-8"];
 
   return (
-    <Shell innerRef={ref}>
+    <Shell innerRef={ref} carousel>
       <Copy eyebrow={hero2.eyebrow} h1={<HeroHeading before={hero2.h1Before} amber={hero2.h1Amber} after={hero2.h1After} />} sub={hero2.sub} cta="Get Today's Best Quote" ctaKey="Hero 2 - Get Today's Best Quote" />
-      <div className="relative mx-auto w-full max-w-[500px]">
+      <div className="home-hero-panel relative grid">
         {[...gTiles.map((t) => ["gws", t] as const), ...mTiles.map((t) => ["m365", t] as const)].map(([s, t], i) => (
           <motion.div key={t} aria-hidden animate={{ opacity: s === suite ? 1 : 0.15, scale: s === suite ? 1 : 0.8 }} transition={{ duration: 0.5, ease: EASE }} className={`absolute z-0 hidden lg:block ${pos[i % 4]}`} style={{ filter: s === suite ? "drop-shadow(0 10px 25px hsl(var(--primary) / .3))" : undefined }}>
             <div className="animate-floaty" style={{ animationDelay: `${-i}s` }}><Tile k={t} size={54} /></div>
           </motion.div>
         ))}
-        <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, ease: EASE, delay: 0.3 }} className="glass relative z-10 rounded-[28px] p-6 shadow-soft sm:p-8">
+        <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, ease: EASE, delay: 0.3 }} className="glass relative z-10 rounded-[28px] p-4 shadow-soft sm:p-8">
           <p className="font-heading text-sm font-semibold uppercase tracking-widest text-muted-foreground">Build your quote</p>
-          <div role="tablist" className="relative mt-4 grid grid-cols-2 rounded-full bg-muted p-1">
+          <div role="tablist" className="relative mt-3 grid grid-cols-2 rounded-full bg-muted p-1 sm:mt-4">
             {(["gws", "m365"] as const).map((s) => (
               <button key={s} role="tab" aria-selected={suite === s} onClick={() => update({ suite: s })} className="relative z-10 rounded-full py-2.5 font-heading text-sm font-semibold text-ink">
                 {suite === s && <motion.span layoutId="suitePill" className="absolute inset-0 -z-10 rounded-full bg-background shadow-soft" transition={{ type: "spring", stiffness: 300, damping: 30 }} />}
@@ -109,22 +114,22 @@ export function HeroV2({ form, onFormChange }: { form: QuoteFormState; onFormCha
               </button>
             ))}
           </div>
-          <div className="mt-5 flex flex-wrap gap-2">
+          <div className="mt-4 flex flex-wrap gap-2 sm:mt-5">
             {hero2.plans[suite].map((p, i) => (
               <button key={p} onClick={() => update({ plan: i })} aria-pressed={plan === i} className={`rounded-full border px-3.5 py-1.5 text-sm transition-colors ${plan === i ? "border-primary bg-primary text-primary-foreground" : "bg-background/70 text-ink hover:border-primary"}`}>{p}</button>
             ))}
           </div>
-          <div className="mt-6 flex items-end justify-between">
+          <div className="mt-4 flex items-end justify-between sm:mt-6">
             <label htmlFor="users" className="text-sm font-medium text-muted-foreground">Users</label>
-            <motion.span key={users} initial={{ y: -8, opacity: 0.4 }} animate={{ y: 0, opacity: 1 }} className="font-heading text-5xl font-bold text-deep">{users}</motion.span>
+            <motion.span key={users} initial={{ y: -8, opacity: 0.4 }} animate={{ y: 0, opacity: 1 }} className="font-heading text-4xl font-bold text-deep sm:text-5xl">{users}</motion.span>
           </div>
           <input id="users" type="range" min={1} max={500} value={users} onChange={(e) => update({ users: +e.target.value })} className="mt-2 w-full accent-[hsl(var(--primary))]" />
-          <div className="mt-3 flex gap-2">
+          <div className="mt-2 flex gap-2 sm:mt-3">
             {[10, 25, 50, 100].map((n) => (
               <button key={n} onClick={() => update({ users: n })} className={`rounded-full border px-3 py-1 text-xs ${users === n ? "border-primary text-primary" : "text-muted-foreground"}`}>{n}</button>
             ))}
           </div>
-          <div className="mt-5 flex flex-wrap gap-2">
+          <div className="mt-3 flex flex-wrap gap-2 sm:mt-5">
             {hero2.addons.map((a) => {
               const on = addons.includes(a);
               return (
@@ -134,13 +139,13 @@ export function HeroV2({ form, onFormChange }: { form: QuoteFormState; onFormCha
               );
             })}
           </div>
-          <p className="mt-6 rounded-2xl bg-muted/70 px-4 py-3 text-sm text-ink">{summary}</p>
-          <button onClick={() => openLead(key)} className="btn-primary mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 font-heading font-semibold">
+          <p className="mt-4 rounded-2xl bg-muted/70 px-4 py-3 text-sm text-ink sm:mt-6">{summary}</p>
+          <button onClick={() => openLead(key)} className="btn-primary mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 font-heading font-semibold sm:mt-4">
             Get Today's INR Quote for {users} users <ArrowRight size={17} />
           </button>
-          <p className="mt-3 text-center text-xs text-muted-foreground">{hero2.footnote}</p>
+          <p className="mt-2 text-center text-xs text-muted-foreground sm:mt-3">{hero2.footnote}</p>
         </motion.div>
-        <div className="mt-5 flex justify-center gap-3">
+        <div className="absolute inset-x-0 top-full mt-5 flex justify-center gap-3">
           {(["gmail", "outlook", "zoho"] as TileKey[]).map((t) => <Tile key={t} k={t} size={36} />)}
         </div>
       </div>
@@ -343,7 +348,7 @@ function SceneCard({ i, onComplete }: { i: number; onComplete: () => void }) {
 }
 
 function SceneBody({ i }: { i: number }) {
-  const base = "glass h-full w-full rounded-[28px] p-6 shadow-soft";
+  const base = "glass flex h-full w-full flex-col justify-center rounded-[28px] p-6 shadow-soft";
   if (i === 0)
     return (
       <div className={base}>
@@ -356,7 +361,7 @@ function SceneBody({ i }: { i: number }) {
     );
   if (i === 1)
     return (
-      <div className={`${base} flex flex-col items-center justify-center text-center`}>
+      <div className={`${base} items-center text-center`}>
         <motion.div animate={{ scale: [1, 1.08, 1] }} transition={{ repeat: Infinity, duration: 2 }} className="grid h-24 w-24 place-items-center rounded-3xl bg-primary text-primary-foreground shadow-soft"><Sparkles size={40} /></motion.div>
         <p className="mt-5 font-heading text-xl font-bold text-ink">Migration complete</p>
         <p className="mt-1 text-sm text-muted-foreground">Mail, files & calendars moved overnight · 0 min downtime</p>
@@ -364,7 +369,7 @@ function SceneBody({ i }: { i: number }) {
     );
   if (i === 2)
     return (
-      <div className={`${base} flex flex-col items-center justify-center text-center`}>
+      <div className={`${base} items-center text-center`}>
         <div className="relative grid h-28 w-28 place-items-center">
           <span className="absolute inset-0 animate-ping rounded-full bg-primary/20" />
           <span className="relative grid h-28 w-28 place-items-center rounded-full border-4 border-primary font-heading text-2xl font-bold text-deep">24/7</span>
@@ -417,9 +422,9 @@ export function HeroV5({ active, onSequenceComplete }: { active: boolean; onSequ
   }, [active, finishScene]);
 
   return (
-    <section ref={ref} className="relative min-h-[100svh] overflow-hidden bg-surface pt-[120px]">
+    <section ref={ref} className="home-hero-shell relative overflow-hidden bg-surface">
       <MeshBg tone="mix" />
-      <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-5 pb-32 lg:gap-14 lg:grid-cols-2">
+      <div className="home-hero-content relative mx-auto w-full max-w-7xl px-5">
         <div>
           <Eyebrow>{hero5.eyebrow}</Eyebrow>
           <HeroHeading before={hero5.h1Before} amber={hero5.h1Amber} after={hero5.h1After} />
@@ -438,75 +443,76 @@ export function HeroV5({ active, onSequenceComplete }: { active: boolean; onSequ
           </ul>
         </div>
 
-        {/* Desktop: each card advances only after its entrance + hold animation completes */}
-        <div className="relative hidden h-[420px] lg:block">
-          <AnimatePresence mode="wait">
-            <SceneCard key={scene} i={scene} onComplete={() => {
-              if (!window.matchMedia("(max-width: 1023px)").matches) finishScene();
-            }} />
-          </AnimatePresence>
-          <div className="absolute -right-8 top-1/2 flex -translate-y-1/2 flex-col gap-2">
-            {hero5.scenes.map((label, i) => <span key={label} className={`w-1.5 rounded-full transition-all ${scene === i ? "h-6 bg-primary" : "h-1.5 bg-muted-foreground/30"}`} />)}
-          </div>
-        </div>
-
-        {/* Mobile: card stacker — tap front card to advance manually */}
-        <div className="lg:hidden">
-          {/* Scene label above card — avoids overlapping card content */}
-          <AnimatePresence mode="wait">
-            <motion.p
-              key={scene}
-              initial={{ opacity: 0, y: 6 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -6 }}
-              transition={{ duration: 0.3 }}
-              className="mb-3 font-heading text-sm font-semibold text-primary"
-            >
-              {String(scene + 1).padStart(2, "0")} · {hero5.scenes[scene]}
-            </motion.p>
-          </AnimatePresence>
-
-          {/* Card stack */}
-          <div className="relative h-[300px]">
-            {/* Ghost cards for depth — no content, just rounded bg */}
-            {[2, 1].map((offset) => (
-              <motion.div
-                key={`ghost-${offset}`}
-                animate={{ y: offset * 10, scale: 1 - offset * 0.04, opacity: 1 - offset * 0.3 }}
-                transition={{ type: "spring", stiffness: 260, damping: 28 }}
-                className="absolute inset-0 rounded-[28px] bg-muted"
-                style={{ zIndex: offset }}
-              />
-            ))}
-            {/* Front card: SceneBody fills the full 300px, no overlaid label */}
+        <div className="home-hero-panel relative">
+          {/* Desktop: each card advances only after its entrance + hold animation completes */}
+          <div className="absolute inset-0 hidden lg:block">
             <AnimatePresence mode="wait">
-              <motion.div
-                key={scene}
-                initial={{ y: 20, opacity: 0, scale: 0.96 }}
-                animate={{ y: 0, opacity: 1, scale: 1 }}
-                exit={{ y: -44, opacity: 0, scale: 0.94, transition: { duration: 0.26, ease: EASE } }}
-                transition={{ duration: 0.36, ease: EASE }}
-                onClick={finishScene}
-                className="absolute inset-0 cursor-pointer"
-                style={{ zIndex: 10 }}
-              >
-                <SceneBody i={scene} />
-              </motion.div>
+              <SceneCard key={scene} i={scene} onComplete={() => {
+                if (!window.matchMedia("(max-width: 1023px)").matches) finishScene();
+              }} />
             </AnimatePresence>
+            <div className="absolute -right-8 top-1/2 flex -translate-y-1/2 flex-col gap-2">
+              {hero5.scenes.map((label, i) => <span key={label} className={`w-1.5 rounded-full transition-all ${scene === i ? "h-6 bg-primary" : "h-1.5 bg-muted-foreground/30"}`} />)}
+            </div>
           </div>
 
-          {/* Progress dots below card */}
-          <div className="mt-3 flex justify-center gap-2">
-            {hero5.scenes.map((_, i) => (
-              <button
-                key={i}
-                aria-label={`Scene ${i + 1}`}
-                onClick={() => setScene(i)}
-                className="grid h-5 w-5 place-items-center touch-manipulation"
+          {/* Mobile: card stacker — tap front card to advance manually */}
+          <div className="absolute inset-0 lg:hidden">
+            {/* Scene label above card — avoids overlapping card content */}
+            <AnimatePresence mode="wait">
+              <motion.p
+                key={scene}
+                initial={{ opacity: 0, y: 6 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -6 }}
+                transition={{ duration: 0.3 }}
+                className="absolute inset-x-0 bottom-full mb-3 font-heading text-sm font-semibold text-primary"
               >
-                <span className={`h-1.5 rounded-full transition-all duration-300 ${i === scene ? "w-5 bg-primary" : "w-1.5 bg-muted-foreground/30"}`} />
-              </button>
-            ))}
+                {String(scene + 1).padStart(2, "0")} · {hero5.scenes[scene]}
+              </motion.p>
+            </AnimatePresence>
+
+            {/* Card stack */}
+            <div className="absolute inset-0">
+              {/* Ghost cards for depth — no content, just rounded bg */}
+              {[2, 1].map((offset) => (
+                <motion.div
+                  key={`ghost-${offset}`}
+                  animate={{ y: offset * 10, scale: 1 - offset * 0.04, opacity: 1 - offset * 0.3 }}
+                  transition={{ type: "spring", stiffness: 260, damping: 28 }}
+                  className="absolute inset-0 rounded-[28px] bg-muted"
+                  style={{ zIndex: offset }}
+                />
+              ))}
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={scene}
+                  initial={{ y: 20, opacity: 0, scale: 0.96 }}
+                  animate={{ y: 0, opacity: 1, scale: 1 }}
+                  exit={{ y: -44, opacity: 0, scale: 0.94, transition: { duration: 0.26, ease: EASE } }}
+                  transition={{ duration: 0.36, ease: EASE }}
+                  onClick={finishScene}
+                  className="absolute inset-0 cursor-pointer"
+                  style={{ zIndex: 10 }}
+                >
+                  <SceneBody i={scene} />
+                </motion.div>
+              </AnimatePresence>
+            </div>
+
+            {/* Progress dots below card */}
+            <div className="absolute inset-x-0 top-full mt-3 flex justify-center gap-2">
+              {hero5.scenes.map((_, i) => (
+                <button
+                  key={i}
+                  aria-label={`Scene ${i + 1}`}
+                  onClick={() => setScene(i)}
+                  className="grid h-5 w-5 place-items-center touch-manipulation"
+                >
+                  <span className={`h-1.5 rounded-full transition-all duration-300 ${i === scene ? "w-5 bg-primary" : "w-1.5 bg-muted-foreground/30"}`} />
+                </button>
+              ))}
+            </div>
           </div>
         </div>
       </div>

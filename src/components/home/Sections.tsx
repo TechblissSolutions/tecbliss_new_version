@@ -1,4 +1,4 @@
-﻿import { motion, useScroll, useTransform, AnimatePresence, useMotionValueEvent } from "framer-motion";
+﻿import { motion, useScroll, useTransform, AnimatePresence, useMotionValueEvent, type MotionStyle } from "framer-motion";
 import { useRef, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Headphones, GraduationCap, ShieldCheck, Plus, Sparkles, Phone, Mail, MessageCircle } from "lucide-react";
@@ -8,7 +8,7 @@ import growthMeeting from "@/assets/growth-meeting.jpg";
 import heroTeam from "@/assets/hero-team.jpg";
 import { partners, whatWeDo, steps, suites, growthNodes, stats, faqs, featuredBlogPosts, footerCols, openLead, GROWTH_URL, PHONE, PHONE_HREF, WHATSAPP_HREF, EMAIL } from "@/content/home";
 import { Counter, EASE, Magnetic, MeshBg, Reveal, SplitHeading, Tile, spotMove, type TILES } from "./ui";
-import { VideoCard } from "./VideoCard";
+import { YouTubeVideo } from "./YouTubeVideo";
 import type { LrFinalCta, LrMidCta } from "@/types/landing";
 
 const SECTION = "relative overflow-hidden py-[clamp(88px,10vw,140px)]";
@@ -141,14 +141,8 @@ export function HowItWorks() {
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
   const x = useTransform(scrollYProgress, [0, 1], ["0%", "-75%"]);
   const bar = useTransform(scrollYProgress, [0, 1], [0.25, 1]);
-  const vids = [
-    '/videos/01-workspace.mp4',
-    '/videos/02-migration.mp4',
-    '/videos/03-support.mp4',
-    '/videos/04-growth.mp4',
-  ];
   const [idx, setIdx] = useState(1);
-  useMotionValueEvent(scrollYProgress, "change", (v) => setIdx(Math.min(4, Math.floor(v * 4) + 1)));
+  useMotionValueEvent(scrollYProgress, "change", (v) => setIdx(Math.round(v * (steps.length - 1)) + 1));
   return (
     <section id="story" ref={ref} className="relative bg-surface lg:h-[400vh]">
       <div className="relative overflow-hidden py-24 lg:sticky lg:top-0 lg:h-screen lg:py-0">
@@ -160,33 +154,24 @@ export function HowItWorks() {
             <div className="h-1 rounded-full bg-border"><motion.div style={{ scaleX: bar }} className="btn-primary h-full origin-left rounded-full" /></div>
           </div>
         </div>
-        <motion.div style={{ x }} className="relative mt-10 hidden w-[400%] lg:flex">
-          {steps.map((s, i) => (
-            <div key={s.n} className="w-1/4 px-5">
-              <div className="mx-auto grid h-[62vh] max-w-7xl grid-cols-2 items-center gap-12 overflow-hidden rounded-[32px] border bg-card p-10 shadow-soft">
-                <div className="h-full overflow-hidden rounded-3xl"><VideoCard src={vids[i]} className="h-full w-full object-cover" /></div>
+        <motion.ol
+          style={{ "--story-offset": x } as MotionStyle}
+          className="relative mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 lg:w-[400%] lg:translate-x-[var(--story-offset)] lg:gap-0 lg:overflow-visible lg:px-0 lg:pb-0"
+        >
+          {steps.map((step) => (
+            <li key={step.n} className="w-[85%] shrink-0 snap-center lg:w-1/4 lg:px-5">
+              <div className="mx-auto grid max-w-7xl items-center gap-4 rounded-3xl border bg-card p-4 shadow-soft sm:p-6 lg:h-[62vh] lg:grid-cols-2 lg:gap-12 lg:p-10">
                 <div>
-                  <p className="font-heading text-7xl font-bold text-blue-grad">{s.n}</p>
-                  <h3 className="mt-4 text-4xl font-bold text-ink">{s.title}</h3>
-                  <p className="mt-4 max-w-[40ch] text-lg text-muted-foreground">{s.line}</p>
-                  <button onClick={() => openLead(`Story ${s.n} - ${s.cta}`)} className="mt-8 inline-flex items-center gap-2 font-heading font-semibold text-primary">{s.cta} <ArrowRight size={16} /></button>
+                  <p className="font-heading text-4xl font-bold text-blue-grad lg:text-7xl">{step.n}</p>
+                  <h3 className="mt-2 text-2xl font-bold text-ink lg:mt-4 lg:text-4xl">{step.title}</h3>
+                  <p className="mt-2 max-w-[40ch] text-muted-foreground lg:mt-4 lg:text-lg">{step.line}</p>
+                  <button type="button" onClick={() => openLead(`Story ${step.n} - ${step.cta}`)} className="mt-2 inline-flex min-h-11 items-center gap-2 font-heading font-semibold text-primary lg:mt-6">{step.cta} <ArrowRight size={16} /></button>
                 </div>
+                <YouTubeVideo {...step.video} autoLoop />
               </div>
-            </div>
+            </li>
           ))}
-        </motion.div>
-        <div className="relative mt-10 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-4 lg:hidden">
-          {steps.map((s, i) => (
-            <div key={s.n} className="w-[85%] shrink-0 snap-center overflow-hidden rounded-3xl border bg-card shadow-soft">
-              <VideoCard src={vids[i]} className="h-48 w-full object-cover" />
-              <div className="p-6">
-                <p className="font-heading text-4xl font-bold text-blue-grad">{s.n}</p>
-                <h3 className="mt-2 text-2xl font-bold text-ink">{s.title}</h3>
-                <p className="mt-2 text-muted-foreground">{s.line}</p>
-              </div>
-            </div>
-          ))}
-        </div>
+        </motion.ol>
       </div>
     </section>
   );

@@ -14,13 +14,11 @@ export const featuredBlogPosts = [
   },
 ] as const;
 
-export const homepageVideos = [
-  { id: "kmAK12t2CgI", topic: "Brand", title: "Your Gateway to AI, Cloud & Security" },
-  { id: "D1G9h9XGYNQ", topic: "Growth", title: "How CRM, ERP & AI Help Your Business Grow" },
-  { id: "NpZsnKMonPo", topic: "Migration", title: "Business Email Migration Made Easy" },
-  { id: "xBkxfc1UK8o", topic: "Support", title: "Technical Support for Your Business" },
-  { id: "IP_ctmxjfyU", topic: "Cloud", title: "Cloud Migration for Business: Google Cloud, Azure & AWS" },
-] as const;
+export const homepageBrandVideo = {
+  id: "kmAK12t2CgI",
+  poster: "/videos/brand-home.webp",
+  title: "Your Gateway to AI, Cloud & Security",
+};
 
 export const PHONE = "+91 9716813099";
 export const PHONE_HREF = "tel:+919716813099";
@@ -47,10 +45,22 @@ export const whatWeDo = {
 };
 
 export const steps = [
-  { n: "01", title: "Get the right workspace", line: "Plan-fit advice for your team size, budget and the tools you already love.", cta: "Get a quote" },
-  { n: "02", title: "Move without downtime", line: "Mail, drive and calendars travel overnight. Your team logs in Monday to their usual inbox.", cta: "Book assessment" },
-  { n: "03", title: "Keep it running", line: "24/7 human support, security hardening and 60+ training modules.", cta: "Talk to support" },
-  { n: "04", title: "Grow with it", line: "Ads, CRM and AI calling turn your new workspace into a lead engine.", cta: "Start my growth plan" },
+  {
+    n: "01", title: "Get the right workspace", line: "Plan-fit advice for your team size, budget and the tools you already love.", cta: "Get a quote",
+    video: { id: "IP_ctmxjfyU", poster: "/videos/cloud-home.webp", title: "Cloud Migration for Business: Google Cloud, Azure & AWS" },
+  },
+  {
+    n: "02", title: "Move without downtime", line: "Mail, drive and calendars travel overnight. Your team logs in Monday to their usual inbox.", cta: "Book assessment",
+    video: { id: "NpZsnKMonPo", poster: "/videos/migration-home.webp", title: "Business Email Migration Made Easy" },
+  },
+  {
+    n: "03", title: "Keep it running", line: "24/7 human support, security hardening and 60+ training modules.", cta: "Talk to support",
+    video: { id: "xBkxfc1UK8o", poster: "/videos/support-home.webp", title: "Technical Support for Your Business | Fast, Reliable IT Help" },
+  },
+  {
+    n: "04", title: "Grow with it", line: "Ads, CRM and AI calling turn your new workspace into a lead engine.", cta: "Start my growth plan",
+    video: { id: "D1G9h9XGYNQ", poster: "/videos/growth-home.webp", title: "How CRM, ERP & AI Help Your Business Grow" },
+  },
 ];
 
 export const suites = [

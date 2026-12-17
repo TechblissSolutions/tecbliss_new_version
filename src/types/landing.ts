@@ -258,7 +258,7 @@ export interface LandingPageData {
     benefitsWithProduct?: PsmBenefit[]
     faqs?: LrFaqItem[]
     trustStrip?: LrTrustBar
-    serviceVideo?: { url: string; posterUrl?: string; caption?: string }
+    serviceVideo?: { id: string; posterUrl?: string; caption?: string }
     whyChoose?: LrWhyChoose
     process?: LrProcess
     cityDirectory?: LrCityDirectory

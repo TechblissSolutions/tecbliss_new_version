@@ -7,6 +7,12 @@
  */
 import type { LandingPageData, LrPlan } from "@/types/landing";
 
+export const workspaceOverviewVideo = {
+  id: "tTZysx4kJJM",
+  posterUrl: "/assets/img/gallery/gws-banner.png",
+  caption: "See how TechBliss sets up and migrates Google Workspace for your team",
+};
+
 /** Canonical GWS pricing — single source of truth for hub + all city pages */
 export const GWS_PRICING_PLANS: LrPlan[] = [
   {
@@ -156,11 +162,7 @@ export const googleWorkspaceHubData: LandingPageData = {
         { label: "24/7 Support", icon: "headphones" },
       ],
     },
-    serviceVideo: {
-      url: "https://www.youtube.com/embed/tTZysx4kJJM",
-      posterUrl: "/assets/img/gallery/gws-banner.png",
-      caption: "See how TechBliss sets up and migrates Google Workspace for your team",
-    },
+    serviceVideo: workspaceOverviewVideo,
     whyChoose: {
       eyebrow: "Why TechBliss",
       title: "The Partner, Not Just the Reseller",

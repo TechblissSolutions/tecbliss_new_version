@@ -57,10 +57,7 @@ export function Hero() {
   const choose = useCallback((id: HeroSlideId) => dispatch({ type: "select", id }), []);
 
   return (
-    // Active slide: relative (in flow, sets container height).
-    // Inactive slides: absolute inset-0 (overlay only, no layout height contribution).
-    // This prevents blank white space below shorter active slides.
-    <div className="relative min-h-[100svh]" aria-label="Homepage highlights">
+    <div className="home-hero relative" aria-label="Homepage highlights">
       {HERO_SLIDES.map(({ id }) => {
         const isActive = id === state.active;
         return (
@@ -70,7 +67,7 @@ export function Hero() {
             transition={{ duration: 0.3 }}
             aria-hidden={isActive ? undefined : true}
             inert={!isActive}
-            className={isActive ? "relative z-10" : "absolute inset-0 z-0 pointer-events-none"}
+            className={`home-hero-slide relative ${isActive ? "z-10" : "pointer-events-none z-0"}`}
             onFocusCapture={isActive ? pause : undefined}
             onPointerDownCapture={isActive ? pause : undefined}
             onClickCapture={isActive ? pause : undefined}
