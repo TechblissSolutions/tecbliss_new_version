@@ -161,13 +161,13 @@ export function HowItWorks() {
           {steps.map((step) => (
             <li key={step.n} className="w-[85%] shrink-0 snap-center lg:w-1/4 lg:px-5">
               <div className="mx-auto grid max-w-7xl items-center gap-4 rounded-3xl border bg-card p-4 shadow-soft sm:p-6 lg:h-[62vh] lg:grid-cols-2 lg:gap-12 lg:p-10">
+                <YouTubeVideo {...step.video} autoLoop />
                 <div>
                   <p className="font-heading text-4xl font-bold text-blue-grad lg:text-7xl">{step.n}</p>
                   <h3 className="mt-2 text-2xl font-bold text-ink lg:mt-4 lg:text-4xl">{step.title}</h3>
                   <p className="mt-2 max-w-[40ch] text-muted-foreground lg:mt-4 lg:text-lg">{step.line}</p>
                   <button type="button" onClick={() => openLead(`Story ${step.n} - ${step.cta}`)} className="mt-2 inline-flex min-h-11 items-center gap-2 font-heading font-semibold text-primary lg:mt-6">{step.cta} <ArrowRight size={16} /></button>
                 </div>
-                <YouTubeVideo {...step.video} autoLoop />
               </div>
             </li>
           ))}
